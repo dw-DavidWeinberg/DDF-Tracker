@@ -1,0 +1,224 @@
+{
+  "nummer": 127,
+  "titel": "Schwarze Madonna",
+  "autor": "Astrid Vollenbruch",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Als Peter einen verletzten jungen Mann aus dem Meer rettet, ahnt er noch nicht, dass er damit auch einen neuen Fall für die drei ??? an Land zieht. Doch schon kurze Zeit später befinden sich die drei Detektive aus Rocky Beach mitten in einem spannenden Abenteuer, in dem eine verschwundene Marienstatue die Hauptrolle spielt. Wie viele Gegner gibt es bei dieser gefährlichen Jagd? Wie weit werden sie gehen, um die begehrte \"Schwarze Madonna\" zu bekommen?\nJustus, Peter und Bob stoßen an ihre Grenzen. Dieser Fall ist gefährlich, sehr gefährlich. Er bedroht sogar die Existenz ihres Detektivunternehmens …",
+  "beschreibung": "Als Peter einen verletzten jungen Mann aus dem Meer rettet, ahnt er noch nicht, dass er damit auch einen neuen Fall für die drei ??? an Land zieht. Doch schon kurze Zeit später befinden sich die drei Detektive aus Rocky Beach mitten in einem spannenden Abenteuer, in dem eine verschwundene Marienstatue die Hauptrolle spielt. Wie viele Gegner gibt es bei dieser gefährlichen Jagd? Wie weit werden sie gehen, um die begehrte \"Schwarze Madonna\" zu bekommen?\nJustus, Peter und Bob stoßen an ihre Grenzen. Dieser Fall ist gefährlich, sehr gefährlich. Er bedroht sogar die Existenz ihres Detektivunternehmens …",
+  "veröffentlichungsdatum": "2008-12-05",
+  "gesamtdauer": 4390653,
+  "kapitel": [
+    {
+      "titel": "Der Held von Carino Beach",
+      "start": 0,
+      "end": 451547
+    },
+    {
+      "titel": "Einbruch mit Folgen",
+      "start": 451547,
+      "end": 781787
+    },
+    {
+      "titel": "Cotta ruft",
+      "start": 781787,
+      "end": 896107
+    },
+    {
+      "titel": "Falsche Zeugenaussage",
+      "start": 896107,
+      "end": 1290547
+    },
+    {
+      "titel": "Besuch im Museum",
+      "start": 1290547,
+      "end": 1727733
+    },
+    {
+      "titel": "Logische Lücken",
+      "start": 1727733,
+      "end": 2033080
+    },
+    {
+      "titel": "Drohanruf",
+      "start": 2033080,
+      "end": 2518800
+    },
+    {
+      "titel": "Great Deliverance",
+      "start": 2518800,
+      "end": 2957653
+    },
+    {
+      "titel": "Böser Fehler",
+      "start": 2957653,
+      "end": 3260253
+    },
+    {
+      "titel": "Unerwartete Hilfe",
+      "start": 3260253,
+      "end": 3552773
+    },
+    {
+      "titel": "Teersee",
+      "start": 3552773,
+      "end": 4099293
+    },
+    {
+      "titel": "Ende und Aus",
+      "start": 4099293,
+      "end": 4390653
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    },
+    {
+      "rolle": "José",
+      "sprecher": "Patrick Bach"
+    },
+    {
+      "rolle": "Steve Bright",
+      "sprecher": "Marek Erhardt"
+    },
+    {
+      "rolle": "Brian Smith",
+      "sprecher": "Christian Rode"
+    },
+    {
+      "rolle": "Martin",
+      "sprecher": "Jesse Grimm"
+    },
+    {
+      "rolle": "Wächter",
+      "sprecher": "Sven Dahlem"
+    },
+    {
+      "rolle": "Mrs. Osborne",
+      "sprecher": "Anja Nejarri"
+    },
+    {
+      "rolle": "Mr. Pentecost",
+      "sprecher": "Wolf Frass"
+    },
+    {
+      "rolle": "Senora Gonzalez",
+      "sprecher": "Susanne von Loessl"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/127/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/127/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/127/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/127/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/cb/2e/96/cb2e96a9-12ba-04d8-9961-5534a5c11e33/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111023013if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/0c/b8/db/0828766712728.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_127.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/schwarze-madonna",
+    "appleMusic": "https://music.apple.com/de/album/1148511050",
+    "spotify": "https://open.spotify.com/intl-de/album/0mp5HVWlYinEYa7Y4Q2vau",
+    "bookbeat": "https://www.bookbeat.com/de/book/534747",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ558IA",
+    "amazon": "https://www.amazon.de/gp/product/B001I4YVBQ",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_yEvtoOE2CCX",
+    "deezer": "https://www.deezer.com/de/album/14054110"
+  },
+  "ids": {
+    "dreimetadaten": 145,
+    "appleMusic": "1148511050",
+    "spotify": "0mp5HVWlYinEYa7Y4Q2vau",
+    "bookbeat": "534747",
+    "amazonMusic": "B01HQ558IA",
+    "amazon": "B001I4YVBQ",
+    "youTubeMusic": "MPREb_yEvtoOE2CCX",
+    "deezer": "14054110"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der Held von Carino Beach",
+          "start": 0,
+          "end": 451547
+        },
+        {
+          "titel": "Einbruch mit Folgen",
+          "start": 451547,
+          "end": 781787
+        },
+        {
+          "titel": "Cotta ruft",
+          "start": 781787,
+          "end": 896107
+        },
+        {
+          "titel": "Falsche Zeugenaussage",
+          "start": 896107,
+          "end": 1290547
+        },
+        {
+          "titel": "Besuch im Museum",
+          "start": 1290547,
+          "end": 1727733
+        },
+        {
+          "titel": "Logische Lücken",
+          "start": 1727733,
+          "end": 2033080
+        },
+        {
+          "titel": "Drohanruf",
+          "start": 2033080,
+          "end": 2518800
+        },
+        {
+          "titel": "Great Deliverance",
+          "start": 2518800,
+          "end": 2957653
+        },
+        {
+          "titel": "Böser Fehler",
+          "start": 2957653,
+          "end": 3260253
+        },
+        {
+          "titel": "Unerwartete Hilfe",
+          "start": 3260253,
+          "end": 3552773
+        },
+        {
+          "titel": "Teersee",
+          "start": 3552773,
+          "end": 4099293
+        },
+        {
+          "titel": "Ende und Aus",
+          "start": 4099293,
+          "end": 4390653
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/127/rip_log.txt"
+    }
+  ]
+}

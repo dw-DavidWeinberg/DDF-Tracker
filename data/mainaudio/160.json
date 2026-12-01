@@ -1,0 +1,198 @@
+{
+  "nummer": 160,
+  "titel": "Geheimnisvolle Botschaften",
+  "autor": "Christoph Dittert",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Der Raub eines alten handgefertigten Buchs stellt die drei ??? vor ein Rätsel. Denn im Haus von Professor Mathewson hätte es weitaus wertvollere Beute gegeben. Kaum beginnen Justus, Peter und Bob zu ermitteln, stecken sie schon bis zum Hals in Schwierigkeiten:\nEin geheimnisvoller Gegner ist ihnen stets einen Schritt voraus und schreckt vor nichts zurück …",
+  "beschreibung": "Der Raub eines alten handgefertigten Buchs stellt die drei ??? vor ein Rätsel. Denn im Haus von Professor Mathewson hätte es weitaus wertvollere Beute gegeben. Kaum beginnen Justus, Peter und Bob zu ermitteln, stecken sie schon bis zum Hals in Schwierigkeiten:\nEin geheimnisvoller Gegner ist ihnen stets einen Schritt voraus und schreckt vor nichts zurück …",
+  "veröffentlichungsdatum": "2013-03-01",
+  "gesamtdauer": 3820387,
+  "kapitel": [
+    {
+      "titel": "Der Pergamentmacher",
+      "start": 0,
+      "end": 303573
+    },
+    {
+      "titel": "Geschick und Verstand",
+      "start": 303573,
+      "end": 646293
+    },
+    {
+      "titel": "Volltreffer!",
+      "start": 646293,
+      "end": 802640
+    },
+    {
+      "titel": "Einbruch in die Suite",
+      "start": 802640,
+      "end": 1332533
+    },
+    {
+      "titel": "Einstiche",
+      "start": 1332533,
+      "end": 1562627
+    },
+    {
+      "titel": "Der Text über dem Text",
+      "start": 1562627,
+      "end": 2074107
+    },
+    {
+      "titel": "Die erste Station",
+      "start": 2074107,
+      "end": 2533760
+    },
+    {
+      "titel": "Gartenzaun",
+      "start": 2533760,
+      "end": 3210840
+    },
+    {
+      "titel": "Die Gruft",
+      "start": 3210840,
+      "end": 3820387
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Barbara",
+      "sprecher": "Tanja Geke"
+    },
+    {
+      "rolle": "Professor Mathewson",
+      "sprecher": "Stephan Schwartz"
+    },
+    {
+      "rolle": "Arthur",
+      "sprecher": "Stephan Benson"
+    },
+    {
+      "rolle": "Alan Jones",
+      "sprecher": "Wolfgang Pampel"
+    },
+    {
+      "rolle": "Shu Liin",
+      "sprecher": "Monika Freisfeld-Pampel"
+    },
+    {
+      "rolle": "Kellner",
+      "sprecher": "Sven Dahlem"
+    },
+    {
+      "rolle": "Frank",
+      "sprecher": "Simon Jäger"
+    },
+    {
+      "rolle": "Stadtverwalter",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    },
+    {
+      "rolle": "Feuerschlucker",
+      "sprecher": "Bertram Hiese"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/160/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/160/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/160/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/160/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/02/d2/42/02d2428d-46c6-88ae-9840-bb6bac345d83/source",
+    "cover_kosmos": "http://web.archive.org/web/20220114180112if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/22/c2/6b/0886979233027.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_160.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/geheimnisvolle-botschaften",
+    "appleMusic": "https://music.apple.com/de/album/1149017354",
+    "spotify": "https://open.spotify.com/intl-de/album/2F6VxgWbGCUpTU9ux6Dtbi",
+    "bookbeat": "https://www.bookbeat.com/de/book/534741",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGX8O0",
+    "amazon": "https://www.amazon.de/gp/product/B009TC7GHU",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_zzA1Wsl8XZc",
+    "deezer": "https://www.deezer.com/de/album/14408260"
+  },
+  "ids": {
+    "dreimetadaten": 201,
+    "appleMusic": "1149017354",
+    "spotify": "2F6VxgWbGCUpTU9ux6Dtbi",
+    "bookbeat": "534741",
+    "amazonMusic": "B01HQGX8O0",
+    "amazon": "B009TC7GHU",
+    "youTubeMusic": "MPREb_zzA1Wsl8XZc",
+    "deezer": "14408260"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der Pergamentmacher",
+          "start": 0,
+          "end": 303573
+        },
+        {
+          "titel": "Geschick und Verstand",
+          "start": 303573,
+          "end": 646293
+        },
+        {
+          "titel": "Volltreffer!",
+          "start": 646293,
+          "end": 802640
+        },
+        {
+          "titel": "Einbruch in die Suite",
+          "start": 802640,
+          "end": 1332533
+        },
+        {
+          "titel": "Einstiche",
+          "start": 1332533,
+          "end": 1562627
+        },
+        {
+          "titel": "Der Text über dem Text",
+          "start": 1562627,
+          "end": 2074107
+        },
+        {
+          "titel": "Die erste Station",
+          "start": 2074107,
+          "end": 2533760
+        },
+        {
+          "titel": "Gartenzaun",
+          "start": 2533760,
+          "end": 3210840
+        },
+        {
+          "titel": "Die Gruft",
+          "start": 3210840,
+          "end": 3820387
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/160/rip_log.txt"
+    }
+  ]
+}

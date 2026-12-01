@@ -1,0 +1,241 @@
+{
+  "nummer": 139,
+  "titel": "Das Geheimnis der Diva",
+  "autor": "Astrid Vollenbruch",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Seltsame Vorkommnisse überschatten die Proben der Laienspielgruppe \"Die Masken\" im alten Stadttheater von Rocky Beach: Kulissen verschwinden und eine Schauspielerin wird hinter der Bühne von einem grässlichen Phantom angegriffen. Wer oder was treibt sein Unwesen in dem verwinkelten Theatergebäude? Hängen die Ereignisse mit der international bekannten Schauspielerin Helena Darraz zusammen, die in wenigen Tagen nach Rocky Beach kommen will? Sofort nehmen die drei ??? die Ermittlungen auf.\nUnd es wird gefährlich …",
+  "beschreibung": "Seltsame Vorkommnisse überschatten die Proben der Laienspielgruppe \"Die Masken\" im alten Stadttheater von Rocky Beach: Kulissen verschwinden und eine Schauspielerin wird hinter der Bühne von einem grässlichen Phantom angegriffen. Wer oder was treibt sein Unwesen in dem verwinkelten Theatergebäude? Hängen die Ereignisse mit der international bekannten Schauspielerin Helena Darraz zusammen, die in wenigen Tagen nach Rocky Beach kommen will? Sofort nehmen die drei ??? die Ermittlungen auf.\nUnd es wird gefährlich …",
+  "veröffentlichungsdatum": "2010-07-09",
+  "gesamtdauer": 3860747,
+  "kapitel": [
+    {
+      "titel": "Zerstörte Kulissen",
+      "start": 0,
+      "end": 249707
+    },
+    {
+      "titel": "Kulturprogramm",
+      "start": 249707,
+      "end": 421467
+    },
+    {
+      "titel": "Das Stadttheater",
+      "start": 421467,
+      "end": 593213
+    },
+    {
+      "titel": "Dunkelheit",
+      "start": 593213,
+      "end": 1149080
+    },
+    {
+      "titel": "Gelogen",
+      "start": 1149080,
+      "end": 1482707
+    },
+    {
+      "titel": "Nachts im Theater",
+      "start": 1482707,
+      "end": 1768627
+    },
+    {
+      "titel": "Die Diva von Rocky Beach",
+      "start": 1768627,
+      "end": 2157973
+    },
+    {
+      "titel": "Überraschung",
+      "start": 2157973,
+      "end": 2545453
+    },
+    {
+      "titel": "Seemannsknoten",
+      "start": 2545453,
+      "end": 2937840
+    },
+    {
+      "titel": "Nachtschicht",
+      "start": 2937840,
+      "end": 3172147
+    },
+    {
+      "titel": "Abgereist",
+      "start": 3172147,
+      "end": 3248240
+    },
+    {
+      "titel": "Manipulation",
+      "start": 3248240,
+      "end": 3860747
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Helena Darraz",
+      "sprecher": "Ingrid Andree"
+    },
+    {
+      "rolle": "Morton",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Pritchard",
+      "sprecher": "Sascha Rotermund"
+    },
+    {
+      "rolle": "Sid",
+      "sprecher": "Tilman Madaus"
+    },
+    {
+      "rolle": "Caroline",
+      "sprecher": "Celine Fontanges"
+    },
+    {
+      "rolle": "Sandy",
+      "sprecher": "Simona Pahl"
+    },
+    {
+      "rolle": "Steven",
+      "sprecher": "René Dawn-Claude"
+    },
+    {
+      "rolle": "Ernest",
+      "sprecher": "Tim Kreuer"
+    },
+    {
+      "rolle": "Radioansagerin",
+      "sprecher": "Susanne Wulkow"
+    },
+    {
+      "rolle": "Harvey Griscom",
+      "sprecher": "Christian Rudolf"
+    },
+    {
+      "rolle": "John Dellcourt",
+      "sprecher": "Gustav-Adolph Artz"
+    },
+    {
+      "rolle": "Miss Darraz",
+      "sprecher": "Sabine Hahn"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/139/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/139/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/139/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/139/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/ef/72/07/ef720777-496f-3dae-33b6-b80beb656efe/source",
+    "cover_kosmos": "http://web.archive.org/web/20220123153359if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/ae/97/a2/0886974413929.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_139.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/das-geheimnis-der-diva",
+    "appleMusic": "https://music.apple.com/de/album/1148669725",
+    "spotify": "https://open.spotify.com/intl-de/album/6RJf8I60kNhnYxlnw7eTGv",
+    "bookbeat": "https://www.bookbeat.com/de/book/534772",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ51AGO",
+    "amazon": "https://www.amazon.de/gp/product/B0037W5CXI",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_7qLD1UxRxVU",
+    "deezer": "https://www.deezer.com/de/album/14175472"
+  },
+  "ids": {
+    "dreimetadaten": 157,
+    "appleMusic": "1148669725",
+    "spotify": "6RJf8I60kNhnYxlnw7eTGv",
+    "bookbeat": "534772",
+    "amazonMusic": "B01HQ51AGO",
+    "amazon": "B0037W5CXI",
+    "youTubeMusic": "MPREb_7qLD1UxRxVU",
+    "deezer": "14175472"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Zerstörte Kulissen",
+          "start": 0,
+          "end": 249707
+        },
+        {
+          "titel": "Kulturprogramm",
+          "start": 249707,
+          "end": 421467
+        },
+        {
+          "titel": "Das Stadttheater",
+          "start": 421467,
+          "end": 593213
+        },
+        {
+          "titel": "Dunkelheit",
+          "start": 593213,
+          "end": 1149080
+        },
+        {
+          "titel": "Gelogen",
+          "start": 1149080,
+          "end": 1482707
+        },
+        {
+          "titel": "Nachts im Theater",
+          "start": 1482707,
+          "end": 1768627
+        },
+        {
+          "titel": "Die Diva von Rocky Beach",
+          "start": 1768627,
+          "end": 2157973
+        },
+        {
+          "titel": "Überraschung",
+          "start": 2157973,
+          "end": 2545453
+        },
+        {
+          "titel": "Seemannsknoten",
+          "start": 2545453,
+          "end": 2937840
+        },
+        {
+          "titel": "Nachtschicht",
+          "start": 2937840,
+          "end": 3172147
+        },
+        {
+          "titel": "Abgereist",
+          "start": 3172147,
+          "end": 3248240
+        },
+        {
+          "titel": "Manipulation",
+          "start": 3248240,
+          "end": 3860747
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/139/rip_log.txt"
+    }
+  ]
+}

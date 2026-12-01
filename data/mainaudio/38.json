@@ -1,0 +1,167 @@
+{
+  "nummer": 38,
+  "titel": "und der unsichtbare Gegner",
+  "autor": "M. V. Carey",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Die drei ??? nehmen \"ihren\" verrückten Großvater mit auf die Reise von Küste zu Küste. Sehr bald aber wird aus der Ferienfahrt ein aufregendes Abenteuer. Wer ist der unsichtbare Verfolger, der so hartnäckig auf ihrer Fährte bleibt? Warum interessieren sich plötzlich so viele Leute für Bobs Kamera? Als sich die Lage zuspitzt, beschließt das Detektivtrio, in New York das FBI einzuschalten und einen Köder auszulegen. Wird der unsichtbare Gegner anbeißen?",
+  "beschreibung": "Die drei ??? nehmen \"ihren\" verrückten Großvater mit auf die Reise von Küste zu Küste. Sehr bald aber wird aus der Ferienfahrt ein aufregendes Abenteuer. Wer ist der unsichtbare Verfolger, der so hartnäckig auf ihrer Fährte bleibt? Warum interessieren sich plötzlich so viele Leute für Bobs Kamera? Als sich die Lage zuspitzt, beschließt das Detektivtrio, in New York das FBI einzuschalten und einen Köder auszulegen. Wird der unsichtbare Gegner anbeißen?",
+  "veröffentlichungsdatum": "1986-03-17",
+  "gesamtdauer": 2552053,
+  "kapitel": [
+    {
+      "titel": "Eine wandelnde Katastrophe",
+      "start": 0,
+      "end": 306440
+    },
+    {
+      "titel": "Das Abenteuer beginnt",
+      "start": 306440,
+      "end": 635640
+    },
+    {
+      "titel": "Feuer als Ablenkungsmanöver",
+      "start": 635640,
+      "end": 986160
+    },
+    {
+      "titel": "Hier ist doch etwas faul",
+      "start": 986160,
+      "end": 1269787
+    },
+    {
+      "titel": "Ein tollkühner Schachzug",
+      "start": 1269787,
+      "end": 1548760
+    },
+    {
+      "titel": "Bob in der Klemme",
+      "start": 1548760,
+      "end": 2019613
+    },
+    {
+      "titel": "Top Secret",
+      "start": 2019613,
+      "end": 2256893
+    },
+    {
+      "titel": "Kein Ausweg für den Täter",
+      "start": 2256893,
+      "end": 2552053
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mrs. Shaw",
+      "sprecher": "Marianne Kehlau"
+    },
+    {
+      "rolle": "Mr. Peck",
+      "sprecher": "Wolfgang Völz"
+    },
+    {
+      "rolle": "Ed Snabel",
+      "sprecher": "Horst Naumann"
+    },
+    {
+      "rolle": "Bartlett",
+      "sprecher": "Jochen Sehrndt"
+    },
+    {
+      "rolle": "FBI-Agent Anderson",
+      "sprecher": "Lutz Mackensy"
+    },
+    {
+      "rolle": "Passantin",
+      "sprecher": "Ingrid Andree"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/038/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/038/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/038/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/038/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music20/v4/8e/62/83/8e628357-93b4-dceb-5093-7d9451fa85f1/source",
+    "cover_kosmos": "http://web.archive.org/web/20220104131542if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/05/16/0f/0743213883823.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_038.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-unsichtbare-gegner",
+    "appleMusic": "https://music.apple.com/de/album/1092534775",
+    "spotify": "https://open.spotify.com/intl-de/album/6d3Pavm0enVICdOvBEqxYA",
+    "bookbeat": "https://www.bookbeat.com/de/book/534608",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1BIBK",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4Y7",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_qyABd7taLO8",
+    "deezer": "https://www.deezer.com/de/album/13086884"
+  },
+  "ids": {
+    "dreimetadaten": 38,
+    "appleMusic": "1092534775",
+    "spotify": "6d3Pavm0enVICdOvBEqxYA",
+    "bookbeat": "534608",
+    "amazonMusic": "B01CV1BIBK",
+    "amazon": "B00005Q4Y7",
+    "youTubeMusic": "MPREb_qyABd7taLO8",
+    "deezer": "13086884"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Eine wandelnde Katastrophe",
+          "start": 0,
+          "end": 306440
+        },
+        {
+          "titel": "Das Abenteuer beginnt",
+          "start": 306440,
+          "end": 635640
+        },
+        {
+          "titel": "Feuer als Ablenkungsmanöver",
+          "start": 635640,
+          "end": 986160
+        },
+        {
+          "titel": "Hier ist doch etwas faul",
+          "start": 986160,
+          "end": 1269787
+        },
+        {
+          "titel": "Ein tollkühner Schachzug",
+          "start": 1269787,
+          "end": 1548760
+        },
+        {
+          "titel": "Bob in der Klemme",
+          "start": 1548760,
+          "end": 2019613
+        },
+        {
+          "titel": "Top Secret",
+          "start": 2019613,
+          "end": 2256893
+        },
+        {
+          "titel": "Kein Ausweg für den Täter",
+          "start": 2256893,
+          "end": 2552053
+        }
+      ]
+    }
+  ]
+}

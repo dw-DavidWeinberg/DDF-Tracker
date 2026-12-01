@@ -1,0 +1,190 @@
+{
+  "nummer": 122,
+  "titel": "und der Geisterzug",
+  "autor": "Astrid Vollenbruch",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Die Fahrt mit dem Museumszug hatten sich die drei Detektive aus Rocky Beach eigentlich gemütlicher vorgestellt. Doch spätestens im Eisenbahntunnel durch den Black Mountain vergeht den Freunden die Ausflugslaune.\nDie Durchfahrt wird aufs Gruseligste boykottiert. Natürlich glauben die drei ??? kein Wort von der Spukgeschichte, nach der verunglückte Arbeiter ihr geisterhaftes Unwesen im Tunnel treiben sollen. Doch um herauszufinden, wer tatsächlich hinter den üblen Machenschaften steckt, bleiben Justus, Peter und Bob nur wenige Stunden …",
+  "beschreibung": "Die Fahrt mit dem Museumszug hatten sich die drei Detektive aus Rocky Beach eigentlich gemütlicher vorgestellt. Doch spätestens im Eisenbahntunnel durch den Black Mountain vergeht den Freunden die Ausflugslaune.\nDie Durchfahrt wird aufs Gruseligste boykottiert. Natürlich glauben die drei ??? kein Wort von der Spukgeschichte, nach der verunglückte Arbeiter ihr geisterhaftes Unwesen im Tunnel treiben sollen. Doch um herauszufinden, wer tatsächlich hinter den üblen Machenschaften steckt, bleiben Justus, Peter und Bob nur wenige Stunden …",
+  "veröffentlichungsdatum": "2008-04-04",
+  "gesamtdauer": 3494760,
+  "kapitel": [
+    {
+      "titel": "Kein Platz mehr frei!",
+      "start": 0,
+      "end": 480747
+    },
+    {
+      "titel": "Entgleist?",
+      "start": 480747,
+      "end": 1122253
+    },
+    {
+      "titel": "Wertvolles Indiz",
+      "start": 1122253,
+      "end": 1727947
+    },
+    {
+      "titel": "In der Sackgasse",
+      "start": 1727947,
+      "end": 2005133
+    },
+    {
+      "titel": "Der \"Chinesentunnel\"",
+      "start": 2005133,
+      "end": 2511933
+    },
+    {
+      "titel": "Durchleuchtete Puppen",
+      "start": 2511933,
+      "end": 2967387
+    },
+    {
+      "titel": "Arg konstruiert",
+      "start": 2967387,
+      "end": 3091427
+    },
+    {
+      "titel": "Hände hoch!",
+      "start": 3091427,
+      "end": 3413960
+    },
+    {
+      "titel": "Gold!",
+      "start": 3413960,
+      "end": 3494760
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Fred Jenkins",
+      "sprecher": "Nick Seidensticker"
+    },
+    {
+      "rolle": "Mr. Campbell",
+      "sprecher": "Gerhart Hinze"
+    },
+    {
+      "rolle": "Sam Reilly",
+      "sprecher": "Jürgen Strube"
+    },
+    {
+      "rolle": "Carl Sheehan",
+      "sprecher": "Michael Weckler"
+    },
+    {
+      "rolle": "Collins",
+      "sprecher": "Thorsten Weber"
+    },
+    {
+      "rolle": "Mr. Kingsley",
+      "sprecher": "Herbert Tennigkeit"
+    },
+    {
+      "rolle": "Mrs. Kingsley",
+      "sprecher": "Tina Rehfeld-Wildmann"
+    },
+    {
+      "rolle": "Devlin Reno",
+      "sprecher": "Jörg Pleva"
+    },
+    {
+      "rolle": "Dr. Long",
+      "sprecher": "Lou Wong"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/122/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/122/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/122/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/122/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/72/b5/d1/72b5d183-da92-8f34-e181-4abd6a0d6f7c/source",
+    "cover_kosmos": "http://web.archive.org/web/20220124230912if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/8d/86/3f/0828766712223.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_122.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-geisterzug",
+    "appleMusic": "https://music.apple.com/de/album/1146358292",
+    "spotify": "https://open.spotify.com/intl-de/album/68NWcgqeCQMZ3QcPJXBhzH",
+    "bookbeat": "https://www.bookbeat.com/de/book/534796",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ57OX2",
+    "amazon": "https://www.amazon.de/gp/product/B0014RI7TO",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_0NxhkAIJLnH",
+    "deezer": "https://www.deezer.com/de/album/14002036"
+  },
+  "ids": {
+    "dreimetadaten": 137,
+    "appleMusic": "1146358292",
+    "spotify": "68NWcgqeCQMZ3QcPJXBhzH",
+    "bookbeat": "534796",
+    "amazonMusic": "B01HQ57OX2",
+    "amazon": "B0014RI7TO",
+    "youTubeMusic": "MPREb_0NxhkAIJLnH",
+    "deezer": "14002036"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Kein Platz mehr frei!",
+          "start": 0,
+          "end": 480747
+        },
+        {
+          "titel": "Entgleist?",
+          "start": 480747,
+          "end": 1122253
+        },
+        {
+          "titel": "Wertvolles Indiz",
+          "start": 1122253,
+          "end": 1727947
+        },
+        {
+          "titel": "In der Sackgasse",
+          "start": 1727947,
+          "end": 2005133
+        },
+        {
+          "titel": "Der \"Chinesentunnel\"",
+          "start": 2005133,
+          "end": 2511933
+        },
+        {
+          "titel": "Durchleuchtete Puppen",
+          "start": 2511933,
+          "end": 2967387
+        },
+        {
+          "titel": "Arg konstruiert",
+          "start": 2967387,
+          "end": 3091427
+        },
+        {
+          "titel": "Hände hoch!",
+          "start": 3091427,
+          "end": 3413960
+        },
+        {
+          "titel": "Gold!",
+          "start": 3413960,
+          "end": 3494760
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/122/rip_log.txt"
+    }
+  ]
+}

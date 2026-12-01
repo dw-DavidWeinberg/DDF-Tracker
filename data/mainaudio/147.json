@@ -1,0 +1,202 @@
+{
+  "nummer": 147,
+  "titel": "Grusel auf Campbell Castle",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Adam Campbell hat ein schweres Erbe angetreten: Er muss das imposante Schloss seines verstorbenen Vaters in Schuss halten. Bei einer spiritistischen Sitzung meldet sich dessen Geist und spricht von einem sonderbaren Vermächtnis. Natürlich nehmen die drei ??? die Ermittlungen auf. Mit einem Gespenst, davon sind sie überzeugt, haben sie es nicht zu tun! Bis Peter von einer gruseligen schwarzen Hand ins Meer gezogen wird. Erst in letzter Sekunde kann er gerettet werden. Der Zweite Detektiv ahnt Unheilvolles: Wurde er von einem Wassergeist attackiert?",
+  "beschreibung": "Adam Campbell hat ein schweres Erbe angetreten: Er muss das imposante Schloss seines verstorbenen Vaters in Schuss halten. Bei einer spiritistischen Sitzung meldet sich dessen Geist und spricht von einem sonderbaren Vermächtnis. Natürlich nehmen die drei ??? die Ermittlungen auf. Mit einem Gespenst, davon sind sie überzeugt, haben sie es nicht zu tun! Bis Peter von einer gruseligen schwarzen Hand ins Meer gezogen wird. Erst in letzter Sekunde kann er gerettet werden. Der Zweite Detektiv ahnt Unheilvolles: Wurde er von einem Wassergeist attackiert?",
+  "veröffentlichungsdatum": "2011-06-24",
+  "gesamtdauer": 3770533,
+  "kapitel": [
+    {
+      "titel": "Samuels Vermächtnis",
+      "start": 0,
+      "end": 883827
+    },
+    {
+      "titel": "Im Grund des Feuers",
+      "start": 883827,
+      "end": 1123840
+    },
+    {
+      "titel": "Vermummt",
+      "start": 1123840,
+      "end": 1493533
+    },
+    {
+      "titel": "Wassergeist",
+      "start": 1493533,
+      "end": 1699147
+    },
+    {
+      "titel": "Wo ist Bob?",
+      "start": 1699147,
+      "end": 1829547
+    },
+    {
+      "titel": "Taylor & Co.",
+      "start": 1829547,
+      "end": 2257760
+    },
+    {
+      "titel": "Rätselfieber",
+      "start": 2257760,
+      "end": 2767933
+    },
+    {
+      "titel": "Ein alter Bekannter",
+      "start": 2767933,
+      "end": 3310373
+    },
+    {
+      "titel": "Zwischentöne",
+      "start": 3310373,
+      "end": 3770533
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Adam Campbell",
+      "sprecher": "Santiago Ziesmer"
+    },
+    {
+      "rolle": "Henry Campbell",
+      "sprecher": "Christian Rudolf"
+    },
+    {
+      "rolle": "John Taylor",
+      "sprecher": "Holger Umbreit"
+    },
+    {
+      "rolle": "Edward Crockett",
+      "sprecher": "Ben Hecker"
+    },
+    {
+      "rolle": "Mrs. Harkort",
+      "sprecher": "Katja Brügger"
+    },
+    {
+      "rolle": "Mr. Prescott",
+      "sprecher": "Stefan Kaminski"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Jack Leech",
+      "sprecher": "Volker Bogdan"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    },
+    {
+      "rolle": "Einbrecher",
+      "sprecher": "Patrick Bach"
+    },
+    {
+      "rolle": "Max",
+      "sprecher": "Tommaso Cacciapuoti"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/147/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/147/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/147/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/147/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/e6/81/2a/e6812a57-2ae7-f2b1-efb4-cc5ef042ccfc/source",
+    "cover_kosmos": "http://web.archive.org/web/20211227022651if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/e5/6f/88/0886978014726.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_147.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/grusel-auf-campbell-castle",
+    "appleMusic": "https://music.apple.com/de/album/1149001066",
+    "spotify": "https://open.spotify.com/intl-de/album/35aU9bfmxPGdjiRA4JMuFd",
+    "bookbeat": "https://www.bookbeat.com/de/book/534752",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ4WT6U",
+    "amazon": "https://www.amazon.de/gp/product/B004VU04YC",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_MmySQplFkwC",
+    "deezer": "https://www.deezer.com/de/album/14290486"
+  },
+  "ids": {
+    "dreimetadaten": 170,
+    "appleMusic": "1149001066",
+    "spotify": "35aU9bfmxPGdjiRA4JMuFd",
+    "bookbeat": "534752",
+    "amazonMusic": "B01HQ4WT6U",
+    "amazon": "B004VU04YC",
+    "youTubeMusic": "MPREb_MmySQplFkwC",
+    "deezer": "14290486"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Samuels Vermächtnis",
+          "start": 0,
+          "end": 883827
+        },
+        {
+          "titel": "Im Grund des Feuers",
+          "start": 883827,
+          "end": 1123840
+        },
+        {
+          "titel": "Vermummt",
+          "start": 1123840,
+          "end": 1493533
+        },
+        {
+          "titel": "Wassergeist",
+          "start": 1493533,
+          "end": 1699147
+        },
+        {
+          "titel": "Wo ist Bob?",
+          "start": 1699147,
+          "end": 1829547
+        },
+        {
+          "titel": "Taylor & Co.",
+          "start": 1829547,
+          "end": 2257760
+        },
+        {
+          "titel": "Rätselfieber",
+          "start": 2257760,
+          "end": 2767933
+        },
+        {
+          "titel": "Ein alter Bekannter",
+          "start": 2767933,
+          "end": 3310373
+        },
+        {
+          "titel": "Zwischentöne",
+          "start": 3310373,
+          "end": 3770533
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/147/rip_log.txt"
+    }
+  ]
+}

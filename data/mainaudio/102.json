@@ -1,0 +1,164 @@
+{
+  "nummer": 102,
+  "titel": "Doppelte Täuschung",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Bob gerät mitten in einen Banküberfall und kann für Bruchteile von Sekunden das Gesicht des Täters sehen. Während die drei ??? das erstellte Phantombild genau studieren, stattet der Bankräuber ihnen einen Besuch in der Zentrale ab. Zunächst scheint geklärt, dass es sich bei ihrem neuen Auftraggeber um den Zwillingsbruder des Verdächtigen handelt. Doch schon bald wissen Justus, Peter und Bob nicht mehr, mit welchem der Brüder sie es zu tun haben. Ein gefährliches Verwirrspiel beginnt.",
+  "beschreibung": "Bob gerät mitten in einen Banküberfall und kann für Bruchteile von Sekunden das Gesicht des Täters sehen. Während die drei ??? das erstellte Phantombild genau studieren, stattet der Bankräuber ihnen einen Besuch in der Zentrale ab. Zunächst scheint geklärt, dass es sich bei ihrem neuen Auftraggeber um den Zwillingsbruder des Verdächtigen handelt. Doch schon bald wissen Justus, Peter und Bob nicht mehr, mit welchem der Brüder sie es zu tun haben. Ein gefährliches Verwirrspiel beginnt.",
+  "veröffentlichungsdatum": "2002-03-11",
+  "gesamtdauer": 3560680,
+  "kapitel": [
+    {
+      "titel": "Der Eindringling",
+      "start": 0,
+      "end": 318373
+    },
+    {
+      "titel": "Die ungleichen Brüder",
+      "start": 318373,
+      "end": 868720
+    },
+    {
+      "titel": "Einbruch bei einem Dieb",
+      "start": 868720,
+      "end": 1336360
+    },
+    {
+      "titel": "Hochwertige Ergebnisse",
+      "start": 1336360,
+      "end": 1781320
+    },
+    {
+      "titel": "Der gestohlene Spiegel",
+      "start": 1781320,
+      "end": 2179773
+    },
+    {
+      "titel": "Videorätsel",
+      "start": 2179773,
+      "end": 2504040
+    },
+    {
+      "titel": "Verwirrspiel",
+      "start": 2504040,
+      "end": 3074253
+    },
+    {
+      "titel": "Aller guten Dinge",
+      "start": 3074253,
+      "end": 3560680
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "King",
+      "sprecher": "Wolfgang Condrus"
+    },
+    {
+      "rolle": "Jenny Collins",
+      "sprecher": "Anja Topf"
+    },
+    {
+      "rolle": "Tricia Wilson",
+      "sprecher": "Ursula Vogel"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/102/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/102/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/102/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/102/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music18/v4/24/59/77/245977db-e918-6b6a-7859-a46145ab9133/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111023003if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/cf/bb/e3/0743218754722.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_102.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/doppelte-tauschung",
+    "appleMusic": "https://music.apple.com/de/album/1112995814",
+    "spotify": "https://open.spotify.com/intl-de/album/3NYWEuwAPt4PIJ4OeNxmzO",
+    "bookbeat": "https://www.bookbeat.com/de/book/534740",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIM32RM",
+    "amazon": "https://www.amazon.de/gp/product/B000060MPP",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_DC6eGt0NwbJ",
+    "deezer": "https://www.deezer.com/de/album/13782908"
+  },
+  "ids": {
+    "dreimetadaten": 105,
+    "appleMusic": "1112995814",
+    "spotify": "3NYWEuwAPt4PIJ4OeNxmzO",
+    "bookbeat": "534740",
+    "amazonMusic": "B01FIM32RM",
+    "amazon": "B000060MPP",
+    "youTubeMusic": "MPREb_DC6eGt0NwbJ",
+    "deezer": "13782908"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der Eindringling",
+          "start": 0,
+          "end": 318373
+        },
+        {
+          "titel": "Die ungleichen Brüder",
+          "start": 318373,
+          "end": 868720
+        },
+        {
+          "titel": "Einbruch bei einem Dieb",
+          "start": 868720,
+          "end": 1336360
+        },
+        {
+          "titel": "Hochwertige Ergebnisse",
+          "start": 1336360,
+          "end": 1781320
+        },
+        {
+          "titel": "Der gestohlene Spiegel",
+          "start": 1781320,
+          "end": 2179773
+        },
+        {
+          "titel": "Videorätsel",
+          "start": 2179773,
+          "end": 2504040
+        },
+        {
+          "titel": "Verwirrspiel",
+          "start": 2504040,
+          "end": 3074253
+        },
+        {
+          "titel": "Aller guten Dinge",
+          "start": 3074253,
+          "end": 3560680
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/102/rip_log.txt"
+    }
+  ]
+}

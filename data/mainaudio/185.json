@@ -1,0 +1,202 @@
+{
+  "nummer": 185,
+  "titel": "und der Mann ohne Augen",
+  "autor": "Christoph Dittert",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Es brennt! Dichte Flammen lodern auf der Veranda eines einsamen Hauses am Rand von Rocky Beach. Nachdem die Gefahr gebannt ist, nehmen Justus, Peter und Bob das Haus unter die Lupe. Könnte es Brandstiftung gewesen sein? Als plötzlich ein Einbrecher durch eine ausgebrannte Wohnung schleicht, sind sie sicher:\nDas war kein Unfall …",
+  "beschreibung": "Es brennt! Dichte Flammen lodern auf der Veranda eines einsamen Hauses am Rand von Rocky Beach. Nachdem die Gefahr gebannt ist, nehmen Justus, Peter und Bob das Haus unter die Lupe. Könnte es Brandstiftung gewesen sein? Als plötzlich ein Einbrecher durch eine ausgebrannte Wohnung schleicht, sind sie sicher:\nDas war kein Unfall …",
+  "veröffentlichungsdatum": "2017-01-20",
+  "gesamtdauer": 3685613,
+  "kapitel": [
+    {
+      "titel": "Feuer!",
+      "start": 0,
+      "end": 326053
+    },
+    {
+      "titel": "Auftrag",
+      "start": 326053,
+      "end": 523827
+    },
+    {
+      "titel": "Unfall",
+      "start": 523827,
+      "end": 852653
+    },
+    {
+      "titel": "Geständnis",
+      "start": 852653,
+      "end": 1638680
+    },
+    {
+      "titel": "Entführungsopfer",
+      "start": 1638680,
+      "end": 2070400
+    },
+    {
+      "titel": "Glasaugen",
+      "start": 2070400,
+      "end": 2374053
+    },
+    {
+      "titel": "Kieselsteinchen 06",
+      "start": 2374053,
+      "end": 2700093
+    },
+    {
+      "titel": "Puzzleteile",
+      "start": 2700093,
+      "end": 3168373
+    },
+    {
+      "titel": "Im Lichte der Wahrheit",
+      "start": 3168373,
+      "end": 3685613
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Adam Quinn",
+      "sprecher": "Romanus Fuhrmann"
+    },
+    {
+      "rolle": "Mr. Carrington",
+      "sprecher": "Martin May"
+    },
+    {
+      "rolle": "Mrs. Carrington",
+      "sprecher": "Manuela Dahm"
+    },
+    {
+      "rolle": "Liza Hawkins",
+      "sprecher": "Lucia-Angelina Mahler"
+    },
+    {
+      "rolle": "Mr. Hawkins",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Mrs. Hawkins",
+      "sprecher": "Birte Kretschmer"
+    },
+    {
+      "rolle": "Leslie Logue-Smith",
+      "sprecher": "Uschi Hugo"
+    },
+    {
+      "rolle": "Schauspieler",
+      "sprecher": "Erik Schäffler"
+    },
+    {
+      "rolle": "Britney Rogers",
+      "sprecher": "Theresa Berlage"
+    },
+    {
+      "rolle": "Sanitäter",
+      "sprecher": "Oliver Böttcher"
+    },
+    {
+      "rolle": "Mr. Sisko",
+      "sprecher": "Daniel Welbat"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/185/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/185/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/185/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/185/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/43/aa/92/43aa9292-a0c7-97ea-f752-78af9e089509/source",
+    "cover_kosmos": "http://web.archive.org/web/20220123153348if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/57/f6/6c/0888751320024.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/6545496_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-mann-ohne-augen",
+    "appleMusic": "https://music.apple.com/de/album/1198202669",
+    "spotify": "https://open.spotify.com/intl-de/album/7eHh5PAxQBt5KBWzd3a10G",
+    "bookbeat": "https://www.bookbeat.com/de/book/534834",
+    "amazonMusic": "https://music.amazon.de/albums/B01MR91ZMN",
+    "amazon": "https://www.amazon.de/gp/product/B01MXBOURY",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_Y2FFK9x5Ao2",
+    "deezer": "https://www.deezer.com/de/album/15580540"
+  },
+  "ids": {
+    "dreimetadaten": 246,
+    "appleMusic": "1198202669",
+    "spotify": "7eHh5PAxQBt5KBWzd3a10G",
+    "bookbeat": "534834",
+    "amazonMusic": "B01MR91ZMN",
+    "amazon": "B01MXBOURY",
+    "youTubeMusic": "MPREb_Y2FFK9x5Ao2",
+    "deezer": "15580540"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Feuer!",
+          "start": 0,
+          "end": 326053
+        },
+        {
+          "titel": "Auftrag",
+          "start": 326053,
+          "end": 523827
+        },
+        {
+          "titel": "Unfall",
+          "start": 523827,
+          "end": 852653
+        },
+        {
+          "titel": "Geständnis",
+          "start": 852653,
+          "end": 1638680
+        },
+        {
+          "titel": "Entführungsopfer",
+          "start": 1638680,
+          "end": 2070400
+        },
+        {
+          "titel": "Glasaugen",
+          "start": 2070400,
+          "end": 2374053
+        },
+        {
+          "titel": "Kieselsteinchen 06",
+          "start": 2374053,
+          "end": 2700093
+        },
+        {
+          "titel": "Puzzleteile",
+          "start": 2700093,
+          "end": 3168373
+        },
+        {
+          "titel": "Im Lichte der Wahrheit",
+          "start": 3168373,
+          "end": 3685613
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/185/rip_log.txt"
+    }
+  ]
+}

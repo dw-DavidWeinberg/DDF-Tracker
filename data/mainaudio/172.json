@@ -1,0 +1,214 @@
+{
+  "nummer": 172,
+  "titel": "und der Eisenmann",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Auf einer einsamen Insel stoßen die drei ??? auf den Künstler Drago Martinez. Der hat großen Erfolg mit seinem einzigartigen Werk \"Eisenmann\". Doch die Freude darüber ist kurz: Drago wird verfolgt und fürchtet um sein Leben! Steckt ein verrückter Kunstliebhaber dahinter? Offenbar sind die drei Freunde der Lösung zu nahe, denn jemand lockt sie in einen Hinterhalt …",
+  "beschreibung": "Auf einer einsamen Insel stoßen die drei ??? auf den Künstler Drago Martinez. Der hat großen Erfolg mit seinem einzigartigen Werk \"Eisenmann\". Doch die Freude darüber ist kurz: Drago wird verfolgt und fürchtet um sein Leben! Steckt ein verrückter Kunstliebhaber dahinter? Offenbar sind die drei Freunde der Lösung zu nahe, denn jemand lockt sie in einen Hinterhalt …",
+  "veröffentlichungsdatum": "2014-11-28",
+  "gesamtdauer": 4375213,
+  "kapitel": [
+    {
+      "titel": "Giftiges Geheimnis",
+      "start": 0,
+      "end": 517893
+    },
+    {
+      "titel": "Eisenmann",
+      "start": 517893,
+      "end": 750520
+    },
+    {
+      "titel": "Ein toter Vogel",
+      "start": 750520,
+      "end": 1555160
+    },
+    {
+      "titel": "Kundschaft",
+      "start": 1555160,
+      "end": 1786840
+    },
+    {
+      "titel": "Unter Verdacht",
+      "start": 1786840,
+      "end": 2064840
+    },
+    {
+      "titel": "Gsch-Gsch!",
+      "start": 2064840,
+      "end": 2345920
+    },
+    {
+      "titel": "Filmreife Flucht",
+      "start": 2345920,
+      "end": 2657213
+    },
+    {
+      "titel": "Ein seltsamer Irrtum",
+      "start": 2657213,
+      "end": 2886973
+    },
+    {
+      "titel": "Fragen über Fragen",
+      "start": 2886973,
+      "end": 3353173
+    },
+    {
+      "titel": "Nacht im Bunker",
+      "start": 3353173,
+      "end": 4237453
+    },
+    {
+      "titel": "Die letzten Fragen",
+      "start": 4237453,
+      "end": 4375213
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Drago Martinez",
+      "sprecher": "Konstantin Graudus"
+    },
+    {
+      "rolle": "Fred Osborne",
+      "sprecher": "Erik Schäffler"
+    },
+    {
+      "rolle": "Cecile Jezero",
+      "sprecher": "Sandra Quadflieg"
+    },
+    {
+      "rolle": "Deborah",
+      "sprecher": "Kornelia Lüdorff"
+    },
+    {
+      "rolle": "Short",
+      "sprecher": "Manfred Liptow"
+    },
+    {
+      "rolle": "Anthony",
+      "sprecher": "Lutz Harder"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    },
+    {
+      "rolle": "Heavy Metal",
+      "sprecher": "Iris Rufner"
+    },
+    {
+      "rolle": "Arthur Pepper",
+      "sprecher": "Frank Thannhäuser"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/172/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/172/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/172/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/172/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music122/v4/cc/65/a6/cc65a6f0-817b-1df8-21b3-82e33ccaa0d1/source",
+    "cover_kosmos": "http://web.archive.org/web/20220114180109if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/fa/cb/c4/0888430093027.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/5292048_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-eisenmann",
+    "appleMusic": "https://music.apple.com/de/album/1149910943",
+    "spotify": "https://open.spotify.com/intl-de/album/6Anfub4AoVHg9bhJ7js0L0",
+    "bookbeat": "https://www.bookbeat.com/de/book/534827",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGW7AQ",
+    "amazon": "https://www.amazon.de/gp/product/B00NGJDUMW",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_xt5IIx4C2aO",
+    "deezer": "https://www.deezer.com/de/album/14587656"
+  },
+  "ids": {
+    "dreimetadaten": 222,
+    "appleMusic": "1149910943",
+    "spotify": "6Anfub4AoVHg9bhJ7js0L0",
+    "bookbeat": "534827",
+    "amazonMusic": "B01HQGW7AQ",
+    "amazon": "B00NGJDUMW",
+    "youTubeMusic": "MPREb_xt5IIx4C2aO",
+    "deezer": "14587656"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Giftiges Geheimnis",
+          "start": 0,
+          "end": 517893
+        },
+        {
+          "titel": "Eisenmann",
+          "start": 517893,
+          "end": 750520
+        },
+        {
+          "titel": "Ein toter Vogel",
+          "start": 750520,
+          "end": 1555160
+        },
+        {
+          "titel": "Kundschaft",
+          "start": 1555160,
+          "end": 1786840
+        },
+        {
+          "titel": "Unter Verdacht",
+          "start": 1786840,
+          "end": 2064840
+        },
+        {
+          "titel": "Gsch-Gsch!",
+          "start": 2064840,
+          "end": 2345920
+        },
+        {
+          "titel": "Filmreife Flucht",
+          "start": 2345920,
+          "end": 2657213
+        },
+        {
+          "titel": "Ein seltsamer Irrtum",
+          "start": 2657213,
+          "end": 2886973
+        },
+        {
+          "titel": "Fragen über Fragen",
+          "start": 2886973,
+          "end": 3353173
+        },
+        {
+          "titel": "Nacht im Bunker",
+          "start": 3353173,
+          "end": 4237453
+        },
+        {
+          "titel": "Die letzten Fragen",
+          "start": 4237453,
+          "end": 4375213
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/172/rip_log.txt"
+    }
+  ]
+}

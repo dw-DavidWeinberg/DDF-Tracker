@@ -1,0 +1,234 @@
+{
+  "nummer": 136,
+  "titel": "und das versunkene Dorf",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "In einem kleinen Bergdorf scheint ein Geist sein Unwesen am nahe gelegenen See zu treiben! Welch dunkles Geheimnis verbirgt sich in den Tiefen des Gewässers? Wer oder was steckt hinter der gespenstischen Erscheinung am Ufer? Die drei ??? gehen auf Tauchstation, um das Geheimnis zu lüften. Und dann entdecken sie das Unvorstellbare …",
+  "beschreibung": "In einem kleinen Bergdorf scheint ein Geist sein Unwesen am nahe gelegenen See zu treiben! Welch dunkles Geheimnis verbirgt sich in den Tiefen des Gewässers? Wer oder was steckt hinter der gespenstischen Erscheinung am Ufer? Die drei ??? gehen auf Tauchstation, um das Geheimnis zu lüften. Und dann entdecken sie das Unvorstellbare …",
+  "veröffentlichungsdatum": "2010-02-05",
+  "gesamtdauer": 4117027,
+  "kapitel": [
+    {
+      "titel": "Ein neuer Fall",
+      "start": 0,
+      "end": 144133
+    },
+    {
+      "titel": "Der Mann im Wasser",
+      "start": 144133,
+      "end": 602013
+    },
+    {
+      "titel": "Ein Arzt muss her!",
+      "start": 602013,
+      "end": 741253
+    },
+    {
+      "titel": "Heiße Dusche",
+      "start": 741253,
+      "end": 1198960
+    },
+    {
+      "titel": "Das Phantom von Ridgelake",
+      "start": 1198960,
+      "end": 1449200
+    },
+    {
+      "titel": "Auf der Lauer",
+      "start": 1449200,
+      "end": 1942893
+    },
+    {
+      "titel": "Schlachtpläne",
+      "start": 1942893,
+      "end": 2328800
+    },
+    {
+      "titel": "Hinab in die Tiefe",
+      "start": 2328800,
+      "end": 2546760
+    },
+    {
+      "titel": "Luftnot",
+      "start": 2546760,
+      "end": 2664773
+    },
+    {
+      "titel": "Tiefenrausch",
+      "start": 2664773,
+      "end": 3007947
+    },
+    {
+      "titel": "Der letzte Wille",
+      "start": 3007947,
+      "end": 3417840
+    },
+    {
+      "titel": "Cassandra",
+      "start": 3417840,
+      "end": 3947773
+    },
+    {
+      "titel": "Abschied von Ridgelake",
+      "start": 3947773,
+      "end": 4117027
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Darren Duff",
+      "sprecher": "Jesse Grimm"
+    },
+    {
+      "rolle": "Taucher Carl",
+      "sprecher": "Oliver Böttcher"
+    },
+    {
+      "rolle": "Taucherin Joan",
+      "sprecher": "Christine Pappert"
+    },
+    {
+      "rolle": "Paul Brooks",
+      "sprecher": "Heinz Lieven"
+    },
+    {
+      "rolle": "Joe Wilcox",
+      "sprecher": "Rolf Becker"
+    },
+    {
+      "rolle": "Cassandra Wilcox",
+      "sprecher": "Elke Reissert"
+    },
+    {
+      "rolle": "Daniel",
+      "sprecher": "Jochen Baumert"
+    },
+    {
+      "rolle": "Henry",
+      "sprecher": "Frank Felicetti"
+    },
+    {
+      "rolle": "Doktor Holloway",
+      "sprecher": "Barbara Focke"
+    },
+    {
+      "rolle": "Cedric Duff",
+      "sprecher": "Rolf E. Schenker"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/136/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/136/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/136/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/136/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/85/dc/a1/85dca1a3-0eb3-af01-a5a8-261360b89a84/source",
+    "cover_kosmos": "http://web.archive.org/web/20220124230854if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/2b/10/25/0886974413622.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_136.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-versunkene-dorf",
+    "appleMusic": "https://music.apple.com/de/album/1148657366",
+    "spotify": "https://open.spotify.com/intl-de/album/5HiWGQmaCRaxdaon49Iw9S",
+    "bookbeat": "https://www.bookbeat.com/de/book/534765",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ4Z02K",
+    "amazon": "https://www.amazon.de/gp/product/B002USGZYK",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_HAKQeSvXImI",
+    "deezer": "https://www.deezer.com/de/album/14175482"
+  },
+  "ids": {
+    "dreimetadaten": 154,
+    "appleMusic": "1148657366",
+    "spotify": "5HiWGQmaCRaxdaon49Iw9S",
+    "bookbeat": "534765",
+    "amazonMusic": "B01HQ4Z02K",
+    "amazon": "B002USGZYK",
+    "youTubeMusic": "MPREb_HAKQeSvXImI",
+    "deezer": "14175482"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein neuer Fall",
+          "start": 0,
+          "end": 144133
+        },
+        {
+          "titel": "Der Mann im Wasser",
+          "start": 144133,
+          "end": 602013
+        },
+        {
+          "titel": "Ein Arzt muss her!",
+          "start": 602013,
+          "end": 741253
+        },
+        {
+          "titel": "Heiße Dusche",
+          "start": 741253,
+          "end": 1198960
+        },
+        {
+          "titel": "Das Phantom von Ridgelake",
+          "start": 1198960,
+          "end": 1449200
+        },
+        {
+          "titel": "Auf der Lauer",
+          "start": 1449200,
+          "end": 1942893
+        },
+        {
+          "titel": "Schlachtpläne",
+          "start": 1942893,
+          "end": 2328800
+        },
+        {
+          "titel": "Hinab in die Tiefe",
+          "start": 2328800,
+          "end": 2546760
+        },
+        {
+          "titel": "Luftnot",
+          "start": 2546760,
+          "end": 2664773
+        },
+        {
+          "titel": "Tiefenrausch",
+          "start": 2664773,
+          "end": 3007947
+        },
+        {
+          "titel": "Der letzte Wille",
+          "start": 3007947,
+          "end": 3417840
+        },
+        {
+          "titel": "Cassandra",
+          "start": 3417840,
+          "end": 3947773
+        },
+        {
+          "titel": "Abschied von Ridgelake",
+          "start": 3947773,
+          "end": 4117027
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/136/rip_log.txt"
+    }
+  ]
+}

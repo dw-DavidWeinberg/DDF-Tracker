@@ -1,0 +1,206 @@
+{
+  "nummer": 143,
+  "titel": "und die Poker-Hölle",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Als Justus, Peter und Bob einem jungen Mann helfen wollen, dem in einer Postfiliale Geld gestohlen wurde, geraten sie in die gefährliche Unterwelt von China Town. Zufällig kommen sie einer illegalen Pokerspielhölle auf die Spur. Dabei müssen die drei erfolgreichen Detektive aus Rocky Beach die Erfahrung machen, dass die Beteiligten sehr unangenehm werden, wenn man ihnen in die Karten sieht! Und dann geschieht, was nie hätte geschehen dürfen …",
+  "beschreibung": "Als Justus, Peter und Bob einem jungen Mann helfen wollen, dem in einer Postfiliale Geld gestohlen wurde, geraten sie in die gefährliche Unterwelt von China Town. Zufällig kommen sie einer illegalen Pokerspielhölle auf die Spur. Dabei müssen die drei erfolgreichen Detektive aus Rocky Beach die Erfahrung machen, dass die Beteiligten sehr unangenehm werden, wenn man ihnen in die Karten sieht! Und dann geschieht, was nie hätte geschehen dürfen …",
+  "veröffentlichungsdatum": "2010-12-03",
+  "gesamtdauer": 3621920,
+  "kapitel": [
+    {
+      "titel": "Nicht zu packen",
+      "start": 0,
+      "end": 193667
+    },
+    {
+      "titel": "Onkel Tony",
+      "start": 193667,
+      "end": 572653
+    },
+    {
+      "titel": "Ruby Tuesday",
+      "start": 572653,
+      "end": 813640
+    },
+    {
+      "titel": "Babyface",
+      "start": 813640,
+      "end": 1536587
+    },
+    {
+      "titel": "Schnitzeljagd",
+      "start": 1536587,
+      "end": 1716800
+    },
+    {
+      "titel": "Atbash",
+      "start": 1716800,
+      "end": 2005333
+    },
+    {
+      "titel": "Keine leichte Aufgabe",
+      "start": 2005333,
+      "end": 2195293
+    },
+    {
+      "titel": "Rebus",
+      "start": 2195293,
+      "end": 2571693
+    },
+    {
+      "titel": "Ivory",
+      "start": 2571693,
+      "end": 2783747
+    },
+    {
+      "titel": "Im Elfenbeinturm",
+      "start": 2783747,
+      "end": 3156133
+    },
+    {
+      "titel": "Bergamotte",
+      "start": 3156133,
+      "end": 3621920
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Richie Hanson",
+      "sprecher": "Dennis Schmidt-Foß"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    },
+    {
+      "rolle": "Benni",
+      "sprecher": "Ivo Möller"
+    },
+    {
+      "rolle": "Jacki Jin",
+      "sprecher": "Robert Missler"
+    },
+    {
+      "rolle": "Kellnerin",
+      "sprecher": "Corinna Wodrich"
+    },
+    {
+      "rolle": "Croupier",
+      "sprecher": "Dirk Bach"
+    },
+    {
+      "rolle": "Mann",
+      "sprecher": "Arndt Schmöle"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/143/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/143/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/143/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/143/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/fe/6f/74/fe6f7474-f6ac-95dc-4c9e-e3dd300b37da/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111022952if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/65/f5/81/0886978014320.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_143.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-poker-holle",
+    "appleMusic": "https://music.apple.com/de/album/1148998456",
+    "spotify": "https://open.spotify.com/intl-de/album/4Y7Pxv7pzLmKVJowmBwOkd",
+    "bookbeat": "https://www.bookbeat.com/de/book/534773",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ53OMC",
+    "amazon": "https://www.amazon.de/gp/product/B003Y9JNP2",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_BIHeAVgWO5b",
+    "deezer": "https://www.deezer.com/de/album/14236016"
+  },
+  "ids": {
+    "dreimetadaten": 165,
+    "appleMusic": "1148998456",
+    "spotify": "4Y7Pxv7pzLmKVJowmBwOkd",
+    "bookbeat": "534773",
+    "amazonMusic": "B01HQ53OMC",
+    "amazon": "B003Y9JNP2",
+    "youTubeMusic": "MPREb_BIHeAVgWO5b",
+    "deezer": "14236016"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Nicht zu packen",
+          "start": 0,
+          "end": 193667
+        },
+        {
+          "titel": "Onkel Tony",
+          "start": 193667,
+          "end": 572653
+        },
+        {
+          "titel": "Ruby Tuesday",
+          "start": 572653,
+          "end": 813640
+        },
+        {
+          "titel": "Babyface",
+          "start": 813640,
+          "end": 1536587
+        },
+        {
+          "titel": "Schnitzeljagd",
+          "start": 1536587,
+          "end": 1716800
+        },
+        {
+          "titel": "Atbash",
+          "start": 1716800,
+          "end": 2005333
+        },
+        {
+          "titel": "Keine leichte Aufgabe",
+          "start": 2005333,
+          "end": 2195293
+        },
+        {
+          "titel": "Rebus",
+          "start": 2195293,
+          "end": 2571693
+        },
+        {
+          "titel": "Ivory",
+          "start": 2571693,
+          "end": 2783747
+        },
+        {
+          "titel": "Im Elfenbeinturm",
+          "start": 2783747,
+          "end": 3156133
+        },
+        {
+          "titel": "Bergamotte",
+          "start": 3156133,
+          "end": 3621920
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/143/rip_log.txt"
+    }
+  ]
+}

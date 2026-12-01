@@ -1,0 +1,168 @@
+{
+  "nummer": 7,
+  "titel": "und der unheimliche Drache",
+  "autor": "Nick West",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Ein paar entlaufene Hunde zu suchen – naja, das ist normalerweise kein besonders verlockender Auftrag für drei clevere Detektive. Doch kaum beginnen Justus, Peter und Bob mit der Suche, da erzählt ihnen der Hundebesitzer, Mr. Allen, von einem Seeungeheuer, das er an der Küste gesichtet haben will. Wie bitte – Seeungeheuer? Doch Mr. Allen hat nicht gescherzt. Die drei ??? stoßen bei ihren Nachforschungen nicht nur auf einen anscheinend leibhaftigen Drachen, der unheimlich hustet, sondern auch auf ein mysteriöses Höhlenlabyrinth, auf verschiebbare Felswände, bewaffnete Froschmänner und manch andere Merkwürdigkeiten. Wem gehört zum Beispiel die unheimliche Stimme am Telefon? Und was ist dieser Mr. Shelby für ein Mensch? Er nennt sich Spezialist für Tricks und Späße aller Art – aber bald stellt sich heraus, dass man auch mit Tricks und Späßen entschieden zu weit gehen kann …",
+  "beschreibung": "Ein paar entlaufene Hunde zu suchen – naja, das ist normalerweise kein besonders verlockender Auftrag für drei clevere Detektive. Doch kaum beginnen Justus, Peter und Bob mit der Suche, da erzählt ihnen der Hundebesitzer, Mr. Allen, von einem Seeungeheuer, das er an der Küste gesichtet haben will. Wie bitte – Seeungeheuer? Doch Mr. Allen hat nicht gescherzt. Die drei ??? stoßen bei ihren Nachforschungen nicht nur auf einen anscheinend leibhaftigen Drachen, der unheimlich hustet, sondern auch auf ein mysteriöses Höhlenlabyrinth, auf verschiebbare Felswände, bewaffnete Froschmänner und manch andere Merkwürdigkeiten. Wem gehört zum Beispiel die unheimliche Stimme am Telefon? Und was ist dieser Mr. Shelby für ein Mensch? Er nennt sich Spezialist für Tricks und Späße aller Art – aber bald stellt sich heraus, dass man auch mit Tricks und Späßen entschieden zu weit gehen kann …",
+  "veröffentlichungsdatum": "1979-10-31",
+  "gesamtdauer": 2721773,
+  "kapitel": [
+    {
+      "titel": "Das Ungeheuer aus dem Meer",
+      "start": 0,
+      "end": 397493
+    },
+    {
+      "titel": "Ein merkwürdiges Haus",
+      "start": 397493,
+      "end": 778800
+    },
+    {
+      "titel": "Erste Spuren",
+      "start": 778800,
+      "end": 1086893
+    },
+    {
+      "titel": "Gespenstische Botschaft am Telefon",
+      "start": 1086893,
+      "end": 1353707
+    },
+    {
+      "titel": "Alte Chronik – neue Spur",
+      "start": 1353707,
+      "end": 1650093
+    },
+    {
+      "titel": "Ein Witzbold und sein Werk",
+      "start": 1650093,
+      "end": 2096147
+    },
+    {
+      "titel": "Die Drachenjagd beginnt",
+      "start": 2096147,
+      "end": 2466947
+    },
+    {
+      "titel": "Das Geheimnis des alten Tunnels",
+      "start": 2466947,
+      "end": 2721773
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "H. H. Allen",
+      "sprecher": "Werner Cartano"
+    },
+    {
+      "rolle": "Mr. Shelby",
+      "sprecher": "Richard Lauffen"
+    },
+    {
+      "rolle": "Mr. Carter",
+      "sprecher": "Franz-Josef Steffens"
+    },
+    {
+      "rolle": "Jack Morgan",
+      "sprecher": "Wolfgang Kubach",
+      "pseudonym": "Klaus Klein"
+    },
+    {
+      "rolle": "Harry Morgan",
+      "sprecher": "Reiner Brönneke"
+    },
+    {
+      "rolle": "Telephonistin",
+      "sprecher": "Reinhilt Schneider"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/007/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/007/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/007/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/007/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/c0/7a/ba/c07aba56-7363-71d6-72ba-38d2a968e379/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115152709if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/ff/b4/cc/0743213880723.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_007.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-unheimliche-drache",
+    "appleMusic": "https://music.apple.com/de/album/1092528550",
+    "spotify": "https://open.spotify.com/intl-de/album/3nGyW4ETDrDpInYEAQCyYS",
+    "bookbeat": "https://www.bookbeat.com/de/book/534558",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1E37G",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4X6",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_pRlhfE8HVL8",
+    "deezer": "https://www.deezer.com/de/album/12761810"
+  },
+  "ids": {
+    "dreimetadaten": 7,
+    "appleMusic": "1092528550",
+    "spotify": "3nGyW4ETDrDpInYEAQCyYS",
+    "bookbeat": "534558",
+    "amazonMusic": "B01CV1E37G",
+    "amazon": "B00005Q4X6",
+    "youTubeMusic": "MPREb_pRlhfE8HVL8",
+    "deezer": "12761810"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Das Ungeheuer aus dem Meer",
+          "start": 0,
+          "end": 397493
+        },
+        {
+          "titel": "Ein merkwürdiges Haus",
+          "start": 397493,
+          "end": 778800
+        },
+        {
+          "titel": "Erste Spuren",
+          "start": 778800,
+          "end": 1086893
+        },
+        {
+          "titel": "Gespenstische Botschaft am Telefon",
+          "start": 1086893,
+          "end": 1353707
+        },
+        {
+          "titel": "Alte Chronik – neue Spur",
+          "start": 1353707,
+          "end": 1650093
+        },
+        {
+          "titel": "Ein Witzbold und sein Werk",
+          "start": 1650093,
+          "end": 2096147
+        },
+        {
+          "titel": "Die Drachenjagd beginnt",
+          "start": 2096147,
+          "end": 2466947
+        },
+        {
+          "titel": "Das Geheimnis des alten Tunnels",
+          "start": 2466947,
+          "end": 2721773
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "nummer": 159,
+  "titel": "Nacht der Tiger",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Wer ist der unbekannte Auftraggeber im neuen Fall der drei erfolgreichen Detektive aus Rocky Beach? Wie von Geisterhand erscheinen verschlüsselte Botschaften auf dem Computerbildschirm in der Zentrale. Justus' Ehrgeiz ist geweckt und die drei ??? beginnen zu ermitteln. Sie lösen die komplizierten Rätsel des Unbekannten und folgen seiner Spur. Dabei werden die drei Jungen immer tiefer in dubiose Machenschaften verstrickt. Als sich herausstellt, dass ein guter Freund von ihnen als Täter infrage kommt, stehen Justus, Peter und Bob vor einer schwierigen Entscheidung: Sollen sie ihren Freund ausliefern oder der Polizei die Wahrheit verschweigen? Justus fasst einen Plan – und die drei ??? entdecken das Unvorstellbare in der \"Nacht der Tiger\" …",
+  "beschreibung": "Wer ist der unbekannte Auftraggeber im neuen Fall der drei erfolgreichen Detektive aus Rocky Beach? Wie von Geisterhand erscheinen verschlüsselte Botschaften auf dem Computerbildschirm in der Zentrale. Justus' Ehrgeiz ist geweckt und die drei ??? beginnen zu ermitteln. Sie lösen die komplizierten Rätsel des Unbekannten und folgen seiner Spur. Dabei werden die drei Jungen immer tiefer in dubiose Machenschaften verstrickt. Als sich herausstellt, dass ein guter Freund von ihnen als Täter infrage kommt, stehen Justus, Peter und Bob vor einer schwierigen Entscheidung: Sollen sie ihren Freund ausliefern oder der Polizei die Wahrheit verschweigen? Justus fasst einen Plan – und die drei ??? entdecken das Unvorstellbare in der \"Nacht der Tiger\" …",
+  "veröffentlichungsdatum": "2013-01-11",
+  "gesamtdauer": 3931427,
+  "kapitel": [
+    {
+      "titel": "Bauchangelegenheiten",
+      "start": 0,
+      "end": 277333
+    },
+    {
+      "titel": "Spurensuche",
+      "start": 277333,
+      "end": 1083240
+    },
+    {
+      "titel": "Nacht der Tiger",
+      "start": 1083240,
+      "end": 1490240
+    },
+    {
+      "titel": "Unter Druck",
+      "start": 1490240,
+      "end": 1692067
+    },
+    {
+      "titel": "Schwarze Stiere",
+      "start": 1692067,
+      "end": 1998333
+    },
+    {
+      "titel": "Clever",
+      "start": 1998333,
+      "end": 2306307
+    },
+    {
+      "titel": "In Teufels Küche – und Schrank",
+      "start": 2306307,
+      "end": 2583480
+    },
+    {
+      "titel": "Mut zur Wahrheit",
+      "start": 2583480,
+      "end": 2852187
+    },
+    {
+      "titel": "Schlagende Ziegen",
+      "start": 2852187,
+      "end": 3130987
+    },
+    {
+      "titel": "Erstens kommt es anders …",
+      "start": 3130987,
+      "end": 3567227
+    },
+    {
+      "titel": "… und zweitens als man denkt",
+      "start": 3567227,
+      "end": 3931427
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Caroline Cotta",
+      "sprecher": "Micaëla Kreißler"
+    },
+    {
+      "rolle": "Morton",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Sergeant Donatelli",
+      "sprecher": "Peter Weis"
+    },
+    {
+      "rolle": "Mann 1",
+      "sprecher": "Robin Brosch"
+    },
+    {
+      "rolle": "Mann 2",
+      "sprecher": "Gerhart Hinze"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/159/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/159/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/159/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/159/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/76/95/67/76956777-0773-74b5-1ae9-880858e2c8c4/source",
+    "cover_kosmos": "http://web.archive.org/web/20211231145705if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/19/75/a0/0886979232921.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_159.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/nacht-der-tiger",
+    "appleMusic": "https://music.apple.com/de/album/1149016169",
+    "spotify": "https://open.spotify.com/intl-de/album/4rCAnDrNJ96srnBEoA0ISj",
+    "bookbeat": "https://www.bookbeat.com/de/book/534750",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ4YFMG",
+    "amazon": "https://www.amazon.de/gp/product/B009TC7FZS",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_ZmllYLCw1ry",
+    "deezer": "https://www.deezer.com/de/album/14408266"
+  },
+  "ids": {
+    "dreimetadaten": 200,
+    "appleMusic": "1149016169",
+    "spotify": "4rCAnDrNJ96srnBEoA0ISj",
+    "bookbeat": "534750",
+    "amazonMusic": "B01HQ4YFMG",
+    "amazon": "B009TC7FZS",
+    "youTubeMusic": "MPREb_ZmllYLCw1ry",
+    "deezer": "14408266"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Bauchangelegenheiten",
+          "start": 0,
+          "end": 277333
+        },
+        {
+          "titel": "Spurensuche",
+          "start": 277333,
+          "end": 1083240
+        },
+        {
+          "titel": "Nacht der Tiger",
+          "start": 1083240,
+          "end": 1490240
+        },
+        {
+          "titel": "Unter Druck",
+          "start": 1490240,
+          "end": 1692067
+        },
+        {
+          "titel": "Schwarze Stiere",
+          "start": 1692067,
+          "end": 1998333
+        },
+        {
+          "titel": "Clever",
+          "start": 1998333,
+          "end": 2306307
+        },
+        {
+          "titel": "In Teufels Küche – und Schrank",
+          "start": 2306307,
+          "end": 2583480
+        },
+        {
+          "titel": "Mut zur Wahrheit",
+          "start": 2583480,
+          "end": 2852187
+        },
+        {
+          "titel": "Schlagende Ziegen",
+          "start": 2852187,
+          "end": 3130987
+        },
+        {
+          "titel": "Erstens kommt es anders …",
+          "start": 3130987,
+          "end": 3567227
+        },
+        {
+          "titel": "… und zweitens als man denkt",
+          "start": 3567227,
+          "end": 3931427
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/159/rip_log.txt"
+    }
+  ]
+}

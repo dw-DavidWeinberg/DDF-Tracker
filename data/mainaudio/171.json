@@ -1,0 +1,232 @@
+{
+  "nummer": 171,
+  "titel": "und das Phantom aus dem Meer",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "In einem beschaulichen Küstenort unweit von Rocky Beach passieren seltsame Dinge: Eine Gestalt erhebt sich aus dem Meer und versetzt die Strandbesucher in Angst und Schrecken. Ein ruheloser Geist, der auf Rache sinnt? Die drei ??? fangen an zu ermitteln. Ob der neue Bewohner des alten Leuchtturms etwas damit zu tun hat? Oder der kauzige Seebär am Hafen? Justus, Peter und Bob gehen keiner Gefahr aus dem Weg, um das Netz aus Lügen zu entwirren.",
+  "beschreibung": "In einem beschaulichen Küstenort unweit von Rocky Beach passieren seltsame Dinge: Eine Gestalt erhebt sich aus dem Meer und versetzt die Strandbesucher in Angst und Schrecken. Ein ruheloser Geist, der auf Rache sinnt? Die drei ??? fangen an zu ermitteln. Ob der neue Bewohner des alten Leuchtturms etwas damit zu tun hat? Oder der kauzige Seebär am Hafen? Justus, Peter und Bob gehen keiner Gefahr aus dem Weg, um das Netz aus Lügen zu entwirren.",
+  "veröffentlichungsdatum": "2014-10-03",
+  "gesamtdauer": 4040853,
+  "kapitel": [
+    {
+      "titel": "Der Mann im Meer",
+      "start": 0,
+      "end": 221320
+    },
+    {
+      "titel": "Der Schrecken der sieben Meere",
+      "start": 221320,
+      "end": 1045053
+    },
+    {
+      "titel": "Jimmy Blue Eye",
+      "start": 1045053,
+      "end": 1306560
+    },
+    {
+      "titel": "Das Schicksal der Kassiopeia",
+      "start": 1306560,
+      "end": 1877720
+    },
+    {
+      "titel": "Irrungen und Wirrungen",
+      "start": 1877720,
+      "end": 2146853
+    },
+    {
+      "titel": "Das Grauen im Nebel",
+      "start": 2146853,
+      "end": 2490933
+    },
+    {
+      "titel": "Abrahams Geheimnis",
+      "start": 2490933,
+      "end": 2769427
+    },
+    {
+      "titel": "Schreiende Schatten",
+      "start": 2769427,
+      "end": 3215067
+    },
+    {
+      "titel": "Bodycheck",
+      "start": 3215067,
+      "end": 3607467
+    },
+    {
+      "titel": "Tod im Spiegel",
+      "start": 3607467,
+      "end": 4040853
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Harry Salas",
+      "sprecher": "Pat Murphy"
+    },
+    {
+      "rolle": "Vanessa Goodstein",
+      "sprecher": "Simone Ritscher"
+    },
+    {
+      "rolle": "Eliah Cristobal",
+      "sprecher": "Stephan Schwartz"
+    },
+    {
+      "rolle": "Albert Goodstein",
+      "sprecher": "Manfred Reddemann"
+    },
+    {
+      "rolle": "Ben Kramer",
+      "sprecher": "Jan-Christof Kick"
+    },
+    {
+      "rolle": "Fiona Kramer",
+      "sprecher": "Lilian Körting"
+    },
+    {
+      "rolle": "Wirt",
+      "sprecher": "Harald Halgardt"
+    },
+    {
+      "rolle": "Jimmy Blue Eye",
+      "sprecher": "Ulrich Potofski"
+    },
+    {
+      "rolle": "Mann 1",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Mann 2",
+      "sprecher": "Fabian Harloff"
+    },
+    {
+      "rolle": "Frau",
+      "sprecher": "Saskia Weckler"
+    },
+    {
+      "rolle": "Rosaria",
+      "sprecher": "Gela del Este"
+    },
+    {
+      "rolle": "Silvie",
+      "sprecher": "Katharina von Keller"
+    },
+    {
+      "rolle": "Jessy",
+      "sprecher": "Manuela Eifrig"
+    },
+    {
+      "rolle": "Sergeant",
+      "sprecher": "Alexander Stamm"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Gordon Piedesack"
+    },
+    {
+      "rolle": "Rikuo Yamamoto",
+      "sprecher": "Toru Takahashi"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/171/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/171/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/171/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/171/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/0a/af/6d/0aaf6d4b-9bd2-2cdb-34f4-e25e3f42d67a/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115045237if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/a1/45/0d/0888430092921.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/5235765_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-phantom-aus-dem-meer",
+    "appleMusic": "https://music.apple.com/de/album/1149912131",
+    "spotify": "https://open.spotify.com/intl-de/album/6YbaUGc6ZeR1YnDFGQJV8F",
+    "bookbeat": "https://www.bookbeat.com/de/book/534762",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGXJXU",
+    "amazon": "https://www.amazon.de/gp/product/B00JBUK3SE",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_KKU34ENyYcU",
+    "deezer": "https://www.deezer.com/de/album/14587650"
+  },
+  "ids": {
+    "dreimetadaten": 221,
+    "appleMusic": "1149912131",
+    "spotify": "6YbaUGc6ZeR1YnDFGQJV8F",
+    "bookbeat": "534762",
+    "amazonMusic": "B01HQGXJXU",
+    "amazon": "B00JBUK3SE",
+    "youTubeMusic": "MPREb_KKU34ENyYcU",
+    "deezer": "14587650"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der Mann im Meer",
+          "start": 0,
+          "end": 221320
+        },
+        {
+          "titel": "Der Schrecken der sieben Meere",
+          "start": 221320,
+          "end": 1045053
+        },
+        {
+          "titel": "Jimmy Blue Eye",
+          "start": 1045053,
+          "end": 1306560
+        },
+        {
+          "titel": "Das Schicksal der Kassiopeia",
+          "start": 1306560,
+          "end": 1877720
+        },
+        {
+          "titel": "Irrungen und Wirrungen",
+          "start": 1877720,
+          "end": 2146853
+        },
+        {
+          "titel": "Das Grauen im Nebel",
+          "start": 2146853,
+          "end": 2490933
+        },
+        {
+          "titel": "Abrahams Geheimnis",
+          "start": 2490933,
+          "end": 2769427
+        },
+        {
+          "titel": "Schreiende Schatten",
+          "start": 2769427,
+          "end": 3215067
+        },
+        {
+          "titel": "Bodycheck",
+          "start": 3215067,
+          "end": 3607467
+        },
+        {
+          "titel": "Tod im Spiegel",
+          "start": 3607467,
+          "end": 4040853
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/171/rip_log.txt"
+    }
+  ]
+}

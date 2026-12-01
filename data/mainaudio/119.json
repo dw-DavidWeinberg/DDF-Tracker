@@ -1,0 +1,241 @@
+{
+  "nummer": 119,
+  "titel": "Der geheime Schlüssel",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Justus ist irritiert. Gleich drei Kunden suchen auf dem Schrottplatz von Onkel Titus nach altem Blechspielzeug der Firma Kopperschmidt. Dann fällt dem Ersten Detektiv auch noch eine verschlüsselte Rätselbotschaft in die Hände. Sein Spürsinn ist geweckt! Als jedoch auf Peter ein Attentat verübt wird und der geniale Spielzeugmacher Felix Kopperschmidt spurlos verschwindet, ist schnell klar: Die drei ??? befinden sich mitten in einem neuen gefährlichen Abenteuer! Und sie müssen all ihre detektivische Kombinationsfähigkeit aufbringen, um die verstreuten Puzzleteile dieses Falls richtig zusammenzusetzen.",
+  "beschreibung": "Justus ist irritiert. Gleich drei Kunden suchen auf dem Schrottplatz von Onkel Titus nach altem Blechspielzeug der Firma Kopperschmidt. Dann fällt dem Ersten Detektiv auch noch eine verschlüsselte Rätselbotschaft in die Hände. Sein Spürsinn ist geweckt! Als jedoch auf Peter ein Attentat verübt wird und der geniale Spielzeugmacher Felix Kopperschmidt spurlos verschwindet, ist schnell klar: Die drei ??? befinden sich mitten in einem neuen gefährlichen Abenteuer! Und sie müssen all ihre detektivische Kombinationsfähigkeit aufbringen, um die verstreuten Puzzleteile dieses Falls richtig zusammenzusetzen.",
+  "veröffentlichungsdatum": "2004-11-29",
+  "gesamtdauer": 4063440,
+  "kapitel": [
+    {
+      "titel": "Wertvolle Sammlerstücke",
+      "start": 0,
+      "end": 196320
+    },
+    {
+      "titel": "Ein original Mobimec",
+      "start": 196320,
+      "end": 595960
+    },
+    {
+      "titel": "Drei fanatische Sammler",
+      "start": 595960,
+      "end": 780547
+    },
+    {
+      "titel": "Schlupfkrabbler",
+      "start": 780547,
+      "end": 944600
+    },
+    {
+      "titel": "Erdbebensicher",
+      "start": 944600,
+      "end": 1355960
+    },
+    {
+      "titel": "Raus aus der Schusslinie",
+      "start": 1355960,
+      "end": 1519933
+    },
+    {
+      "titel": "Was ist in der Kiste?",
+      "start": 1519933,
+      "end": 1659533
+    },
+    {
+      "titel": "Der kreative Kopf der Firma",
+      "start": 1659533,
+      "end": 2277280
+    },
+    {
+      "titel": "Roboter",
+      "start": 2277280,
+      "end": 2322213
+    },
+    {
+      "titel": "Rohrpost der besonderen Art",
+      "start": 2322213,
+      "end": 2952840
+    },
+    {
+      "titel": "Die Stadt der Engel",
+      "start": 2952840,
+      "end": 3109120
+    },
+    {
+      "titel": "Im Dämmerlicht der Kirche",
+      "start": 3109120,
+      "end": 3313987
+    },
+    {
+      "titel": "Zahlenrätsel",
+      "start": 3313987,
+      "end": 3558280
+    },
+    {
+      "titel": "Kostenlose Werbung",
+      "start": 3558280,
+      "end": 4063440
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Caitlin Kopperschmidt",
+      "sprecher": "Marion Martienzen"
+    },
+    {
+      "rolle": "Jeremy Kopperschmidt",
+      "sprecher": "Lutz Herkenrath"
+    },
+    {
+      "rolle": "Graig Kopperschmidt",
+      "sprecher": "Mario Grete"
+    },
+    {
+      "rolle": "George",
+      "sprecher": "Henry König"
+    },
+    {
+      "rolle": "Anthony Quinn",
+      "sprecher": "Franz-Josef Steffens"
+    },
+    {
+      "rolle": "Martha",
+      "sprecher": "Sabine Falkenberg"
+    },
+    {
+      "rolle": "Felix Kopperschmidt",
+      "sprecher": "Hermann Otto"
+    },
+    {
+      "rolle": "Mann",
+      "sprecher": "Frank Felicetti"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/119/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/119/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/119/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/119/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music22/v4/be/dc/91/bedc9105-adb8-ff7d-c96d-d3408a397569/source",
+    "cover_kosmos": "http://web.archive.org/web/20220123153352if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/39/28/e3/0743219911926.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_119.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/der-geheime-schlussel",
+    "appleMusic": "https://music.apple.com/de/album/1144030186",
+    "spotify": "https://open.spotify.com/intl-de/album/7rPDg8NlFJ1a2HMTQvVaB2",
+    "bookbeat": "https://www.bookbeat.com/de/book/534718",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ0IZPS",
+    "amazon": "https://www.amazon.de/gp/product/B00069W5JO",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_LMxJEBaxu4d",
+    "deezer": "https://www.deezer.com/de/album/13953884"
+  },
+  "ids": {
+    "dreimetadaten": 123,
+    "appleMusic": "1144030186",
+    "spotify": "7rPDg8NlFJ1a2HMTQvVaB2",
+    "bookbeat": "534718",
+    "amazonMusic": "B01HQ0IZPS",
+    "amazon": "B00069W5JO",
+    "youTubeMusic": "MPREb_LMxJEBaxu4d",
+    "deezer": "13953884"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Wertvolle Sammlerstücke",
+          "start": 0,
+          "end": 196320
+        },
+        {
+          "titel": "Ein original Mobimec",
+          "start": 196320,
+          "end": 595960
+        },
+        {
+          "titel": "Drei fanatische Sammler",
+          "start": 595960,
+          "end": 780547
+        },
+        {
+          "titel": "Schlupfkrabbler",
+          "start": 780547,
+          "end": 944600
+        },
+        {
+          "titel": "Erdbebensicher",
+          "start": 944600,
+          "end": 1355960
+        },
+        {
+          "titel": "Raus aus der Schusslinie",
+          "start": 1355960,
+          "end": 1519933
+        },
+        {
+          "titel": "Was ist in der Kiste?",
+          "start": 1519933,
+          "end": 1659533
+        },
+        {
+          "titel": "Der kreative Kopf der Firma",
+          "start": 1659533,
+          "end": 2277280
+        },
+        {
+          "titel": "Roboter",
+          "start": 2277280,
+          "end": 2322213
+        },
+        {
+          "titel": "Rohrpost der besonderen Art",
+          "start": 2322213,
+          "end": 2952840
+        },
+        {
+          "titel": "Die Stadt der Engel",
+          "start": 2952840,
+          "end": 3109120
+        },
+        {
+          "titel": "Im Dämmerlicht der Kirche",
+          "start": 3109120,
+          "end": 3313987
+        },
+        {
+          "titel": "Zahlenrätsel",
+          "start": 3313987,
+          "end": 3558280
+        },
+        {
+          "titel": "Kostenlose Werbung",
+          "start": 3558280,
+          "end": 4063440
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/119/rip_log.txt"
+    }
+  ]
+}

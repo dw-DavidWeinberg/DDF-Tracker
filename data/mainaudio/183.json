@@ -1,0 +1,204 @@
+{
+  "nummer": 183,
+  "titel": "und der letzte Song",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Lenny \"The Rock\", der erfolgreiche Rockstar, veranstaltet auf seinem Anwesen ein aufwendiges Geburtstagskonzert voller Spezialeffekte. Als Höhepunkt der Party hat er eine Überraschung angekündigt. Auch Justus, Peter und Bob sind unter den Gästen. Die drei Detektive rechnen mit Vielem – doch sicher nicht mit dem, was dann passiert! Bei den Ermittlungen gerät einer der drei in große Gefahr …",
+  "beschreibung": "Lenny \"The Rock\", der erfolgreiche Rockstar, veranstaltet auf seinem Anwesen ein aufwendiges Geburtstagskonzert voller Spezialeffekte. Als Höhepunkt der Party hat er eine Überraschung angekündigt. Auch Justus, Peter und Bob sind unter den Gästen. Die drei Detektive rechnen mit Vielem – doch sicher nicht mit dem, was dann passiert! Bei den Ermittlungen gerät einer der drei in große Gefahr …",
+  "veröffentlichungsdatum": "2016-09-30",
+  "gesamtdauer": 4566333,
+  "kapitel": [
+    {
+      "titel": "Einladung zur großen Party",
+      "start": 0,
+      "end": 530973
+    },
+    {
+      "titel": "Ein schwieriger Gast",
+      "start": 530973,
+      "end": 1037227
+    },
+    {
+      "titel": "The Disappearing of a Hobbit",
+      "start": 1037227,
+      "end": 1637920
+    },
+    {
+      "titel": "Aus fünf mach sechs",
+      "start": 1637920,
+      "end": 2080733
+    },
+    {
+      "titel": "Videostar",
+      "start": 2080733,
+      "end": 2342467
+    },
+    {
+      "titel": "Schalldicht verpackt",
+      "start": 2342467,
+      "end": 2819707
+    },
+    {
+      "titel": "The La-La-Song",
+      "start": 2819707,
+      "end": 3773813
+    },
+    {
+      "titel": "Achtung, Steinschlag!",
+      "start": 3773813,
+      "end": 4566333
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Rüdiger Schulzki"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Lenny The Rock",
+      "sprecher": "Peter Kirchberger"
+    },
+    {
+      "rolle": "Sue Tamara",
+      "sprecher": "Maria Hartmann"
+    },
+    {
+      "rolle": "Sax Sandler",
+      "sprecher": "Christian Concilio"
+    },
+    {
+      "rolle": "Tim Durnell",
+      "sprecher": "Douglas Welbat"
+    },
+    {
+      "rolle": "Ron",
+      "sprecher": "Gosta Liptow"
+    },
+    {
+      "rolle": "Keith",
+      "sprecher": "Tobias Schmidt"
+    },
+    {
+      "rolle": "Debbie Peterson",
+      "sprecher": "Maud Ackermann"
+    },
+    {
+      "rolle": "Frank Wheeler",
+      "sprecher": "Timo Alexander Wenzel"
+    },
+    {
+      "rolle": "Joe",
+      "sprecher": "Stefan Brönneke"
+    },
+    {
+      "rolle": "Clayton",
+      "sprecher": "Gordon Piedesack"
+    },
+    {
+      "rolle": "Kellnerin",
+      "sprecher": "Simona Pahl"
+    },
+    {
+      "rolle": "Partygäste",
+      "sprecher": "Die Gäste der Record-Release-Party am 08.05.2016 in Hasselburg. (Wir danken euch für's Mitmachen!)"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/183/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/183/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/183/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/183/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/d5/04/10/d5041038-b061-8c46-2c8b-e17821048e60/source",
+    "cover_kosmos": "http://web.archive.org/web/20220124230838if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/9f/1c/4e/0888751319820.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/6403498_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-letzte-song",
+    "appleMusic": "https://music.apple.com/de/album/1149355993",
+    "spotify": "https://open.spotify.com/intl-de/album/1qhlRmclvYWkrYkLnFxFZN",
+    "bookbeat": "https://www.bookbeat.com/de/book/534914",
+    "amazonMusic": "https://music.amazon.de/albums/B01N0BMGGB",
+    "amazon": "https://www.amazon.de/gp/product/B01IJ4YG5I",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_hs5VfkpWsmO",
+    "deezer": "https://www.deezer.com/de/album/14720706"
+  },
+  "ids": {
+    "dreimetadaten": 243,
+    "appleMusic": "1149355993",
+    "spotify": "1qhlRmclvYWkrYkLnFxFZN",
+    "bookbeat": "534914",
+    "amazonMusic": "B01N0BMGGB",
+    "amazon": "B01IJ4YG5I",
+    "youTubeMusic": "MPREb_hs5VfkpWsmO",
+    "deezer": "14720706"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Einladung zur großen Party",
+          "start": 0,
+          "end": 530973
+        },
+        {
+          "titel": "Ein schwieriger Gast",
+          "start": 530973,
+          "end": 1037227
+        },
+        {
+          "titel": "The Disappearing of a Hobbit",
+          "start": 1037227,
+          "end": 1637920
+        },
+        {
+          "titel": "Aus fünf mach sechs",
+          "start": 1637920,
+          "end": 2080733
+        },
+        {
+          "titel": "Videostar",
+          "start": 2080733,
+          "end": 2342467
+        },
+        {
+          "titel": "Schalldicht verpackt",
+          "start": 2342467,
+          "end": 2819707
+        },
+        {
+          "titel": "The La-La-Song",
+          "start": 2819707,
+          "end": 3773813
+        },
+        {
+          "titel": "Achtung, Steinschlag!",
+          "start": 3773813,
+          "end": 4566333
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/183/rip_log.txt"
+    }
+  ]
+}

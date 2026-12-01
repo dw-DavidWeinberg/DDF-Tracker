@@ -1,0 +1,244 @@
+{
+  "nummer": 161,
+  "titel": "Die blutenden Bilder",
+  "autor": "Kari Erlhoff",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Dreizehn geheimnisvolle Bilder sorgen auf dem Schrottplatz von Justus' Onkel Titus für allerhand Aufregung. Als sich eine ganze Reihe von zwielichtigen Gestalten für die Gemälde interessiert, wittern die drei ??? einen Fall. Zu dumm, dass einige der Bilder bereits spurlos verschwunden sind. Justus, Peter und Bob müssen sich bei ihrer Suche beeilen, denn Rocky Beach wird von einem hinterhältigen Erpresser heimgesucht, der es ausgerechnet auf Kunstwerke abgesehen hat und eine mysteriöse Spur hinterlässt.",
+  "beschreibung": "Dreizehn geheimnisvolle Bilder sorgen auf dem Schrottplatz von Justus' Onkel Titus für allerhand Aufregung. Als sich eine ganze Reihe von zwielichtigen Gestalten für die Gemälde interessiert, wittern die drei ??? einen Fall. Zu dumm, dass einige der Bilder bereits spurlos verschwunden sind. Justus, Peter und Bob müssen sich bei ihrer Suche beeilen, denn Rocky Beach wird von einem hinterhältigen Erpresser heimgesucht, der es ausgerechnet auf Kunstwerke abgesehen hat und eine mysteriöse Spur hinterlässt.",
+  "veröffentlichungsdatum": "2013-05-10",
+  "gesamtdauer": 4238493,
+  "kapitel": [
+    {
+      "titel": "Mord in Rocky Beach!",
+      "start": 0,
+      "end": 557640
+    },
+    {
+      "titel": "Brock erinnert sich",
+      "start": 557640,
+      "end": 836560
+    },
+    {
+      "titel": "Im Atelier des Malers",
+      "start": 836560,
+      "end": 1067427
+    },
+    {
+      "titel": "Im Frauen-Club",
+      "start": 1067427,
+      "end": 1364853
+    },
+    {
+      "titel": "Die Rückkehr des Zauberers",
+      "start": 1364853,
+      "end": 1486853
+    },
+    {
+      "titel": "Gefragte Porrees",
+      "start": 1486853,
+      "end": 1730880
+    },
+    {
+      "titel": "Ein Bild gibt Rätsel auf",
+      "start": 1730880,
+      "end": 1983360
+    },
+    {
+      "titel": "Der Vampir",
+      "start": 1983360,
+      "end": 2235573
+    },
+    {
+      "titel": "Das Verwirrspiel",
+      "start": 2235573,
+      "end": 2643587
+    },
+    {
+      "titel": "Echtes Blut",
+      "start": 2643587,
+      "end": 2947973
+    },
+    {
+      "titel": "Komplikationen",
+      "start": 2947973,
+      "end": 3260707
+    },
+    {
+      "titel": "Ein alter Bekannter",
+      "start": 3260707,
+      "end": 3413813
+    },
+    {
+      "titel": "Perfekte Tarnung",
+      "start": 3413813,
+      "end": 3825053
+    },
+    {
+      "titel": "Ein Bild in Lebensgefahr",
+      "start": 3825053,
+      "end": 4238493
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Greenwalt",
+      "sprecher": "Harald Dietl"
+    },
+    {
+      "rolle": "Brock",
+      "sprecher": "Guido A. Schick"
+    },
+    {
+      "rolle": "Deforge",
+      "sprecher": "Bruno F. Apitz"
+    },
+    {
+      "rolle": "Mrs. Kretchmer",
+      "sprecher": "Monika Werner"
+    },
+    {
+      "rolle": "Mrs. Espenson",
+      "sprecher": "Karin Eckhold"
+    },
+    {
+      "rolle": "Mrs. Wondratschek",
+      "sprecher": "Ela Nitzsche"
+    },
+    {
+      "rolle": "Mrs. Field",
+      "sprecher": "Celine Fontanges"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Mr. Harris",
+      "sprecher": "Lutz Harder"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/161/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/161/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/161/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/161/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/53/4b/01/534b0104-c102-b636-e09f-0f693c658a03/source",
+    "cover_kosmos": "http://web.archive.org/web/20211227022640if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/b8/5c/91/0887254003120.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_161.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-blutenden-bilder",
+    "appleMusic": "https://music.apple.com/de/album/1149329426",
+    "spotify": "https://open.spotify.com/intl-de/album/1GEzdjI5N25iuGjvypRscs",
+    "bookbeat": "https://www.bookbeat.com/de/book/534756",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQH0N3I",
+    "amazon": "https://www.amazon.de/gp/product/B00BK8Z20O",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_wen5af1ilQt",
+    "deezer": "https://www.deezer.com/de/album/14466682"
+  },
+  "ids": {
+    "dreimetadaten": 202,
+    "appleMusic": "1149329426",
+    "spotify": "1GEzdjI5N25iuGjvypRscs",
+    "bookbeat": "534756",
+    "amazonMusic": "B01HQH0N3I",
+    "amazon": "B00BK8Z20O",
+    "youTubeMusic": "MPREb_wen5af1ilQt",
+    "deezer": "14466682"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Mord in Rocky Beach!",
+          "start": 0,
+          "end": 557640
+        },
+        {
+          "titel": "Brock erinnert sich",
+          "start": 557640,
+          "end": 836560
+        },
+        {
+          "titel": "Im Atelier des Malers",
+          "start": 836560,
+          "end": 1067427
+        },
+        {
+          "titel": "Im Frauen-Club",
+          "start": 1067427,
+          "end": 1364853
+        },
+        {
+          "titel": "Die Rückkehr des Zauberers",
+          "start": 1364853,
+          "end": 1486853
+        },
+        {
+          "titel": "Gefragte Porrees",
+          "start": 1486853,
+          "end": 1730880
+        },
+        {
+          "titel": "Ein Bild gibt Rätsel auf",
+          "start": 1730880,
+          "end": 1983360
+        },
+        {
+          "titel": "Der Vampir",
+          "start": 1983360,
+          "end": 2235573
+        },
+        {
+          "titel": "Das Verwirrspiel",
+          "start": 2235573,
+          "end": 2643587
+        },
+        {
+          "titel": "Echtes Blut",
+          "start": 2643587,
+          "end": 2947973
+        },
+        {
+          "titel": "Komplikationen",
+          "start": 2947973,
+          "end": 3260707
+        },
+        {
+          "titel": "Ein alter Bekannter",
+          "start": 3260707,
+          "end": 3413813
+        },
+        {
+          "titel": "Perfekte Tarnung",
+          "start": 3413813,
+          "end": 3825053
+        },
+        {
+          "titel": "Ein Bild in Lebensgefahr",
+          "start": 3825053,
+          "end": 4238493
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/161/rip_log.txt"
+    }
+  ]
+}

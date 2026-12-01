@@ -1,0 +1,205 @@
+{
+  "nummer": 187,
+  "titel": "und das silberne Amulett",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Eine rätselhafte Botschaft fliegt über den Zaun des Schrottplatzes: eine Dose, darin ein Schlüssel, ein Parkschein und ein silbernes Amulett. Was hat es damit auf sich? Und vor allem: Wer hat den drei ??? die Dose zugespielt? Justus, Peter und Bob müssen Antworten auf viele Fragen finden – und das schnell …",
+  "beschreibung": "Eine rätselhafte Botschaft fliegt über den Zaun des Schrottplatzes: eine Dose, darin ein Schlüssel, ein Parkschein und ein silbernes Amulett. Was hat es damit auf sich? Und vor allem: Wer hat den drei ??? die Dose zugespielt? Justus, Peter und Bob müssen Antworten auf viele Fragen finden – und das schnell …",
+  "veröffentlichungsdatum": "2017-05-19",
+  "gesamtdauer": 4036133,
+  "kapitel": [
+    {
+      "titel": "Alles außer Bonbons",
+      "start": 0,
+      "end": 335693
+    },
+    {
+      "titel": "Tante Mathilda tobt",
+      "start": 335693,
+      "end": 581040
+    },
+    {
+      "titel": "Verschossen",
+      "start": 581040,
+      "end": 842693
+    },
+    {
+      "titel": "Kein Passwort",
+      "start": 842693,
+      "end": 1456560
+    },
+    {
+      "titel": "Indianerschmuck",
+      "start": 1456560,
+      "end": 2048080
+    },
+    {
+      "titel": "Das Geheimnis der Santa Catalina",
+      "start": 2048080,
+      "end": 2711080
+    },
+    {
+      "titel": "Yoga",
+      "start": 2711080,
+      "end": 2972293
+    },
+    {
+      "titel": "Dämonen in der Nacht",
+      "start": 2972293,
+      "end": 3581267
+    },
+    {
+      "titel": "Pures Gold",
+      "start": 3581267,
+      "end": 4036133
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Kramer",
+      "sprecher": "Volker Bogdan"
+    },
+    {
+      "rolle": "Emma Bailey",
+      "sprecher": "Hansi Jochmann"
+    },
+    {
+      "rolle": "Hank",
+      "sprecher": "Ben Hecker"
+    },
+    {
+      "rolle": "Lewis Geriwell",
+      "sprecher": "Frank Gustavus"
+    },
+    {
+      "rolle": "Henry Appleton",
+      "sprecher": "Peter Heeckt"
+    },
+    {
+      "rolle": "Amber",
+      "sprecher": "Sarah Madeleine Tusk"
+    },
+    {
+      "rolle": "Laura",
+      "sprecher": "Maud Ackermann"
+    },
+    {
+      "rolle": "Gerald",
+      "sprecher": "Michael von Rospatt"
+    },
+    {
+      "rolle": "Nat",
+      "sprecher": "Tobias Schmidt"
+    },
+    {
+      "rolle": "Collins",
+      "sprecher": "Gosta Liptow"
+    },
+    {
+      "rolle": "Nader Rope",
+      "sprecher": "Michael Bideller"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/187/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/187/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/187/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/187/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music111/v4/94/13/22/941322bf-360a-734a-06eb-ac5d84cf0928/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/6680192_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-silberne-amulett",
+    "appleMusic": "https://music.apple.com/de/album/1225246976",
+    "spotify": "https://open.spotify.com/intl-de/album/6uj8JeIgluMibSu8Divkbh",
+    "bookbeat": "https://www.bookbeat.com/de/book/534873",
+    "amazonMusic": "https://music.amazon.de/albums/B06Y5WSQSG",
+    "amazon": "https://www.amazon.de/gp/product/B06XDWCK1T",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_l5A4H15Vjcx",
+    "deezer": "https://www.deezer.com/de/album/39679161"
+  },
+  "ids": {
+    "dreimetadaten": 249,
+    "appleMusic": "1225246976",
+    "spotify": "6uj8JeIgluMibSu8Divkbh",
+    "bookbeat": "534873",
+    "amazonMusic": "B06Y5WSQSG",
+    "amazon": "B06XDWCK1T",
+    "youTubeMusic": "MPREb_l5A4H15Vjcx",
+    "deezer": "39679161"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Alles außer Bonbons",
+          "start": 0,
+          "end": 335693
+        },
+        {
+          "titel": "Tante Mathilda tobt",
+          "start": 335693,
+          "end": 581040
+        },
+        {
+          "titel": "Verschossen",
+          "start": 581040,
+          "end": 842693
+        },
+        {
+          "titel": "Kein Passwort",
+          "start": 842693,
+          "end": 1456560
+        },
+        {
+          "titel": "Indianerschmuck",
+          "start": 1456560,
+          "end": 2048080
+        },
+        {
+          "titel": "Das Geheimnis der Santa Catalina",
+          "start": 2048080,
+          "end": 2711080
+        },
+        {
+          "titel": "Yoga",
+          "start": 2711080,
+          "end": 2972293
+        },
+        {
+          "titel": "Dämonen in der Nacht",
+          "start": 2972293,
+          "end": 3581267
+        },
+        {
+          "titel": "Pures Gold",
+          "start": 3581267,
+          "end": 4036133
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/187/rip_log.txt"
+    }
+  ]
+}

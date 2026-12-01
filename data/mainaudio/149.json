@@ -1,0 +1,252 @@
+{
+  "nummer": 149,
+  "titel": "Der namenlose Gegner",
+  "autor": "Kari Erlhoff",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "In dem sonst so idyllischen Ort \"Seven Pines\" droht ein Nachbarschaftskrieg auszubrechen. Die aufgebrachten Anwohner bitten die drei ??? um Hilfe. Doch Bob wird bei einer nächtlichen Beschattungsaktion verletzt und verliert das Bewusstsein. Als er wieder zu sich kommt, weiß er nicht mehr, wer er ist! Das nutzt ein alter Feind der drei ??? gnadenlos aus. Während der dritte Detektiv nun auf unerwartete Abwege gerät, bekommen Justus und Peter es mit einem gefährlichen Gegner zu tun. Schnell wird aus einem scheinbar harmlosen Routinefall eine harte Probe für das berühmte Trio aus Rocky Beach – womöglich die härteste, die es bisher für sie gegeben hat …",
+  "beschreibung": "In dem sonst so idyllischen Ort \"Seven Pines\" droht ein Nachbarschaftskrieg auszubrechen. Die aufgebrachten Anwohner bitten die drei ??? um Hilfe. Doch Bob wird bei einer nächtlichen Beschattungsaktion verletzt und verliert das Bewusstsein. Als er wieder zu sich kommt, weiß er nicht mehr, wer er ist! Das nutzt ein alter Feind der drei ??? gnadenlos aus. Während der dritte Detektiv nun auf unerwartete Abwege gerät, bekommen Justus und Peter es mit einem gefährlichen Gegner zu tun. Schnell wird aus einem scheinbar harmlosen Routinefall eine harte Probe für das berühmte Trio aus Rocky Beach – womöglich die härteste, die es bisher für sie gegeben hat …",
+  "veröffentlichungsdatum": "2011-09-30",
+  "gesamtdauer": 3717773,
+  "kapitel": [
+    {
+      "titel": "Vandalismus",
+      "start": 0,
+      "end": 387640
+    },
+    {
+      "titel": "Terror in Seven Pines",
+      "start": 387640,
+      "end": 668600
+    },
+    {
+      "titel": "Nein!",
+      "start": 668600,
+      "end": 747667
+    },
+    {
+      "titel": "Nacht in Angst",
+      "start": 747667,
+      "end": 971480
+    },
+    {
+      "titel": "Miss Biss",
+      "start": 971480,
+      "end": 1207773
+    },
+    {
+      "titel": "Junge ohne Namen",
+      "start": 1207773,
+      "end": 1853787
+    },
+    {
+      "titel": "Ein Baum in Nöten",
+      "start": 1853787,
+      "end": 2177787
+    },
+    {
+      "titel": "Kein gutes Verhältnis",
+      "start": 2177787,
+      "end": 2273853
+    },
+    {
+      "titel": "Auf Leben und Tod",
+      "start": 2273853,
+      "end": 2705707
+    },
+    {
+      "titel": "Echte Kerle",
+      "start": 2705707,
+      "end": 2845787
+    },
+    {
+      "titel": "Rachespiel",
+      "start": 2845787,
+      "end": 3017587
+    },
+    {
+      "titel": "Bombenstimmung",
+      "start": 3017587,
+      "end": 3226547
+    },
+    {
+      "titel": "Schutt und Asche",
+      "start": 3226547,
+      "end": 3539120
+    },
+    {
+      "titel": "Happy Ending",
+      "start": 3539120,
+      "end": 3717773
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Cynthia McGowan",
+      "sprecher": "Luise Lunow"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Mr. Andrews",
+      "sprecher": "Henry König"
+    },
+    {
+      "rolle": "Mrs. Andrews",
+      "sprecher": "Konstanze Ullmer"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Mina Parker",
+      "sprecher": "Annabelle Krieg"
+    },
+    {
+      "rolle": "Brandon Fraser",
+      "sprecher": "Tim Grobe"
+    },
+    {
+      "rolle": "Beatrix Fraser",
+      "sprecher": "Sophie Lechtenbrink"
+    },
+    {
+      "rolle": "Roxy",
+      "sprecher": "Julia Fölster"
+    },
+    {
+      "rolle": "Josh",
+      "sprecher": "Volker Hanisch"
+    },
+    {
+      "rolle": "Paul",
+      "sprecher": "Tim Kreuer"
+    },
+    {
+      "rolle": "Davis",
+      "sprecher": "Frank Meyer-Brockmann"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/149/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/149/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/149/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/149/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/89/fe/eb/89feeb6a-d74e-bf5d-c599-3cea28ef701b/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111212304if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/de/5a/de/0886978014924.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_149.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/der-namenlose-gegner",
+    "appleMusic": "https://music.apple.com/de/album/1149003866",
+    "spotify": "https://open.spotify.com/intl-de/album/7K7dfMc3VwHOKtENI1BWTD",
+    "bookbeat": "https://www.bookbeat.com/de/book/534783",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ52P5O",
+    "amazon": "https://www.amazon.de/gp/product/B005DIVEFE",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_rhyJ9OEReHa",
+    "deezer": "https://www.deezer.com/de/album/14290484"
+  },
+  "ids": {
+    "dreimetadaten": 173,
+    "appleMusic": "1149003866",
+    "spotify": "7K7dfMc3VwHOKtENI1BWTD",
+    "bookbeat": "534783",
+    "amazonMusic": "B01HQ52P5O",
+    "amazon": "B005DIVEFE",
+    "youTubeMusic": "MPREb_rhyJ9OEReHa",
+    "deezer": "14290484"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Vandalismus",
+          "start": 0,
+          "end": 387640
+        },
+        {
+          "titel": "Terror in Seven Pines",
+          "start": 387640,
+          "end": 668600
+        },
+        {
+          "titel": "Nein!",
+          "start": 668600,
+          "end": 747667
+        },
+        {
+          "titel": "Nacht in Angst",
+          "start": 747667,
+          "end": 971480
+        },
+        {
+          "titel": "Miss Biss",
+          "start": 971480,
+          "end": 1207773
+        },
+        {
+          "titel": "Junge ohne Namen",
+          "start": 1207773,
+          "end": 1853787
+        },
+        {
+          "titel": "Ein Baum in Nöten",
+          "start": 1853787,
+          "end": 2177787
+        },
+        {
+          "titel": "Kein gutes Verhältnis",
+          "start": 2177787,
+          "end": 2273853
+        },
+        {
+          "titel": "Auf Leben und Tod",
+          "start": 2273853,
+          "end": 2705707
+        },
+        {
+          "titel": "Echte Kerle",
+          "start": 2705707,
+          "end": 2845787
+        },
+        {
+          "titel": "Rachespiel",
+          "start": 2845787,
+          "end": 3017587
+        },
+        {
+          "titel": "Bombenstimmung",
+          "start": 3017587,
+          "end": 3226547
+        },
+        {
+          "titel": "Schutt und Asche",
+          "start": 3226547,
+          "end": 3539120
+        },
+        {
+          "titel": "Happy Ending",
+          "start": 3539120,
+          "end": 3717773
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/149/rip_log.txt"
+    }
+  ]
+}

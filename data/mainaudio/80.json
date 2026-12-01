@@ -1,0 +1,137 @@
+{
+  "nummer": 80,
+  "titel": "Geheimakte Ufo",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Bob und Peter stockt der Atem. Durch die Bäume schimmert unwirklich grelles Licht – ein Raumschiff ist in den Wäldern um Rocky Beach gelandet. Für Peter steht fest: Die Außerirdischen übernehmen die Macht auf der Erde! Justus, der Kopf des Detektivtrios, reagiert gelassen auf die Ufo-Berichte seiner Freunde. Doch dann taucht ein weiterer Augenzeuge auf und der Erste Detektiv wird stutzig. Nochmals untersuchen die drei ??? den Landeplatz des Raumschiffs, ohne zu ahnen, dass sie bereits erwartet werden …",
+  "beschreibung": "Bob und Peter stockt der Atem. Durch die Bäume schimmert unwirklich grelles Licht – ein Raumschiff ist in den Wäldern um Rocky Beach gelandet. Für Peter steht fest: Die Außerirdischen übernehmen die Macht auf der Erde! Justus, der Kopf des Detektivtrios, reagiert gelassen auf die Ufo-Berichte seiner Freunde. Doch dann taucht ein weiterer Augenzeuge auf und der Erste Detektiv wird stutzig. Nochmals untersuchen die drei ??? den Landeplatz des Raumschiffs, ohne zu ahnen, dass sie bereits erwartet werden …",
+  "veröffentlichungsdatum": "1998-05-11",
+  "gesamtdauer": 3560667,
+  "kapitel": [
+    {
+      "titel": "Feuer am Himmel",
+      "start": 0,
+      "end": 542200
+    },
+    {
+      "titel": "Das Orangental",
+      "start": 542200,
+      "end": 1202827
+    },
+    {
+      "titel": "Cosma",
+      "start": 1202827,
+      "end": 1780293
+    },
+    {
+      "titel": "Die Männer in Schwarz",
+      "start": 1780293,
+      "end": 2248373
+    },
+    {
+      "titel": "Ein geheimnisvolles Päckchen",
+      "start": 2248373,
+      "end": 2948493
+    },
+    {
+      "titel": "Die Maske fällt",
+      "start": 2948493,
+      "end": 3560667
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Cosma",
+      "sprecher": "Elke Reissert"
+    },
+    {
+      "rolle": "Vladimir Contreras",
+      "sprecher": "Gerhart Hinze"
+    },
+    {
+      "rolle": "Roger Carpenter",
+      "sprecher": "Gustav-Adolph Artz",
+      "pseudonym": "Igmar Frenzen"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/080/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/080/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/080/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/080/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/4e/61/8d/4e618d22-8560-a589-0470-b558b1a152a0/source",
+    "cover_kosmos": "http://web.archive.org/web/20220104131538if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/09/85/d4/0743215476221.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_080.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/geheimakte-ufo",
+    "appleMusic": "https://music.apple.com/de/album/1112960657",
+    "spotify": "https://open.spotify.com/intl-de/album/4izXuApLzBWtWHrFqgcrxL",
+    "bookbeat": "https://www.bookbeat.com/de/book/534706",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIM7OV2",
+    "amazon": "https://www.amazon.de/gp/product/B000024C9K",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_gZ4gGnC2RHn",
+    "deezer": "https://www.deezer.com/de/album/13533081"
+  },
+  "ids": {
+    "dreimetadaten": 80,
+    "appleMusic": "1112960657",
+    "spotify": "4izXuApLzBWtWHrFqgcrxL",
+    "bookbeat": "534706",
+    "amazonMusic": "B01FIM7OV2",
+    "amazon": "B000024C9K",
+    "youTubeMusic": "MPREb_gZ4gGnC2RHn",
+    "deezer": "13533081"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Feuer am Himmel",
+          "start": 0,
+          "end": 542200
+        },
+        {
+          "titel": "Das Orangental",
+          "start": 542200,
+          "end": 1202827
+        },
+        {
+          "titel": "Cosma",
+          "start": 1202827,
+          "end": 1780293
+        },
+        {
+          "titel": "Die Männer in Schwarz",
+          "start": 1780293,
+          "end": 2248373
+        },
+        {
+          "titel": "Ein geheimnisvolles Päckchen",
+          "start": 2248373,
+          "end": 2948493
+        },
+        {
+          "titel": "Die Maske fällt",
+          "start": 2948493,
+          "end": 3560667
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/080/rip_log.txt"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "nummer": 83,
+  "titel": "Meuterei auf hoher See",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Statt sich bei einem gemütlichen Segeltörn im pazifischen Ozean die Sonne auf den Bauch brennen zu lassen, geraten Justus, Peter und Bob, die drei Detektive aus Rocky Beach, auf hoher See in eine Meuterei. Binnen Minuten gerät das Forschungsschiff \"Wavedancer\" in die Gewalt eines fanatischen Wissenschaftlers. Unter seinem Kommando steuert das Schiff in unbekannte Gewässer.",
+  "beschreibung": "Statt sich bei einem gemütlichen Segeltörn im pazifischen Ozean die Sonne auf den Bauch brennen zu lassen, geraten Justus, Peter und Bob, die drei Detektive aus Rocky Beach, auf hoher See in eine Meuterei. Binnen Minuten gerät das Forschungsschiff \"Wavedancer\" in die Gewalt eines fanatischen Wissenschaftlers. Unter seinem Kommando steuert das Schiff in unbekannte Gewässer.",
+  "veröffentlichungsdatum": "1999-02-08",
+  "gesamtdauer": 3558427,
+  "kapitel": [
+    {
+      "titel": "Die \"Wavedancer\"",
+      "start": 0,
+      "end": 588173
+    },
+    {
+      "titel": "Peter über Bord",
+      "start": 588173,
+      "end": 1198933
+    },
+    {
+      "titel": "Im Sturm",
+      "start": 1198933,
+      "end": 1780040
+    },
+    {
+      "titel": "Meuterei",
+      "start": 1780040,
+      "end": 2312667
+    },
+    {
+      "titel": "Das Wesen aus der Urzeit",
+      "start": 2312667,
+      "end": 2960080
+    },
+    {
+      "titel": "In die Tiefe",
+      "start": 2960080,
+      "end": 3558427
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Käptn Jason",
+      "sprecher": "Franz-Josef Steffens"
+    },
+    {
+      "rolle": "Professor Clark",
+      "sprecher": "Erich Krieg"
+    },
+    {
+      "rolle": "Carol Ford, Fernsehjournalistin",
+      "sprecher": "Claudia Schermutzki"
+    },
+    {
+      "rolle": "Dr. Helprin, Wissenschaftler",
+      "sprecher": "Rudolf H. Herget"
+    },
+    {
+      "rolle": "Mr. Evans",
+      "sprecher": "Peter Groß"
+    },
+    {
+      "rolle": "Enrique Serra",
+      "sprecher": "Jörg Gillner"
+    },
+    {
+      "rolle": "Mr. Andrews",
+      "sprecher": "Roland Becker"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/083/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/083/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/083/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/083/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/44/fc/d7/44fcd768-ec87-136e-c774-1dfa37064746/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111022954if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/43/8d/81/0743215476528.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_083.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/meuterei-auf-hoher-see",
+    "appleMusic": "https://music.apple.com/de/album/1112967082",
+    "spotify": "https://open.spotify.com/intl-de/album/3yofHdHiOLtVZlxWCZ4XBB",
+    "bookbeat": "https://www.bookbeat.com/de/book/534717",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIMB2O2",
+    "amazon": "https://www.amazon.de/gp/product/B000023YP0",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_oqqrdwv7xkv",
+    "deezer": "https://www.deezer.com/de/album/13585845"
+  },
+  "ids": {
+    "dreimetadaten": 83,
+    "appleMusic": "1112967082",
+    "spotify": "3yofHdHiOLtVZlxWCZ4XBB",
+    "bookbeat": "534717",
+    "amazonMusic": "B01FIMB2O2",
+    "amazon": "B000023YP0",
+    "youTubeMusic": "MPREb_oqqrdwv7xkv",
+    "deezer": "13585845"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Die \"Wavedancer\"",
+          "start": 0,
+          "end": 588173
+        },
+        {
+          "titel": "Peter über Bord",
+          "start": 588173,
+          "end": 1198933
+        },
+        {
+          "titel": "Im Sturm",
+          "start": 1198933,
+          "end": 1780040
+        },
+        {
+          "titel": "Meuterei",
+          "start": 1780040,
+          "end": 2312667
+        },
+        {
+          "titel": "Das Wesen aus der Urzeit",
+          "start": 2312667,
+          "end": 2960080
+        },
+        {
+          "titel": "In die Tiefe",
+          "start": 2960080,
+          "end": 3558427
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/083/rip_log.txt"
+    }
+  ]
+}

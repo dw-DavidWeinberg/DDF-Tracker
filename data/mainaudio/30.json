@@ -1,0 +1,184 @@
+{
+  "nummer": 30,
+  "titel": "und das Riff der Haie",
+  "autor": "William Arden",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Von dem Augenblick an, als Bobs Vater die drei ??? einlädt, ihn zum \"Riff der Haie\" zu begleiten, werden die Jungen in turbulentes und rätselhaftes Geschehen zu Lande und zu Wasser verstrickt: ein Hurrikan, Haie, U-Boote, Kriminelle und Morsezeichen aus Rauch.\nNie zuvor sind die drei Detektive in einen so wilden, verwirrenden und gefährlichen Strudel von Ereignissen geraten!",
+  "beschreibung": "Von dem Augenblick an, als Bobs Vater die drei ??? einlädt, ihn zum \"Riff der Haie\" zu begleiten, werden die Jungen in turbulentes und rätselhaftes Geschehen zu Lande und zu Wasser verstrickt: ein Hurrikan, Haie, U-Boote, Kriminelle und Morsezeichen aus Rauch.\nNie zuvor sind die drei Detektive in einen so wilden, verwirrenden und gefährlichen Strudel von Ereignissen geraten!",
+  "veröffentlichungsdatum": "1982-06-20",
+  "gesamtdauer": 2522293,
+  "kapitel": [
+    {
+      "titel": "Rätselhafter Schwund",
+      "start": 0,
+      "end": 288453
+    },
+    {
+      "titel": "Ein Schnüffler",
+      "start": 288453,
+      "end": 578347
+    },
+    {
+      "titel": "Justus weiß eine Erklärung",
+      "start": 578347,
+      "end": 963613
+    },
+    {
+      "titel": "Peter hat es erfasst",
+      "start": 963613,
+      "end": 1251253
+    },
+    {
+      "titel": "Der Haifänger",
+      "start": 1251253,
+      "end": 1548573
+    },
+    {
+      "titel": "Das Ungetüm aus dem Meer",
+      "start": 1548573,
+      "end": 1929387
+    },
+    {
+      "titel": "Das Riff der Haie und sein Geheimnis",
+      "start": 1929387,
+      "end": 2294893
+    },
+    {
+      "titel": "Qualm und List",
+      "start": 2294893,
+      "end": 2522293
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mr. Andrews",
+      "sprecher": "Joachim Richert"
+    },
+    {
+      "rolle": "Crowe",
+      "sprecher": "Henry Kielmann"
+    },
+    {
+      "rolle": "Käptn Jason",
+      "sprecher": "Karl Walter Diess"
+    },
+    {
+      "rolle": "MacGruder",
+      "sprecher": "Siegfried Wald"
+    },
+    {
+      "rolle": "Hanley",
+      "sprecher": "Lothar Grützner"
+    },
+    {
+      "rolle": "Torao",
+      "sprecher": "Rüdiger Schulzki",
+      "pseudonym": "Joko Talmann"
+    },
+    {
+      "rolle": "Berg",
+      "sprecher": "Andreas E. Beurmann, Wolfgang Draeger"
+    },
+    {
+      "rolle": "Yamura",
+      "sprecher": "Hubert Mittendorf"
+    },
+    {
+      "rolle": "Die Gebrüder Connors",
+      "sprecher": "Nicolas Körting, Lothar Grützner"
+    },
+    {
+      "rolle": "Weston",
+      "sprecher": "Joachim Richert"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/030/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/030/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/030/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/030/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music122/v4/f5/55/e8/f555e807-513c-cbd8-92a7-9321d53a73ce/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115045252if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/bc/b9/c6/0743213883021.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_030.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-riff-der-haie",
+    "appleMusic": "https://music.apple.com/de/album/1092537830",
+    "spotify": "https://open.spotify.com/intl-de/album/0zV9pnaXLuogDr6prsvb4M",
+    "bookbeat": "https://www.bookbeat.com/de/book/534634",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1B0RC",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XW",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_Sa4GMxX8bKi",
+    "deezer": "https://www.deezer.com/de/album/12985258"
+  },
+  "ids": {
+    "dreimetadaten": 30,
+    "appleMusic": "1092537830",
+    "spotify": "0zV9pnaXLuogDr6prsvb4M",
+    "bookbeat": "534634",
+    "amazonMusic": "B01CV1B0RC",
+    "amazon": "B00005Q4XW",
+    "youTubeMusic": "MPREb_Sa4GMxX8bKi",
+    "deezer": "12985258"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Rätselhafter Schwund",
+          "start": 0,
+          "end": 288453
+        },
+        {
+          "titel": "Ein Schnüffler",
+          "start": 288453,
+          "end": 578347
+        },
+        {
+          "titel": "Justus weiß eine Erklärung",
+          "start": 578347,
+          "end": 963613
+        },
+        {
+          "titel": "Peter hat es erfasst",
+          "start": 963613,
+          "end": 1251253
+        },
+        {
+          "titel": "Der Haifänger",
+          "start": 1251253,
+          "end": 1548573
+        },
+        {
+          "titel": "Das Ungetüm aus dem Meer",
+          "start": 1548573,
+          "end": 1929387
+        },
+        {
+          "titel": "Das Riff der Haie und sein Geheimnis",
+          "start": 1929387,
+          "end": 2294893
+        },
+        {
+          "titel": "Qualm und List",
+          "start": 2294893,
+          "end": 2522293
+        }
+      ]
+    }
+  ]
+}

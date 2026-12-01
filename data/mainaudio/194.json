@@ -1,0 +1,199 @@
+{
+  "nummer": 194,
+  "titel": "und die Zeitreisende",
+  "autor": "André Minninger",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Was hat es mit dem geheimen Zeitreise-Experiment von Quentin Kurtz auf sich? Weshalb wurden er und seine Tochter Aurora vom CIA gesucht? Und wohin verschwanden die beiden vor mehr als 30 Jahren spurlos? Als die drei ??? sich dieses mysteriösen Falles annehmen, scheinen die Gesetze der Logik außer Kraft gesetzt zu sein. Denn plötzlich steht die verschollene Aurora leibhaftig vor ihnen – ohne auch nur einen Tag gealtert zu sein …",
+  "beschreibung": "Was hat es mit dem geheimen Zeitreise-Experiment von Quentin Kurtz auf sich? Weshalb wurden er und seine Tochter Aurora vom CIA gesucht? Und wohin verschwanden die beiden vor mehr als 30 Jahren spurlos? Als die drei ??? sich dieses mysteriösen Falles annehmen, scheinen die Gesetze der Logik außer Kraft gesetzt zu sein. Denn plötzlich steht die verschollene Aurora leibhaftig vor ihnen – ohne auch nur einen Tag gealtert zu sein …",
+  "veröffentlichungsdatum": "2018-07-20",
+  "gesamtdauer": 4616840,
+  "kapitel": [
+    {
+      "titel": "Premierenfieber",
+      "start": 0,
+      "end": 437667
+    },
+    {
+      "titel": "Verschwunden",
+      "start": 437667,
+      "end": 914440
+    },
+    {
+      "titel": "In Luft aufgelöst",
+      "start": 914440,
+      "end": 1807547
+    },
+    {
+      "titel": "Unsichtbare Materie",
+      "start": 1807547,
+      "end": 2367693
+    },
+    {
+      "titel": "Notruf",
+      "start": 2367693,
+      "end": 3100480
+    },
+    {
+      "titel": "Erpressung",
+      "start": 3100480,
+      "end": 3442853
+    },
+    {
+      "titel": "Verstorben",
+      "start": 3442853,
+      "end": 3867333
+    },
+    {
+      "titel": "Die Masken fallen",
+      "start": 3867333,
+      "end": 4616840
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Gladys Pixie",
+      "sprecher": "Rosemarie Wohlbauer"
+    },
+    {
+      "rolle": "Frank Firhouse",
+      "sprecher": "Lutz Mackensy"
+    },
+    {
+      "rolle": "Maggie Smith",
+      "sprecher": "Susanne Wulkow"
+    },
+    {
+      "rolle": "Aurora",
+      "sprecher": "Andreja Schneider"
+    },
+    {
+      "rolle": "Angela",
+      "sprecher": "Lucia-Angelina Mahler"
+    },
+    {
+      "rolle": "Conchita Dominguez",
+      "sprecher": "Katja Brügger"
+    },
+    {
+      "rolle": "Reporter",
+      "sprecher": "Jörgpeter Ahlers"
+    },
+    {
+      "rolle": "Putzfrau",
+      "sprecher": "Clarissa Börner"
+    },
+    {
+      "rolle": "Heather",
+      "sprecher": "Enie van de Meiklokjes"
+    },
+    {
+      "rolle": "Folder",
+      "sprecher": "Harald Weiler"
+    },
+    {
+      "rolle": "Hopper",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Rezeptionist",
+      "sprecher": "Christopher Hoseit"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/194/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/194/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/194/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/194/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music128/v4/84/52/57/845257b7-0d44-2247-b82d-47192b50133f/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/7411014_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-zeitreisende",
+    "appleMusic": "https://music.apple.com/de/album/1417848434",
+    "spotify": "https://open.spotify.com/intl-de/album/2oKngJQA5TdxF5QcP3uZEf",
+    "bookbeat": "https://www.bookbeat.com/de/book/534771",
+    "amazonMusic": "https://music.amazon.de/albums/B07FY3HTBJ",
+    "amazon": "https://www.amazon.de/gp/product/B07CQR5T61",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_37H5mC6m31Y",
+    "deezer": "https://www.deezer.com/de/album/69220592"
+  },
+  "ids": {
+    "dreimetadaten": 258,
+    "appleMusic": "1417848434",
+    "spotify": "2oKngJQA5TdxF5QcP3uZEf",
+    "bookbeat": "534771",
+    "amazonMusic": "B07FY3HTBJ",
+    "amazon": "B07CQR5T61",
+    "youTubeMusic": "MPREb_37H5mC6m31Y",
+    "deezer": "69220592"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Premierenfieber",
+          "start": 0,
+          "end": 437667
+        },
+        {
+          "titel": "Verschwunden",
+          "start": 437667,
+          "end": 914440
+        },
+        {
+          "titel": "In Luft aufgelöst",
+          "start": 914440,
+          "end": 1807547
+        },
+        {
+          "titel": "Unsichtbare Materie",
+          "start": 1807547,
+          "end": 2367693
+        },
+        {
+          "titel": "Notruf",
+          "start": 2367693,
+          "end": 3100480
+        },
+        {
+          "titel": "Erpressung",
+          "start": 3100480,
+          "end": 3442853
+        },
+        {
+          "titel": "Verstorben",
+          "start": 3442853,
+          "end": 3867333
+        },
+        {
+          "titel": "Die Masken fallen",
+          "start": 3867333,
+          "end": 4616840
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/194/rip_log.txt"
+    }
+  ]
+}

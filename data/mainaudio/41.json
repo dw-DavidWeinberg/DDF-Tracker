@@ -1,0 +1,175 @@
+{
+  "nummer": 41,
+  "titel": "und das Volk der Winde",
+  "autor": "Rose Estes",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Der Wissenschaftler Arnold Brewster ruft die drei Detektive zu Hilfe, denn durch eine Intrige ist er in ein Altersheim abgeschoben worden. Justus, Peter und Bob versuchen, ihm zu helfen. Sie kommen dabei einem geheimnisvollen Geschehen auf die Spur, bei dem es um Indianer, Gold und einen rätselhaften \"Tanzenden Saurier\" geht. Tödliche Gefahren lauern auf die drei ??? …",
+  "beschreibung": "Der Wissenschaftler Arnold Brewster ruft die drei Detektive zu Hilfe, denn durch eine Intrige ist er in ein Altersheim abgeschoben worden. Justus, Peter und Bob versuchen, ihm zu helfen. Sie kommen dabei einem geheimnisvollen Geschehen auf die Spur, bei dem es um Indianer, Gold und einen rätselhaften \"Tanzenden Saurier\" geht. Tödliche Gefahren lauern auf die drei ??? …",
+  "veröffentlichungsdatum": "1987-09-17",
+  "gesamtdauer": 3214520,
+  "kapitel": [
+    {
+      "titel": "Ein Hilferuf",
+      "start": 0,
+      "end": 396627
+    },
+    {
+      "titel": "Der Neffe und sein Anwalt",
+      "start": 396627,
+      "end": 867053
+    },
+    {
+      "titel": "Gesucht: Ein verschollener Indianerstamm",
+      "start": 867053,
+      "end": 1296680
+    },
+    {
+      "titel": "Peter findet den \"Tanzenden Saurier\"",
+      "start": 1296680,
+      "end": 1617853
+    },
+    {
+      "titel": "Auf nach Comina!",
+      "start": 1617853,
+      "end": 1959653
+    },
+    {
+      "titel": "Entdeckungen in der Höhle",
+      "start": 1959653,
+      "end": 2402427
+    },
+    {
+      "titel": "Pamir, der Stammeshäuptling",
+      "start": 2402427,
+      "end": 2846920
+    },
+    {
+      "titel": "Kommt das Erdbeben?",
+      "start": 2846920,
+      "end": 3214520
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Brewster",
+      "sprecher": "Horst Naumann"
+    },
+    {
+      "rolle": "Clifford",
+      "sprecher": "Douglas Welbat"
+    },
+    {
+      "rolle": "Marie",
+      "sprecher": "Svenja Pages"
+    },
+    {
+      "rolle": "Zindler",
+      "sprecher": "Karl Walter Diess"
+    },
+    {
+      "rolle": "Pamir",
+      "sprecher": "Manfred Steffen"
+    },
+    {
+      "rolle": "Martin",
+      "sprecher": "Frank-Dieter Tausch"
+    },
+    {
+      "rolle": "Botin",
+      "sprecher": "Beate Hasenau"
+    },
+    {
+      "rolle": "Kellner",
+      "sprecher": "Helmut Ahner"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/041/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/041/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/041/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/041/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/40/91/a1/4091a165-f3bf-d539-4991-0cc0f5e15d7d/source",
+    "cover_kosmos": "http://web.archive.org/web/20211231145714if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/5b/38/6b/0743213884127.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_041.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-volk-der-winde",
+    "appleMusic": "https://music.apple.com/de/album/1092527886",
+    "spotify": "https://open.spotify.com/intl-de/album/5KUXX8H2LNsuik46M5XLx0",
+    "bookbeat": "https://www.bookbeat.com/de/book/534559",
+    "amazonMusic": "https://music.amazon.de/albums/B01CUS0U7C",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4YD",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_U85EaVyXGZB",
+    "deezer": "https://www.deezer.com/de/album/13150678"
+  },
+  "ids": {
+    "dreimetadaten": 41,
+    "appleMusic": "1092527886",
+    "spotify": "5KUXX8H2LNsuik46M5XLx0",
+    "bookbeat": "534559",
+    "amazonMusic": "B01CUS0U7C",
+    "amazon": "B00005Q4YD",
+    "youTubeMusic": "MPREb_U85EaVyXGZB",
+    "deezer": "13150678"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein Hilferuf",
+          "start": 0,
+          "end": 396627
+        },
+        {
+          "titel": "Der Neffe und sein Anwalt",
+          "start": 396627,
+          "end": 867053
+        },
+        {
+          "titel": "Gesucht: Ein verschollener Indianerstamm",
+          "start": 867053,
+          "end": 1296680
+        },
+        {
+          "titel": "Peter findet den \"Tanzenden Saurier\"",
+          "start": 1296680,
+          "end": 1617853
+        },
+        {
+          "titel": "Auf nach Comina!",
+          "start": 1617853,
+          "end": 1959653
+        },
+        {
+          "titel": "Entdeckungen in der Höhle",
+          "start": 1959653,
+          "end": 2402427
+        },
+        {
+          "titel": "Pamir, der Stammeshäuptling",
+          "start": 2402427,
+          "end": 2846920
+        },
+        {
+          "titel": "Kommt das Erdbeben?",
+          "start": 2846920,
+          "end": 3214520
+        }
+      ]
+    }
+  ]
+}

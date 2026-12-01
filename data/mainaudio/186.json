@@ -1,0 +1,192 @@
+{
+  "nummer": 186,
+  "titel": "Insel des Vergessens",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Peters Opa ist verschwunden! Angeblich soll Bennington Peck still und heimlich in ein Pflegeheim gezogen sein und wird nun vermisst. Peter ist fassungslos. Das kann doch unmöglich sein! Als der Zweite Detektiv plötzlich in den Lokalnachrichten entdeckt, wie der alte Herr eine Tankstelle überfällt, überstürzen sich die Ereignisse …",
+  "beschreibung": "Peters Opa ist verschwunden! Angeblich soll Bennington Peck still und heimlich in ein Pflegeheim gezogen sein und wird nun vermisst. Peter ist fassungslos. Das kann doch unmöglich sein! Als der Zweite Detektiv plötzlich in den Lokalnachrichten entdeckt, wie der alte Herr eine Tankstelle überfällt, überstürzen sich die Ereignisse …",
+  "veröffentlichungsdatum": "2017-03-10",
+  "gesamtdauer": 4356747,
+  "kapitel": [
+    {
+      "titel": "Notfallsitzung",
+      "start": 0,
+      "end": 291027
+    },
+    {
+      "titel": "Spurensuche",
+      "start": 291027,
+      "end": 871520
+    },
+    {
+      "titel": "Sunny Island",
+      "start": 871520,
+      "end": 1430973
+    },
+    {
+      "titel": "Vertraue niemandem!",
+      "start": 1430973,
+      "end": 2164160
+    },
+    {
+      "titel": "Verbündete",
+      "start": 2164160,
+      "end": 2670587
+    },
+    {
+      "titel": "Der doppelte Tod",
+      "start": 2670587,
+      "end": 3273333
+    },
+    {
+      "titel": "Rückkehr",
+      "start": 3273333,
+      "end": 3881533
+    },
+    {
+      "titel": "Wie in Woodstock",
+      "start": 3881533,
+      "end": 4356747
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Ben Peck",
+      "sprecher": "Wolfgang Völz"
+    },
+    {
+      "rolle": "Sandra",
+      "sprecher": "Maureen Havlena"
+    },
+    {
+      "rolle": "TV-Nachrichtensprecher",
+      "sprecher": "Holger Wemhoff"
+    },
+    {
+      "rolle": "Mr. Castro",
+      "sprecher": "Jürgen Thormann"
+    },
+    {
+      "rolle": "Doktor Burke",
+      "sprecher": "Hans Peter Korff"
+    },
+    {
+      "rolle": "Mrs. Penny",
+      "sprecher": "Herma Koehn"
+    },
+    {
+      "rolle": "Schwester Beatrice",
+      "sprecher": "Roswitha Völz"
+    },
+    {
+      "rolle": "Mr. Hooper",
+      "sprecher": "Günther Karl"
+    },
+    {
+      "rolle": "Ellyn Djawadi",
+      "sprecher": "Annika Pages"
+    },
+    {
+      "rolle": "Mr. Turner",
+      "sprecher": "Klaus Dittmann"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/186/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/186/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/186/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/186/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music82/v4/c0/5d/a1/c05da1e7-cac3-727b-b817-c6d222be40be/source",
+    "cover_kosmos": "http://web.archive.org/web/20220708021919if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/f4/06/7d/0888751320123593a75c5abfa5.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/6598004_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/insel-des-vergessens",
+    "appleMusic": "https://music.apple.com/de/album/1207830126",
+    "spotify": "https://open.spotify.com/intl-de/album/5kevid18ttcAPK1vk0kLtc",
+    "bookbeat": "https://www.bookbeat.com/de/book/534820",
+    "amazonMusic": "https://music.amazon.de/albums/B06WP9XS7B",
+    "amazon": "https://www.amazon.de/gp/product/B01N4H1ZIS",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_Z4xtntB6mHZ",
+    "deezer": "https://www.deezer.com/de/album/37247871"
+  },
+  "ids": {
+    "dreimetadaten": 247,
+    "appleMusic": "1207830126",
+    "spotify": "5kevid18ttcAPK1vk0kLtc",
+    "bookbeat": "534820",
+    "amazonMusic": "B06WP9XS7B",
+    "amazon": "B01N4H1ZIS",
+    "youTubeMusic": "MPREb_Z4xtntB6mHZ",
+    "deezer": "37247871"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Notfallsitzung",
+          "start": 0,
+          "end": 291027
+        },
+        {
+          "titel": "Spurensuche",
+          "start": 291027,
+          "end": 871520
+        },
+        {
+          "titel": "Sunny Island",
+          "start": 871520,
+          "end": 1430973
+        },
+        {
+          "titel": "Vertraue niemandem!",
+          "start": 1430973,
+          "end": 2164160
+        },
+        {
+          "titel": "Verbündete",
+          "start": 2164160,
+          "end": 2670587
+        },
+        {
+          "titel": "Der doppelte Tod",
+          "start": 2670587,
+          "end": 3273333
+        },
+        {
+          "titel": "Rückkehr",
+          "start": 3273333,
+          "end": 3881533
+        },
+        {
+          "titel": "Wie in Woodstock",
+          "start": 3881533,
+          "end": 4356747
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/186/rip_log.txt"
+    }
+  ]
+}

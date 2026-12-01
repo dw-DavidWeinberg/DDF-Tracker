@@ -1,0 +1,192 @@
+{
+  "nummer": 179,
+  "titel": "Die Rache des Untoten",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Bob soll ein Vermögen erben! Nur hat er von seinem Wohltäter noch nie etwas gehört. Schnell stellt sich heraus, dass auch andere Menschen ein ähnliches Schreiben erhalten haben. Die drei ??? brechen gemeinsam mit ihnen zu einer Reise auf. Ihr Ziel: ein einsam gelegenes Blockhaus im \"Tal der Klapperschlangen\". Plötzlich verschwindet eine junge Frau, und es wird klar: Jemand hat es auf die Gruppe abgesehen …",
+  "beschreibung": "Bob soll ein Vermögen erben! Nur hat er von seinem Wohltäter noch nie etwas gehört. Schnell stellt sich heraus, dass auch andere Menschen ein ähnliches Schreiben erhalten haben. Die drei ??? brechen gemeinsam mit ihnen zu einer Reise auf. Ihr Ziel: ein einsam gelegenes Blockhaus im \"Tal der Klapperschlangen\". Plötzlich verschwindet eine junge Frau, und es wird klar: Jemand hat es auf die Gruppe abgesehen …",
+  "veröffentlichungsdatum": "2016-01-15",
+  "gesamtdauer": 4297960,
+  "kapitel": [
+    {
+      "titel": "Die Wege des Schicksals",
+      "start": 0,
+      "end": 584507
+    },
+    {
+      "titel": "Reise ins Ungewisse",
+      "start": 584507,
+      "end": 963227
+    },
+    {
+      "titel": "Das Tal der Klapperschlangen",
+      "start": 963227,
+      "end": 1622947
+    },
+    {
+      "titel": "Nacht des Grauens",
+      "start": 1622947,
+      "end": 1993547
+    },
+    {
+      "titel": "In der Gewalt des Geistes",
+      "start": 1993547,
+      "end": 2606293
+    },
+    {
+      "titel": "Ein grauenhafter Fund",
+      "start": 2606293,
+      "end": 2815507
+    },
+    {
+      "titel": "Straßensperre",
+      "start": 2815507,
+      "end": 3608627
+    },
+    {
+      "titel": "Shakehands",
+      "start": 3608627,
+      "end": 4297960
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Evander Whiteside",
+      "sprecher": "Claus Wilcke"
+    },
+    {
+      "rolle": "Wendy Brown",
+      "sprecher": "Catrin Owerfeldt"
+    },
+    {
+      "rolle": "Christopher Barclay",
+      "sprecher": "Martin Paas"
+    },
+    {
+      "rolle": "Edgar Bristol",
+      "sprecher": "Sascha Gutzeit"
+    },
+    {
+      "rolle": "Carter Godfrey",
+      "sprecher": "Nicolas König"
+    },
+    {
+      "rolle": "Chuck Foster",
+      "sprecher": "Heiko Wohlgemuth"
+    },
+    {
+      "rolle": "Busfahrer Sam",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Officer Ossietzky",
+      "sprecher": "Romanus Fuhrmann"
+    },
+    {
+      "rolle": "Matt",
+      "sprecher": "Mike Olsowski"
+    },
+    {
+      "rolle": "Stephen",
+      "sprecher": "Alexander Mettin"
+    },
+    {
+      "rolle": "Billy",
+      "sprecher": "Tom Pidde"
+    },
+    {
+      "rolle": "Polizist Jerry",
+      "sprecher": "Stefan Weißenburger"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/179/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/179/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/179/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/179/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music69/v4/98/fc/fd/98fcfd62-42ca-9167-6c85-fdc51d4c05a7/source",
+    "cover_kosmos": "http://web.archive.org/web/20211227022641if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/2b/b4/d4/0888430093829.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/5931744_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-rache-des-untoten",
+    "appleMusic": "https://music.apple.com/de/album/1149356212",
+    "spotify": "https://open.spotify.com/intl-de/album/4IZ7Lsm5le7HJPtaGLCrjO",
+    "bookbeat": "https://www.bookbeat.com/de/book/534870",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGX63S",
+    "amazon": "https://www.amazon.de/gp/product/B0187HW618",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_P63eHxtQVyc",
+    "deezer": "https://www.deezer.com/de/album/14649928"
+  },
+  "ids": {
+    "dreimetadaten": 232,
+    "appleMusic": "1149356212",
+    "spotify": "4IZ7Lsm5le7HJPtaGLCrjO",
+    "bookbeat": "534870",
+    "amazonMusic": "B01HQGX63S",
+    "amazon": "B0187HW618",
+    "youTubeMusic": "MPREb_P63eHxtQVyc",
+    "deezer": "14649928"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Die Wege des Schicksals",
+          "start": 0,
+          "end": 584507
+        },
+        {
+          "titel": "Reise ins Ungewisse",
+          "start": 584507,
+          "end": 963227
+        },
+        {
+          "titel": "Das Tal der Klapperschlangen",
+          "start": 963227,
+          "end": 1622947
+        },
+        {
+          "titel": "Nacht des Grauens",
+          "start": 1622947,
+          "end": 1993547
+        },
+        {
+          "titel": "In der Gewalt des Geistes",
+          "start": 1993547,
+          "end": 2606293
+        },
+        {
+          "titel": "Ein grauenhafter Fund",
+          "start": 2606293,
+          "end": 2815507
+        },
+        {
+          "titel": "Straßensperre",
+          "start": 2815507,
+          "end": 3608627
+        },
+        {
+          "titel": "Shakehands",
+          "start": 3608627,
+          "end": 4297960
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/179/rip_log.txt"
+    }
+  ]
+}

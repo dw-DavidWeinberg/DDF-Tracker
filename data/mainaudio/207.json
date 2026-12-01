@@ -1,0 +1,163 @@
+{
+  "nummer": 207,
+  "titel": "Die falschen Detektive",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Die drei ??? sind fassungslos: Sie haben Doppelgänger! Drei Jungen, die sie noch nie gesehen haben, geben sich als \"Die drei ???\" aus. Justus, Peter und Bob heften sich an die Fersen der falschen Detektive und beginnen ihre Ermittlungen. Wieso haben die Unbekannten ihre Identität angenommen? Und können Justus, Peter und Bob ihnen das Handwerk legen?",
+  "beschreibung": "Die drei ??? sind fassungslos: Sie haben Doppelgänger! Drei Jungen, die sie noch nie gesehen haben, geben sich als \"Die drei ???\" aus. Justus, Peter und Bob heften sich an die Fersen der falschen Detektive und beginnen ihre Ermittlungen. Wieso haben die Unbekannten ihre Identität angenommen? Und können Justus, Peter und Bob ihnen das Handwerk legen?",
+  "veröffentlichungsdatum": "2020-09-25",
+  "gesamtdauer": 3725680,
+  "kapitel": [
+    {
+      "titel": "Geistergeschichten",
+      "start": 0,
+      "end": 658667
+    },
+    {
+      "titel": "Ein Papier voller Rätsel",
+      "start": 658667,
+      "end": 1397013
+    },
+    {
+      "titel": "Der Totentisch",
+      "start": 1397013,
+      "end": 1679360
+    },
+    {
+      "titel": "Beschattung",
+      "start": 1679360,
+      "end": 2204293
+    },
+    {
+      "titel": "Der Geist erscheint",
+      "start": 2204293,
+      "end": 2959080
+    },
+    {
+      "titel": "Die Masken fallen",
+      "start": 2959080,
+      "end": 3725680
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Minh",
+      "sprecher": "Jona Mues"
+    },
+    {
+      "rolle": "Luke",
+      "sprecher": "Alexander Merbeth"
+    },
+    {
+      "rolle": "Mark",
+      "sprecher": "Woody Mues"
+    },
+    {
+      "rolle": "Stéphane Mertens",
+      "sprecher": "Peter Kaempfe"
+    },
+    {
+      "rolle": "Kassiererin",
+      "sprecher": "Birte Kretschmer"
+    },
+    {
+      "rolle": "Ron Baxter",
+      "sprecher": "Robin Brosch"
+    },
+    {
+      "rolle": "Oma",
+      "sprecher": "Apollonia Jepsen"
+    },
+    {
+      "rolle": "Mrs. Willard",
+      "sprecher": "Daniela Ziegler"
+    },
+    {
+      "rolle": "Li",
+      "sprecher": "Traudel Sperber"
+    },
+    {
+      "rolle": "Tilan",
+      "sprecher": "Caroline Kiesewetter"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/207/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/207/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/207/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/207/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music123/v4/7e/90/93/7e9093a9-d9c9-0fd7-aca4-06c49b65d10e/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/cd_ddf_207.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-falschen-detektive-2",
+    "appleMusic": "https://music.apple.com/de/album/1520380006",
+    "spotify": "https://open.spotify.com/intl-de/album/6BxvBG51szGmlg5x3F1rHj",
+    "bookbeat": "https://www.bookbeat.com/de/book/534851",
+    "amazonMusic": "https://music.amazon.de/albums/B08BTZT2VK",
+    "amazon": "https://www.amazon.de/gp/product/B08BDBWF8D",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_jRMBkYYqGpW",
+    "deezer": "https://www.deezer.com/de/album/167153292"
+  },
+  "ids": {
+    "dreimetadaten": 281,
+    "appleMusic": "1520380006",
+    "spotify": "6BxvBG51szGmlg5x3F1rHj",
+    "bookbeat": "534851",
+    "amazonMusic": "B08BTZT2VK",
+    "amazon": "B08BDBWF8D",
+    "youTubeMusic": "MPREb_jRMBkYYqGpW",
+    "deezer": "167153292"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Geistergeschichten",
+          "start": 0,
+          "end": 658667
+        },
+        {
+          "titel": "Ein Papier voller Rätsel",
+          "start": 658667,
+          "end": 1397013
+        },
+        {
+          "titel": "Der Totentisch",
+          "start": 1397013,
+          "end": 1679360
+        },
+        {
+          "titel": "Beschattung",
+          "start": 1679360,
+          "end": 2204293
+        },
+        {
+          "titel": "Der Geist erscheint",
+          "start": 2204293,
+          "end": 2959080
+        },
+        {
+          "titel": "Die Masken fallen",
+          "start": 2959080,
+          "end": 3725680
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/207/rip_log.txt"
+    }
+  ]
+}

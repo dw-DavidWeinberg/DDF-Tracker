@@ -1,0 +1,169 @@
+{
+  "nummer": 209,
+  "titel": "Kreaturen der Nacht",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Hexe, Gruselclown, Werwolf und ein todbringender Sensenmann – so verkleidet sitzt eine bekannte Hip-Hop-Band bei einem Nachwuchs-Musikfestival in Rocky Beach in der Jury. Kann es Zufall sein, dass gleichzeitig solch dunkle Gestalten ihr kriminelles Unwesen im schönen Küstenort treiben? Umzingelt von Kreaturen der Nacht stolpern die drei ??? in ihren nächsten Fall.",
+  "beschreibung": "Hexe, Gruselclown, Werwolf und ein todbringender Sensenmann – so verkleidet sitzt eine bekannte Hip-Hop-Band bei einem Nachwuchs-Musikfestival in Rocky Beach in der Jury. Kann es Zufall sein, dass gleichzeitig solch dunkle Gestalten ihr kriminelles Unwesen im schönen Küstenort treiben? Umzingelt von Kreaturen der Nacht stolpern die drei ??? in ihren nächsten Fall.",
+  "veröffentlichungsdatum": "2021-03-12",
+  "gesamtdauer": 3596773,
+  "kapitel": [
+    {
+      "titel": "FMTM",
+      "start": 0,
+      "end": 480307
+    },
+    {
+      "titel": "Dem Tod auf der Spur",
+      "start": 480307,
+      "end": 1091640
+    },
+    {
+      "titel": "Backstage",
+      "start": 1091640,
+      "end": 1526053
+    },
+    {
+      "titel": "TB 34F-42",
+      "start": 1526053,
+      "end": 1766573
+    },
+    {
+      "titel": "Überfall",
+      "start": 1766573,
+      "end": 2392480
+    },
+    {
+      "titel": "Geisterstunde",
+      "start": 2392480,
+      "end": 2991520
+    },
+    {
+      "titel": "Kreaturen der Nacht",
+      "start": 2991520,
+      "end": 3596773
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Oisin Murphy",
+      "sprecher": "Douglas Welbat"
+    },
+    {
+      "rolle": "Lelia Murphy",
+      "sprecher": "Katja Brügger"
+    },
+    {
+      "rolle": "Virgil",
+      "sprecher": "Steffen Groth"
+    },
+    {
+      "rolle": "Wanda Waffle",
+      "sprecher": "Anja Topf"
+    },
+    {
+      "rolle": "Smiddie",
+      "sprecher": "Ivo Möller"
+    },
+    {
+      "rolle": "Clown",
+      "sprecher": "Andreas Birnbaum"
+    },
+    {
+      "rolle": "Zamora",
+      "sprecher": "Rainer Schmitt"
+    },
+    {
+      "rolle": "Easly",
+      "sprecher": "Paul Michaeli"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/209/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/209/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/209/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/209/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music114/v4/c8/c9/90/c8c99025-0e8b-1ffd-12f3-f664fb75e124/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_209.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/kreaturen-der-nacht-1",
+    "appleMusic": "https://music.apple.com/de/album/1543186727",
+    "spotify": "https://open.spotify.com/intl-de/album/0q4FbI22wSMrzgWh5vgHi9",
+    "bookbeat": "https://www.bookbeat.com/de/book/534801",
+    "amazonMusic": "https://music.amazon.de/albums/B08PKZ38BM",
+    "amazon": "https://www.amazon.de/gp/product/B08PJJHXMW",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_fLyw4YTKVbT",
+    "deezer": "https://www.deezer.com/de/album/207854632"
+  },
+  "ids": {
+    "dreimetadaten": 285,
+    "appleMusic": "1543186727",
+    "spotify": "0q4FbI22wSMrzgWh5vgHi9",
+    "bookbeat": "534801",
+    "amazonMusic": "B08PKZ38BM",
+    "amazon": "B08PJJHXMW",
+    "youTubeMusic": "MPREb_fLyw4YTKVbT",
+    "deezer": "207854632"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "FMTM",
+          "start": 0,
+          "end": 480307
+        },
+        {
+          "titel": "Dem Tod auf der Spur",
+          "start": 480307,
+          "end": 1091640
+        },
+        {
+          "titel": "Backstage",
+          "start": 1091640,
+          "end": 1526053
+        },
+        {
+          "titel": "TB 34F-42",
+          "start": 1526053,
+          "end": 1766573
+        },
+        {
+          "titel": "Überfall",
+          "start": 1766573,
+          "end": 2392480
+        },
+        {
+          "titel": "Geisterstunde",
+          "start": 2392480,
+          "end": 2991520
+        },
+        {
+          "titel": "Kreaturen der Nacht",
+          "start": 2991520,
+          "end": 3596773
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/209/rip_log.txt"
+    }
+  ]
+}

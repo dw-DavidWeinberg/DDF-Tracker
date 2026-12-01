@@ -1,0 +1,196 @@
+{
+  "nummer": 181,
+  "titel": "Das Kabinett des Zauberers",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Wie kann es sein, dass ein Zauberer während einer Vorstellung verschwindet? Ist er Opfer seiner eigenen Magie geworden? Alles andere als Hokuspokus, sind sich die drei ??? einig. Auf ihrer Suche nach dem verschwundenen Zauberer Pablo müssen Justus, Peter und Bob mehr als nur ein Zauberkabinett durchsuchen, und offenbar gefällt das jemandem überhaupt nicht …",
+  "beschreibung": "Wie kann es sein, dass ein Zauberer während einer Vorstellung verschwindet? Ist er Opfer seiner eigenen Magie geworden? Alles andere als Hokuspokus, sind sich die drei ??? einig. Auf ihrer Suche nach dem verschwundenen Zauberer Pablo müssen Justus, Peter und Bob mehr als nur ein Zauberkabinett durchsuchen, und offenbar gefällt das jemandem überhaupt nicht …",
+  "veröffentlichungsdatum": "2016-05-13",
+  "gesamtdauer": 4413560,
+  "kapitel": [
+    {
+      "titel": "Der verschwundene Zauberer",
+      "start": 0,
+      "end": 252747
+    },
+    {
+      "titel": "Im Zauberschrank",
+      "start": 252747,
+      "end": 1122507
+    },
+    {
+      "titel": "Der Fremde im Spiegel",
+      "start": 1122507,
+      "end": 1494933
+    },
+    {
+      "titel": "Hasentod",
+      "start": 1494933,
+      "end": 1919853
+    },
+    {
+      "titel": "Auf der Spur des Hasenmörders",
+      "start": 1919853,
+      "end": 2356680
+    },
+    {
+      "titel": "Nightingale, der Magier",
+      "start": 2356680,
+      "end": 2593667
+    },
+    {
+      "titel": "Unsichtbar und trotzdem da",
+      "start": 2593667,
+      "end": 3211600
+    },
+    {
+      "titel": "Nachts in den Bergen",
+      "start": 3211600,
+      "end": 4413560
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Quinn",
+      "sprecher": "Tobias Diakow"
+    },
+    {
+      "rolle": "Nightingale",
+      "sprecher": "Jürgen Thormann"
+    },
+    {
+      "rolle": "Pablo",
+      "sprecher": "Till Huster"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Mrs. Thompson",
+      "sprecher": "Ingeborg Kallweit"
+    },
+    {
+      "rolle": "Mrs. Kato",
+      "sprecher": "Dorothea Hagena"
+    },
+    {
+      "rolle": "Sullivan",
+      "sprecher": "Jonas Hartmann"
+    },
+    {
+      "rolle": "Angelina",
+      "sprecher": "Norma Draeger"
+    },
+    {
+      "rolle": "Joshua",
+      "sprecher": "Hugo Richert"
+    },
+    {
+      "rolle": "Junge 1",
+      "sprecher": "Louis Körting"
+    },
+    {
+      "rolle": "Junge 2",
+      "sprecher": "Henrik Bichels"
+    },
+    {
+      "rolle": "Mädchen",
+      "sprecher": "Lilian Körting"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/181/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/181/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/181/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/181/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music49/v4/5d/5c/3c/5d5c3c06-d62b-cd67-077a-af7479f96522/source",
+    "cover_kosmos": "http://web.archive.org/web/20220124230851if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/72/dc/ab/0888751319622.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/6189634_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/das-kabinett-des-zauberers",
+    "appleMusic": "https://music.apple.com/de/album/1149351738",
+    "spotify": "https://open.spotify.com/intl-de/album/18xyskqkEGnVfVFhznkFIK",
+    "bookbeat": "https://www.bookbeat.com/de/book/534881",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ0IRGU",
+    "amazon": "https://www.amazon.de/gp/product/B01C9LDQOE",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_85C3EpiLOF8",
+    "deezer": "https://www.deezer.com/de/album/14720716"
+  },
+  "ids": {
+    "dreimetadaten": 241,
+    "appleMusic": "1149351738",
+    "spotify": "18xyskqkEGnVfVFhznkFIK",
+    "bookbeat": "534881",
+    "amazonMusic": "B01HQ0IRGU",
+    "amazon": "B01C9LDQOE",
+    "youTubeMusic": "MPREb_85C3EpiLOF8",
+    "deezer": "14720716"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der verschwundene Zauberer",
+          "start": 0,
+          "end": 252747
+        },
+        {
+          "titel": "Im Zauberschrank",
+          "start": 252747,
+          "end": 1122507
+        },
+        {
+          "titel": "Der Fremde im Spiegel",
+          "start": 1122507,
+          "end": 1494933
+        },
+        {
+          "titel": "Hasentod",
+          "start": 1494933,
+          "end": 1919853
+        },
+        {
+          "titel": "Auf der Spur des Hasenmörders",
+          "start": 1919853,
+          "end": 2356680
+        },
+        {
+          "titel": "Nightingale, der Magier",
+          "start": 2356680,
+          "end": 2593667
+        },
+        {
+          "titel": "Unsichtbar und trotzdem da",
+          "start": 2593667,
+          "end": 3211600
+        },
+        {
+          "titel": "Nachts in den Bergen",
+          "start": 3211600,
+          "end": 4413560
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/181/rip_log.txt"
+    }
+  ]
+}

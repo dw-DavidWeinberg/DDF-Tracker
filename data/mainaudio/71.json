@@ -1,0 +1,197 @@
+{
+  "nummer": 71,
+  "titel": "Die verschwundene Seglerin",
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Was geschah mit Irma Bannister? Von einem Segelausflug mit Freunden kehrte die beliebte Antiquitätenhändlerin nicht mehr zurück. Doch die Trauer der Hinterbliebenen hält sich in Grenzen. Die drei Detektive aus Rocky Beach wittern einen brisanten Fall und nehmen die Fährte auf. Doch ihre Recherchen enden in einer Sackgasse, die Betroffenen schweigen. Was ist tatsächlich passiert?",
+  "beschreibung": "Was geschah mit Irma Bannister? Von einem Segelausflug mit Freunden kehrte die beliebte Antiquitätenhändlerin nicht mehr zurück. Doch die Trauer der Hinterbliebenen hält sich in Grenzen. Die drei Detektive aus Rocky Beach wittern einen brisanten Fall und nehmen die Fährte auf. Doch ihre Recherchen enden in einer Sackgasse, die Betroffenen schweigen. Was ist tatsächlich passiert?",
+  "veröffentlichungsdatum": "1996-10-07",
+  "gesamtdauer": 3994440,
+  "kapitel": [
+    {
+      "titel": "Onkel Titus sitzt in der Patsche",
+      "start": 0,
+      "end": 736827
+    },
+    {
+      "titel": "Ein tragischer Segelunfall",
+      "start": 736827,
+      "end": 1304667
+    },
+    {
+      "titel": "Im Reich der Mitte",
+      "start": 1304667,
+      "end": 1666187
+    },
+    {
+      "titel": "1:0 für Santoria",
+      "start": 1666187,
+      "end": 1996960
+    },
+    {
+      "titel": "Auf Leben und Tod",
+      "start": 1996960,
+      "end": 2409933
+    },
+    {
+      "titel": "Lu Kwan schweigt",
+      "start": 2409933,
+      "end": 2928840
+    },
+    {
+      "titel": "Bobs Theorie",
+      "start": 2928840,
+      "end": 3501547
+    },
+    {
+      "titel": "Zweitausend $ zum Ersten",
+      "start": 3501547,
+      "end": 3994440
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mr. Andrews",
+      "sprecher": "Günter König"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Mrs. Lu Kwan",
+      "sprecher": "Susanne von Loessl"
+    },
+    {
+      "rolle": "Jefferson",
+      "sprecher": "Christian Redl"
+    },
+    {
+      "rolle": "Dimitrios, Bankdirektor",
+      "sprecher": "Wilhelm Wieben"
+    },
+    {
+      "rolle": "Dan Jordan, Reporter",
+      "sprecher": "Michael Lott"
+    },
+    {
+      "rolle": "Olivia",
+      "sprecher": "Eva Weissmann"
+    },
+    {
+      "rolle": "Santoria",
+      "sprecher": "Dieter Ohlendiek"
+    },
+    {
+      "rolle": "Pertier",
+      "sprecher": "Johann Herstermann"
+    },
+    {
+      "rolle": "Sergeant",
+      "sprecher": "Ingvar Jensen"
+    },
+    {
+      "rolle": "Irma",
+      "sprecher": "Konstanze Ullmer"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/071/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/071/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/071/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/071/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music20/v4/9d/97/2e/9d972eb9-f718-b639-4865-98057d99bb23/source",
+    "cover_kosmos": "http://web.archive.org/web/20220706182607if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/3c/1f/38/0743213849621.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_071.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-verschwundene-seglerin",
+    "appleMusic": "https://music.apple.com/de/album/1112949182",
+    "spotify": "https://open.spotify.com/intl-de/album/6EEN6onzbHIOxnwUkGfKhv",
+    "bookbeat": "https://www.bookbeat.com/de/book/534588",
+    "amazonMusic": "https://music.amazon.de/albums/B01FI931TY",
+    "amazon": "https://www.amazon.de/gp/product/B000024RIB",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_7iC3BlItIKR",
+    "deezer": "https://www.deezer.com/de/album/13483117"
+  },
+  "ids": {
+    "dreimetadaten": 71,
+    "appleMusic": "1112949182",
+    "spotify": "6EEN6onzbHIOxnwUkGfKhv",
+    "bookbeat": "534588",
+    "amazonMusic": "B01FI931TY",
+    "amazon": "B000024RIB",
+    "youTubeMusic": "MPREb_7iC3BlItIKR",
+    "deezer": "13483117"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Onkel Titus sitzt in der Patsche",
+          "start": 0,
+          "end": 736827
+        },
+        {
+          "titel": "Ein tragischer Segelunfall",
+          "start": 736827,
+          "end": 1304667
+        },
+        {
+          "titel": "Im Reich der Mitte",
+          "start": 1304667,
+          "end": 1666187
+        },
+        {
+          "titel": "1:0 für Santoria",
+          "start": 1666187,
+          "end": 1996960
+        },
+        {
+          "titel": "Auf Leben und Tod",
+          "start": 1996960,
+          "end": 2409933
+        },
+        {
+          "titel": "Lu Kwan schweigt",
+          "start": 2409933,
+          "end": 2928840
+        },
+        {
+          "titel": "Bobs Theorie",
+          "start": 2928840,
+          "end": 3501547
+        },
+        {
+          "titel": "Zweitausend $ zum Ersten",
+          "start": 3501547,
+          "end": 3994440
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/071/rip_log.txt"
+    }
+  ]
+}

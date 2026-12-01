@@ -1,0 +1,193 @@
+{
+  "nummer": 24,
+  "titel": "und die silberne Spinne",
+  "autor": "Robert Arthur",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Verschwörung in Magnusstad: Der junge Lars Holmqvist soll um sein Erbe gebracht werden. Seine Freunde, Justus, Peter und Bob wollen ihm helfen, geraten dabei aber selbst in eine gefährliche Lage: Plötzlich ist die legendäre silberne Spinne, die für Lars und ganz Magnusstad eine besondere Bedeutung hat, in ihrem Zimmer.\nDie Feinde von Lars möchten den drei ??? offensichtlich einen Raub in die Schuhe schieben. Eine abenteuerliche Verfolgungsjagd beginnt …",
+  "beschreibung": "Verschwörung in Magnusstad: Der junge Lars Holmqvist soll um sein Erbe gebracht werden. Seine Freunde, Justus, Peter und Bob wollen ihm helfen, geraten dabei aber selbst in eine gefährliche Lage: Plötzlich ist die legendäre silberne Spinne, die für Lars und ganz Magnusstad eine besondere Bedeutung hat, in ihrem Zimmer.\nDie Feinde von Lars möchten den drei ??? offensichtlich einen Raub in die Schuhe schieben. Eine abenteuerliche Verfolgungsjagd beginnt …",
+  "veröffentlichungsdatum": "1981-05-15",
+  "gesamtdauer": 2537893,
+  "kapitel": [
+    {
+      "titel": "Um Haaresbreite",
+      "start": 0,
+      "end": 371640
+    },
+    {
+      "titel": "Die silberne Spinne",
+      "start": 371640,
+      "end": 669107
+    },
+    {
+      "titel": "Lauter Verdächtige",
+      "start": 669107,
+      "end": 869293
+    },
+    {
+      "titel": "Finstere Pläne",
+      "start": 869293,
+      "end": 1264667
+    },
+    {
+      "titel": "Ein unverhoffter Fund",
+      "start": 1264667,
+      "end": 1549573
+    },
+    {
+      "titel": "Bobs Gedächtnislücke",
+      "start": 1549573,
+      "end": 2035467
+    },
+    {
+      "titel": "In die Kanäle",
+      "start": 2035467,
+      "end": 2333520
+    },
+    {
+      "titel": "Die Magnus-Glocke",
+      "start": 2333520,
+      "end": 2537893
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Bengt",
+      "sprecher": "Charles Regnier"
+    },
+    {
+      "rolle": "Britta",
+      "sprecher": "Ingeburg Kanstein"
+    },
+    {
+      "rolle": "Lars Holmqvist",
+      "sprecher": "Gernot Endemann"
+    },
+    {
+      "rolle": "Young",
+      "sprecher": "Horst Stark"
+    },
+    {
+      "rolle": "Forsborg",
+      "sprecher": "Franz-Josef Steffens",
+      "pseudonym": "Richard Heelel"
+    },
+    {
+      "rolle": "Mann",
+      "sprecher": "Siegfried Wald"
+    },
+    {
+      "rolle": "Frau",
+      "sprecher": "Brigitte Alexis"
+    },
+    {
+      "rolle": "Köhler",
+      "sprecher": "Reiner Brönneke",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Wärter",
+      "sprecher": "Joachim Wolff"
+    },
+    {
+      "rolle": "Kellner",
+      "sprecher": "Peter Kirchberger"
+    },
+    {
+      "rolle": "Morton",
+      "sprecher": "Andreas von der Meden"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/024/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/024/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/024/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/024/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/4e/ad/fe/4eadfe23-76ab-6969-92c8-7b2be6860db6/source",
+    "cover_kosmos": "http://web.archive.org/web/20220114180136if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/1a/ca/da/0743213882420.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_024.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-silberne-spinne",
+    "appleMusic": "https://music.apple.com/de/album/1092541991",
+    "spotify": "https://open.spotify.com/intl-de/album/211IEWHi59nUsHx8li8G9r",
+    "bookbeat": "https://www.bookbeat.com/de/book/534671",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1BT9Q",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XQ",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_qk4tEZbBs1a",
+    "deezer": "https://www.deezer.com/de/album/12926350"
+  },
+  "ids": {
+    "dreimetadaten": 24,
+    "appleMusic": "1092541991",
+    "spotify": "211IEWHi59nUsHx8li8G9r",
+    "bookbeat": "534671",
+    "amazonMusic": "B01CV1BT9Q",
+    "amazon": "B00005Q4XQ",
+    "youTubeMusic": "MPREb_qk4tEZbBs1a",
+    "deezer": "12926350"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Um Haaresbreite",
+          "start": 0,
+          "end": 371640
+        },
+        {
+          "titel": "Die silberne Spinne",
+          "start": 371640,
+          "end": 669107
+        },
+        {
+          "titel": "Lauter Verdächtige",
+          "start": 669107,
+          "end": 869293
+        },
+        {
+          "titel": "Finstere Pläne",
+          "start": 869293,
+          "end": 1264667
+        },
+        {
+          "titel": "Ein unverhoffter Fund",
+          "start": 1264667,
+          "end": 1549573
+        },
+        {
+          "titel": "Bobs Gedächtnislücke",
+          "start": 1549573,
+          "end": 2035467
+        },
+        {
+          "titel": "In die Kanäle",
+          "start": 2035467,
+          "end": 2333520
+        },
+        {
+          "titel": "Die Magnus-Glocke",
+          "start": 2333520,
+          "end": 2537893
+        }
+      ]
+    }
+  ]
+}

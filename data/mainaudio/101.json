@@ -1,0 +1,176 @@
+{
+  "nummer": 101,
+  "titel": "und das Hexen-Handy",
+  "autor": "André Minninger",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Der neueste Hit unter den Teenagern in Rocky Beach: \"Hexen-Handys\"! Sie leuchten im Dunkeln giftgrün und statt zu klingeln, kichern sie gruselig. Doch dann legt sich ein düsterer Schatten auf das Küstenstädtchen. Einige der stolzen Besitzer dieser Handys verschwinden auf unheimliche Weise. Zurück am Tatort bleiben nur die leuchtenden Mobiltelefone, auf deren Display die Teufelszahl 666 erscheint. Die drei Detektive Justus, Peter und Bob nehmen per Handy die Spur auf, ohne zu wissen, was sie am anderen Ende der Leitung erwartet …",
+  "beschreibung": "Der neueste Hit unter den Teenagern in Rocky Beach: \"Hexen-Handys\"! Sie leuchten im Dunkeln giftgrün und statt zu klingeln, kichern sie gruselig. Doch dann legt sich ein düsterer Schatten auf das Küstenstädtchen. Einige der stolzen Besitzer dieser Handys verschwinden auf unheimliche Weise. Zurück am Tatort bleiben nur die leuchtenden Mobiltelefone, auf deren Display die Teufelszahl 666 erscheint. Die drei Detektive Justus, Peter und Bob nehmen per Handy die Spur auf, ohne zu wissen, was sie am anderen Ende der Leitung erwartet …",
+  "veröffentlichungsdatum": "2001-12-03",
+  "gesamtdauer": 4313453,
+  "kapitel": [
+    {
+      "titel": "Stromstoß",
+      "start": 0,
+      "end": 582613
+    },
+    {
+      "titel": "Der allerneueste Schrei",
+      "start": 582613,
+      "end": 863400
+    },
+    {
+      "titel": "Teuflische SMS",
+      "start": 863400,
+      "end": 1400093
+    },
+    {
+      "titel": "Blutige Finger",
+      "start": 1400093,
+      "end": 1887093
+    },
+    {
+      "titel": "Abgrundtiefe Stimme",
+      "start": 1887093,
+      "end": 2394867
+    },
+    {
+      "titel": "Verfluchtes Handy",
+      "start": 2394867,
+      "end": 2895893
+    },
+    {
+      "titel": "Monique Carrera",
+      "start": 2895893,
+      "end": 3446040
+    },
+    {
+      "titel": "Hokus-Pokus",
+      "start": 3446040,
+      "end": 4313453
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Giorgio Cade",
+      "sprecher": "Bastian Pastewka"
+    },
+    {
+      "rolle": "Monique Carrera",
+      "sprecher": "Amanda Lear"
+    },
+    {
+      "rolle": "Mrs. Jones",
+      "sprecher": "Marianne Kehlau"
+    },
+    {
+      "rolle": "Jenny Collins",
+      "sprecher": "Anja Topf"
+    },
+    {
+      "rolle": "Jeremy Scott",
+      "sprecher": "Woody Mues"
+    },
+    {
+      "rolle": "Mrs. Scott",
+      "sprecher": "Hansi Jochmann"
+    },
+    {
+      "rolle": "Oma Scott",
+      "sprecher": "Apollonia Jepsen"
+    },
+    {
+      "rolle": "Acer",
+      "sprecher": "Thomas Schüler"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/101/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/101/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/101/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/101/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music20/v4/54/e9/e3/54e9e3b2-375f-de3f-5c7e-fe78f2a4f92e/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115135344if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/0b/06/ee/0743218754623.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_101.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-hexen-handy",
+    "appleMusic": "https://music.apple.com/de/album/1112995195",
+    "spotify": "https://open.spotify.com/intl-de/album/1DZAe0qMw8Pq9EPoX6gETA",
+    "bookbeat": "https://www.bookbeat.com/de/book/534733",
+    "amazonMusic": "https://music.amazon.de/albums/B01FILXIMC",
+    "amazon": "https://www.amazon.de/gp/product/B00005RW59",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_mqyjIavWOEl",
+    "deezer": "https://www.deezer.com/de/album/13782902"
+  },
+  "ids": {
+    "dreimetadaten": 104,
+    "appleMusic": "1112995195",
+    "spotify": "1DZAe0qMw8Pq9EPoX6gETA",
+    "bookbeat": "534733",
+    "amazonMusic": "B01FILXIMC",
+    "amazon": "B00005RW59",
+    "youTubeMusic": "MPREb_mqyjIavWOEl",
+    "deezer": "13782902"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Stromstoß",
+          "start": 0,
+          "end": 582613
+        },
+        {
+          "titel": "Der allerneueste Schrei",
+          "start": 582613,
+          "end": 863400
+        },
+        {
+          "titel": "Teuflische SMS",
+          "start": 863400,
+          "end": 1400093
+        },
+        {
+          "titel": "Blutige Finger",
+          "start": 1400093,
+          "end": 1887093
+        },
+        {
+          "titel": "Abgrundtiefe Stimme",
+          "start": 1887093,
+          "end": 2394867
+        },
+        {
+          "titel": "Verfluchtes Handy",
+          "start": 2394867,
+          "end": 2895893
+        },
+        {
+          "titel": "Monique Carrera",
+          "start": 2895893,
+          "end": 3446040
+        },
+        {
+          "titel": "Hokus-Pokus",
+          "start": 3446040,
+          "end": 4313453
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/101/rip_log.txt"
+    }
+  ]
+}

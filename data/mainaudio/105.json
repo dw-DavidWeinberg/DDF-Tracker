@@ -1,0 +1,168 @@
+{
+  "nummer": 105,
+  "titel": "Der Nebelberg",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Eine Wandertour in den Rocky Mountains – Peter und Bob sind begeistert! Doch unterwegs hüllt auf einmal ein undurchdringlicher Nebel den Berggipfel ein und die Wandergruppe wird von einer geisterhaften Erscheinung überrascht. \"Das Phantom ist zurückgekehrt\", murmeln die Alten des nahe gelegenen Bergdorfes. Da fängt der Erste Detektiv Feuer, denn neben der körperlichen Anstrengung sind jetzt seine Gehirnzellen gefragt. Was steckt hinter der Spukerscheinung? Die drei ??? müssen diesmal besonders klug vorgehen, um die wortkargen Einsiedler zum Sprechen zu bringen.",
+  "beschreibung": "Eine Wandertour in den Rocky Mountains – Peter und Bob sind begeistert! Doch unterwegs hüllt auf einmal ein undurchdringlicher Nebel den Berggipfel ein und die Wandergruppe wird von einer geisterhaften Erscheinung überrascht. \"Das Phantom ist zurückgekehrt\", murmeln die Alten des nahe gelegenen Bergdorfes. Da fängt der Erste Detektiv Feuer, denn neben der körperlichen Anstrengung sind jetzt seine Gehirnzellen gefragt. Was steckt hinter der Spukerscheinung? Die drei ??? müssen diesmal besonders klug vorgehen, um die wortkargen Einsiedler zum Sprechen zu bringen.",
+  "veröffentlichungsdatum": "2002-09-16",
+  "gesamtdauer": 4545293,
+  "kapitel": [
+    {
+      "titel": "Ruhestörung",
+      "start": 0,
+      "end": 570107
+    },
+    {
+      "titel": "Das Phantom vom Nebelberg",
+      "start": 570107,
+      "end": 1464027
+    },
+    {
+      "titel": "Gruselgeschichten",
+      "start": 1464027,
+      "end": 1910827
+    },
+    {
+      "titel": "Das Grauen schlägt zu",
+      "start": 1910827,
+      "end": 2183413
+    },
+    {
+      "titel": "Gold",
+      "start": 2183413,
+      "end": 2913453
+    },
+    {
+      "titel": "Das Herz des Berges",
+      "start": 2913453,
+      "end": 3285293
+    },
+    {
+      "titel": "Die Stunde der Wahrheit",
+      "start": 3285293,
+      "end": 3864213
+    },
+    {
+      "titel": "Weckruf",
+      "start": 3864213,
+      "end": 4545293
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Joanna Masterson",
+      "sprecher": "Barbara Marcks"
+    },
+    {
+      "rolle": "Jack Masterson",
+      "sprecher": "Wolfgang Draeger"
+    },
+    {
+      "rolle": "Sarah Masterson",
+      "sprecher": "Nadja Reichardt"
+    },
+    {
+      "rolle": "Mr. Harry Falkner",
+      "sprecher": "Wolfgang Hartmann"
+    },
+    {
+      "rolle": "Harvey Ashford",
+      "sprecher": "Rolf E. Schenker"
+    },
+    {
+      "rolle": "Marc",
+      "sprecher": "Hartmut Kollakowsky"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/105/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/105/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/105/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/105/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music20/v4/ba/05/89/ba058927-670b-4dc5-15a2-07f53046018f/source",
+    "cover_kosmos": "http://web.archive.org/web/20220114180120if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/ec/25/e0/0743218755026.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_105.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/der-nebelberg",
+    "appleMusic": "https://music.apple.com/de/album/1112996544",
+    "spotify": "https://open.spotify.com/intl-de/album/6Mi4Smq7Fn8qNOg6Xnf0In",
+    "bookbeat": "https://www.bookbeat.com/de/book/534693",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIM2YFS",
+    "amazon": "https://www.amazon.de/gp/product/B00006IGJ7",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_ahKznSua1BR",
+    "deezer": "https://www.deezer.com/de/album/13783016"
+  },
+  "ids": {
+    "dreimetadaten": 108,
+    "appleMusic": "1112996544",
+    "spotify": "6Mi4Smq7Fn8qNOg6Xnf0In",
+    "bookbeat": "534693",
+    "amazonMusic": "B01FIM2YFS",
+    "amazon": "B00006IGJ7",
+    "youTubeMusic": "MPREb_ahKznSua1BR",
+    "deezer": "13783016"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ruhestörung",
+          "start": 0,
+          "end": 570107
+        },
+        {
+          "titel": "Das Phantom vom Nebelberg",
+          "start": 570107,
+          "end": 1464027
+        },
+        {
+          "titel": "Gruselgeschichten",
+          "start": 1464027,
+          "end": 1910827
+        },
+        {
+          "titel": "Das Grauen schlägt zu",
+          "start": 1910827,
+          "end": 2183413
+        },
+        {
+          "titel": "Gold",
+          "start": 2183413,
+          "end": 2913453
+        },
+        {
+          "titel": "Das Herz des Berges",
+          "start": 2913453,
+          "end": 3285293
+        },
+        {
+          "titel": "Die Stunde der Wahrheit",
+          "start": 3285293,
+          "end": 3864213
+        },
+        {
+          "titel": "Weckruf",
+          "start": 3864213,
+          "end": 4545293
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/105/rip_log.txt"
+    }
+  ]
+}

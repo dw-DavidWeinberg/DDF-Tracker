@@ -1,0 +1,165 @@
+{
+  "nummer": 97,
+  "titel": "Insektenstachel",
+  "autor": "André Minninger",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Regungslos sitzt das Insekt auf dem Lampenschirm. Es sieht aus wie eine Riesenwespe.\nDer Körper ist etwa dreißig Millimeter lang und am Hinterteil blitzt der Ansatz eines Stachels auf. Das Sonnenlicht spiegelt sich in den Facettenaugen. Mrs. Hazelwood schwinden die Sinne … Die alte Dame hat panische Angst vor Insekten. Als ihre Hausangestellte Opfer eines Hornissenangriffs wird, dreht sie durch. Die drei ??? leisten erste Hilfe und stoßen dabei auf einige merkwürdige Dinge …",
+  "beschreibung": "Regungslos sitzt das Insekt auf dem Lampenschirm. Es sieht aus wie eine Riesenwespe.\nDer Körper ist etwa dreißig Millimeter lang und am Hinterteil blitzt der Ansatz eines Stachels auf. Das Sonnenlicht spiegelt sich in den Facettenaugen. Mrs. Hazelwood schwinden die Sinne … Die alte Dame hat panische Angst vor Insekten. Als ihre Hausangestellte Opfer eines Hornissenangriffs wird, dreht sie durch. Die drei ??? leisten erste Hilfe und stoßen dabei auf einige merkwürdige Dinge …",
+  "veröffentlichungsdatum": "2001-06-11",
+  "gesamtdauer": 4066453,
+  "kapitel": [
+    {
+      "titel": "Panik",
+      "start": 0,
+      "end": 521253
+    },
+    {
+      "titel": "Albträume",
+      "start": 521253,
+      "end": 1129760
+    },
+    {
+      "titel": "Parasiten",
+      "start": 1129760,
+      "end": 1661760
+    },
+    {
+      "titel": "Blutsauger",
+      "start": 1661760,
+      "end": 2028907
+    },
+    {
+      "titel": "Beklemmung",
+      "start": 2028907,
+      "end": 2467760
+    },
+    {
+      "titel": "Zusammenführung",
+      "start": 2467760,
+      "end": 3075880
+    },
+    {
+      "titel": "Abgründe",
+      "start": 3075880,
+      "end": 3776907
+    },
+    {
+      "titel": "Erlösung",
+      "start": 3776907,
+      "end": 4066453
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Janet Hazelwood",
+      "sprecher": "Marianne Kehlau"
+    },
+    {
+      "rolle": "Laura Stryker",
+      "sprecher": "Regina Lemnitz"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Mrs. White",
+      "sprecher": "Brigitte Böttrich"
+    },
+    {
+      "rolle": "Mr. Collins",
+      "sprecher": "Daniel Eggers"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/097/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/097/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/097/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/097/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music20/v4/bd/6d/b7/bd6db73c-b169-fb62-c010-6e545cabdf98/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115135347if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/30/71/c1/0743218398223.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_097.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/insektenstachel",
+    "appleMusic": "https://music.apple.com/de/album/1112991670",
+    "spotify": "https://open.spotify.com/intl-de/album/2bfJa4PRKVb7as86HZv8Df",
+    "bookbeat": "https://www.bookbeat.com/de/book/534668",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIM3NXK",
+    "amazon": "https://www.amazon.de/gp/product/B00005K345",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_RYKY1YZBcGr",
+    "deezer": "https://www.deezer.com/de/album/13731862"
+  },
+  "ids": {
+    "dreimetadaten": 97,
+    "appleMusic": "1112991670",
+    "spotify": "2bfJa4PRKVb7as86HZv8Df",
+    "bookbeat": "534668",
+    "amazonMusic": "B01FIM3NXK",
+    "amazon": "B00005K345",
+    "youTubeMusic": "MPREb_RYKY1YZBcGr",
+    "deezer": "13731862"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Panik",
+          "start": 0,
+          "end": 521253
+        },
+        {
+          "titel": "Albträume",
+          "start": 521253,
+          "end": 1129760
+        },
+        {
+          "titel": "Parasiten",
+          "start": 1129760,
+          "end": 1661760
+        },
+        {
+          "titel": "Blutsauger",
+          "start": 1661760,
+          "end": 2028907
+        },
+        {
+          "titel": "Beklemmung",
+          "start": 2028907,
+          "end": 2467760
+        },
+        {
+          "titel": "Zusammenführung",
+          "start": 2467760,
+          "end": 3075880
+        },
+        {
+          "titel": "Abgründe",
+          "start": 3075880,
+          "end": 3776907
+        },
+        {
+          "titel": "Erlösung",
+          "start": 3776907,
+          "end": 4066453
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/097/rip_log.txt"
+    }
+  ]
+}

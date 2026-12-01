@@ -1,0 +1,192 @@
+{
+  "nummer": 52,
+  "titel": "und die Musikpiraten",
+  "autor": "G. H. Stone",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Schlägerei auf dem Vergnügungsfest, Überfall auf Bob und eine nächtliche Verfolgungsjagd – es sieht ganz so aus, als sei der junge dritte Detektiv zwischen zwei rivalisierende Gaunerbanden geraten. Die heiße Spur führt zur Plattenfirma \"Galactic Sound\". Hier sind auf mysteriöse Weise Masterbänder verschwunden.\nAber wie schmuggeln die Musikpiraten die Aufnahmen aus dem Haus?",
+  "beschreibung": "Schlägerei auf dem Vergnügungsfest, Überfall auf Bob und eine nächtliche Verfolgungsjagd – es sieht ganz so aus, als sei der junge dritte Detektiv zwischen zwei rivalisierende Gaunerbanden geraten. Die heiße Spur führt zur Plattenfirma \"Galactic Sound\". Hier sind auf mysteriöse Weise Masterbänder verschwunden.\nAber wie schmuggeln die Musikpiraten die Aufnahmen aus dem Haus?",
+  "veröffentlichungsdatum": "1991-07-12",
+  "gesamtdauer": 3267773,
+  "kapitel": [
+    {
+      "titel": "Hereingelegt!",
+      "start": 0,
+      "end": 415627
+    },
+    {
+      "titel": "Bobs Entdeckung",
+      "start": 415627,
+      "end": 808667
+    },
+    {
+      "titel": "Profi-Sound",
+      "start": 808667,
+      "end": 1425160
+    },
+    {
+      "titel": "Im Tonstudio",
+      "start": 1425160,
+      "end": 1831267
+    },
+    {
+      "titel": "Wer hat die Masterbänder?",
+      "start": 1831267,
+      "end": 2176867
+    },
+    {
+      "titel": "Nicht ganz dicht",
+      "start": 2176867,
+      "end": 2574667
+    },
+    {
+      "titel": "Drei plus vier",
+      "start": 2574667,
+      "end": 2921267
+    },
+    {
+      "titel": "Endstation Chefetage",
+      "start": 2921267,
+      "end": 3267773
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Brick",
+      "sprecher": "Rainer Schmitt"
+    },
+    {
+      "rolle": "Thanom",
+      "sprecher": "Peter Heinrich"
+    },
+    {
+      "rolle": "Prem",
+      "sprecher": "Lutz Mackensy"
+    },
+    {
+      "rolle": "Butler",
+      "sprecher": "Gerd Baltus"
+    },
+    {
+      "rolle": "Sax Sandler",
+      "sprecher": "Andreas Mannkopff"
+    },
+    {
+      "rolle": "Celeste",
+      "sprecher": "Michaela Gröger"
+    },
+    {
+      "rolle": "Lara",
+      "sprecher": "Gerlach Fiedler"
+    },
+    {
+      "rolle": "Rivers",
+      "sprecher": "Wolfgang Völz"
+    },
+    {
+      "rolle": "Hansen",
+      "sprecher": "Verena Wiet"
+    },
+    {
+      "rolle": "Maxi",
+      "sprecher": "Hildegard Krekel"
+    },
+    {
+      "rolle": "Quill",
+      "sprecher": "Matthias Bullach"
+    },
+    {
+      "rolle": "Tony",
+      "sprecher": "Michael Quiatkowsky"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/052/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/052/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/052/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/052/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/e9/0b/76/e90b769b-e62e-6704-ab3f-09de79e6ada2/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111023023if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/1e/c4/9e/0743213885223.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_052.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-musikpiraten",
+    "appleMusic": "https://music.apple.com/de/album/1110311863",
+    "spotify": "https://open.spotify.com/intl-de/album/3pXJh2A9gYzNt22rEIE5q7",
+    "bookbeat": "https://www.bookbeat.com/de/book/534604",
+    "amazonMusic": "https://music.amazon.de/albums/B01DQ306OC",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4YZ",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_HpAF9LSfRVc",
+    "deezer": "https://www.deezer.com/de/album/13264021"
+  },
+  "ids": {
+    "dreimetadaten": 52,
+    "appleMusic": "1110311863",
+    "spotify": "3pXJh2A9gYzNt22rEIE5q7",
+    "bookbeat": "534604",
+    "amazonMusic": "B01DQ306OC",
+    "amazon": "B00005Q4YZ",
+    "youTubeMusic": "MPREb_HpAF9LSfRVc",
+    "deezer": "13264021"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Hereingelegt!",
+          "start": 0,
+          "end": 415627
+        },
+        {
+          "titel": "Bobs Entdeckung",
+          "start": 415627,
+          "end": 808667
+        },
+        {
+          "titel": "Profi-Sound",
+          "start": 808667,
+          "end": 1425160
+        },
+        {
+          "titel": "Im Tonstudio",
+          "start": 1425160,
+          "end": 1831267
+        },
+        {
+          "titel": "Wer hat die Masterbänder?",
+          "start": 1831267,
+          "end": 2176867
+        },
+        {
+          "titel": "Nicht ganz dicht",
+          "start": 2176867,
+          "end": 2574667
+        },
+        {
+          "titel": "Drei plus vier",
+          "start": 2574667,
+          "end": 2921267
+        },
+        {
+          "titel": "Endstation Chefetage",
+          "start": 2921267,
+          "end": 3267773
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/052/rip_log.txt"
+    }
+  ]
+}

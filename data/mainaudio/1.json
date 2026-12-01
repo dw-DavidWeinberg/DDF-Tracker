@@ -1,0 +1,177 @@
+{
+  "nummer": 1,
+  "titel": "und der Super-Papagei",
+  "autor": "Robert Arthur",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Der Auftrag an die drei Detektive hört sich recht harmlos an: Sie sollen einen entflogenen Papagei suchen. Doch kaum beginnen sie mit ihren Nachforschungen, da scheinen sich plötzlich noch einige andere Leute sehr für diesen Papagei zu interessieren. Vielleicht deshalb, weil er lateinische Sprüche zitieren kann? Aber bald geht es nicht mehr nur um einen, sondern um sieben Papageien – und alle sieben führen höchst seltsame Reden. Ob da nicht eine geheime Botschaft dahintersteckt? Jedenfalls sind auch ein jähzorniger Kunsthändler und ein berüchtigter Meisterdieb hinter den Vögeln her.\nDie drei ??? müssen sich ganz schön die hellen Köpfe zerbrechen, ehe sie diesen abenteuerlichen Fall aufklären und eine wohlverdiente Belohnung einheimsen …",
+  "beschreibung": "Der Auftrag an die drei Detektive hört sich recht harmlos an: Sie sollen einen entflogenen Papagei suchen. Doch kaum beginnen sie mit ihren Nachforschungen, da scheinen sich plötzlich noch einige andere Leute sehr für diesen Papagei zu interessieren. Vielleicht deshalb, weil er lateinische Sprüche zitieren kann? Aber bald geht es nicht mehr nur um einen, sondern um sieben Papageien – und alle sieben führen höchst seltsame Reden. Ob da nicht eine geheime Botschaft dahintersteckt? Jedenfalls sind auch ein jähzorniger Kunsthändler und ein berüchtigter Meisterdieb hinter den Vögeln her.\nDie drei ??? müssen sich ganz schön die hellen Köpfe zerbrechen, ehe sie diesen abenteuerlichen Fall aufklären und eine wohlverdiente Belohnung einheimsen …",
+  "veröffentlichungsdatum": "1979-10-12",
+  "gesamtdauer": 3144160,
+  "kapitel": [
+    {
+      "titel": "Ein Hilferuf",
+      "start": 0,
+      "end": 356947
+    },
+    {
+      "titel": "Ein Papagei spricht Latein",
+      "start": 356947,
+      "end": 767720
+    },
+    {
+      "titel": "Schneewittchen ist verschwunden",
+      "start": 767720,
+      "end": 1096187
+    },
+    {
+      "titel": "Ein unverhoffter Besuch",
+      "start": 1096187,
+      "end": 1572827
+    },
+    {
+      "titel": "Blackbeard, der Pirat",
+      "start": 1572827,
+      "end": 2032413
+    },
+    {
+      "titel": "Die rätselhafte Botschaft",
+      "start": 2032413,
+      "end": 2459933
+    },
+    {
+      "titel": "Von Steinen und Gebeinen",
+      "start": 2459933,
+      "end": 2761453
+    },
+    {
+      "titel": "Blackbeard hat das letzte Wort",
+      "start": 2761453,
+      "end": 3144160
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mr. Fentriss, Schriftsteller",
+      "sprecher": "Richard Lauffen"
+    },
+    {
+      "rolle": "Mr. Claudius, Kunsthändler",
+      "sprecher": "Gerlach Fiedler"
+    },
+    {
+      "rolle": "Mrs. Claudius",
+      "sprecher": "Ingrid Andree"
+    },
+    {
+      "rolle": "Miss Waggoner",
+      "sprecher": "Katharina Brauren"
+    },
+    {
+      "rolle": "Carlos",
+      "sprecher": "Stefan Brönneke"
+    },
+    {
+      "rolle": "Onkel Ramos",
+      "sprecher": "Karl-Ulrich Meves",
+      "pseudonym": "Juan Perez"
+    },
+    {
+      "rolle": "Hugenay",
+      "sprecher": "Wolfgang Kubach",
+      "pseudonym": "Albert Giro"
+    },
+    {
+      "rolle": "Morton",
+      "sprecher": "Andreas von der Meden"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/001/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/001/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/001/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/001/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music41/v4/c9/3f/e4/c93fe4aa-c385-ed18-2cb3-e4eeff284f5a/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115152728if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/f1/48/5f/0743213880129.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_001.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-super-papagei",
+    "appleMusic": "https://music.apple.com/de/album/1092529875",
+    "spotify": "https://open.spotify.com/intl-de/album/4N9tvSjWfZXx3eHKblYEWQ",
+    "bookbeat": "https://www.bookbeat.com/de/book/534575",
+    "amazonMusic": "https://music.amazon.de/albums/B01CURZRWG",
+    "amazon": "https://www.amazon.de/gp/product/B00005QXM1",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_CjlxsM5R4UV",
+    "deezer": "https://www.deezer.com/de/album/12761822"
+  },
+  "ids": {
+    "dreimetadaten": 1,
+    "appleMusic": "1092529875",
+    "spotify": "4N9tvSjWfZXx3eHKblYEWQ",
+    "bookbeat": "534575",
+    "amazonMusic": "B01CURZRWG",
+    "amazon": "B00005QXM1",
+    "youTubeMusic": "MPREb_CjlxsM5R4UV",
+    "deezer": "12761822"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein Hilferuf",
+          "start": 0,
+          "end": 356947
+        },
+        {
+          "titel": "Ein Papagei spricht Latein",
+          "start": 356947,
+          "end": 767720
+        },
+        {
+          "titel": "Schneewittchen ist verschwunden",
+          "start": 767720,
+          "end": 1096187
+        },
+        {
+          "titel": "Ein unverhoffter Besuch",
+          "start": 1096187,
+          "end": 1572827
+        },
+        {
+          "titel": "Blackbeard, der Pirat",
+          "start": 1572827,
+          "end": 2032413
+        },
+        {
+          "titel": "Die rätselhafte Botschaft",
+          "start": 2032413,
+          "end": 2459933
+        },
+        {
+          "titel": "Von Steinen und Gebeinen",
+          "start": 2459933,
+          "end": 2761453
+        },
+        {
+          "titel": "Blackbeard hat das letzte Wort",
+          "start": 2761453,
+          "end": 3144160
+        }
+      ]
+    }
+  ]
+}

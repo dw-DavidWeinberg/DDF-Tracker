@@ -1,0 +1,151 @@
+{
+  "nummer": 210,
+  "titel": "und die schweigende Grotte",
+  "autor": "Christoph Dittert",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Die verfallene Ruine des einstigen Sanatoriums lädt Justus, Peter und Bob zum Abenteuerausflug ein. Das bröckelige Gemäuer und die verschüttete Grotte darunter hat seit Jahren niemand mehr betreten. Die drei ??? gelangen in das verlassene Gebäude und finden eine verschlossene Kiste mit unerwartetem Inhalt. Sind sie etwa doch nicht allein?",
+  "beschreibung": "Die verfallene Ruine des einstigen Sanatoriums lädt Justus, Peter und Bob zum Abenteuerausflug ein. Das bröckelige Gemäuer und die verschüttete Grotte darunter hat seit Jahren niemand mehr betreten. Die drei ??? gelangen in das verlassene Gebäude und finden eine verschlossene Kiste mit unerwartetem Inhalt. Sind sie etwa doch nicht allein?",
+  "veröffentlichungsdatum": "2021-06-11",
+  "gesamtdauer": 3627267,
+  "kapitel": [
+    {
+      "titel": "Ein Mann verschwindet",
+      "start": 0,
+      "end": 442800
+    },
+    {
+      "titel": "Der Tausend-Dollar-Fisch",
+      "start": 442800,
+      "end": 905693
+    },
+    {
+      "titel": "Delfine und begeisterte Fans",
+      "start": 905693,
+      "end": 1621267
+    },
+    {
+      "titel": "Im Zwielicht",
+      "start": 1621267,
+      "end": 2030867
+    },
+    {
+      "titel": "Visite bei der Privatärztin",
+      "start": 2030867,
+      "end": 2802013
+    },
+    {
+      "titel": "Zugang zur Vergangenheit",
+      "start": 2802013,
+      "end": 3627267
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Zach Cannings",
+      "sprecher": "Martin May"
+    },
+    {
+      "rolle": "Nicole",
+      "sprecher": "Saskia Weckler"
+    },
+    {
+      "rolle": "Mitarbeiter",
+      "sprecher": "Achim Funk"
+    },
+    {
+      "rolle": "Sara Roskin",
+      "sprecher": "Elke Reissert"
+    },
+    {
+      "rolle": "Caden Devlin",
+      "sprecher": "Werner Wilkening"
+    },
+    {
+      "rolle": "Offizier der Küstenwache 1",
+      "sprecher": "Thorsten Laussch"
+    },
+    {
+      "rolle": "Offizier der Küstenwache 2",
+      "sprecher": "Andreas Birnbaum"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/210/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/210/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/210/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/210/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music114/v4/aa/4f/af/aa4faf88-6890-65f9-e72e-4d76e753a22e/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_210.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-schweigende-grotte",
+    "appleMusic": "https://music.apple.com/de/album/1555455044",
+    "spotify": "https://open.spotify.com/intl-de/album/3ieWqOL150wJOcft7iZHKZ",
+    "bookbeat": "https://www.bookbeat.com/de/book/530260",
+    "amazonMusic": "https://music.amazon.de/albums/B08XJRFG5G",
+    "amazon": "https://www.amazon.de/gp/product/B08VTWDX88",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_grVKTPg4o4W",
+    "deezer": "https://www.deezer.com/de/album/223316392"
+  },
+  "ids": {
+    "dreimetadaten": 286,
+    "appleMusic": "1555455044",
+    "spotify": "3ieWqOL150wJOcft7iZHKZ",
+    "bookbeat": "530260",
+    "amazonMusic": "B08XJRFG5G",
+    "amazon": "B08VTWDX88",
+    "youTubeMusic": "MPREb_grVKTPg4o4W",
+    "deezer": "223316392"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein Mann verschwindet",
+          "start": 0,
+          "end": 442800
+        },
+        {
+          "titel": "Der Tausend-Dollar-Fisch",
+          "start": 442800,
+          "end": 905693
+        },
+        {
+          "titel": "Delfine und begeisterte Fans",
+          "start": 905693,
+          "end": 1621267
+        },
+        {
+          "titel": "Im Zwielicht",
+          "start": 1621267,
+          "end": 2030867
+        },
+        {
+          "titel": "Visite bei der Privatärztin",
+          "start": 2030867,
+          "end": 2802013
+        },
+        {
+          "titel": "Zugang zur Vergangenheit",
+          "start": 2802013,
+          "end": 3627267
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/210/rip_log.txt"
+    }
+  ]
+}

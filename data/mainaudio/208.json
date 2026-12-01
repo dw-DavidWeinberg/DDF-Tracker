@@ -1,0 +1,179 @@
+{
+  "nummer": 208,
+  "titel": "Kelch des Schicksals",
+  "autor": "Kari Erlhoff",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Die drei Detektive sind mit Titus Jonas im Pick-up unterwegs, als Peter sich in einer Pause beim Erkunden einer Höhle verletzt. Doch nicht nur das bereitet Justus Sorgen. Eine seltsame Begegnung im Supermarkt von Carmine Falls beschäftigt ihn und seinen Onkel Titus. In der Kleinstadt Carmine Falls ist offensichtlich ein Verbrechen geschehen, und die Spur führt direkt zu Justus' Familie. Die drei ??? sind gleich doppelt gefragt.",
+  "beschreibung": "Die drei Detektive sind mit Titus Jonas im Pick-up unterwegs, als Peter sich in einer Pause beim Erkunden einer Höhle verletzt. Doch nicht nur das bereitet Justus Sorgen. Eine seltsame Begegnung im Supermarkt von Carmine Falls beschäftigt ihn und seinen Onkel Titus. In der Kleinstadt Carmine Falls ist offensichtlich ein Verbrechen geschehen, und die Spur führt direkt zu Justus' Familie. Die drei ??? sind gleich doppelt gefragt.",
+  "veröffentlichungsdatum": "2021-01-15",
+  "gesamtdauer": 4250387,
+  "kapitel": [
+    {
+      "titel": "Das Ding in der Dunkelheit",
+      "start": 0,
+      "end": 701600
+    },
+    {
+      "titel": "Verräterische Spuren",
+      "start": 701600,
+      "end": 1405773
+    },
+    {
+      "titel": "Gefährliche Ermittlungen",
+      "start": 1405773,
+      "end": 2020867
+    },
+    {
+      "titel": "Recherchen und Archiv",
+      "start": 2020867,
+      "end": 2483227
+    },
+    {
+      "titel": "Coldfield",
+      "start": 2483227,
+      "end": 3174680
+    },
+    {
+      "titel": "Zurück zum Schrottplatz",
+      "start": 3174680,
+      "end": 4250387
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Rüdiger Schulzki"
+    },
+    {
+      "rolle": "Bootsie Washington",
+      "sprecher": "Andreas Birnbaum"
+    },
+    {
+      "rolle": "Majorie Dever",
+      "sprecher": "Victoria Trauttmansdorff"
+    },
+    {
+      "rolle": "Schwester",
+      "sprecher": "Gabriele Libbach"
+    },
+    {
+      "rolle": "Leland Hanson",
+      "sprecher": "Matthias Keller"
+    },
+    {
+      "rolle": "Jolene",
+      "sprecher": "Sarah Madeleine Tusk"
+    },
+    {
+      "rolle": "Perceval",
+      "sprecher": "André Beyer"
+    },
+    {
+      "rolle": "Mercury",
+      "sprecher": "Kerstin Draeger"
+    },
+    {
+      "rolle": "Coldfield",
+      "sprecher": "Wolf-Dietrich Sprenger"
+    },
+    {
+      "rolle": "Urs",
+      "sprecher": "Hanns-Jörg Krumpholz"
+    },
+    {
+      "rolle": "Nicolas",
+      "sprecher": "Uwe Lauschke"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    },
+    {
+      "rolle": "Carver",
+      "sprecher": "Andreas Zaron"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/208/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/208/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/208/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/208/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music124/v4/51/d8/57/51d857b6-6613-f50e-7805-fbc71204533f/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/news/2021/ddf_cd_208.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/kelch-des-schicksals-2",
+    "appleMusic": "https://music.apple.com/de/album/1529406670",
+    "spotify": "https://open.spotify.com/intl-de/album/6WgRUQY49NRG6JT6dJ4xEq",
+    "bookbeat": "https://www.bookbeat.com/de/book/534907",
+    "amazonMusic": "https://music.amazon.de/albums/B08GSLZTRL",
+    "amazon": "https://www.amazon.de/gp/product/B08KQ1LP4C",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_xGF9yHUmEtU",
+    "deezer": "https://www.deezer.com/de/album/185321822"
+  },
+  "ids": {
+    "dreimetadaten": 284,
+    "appleMusic": "1529406670",
+    "spotify": "6WgRUQY49NRG6JT6dJ4xEq",
+    "bookbeat": "534907",
+    "amazonMusic": "B08GSLZTRL",
+    "amazon": "B08KQ1LP4C",
+    "youTubeMusic": "MPREb_xGF9yHUmEtU",
+    "deezer": "185321822"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Das Ding in der Dunkelheit",
+          "start": 0,
+          "end": 701600
+        },
+        {
+          "titel": "Verräterische Spuren",
+          "start": 701600,
+          "end": 1405773
+        },
+        {
+          "titel": "Gefährliche Ermittlungen",
+          "start": 1405773,
+          "end": 2020867
+        },
+        {
+          "titel": "Recherchen und Archiv",
+          "start": 2020867,
+          "end": 2483227
+        },
+        {
+          "titel": "Coldfield",
+          "start": 2483227,
+          "end": 3174680
+        },
+        {
+          "titel": "Zurück zum Schrottplatz",
+          "start": 3174680,
+          "end": 4250387
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/208/rip_log.txt"
+    }
+  ]
+}

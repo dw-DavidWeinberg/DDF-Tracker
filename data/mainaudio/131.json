@@ -1,0 +1,190 @@
+{
+  "nummer": 131,
+  "titel": "Haus des Schreckens",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Was geht im Marriott House, dem gruseligen alten Gebäude draußen auf einer einsamen Insel, vor sich? Spukt es dort tatsächlich? Als eine Person entführt wird und unheimliche Spuren Böses ahnen lassen, ist schnell klar: Dies ist ein Fall für die drei ???!\nWer oder was hat den berühmten Musikproduzenten Lloyd Scavenger in seiner Gewalt?\nJustus, Peter und Bob, die drei erfolgreichen Detektive aus Rocky Beach, nehmen die Spur auf – und geraten in ein Labyrinth, in dem hinter jeder Ecke ein neues Rätsel wartet …",
+  "beschreibung": "Was geht im Marriott House, dem gruseligen alten Gebäude draußen auf einer einsamen Insel, vor sich? Spukt es dort tatsächlich? Als eine Person entführt wird und unheimliche Spuren Böses ahnen lassen, ist schnell klar: Dies ist ein Fall für die drei ???!\nWer oder was hat den berühmten Musikproduzenten Lloyd Scavenger in seiner Gewalt?\nJustus, Peter und Bob, die drei erfolgreichen Detektive aus Rocky Beach, nehmen die Spur auf – und geraten in ein Labyrinth, in dem hinter jeder Ecke ein neues Rätsel wartet …",
+  "veröffentlichungsdatum": "2009-07-03",
+  "gesamtdauer": 4242960,
+  "kapitel": [
+    {
+      "titel": "Marriott's Island",
+      "start": 0,
+      "end": 349787
+    },
+    {
+      "titel": "Das Haus der Geister",
+      "start": 349787,
+      "end": 1003653
+    },
+    {
+      "titel": "Der Mörder geht um",
+      "start": 1003653,
+      "end": 1564200
+    },
+    {
+      "titel": "Das Fenster im Boden",
+      "start": 1564200,
+      "end": 2588227
+    },
+    {
+      "titel": "Schritte in der Wand",
+      "start": 2588227,
+      "end": 2877213
+    },
+    {
+      "titel": "Das Archiv",
+      "start": 2877213,
+      "end": 3237933
+    },
+    {
+      "titel": "Es stinkt",
+      "start": 3237933,
+      "end": 3557200
+    },
+    {
+      "titel": "Bericht aus der Hölle",
+      "start": 3557200,
+      "end": 3882493
+    },
+    {
+      "titel": "Das Spiel ist aus",
+      "start": 3882493,
+      "end": 4242960
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Lloyd Scavenger",
+      "sprecher": "Stephan Benson"
+    },
+    {
+      "rolle": "Jack Lowell",
+      "sprecher": "Siegfried W. Kernen"
+    },
+    {
+      "rolle": "Alexander Nolan",
+      "sprecher": "Wilfried Hochholdinger"
+    },
+    {
+      "rolle": "Jaqueline Williams",
+      "sprecher": "Henrike Fehrs"
+    },
+    {
+      "rolle": "Ian Parsley",
+      "sprecher": "Jörg Gillner"
+    },
+    {
+      "rolle": "Mary Parsley",
+      "sprecher": "Carin Abicht"
+    },
+    {
+      "rolle": "Jasper Kittle",
+      "sprecher": "Peter Weis"
+    },
+    {
+      "rolle": "Shawne Davison",
+      "sprecher": "Susanne Lothar"
+    },
+    {
+      "rolle": "Officer Wood",
+      "sprecher": "Roman Kretschmer"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/131/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/131/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/131/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/131/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/b1/bf/16/b1bf1613-b6e4-363f-9d68-56d2122f7ea1/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115135346if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/64/e8/5f/0886974413127.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_131.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/haus-des-schreckens",
+    "appleMusic": "https://music.apple.com/de/album/1148627701",
+    "spotify": "https://open.spotify.com/intl-de/album/4eorcDi9eRfsi7X0A91Z7u",
+    "bookbeat": "https://www.bookbeat.com/de/book/534821",
+    "amazonMusic": "https://music.amazon.de/albums/B01N8PLM66",
+    "amazon": "https://www.amazon.de/gp/product/B0020IPMRG",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_zNml79TtFvx",
+    "deezer": "https://www.deezer.com/de/album/14114362"
+  },
+  "ids": {
+    "dreimetadaten": 149,
+    "appleMusic": "1148627701",
+    "spotify": "4eorcDi9eRfsi7X0A91Z7u",
+    "bookbeat": "534821",
+    "amazonMusic": "B01N8PLM66",
+    "amazon": "B0020IPMRG",
+    "youTubeMusic": "MPREb_zNml79TtFvx",
+    "deezer": "14114362"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Marriott's Island",
+          "start": 0,
+          "end": 349787
+        },
+        {
+          "titel": "Das Haus der Geister",
+          "start": 349787,
+          "end": 1003653
+        },
+        {
+          "titel": "Der Mörder geht um",
+          "start": 1003653,
+          "end": 1564200
+        },
+        {
+          "titel": "Das Fenster im Boden",
+          "start": 1564200,
+          "end": 2588227
+        },
+        {
+          "titel": "Schritte in der Wand",
+          "start": 2588227,
+          "end": 2877213
+        },
+        {
+          "titel": "Das Archiv",
+          "start": 2877213,
+          "end": 3237933
+        },
+        {
+          "titel": "Es stinkt",
+          "start": 3237933,
+          "end": 3557200
+        },
+        {
+          "titel": "Bericht aus der Hölle",
+          "start": 3557200,
+          "end": 3882493
+        },
+        {
+          "titel": "Das Spiel ist aus",
+          "start": 3882493,
+          "end": 4242960
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/131/rip_log.txt"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "nummer": 188,
+  "titel": "Signale aus dem Jenseits",
+  "autor": "André Minninger",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Mit den Toten Kontakt aufnehmen: An so etwas glauben die drei ??? nicht. Doch genau das scheint Astrala in \"Karma Hour\", der neuen Lieblingssendung von Tante Mathilda, tatsächlich zu gelingen. Was steckt hinter den Fähigkeiten der geheimnisvollen Spiritistin? Und weshalb kommt sie Bob so bekannt vor? Die drei Detektive setzen sich auf ihre Spur und geraten dabei in die Schusslinie eines äußerst mysteriösen Verbrechers …",
+  "beschreibung": "Mit den Toten Kontakt aufnehmen: An so etwas glauben die drei ??? nicht. Doch genau das scheint Astrala in \"Karma Hour\", der neuen Lieblingssendung von Tante Mathilda, tatsächlich zu gelingen. Was steckt hinter den Fähigkeiten der geheimnisvollen Spiritistin? Und weshalb kommt sie Bob so bekannt vor? Die drei Detektive setzen sich auf ihre Spur und geraten dabei in die Schusslinie eines äußerst mysteriösen Verbrechers …",
+  "veröffentlichungsdatum": "2017-07-28",
+  "gesamtdauer": 4807547,
+  "kapitel": [
+    {
+      "titel": "Angstschweiß",
+      "start": 0,
+      "end": 335080
+    },
+    {
+      "titel": "Auf Sendung",
+      "start": 335080,
+      "end": 905480
+    },
+    {
+      "titel": "Irritationen",
+      "start": 905480,
+      "end": 1284333
+    },
+    {
+      "titel": "Spurlos verschwunden",
+      "start": 1284333,
+      "end": 1731200
+    },
+    {
+      "titel": "Erpressung",
+      "start": 1731200,
+      "end": 2451707
+    },
+    {
+      "titel": "Zur besten Sendezeit",
+      "start": 2451707,
+      "end": 2691013
+    },
+    {
+      "titel": "Weißes Pulver",
+      "start": 2691013,
+      "end": 2975760
+    },
+    {
+      "titel": "Tiefe Gefühle",
+      "start": 2975760,
+      "end": 3296133
+    },
+    {
+      "titel": "Eigenes Interesse",
+      "start": 3296133,
+      "end": 3432373
+    },
+    {
+      "titel": "Das Blatt wendet sich",
+      "start": 3432373,
+      "end": 4807547
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Clarissa Franklin",
+      "sprecher": "Judy Winter"
+    },
+    {
+      "rolle": "Laura Stryker",
+      "sprecher": "Regina Lemnitz"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Rüdiger Schulzki"
+    },
+    {
+      "rolle": "Anruferin",
+      "sprecher": "Topsy Küppers"
+    },
+    {
+      "rolle": "Anrufer",
+      "sprecher": "Oliver Kalkofe"
+    },
+    {
+      "rolle": "Regisseur",
+      "sprecher": "Nikolas Tantsoukes"
+    },
+    {
+      "rolle": "Stephen",
+      "sprecher": "Timo Hempel"
+    },
+    {
+      "rolle": "Redakteurin",
+      "sprecher": "Reinhilt Schneider"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    },
+    {
+      "rolle": "Sax Sandler",
+      "sprecher": "Christian Concilio"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/188/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/188/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/188/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/188/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music127/v4/d8/46/82/d8468287-11fd-c8fc-258b-d60ef79cdeec/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/6769778_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/signale-aus-dem-jenseits",
+    "appleMusic": "https://music.apple.com/de/album/1257760310",
+    "spotify": "https://open.spotify.com/intl-de/album/22soWryC08ctyMNb6NrMGD",
+    "bookbeat": "https://www.bookbeat.com/de/book/534850",
+    "amazonMusic": "https://music.amazon.de/albums/B073V4GW9F",
+    "amazon": "https://www.amazon.de/gp/product/B07286LJN2",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_GTsdORhpMrC",
+    "deezer": "https://www.deezer.com/de/album/44410031"
+  },
+  "ids": {
+    "dreimetadaten": 251,
+    "appleMusic": "1257760310",
+    "spotify": "22soWryC08ctyMNb6NrMGD",
+    "bookbeat": "534850",
+    "amazonMusic": "B073V4GW9F",
+    "amazon": "B07286LJN2",
+    "youTubeMusic": "MPREb_GTsdORhpMrC",
+    "deezer": "44410031"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Angstschweiß",
+          "start": 0,
+          "end": 335080
+        },
+        {
+          "titel": "Auf Sendung",
+          "start": 335080,
+          "end": 905480
+        },
+        {
+          "titel": "Irritationen",
+          "start": 905480,
+          "end": 1284333
+        },
+        {
+          "titel": "Spurlos verschwunden",
+          "start": 1284333,
+          "end": 1731200
+        },
+        {
+          "titel": "Erpressung",
+          "start": 1731200,
+          "end": 2451707
+        },
+        {
+          "titel": "Zur besten Sendezeit",
+          "start": 2451707,
+          "end": 2691013
+        },
+        {
+          "titel": "Weißes Pulver",
+          "start": 2691013,
+          "end": 2975760
+        },
+        {
+          "titel": "Tiefe Gefühle",
+          "start": 2975760,
+          "end": 3296133
+        },
+        {
+          "titel": "Eigenes Interesse",
+          "start": 3296133,
+          "end": 3432373
+        },
+        {
+          "titel": "Das Blatt wendet sich",
+          "start": 3432373,
+          "end": 4807547
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/188/rip_log.txt"
+    }
+  ]
+}

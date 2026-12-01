@@ -1,0 +1,145 @@
+{
+  "nummer": 93,
+  "titel": "und das Geisterschiff",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Ein Geisterschiff kreuzt vor der Küste von Rocky Beach. Justus, Peter und Bob trauen ihren Augen nicht: Der Dreimaster mit den zerfetzten Segeln gleitet durch die neblige See. Spuk oder Wirklichkeit? Die drei Jungs brauchen starke Nerven, denn Nachforschungen führen sie zu Piraten aus längst vergangenen Zeiten. Hat ein Fluch sie in die Gegenwart zurückgebracht? Um das Rätsel zu lösen, gibt es nur eine Möglichkeit: Die drei Detektive aus Rocky Beach müssen selbst an Bord gehen …",
+  "beschreibung": "Ein Geisterschiff kreuzt vor der Küste von Rocky Beach. Justus, Peter und Bob trauen ihren Augen nicht: Der Dreimaster mit den zerfetzten Segeln gleitet durch die neblige See. Spuk oder Wirklichkeit? Die drei Jungs brauchen starke Nerven, denn Nachforschungen führen sie zu Piraten aus längst vergangenen Zeiten. Hat ein Fluch sie in die Gegenwart zurückgebracht? Um das Rätsel zu lösen, gibt es nur eine Möglichkeit: Die drei Detektive aus Rocky Beach müssen selbst an Bord gehen …",
+  "veröffentlichungsdatum": "2000-11-27",
+  "gesamtdauer": 3592133,
+  "kapitel": [
+    {
+      "titel": "Bei Nacht und Nebel",
+      "start": 0,
+      "end": 738640
+    },
+    {
+      "titel": "Jagd auf das Geisterschiff",
+      "start": 738640,
+      "end": 1160040
+    },
+    {
+      "titel": "Duncan, der Finstere",
+      "start": 1160040,
+      "end": 1637547
+    },
+    {
+      "titel": "Das Tagebuch des Tyrannen",
+      "start": 1637547,
+      "end": 2011853
+    },
+    {
+      "titel": "Die Suche nach der Schatzkarte",
+      "start": 2011853,
+      "end": 2622520
+    },
+    {
+      "titel": "In Luft aufgelöst",
+      "start": 2622520,
+      "end": 3592133
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mr. Quin",
+      "sprecher": "Rasmus Borowski"
+    },
+    {
+      "rolle": "Mr. Conrad Farnham",
+      "sprecher": "Lothar Grützner"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Deborah Snell",
+      "sprecher": "Anja Topf"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/093/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/093/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/093/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/093/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/11/97/bc/1197bcaa-acfe-f2e0-b33d-f2e51edc3227/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111212304if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/8b/0c/72/0743217877422.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_093.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-geisterschiff",
+    "appleMusic": "https://music.apple.com/de/album/1112981466",
+    "spotify": "https://open.spotify.com/intl-de/album/7a9rwqPkVdU4FC2cWFudVO",
+    "bookbeat": "https://www.bookbeat.com/de/book/534692",
+    "amazonMusic": "https://music.amazon.de/albums/B01FILZH12",
+    "amazon": "https://www.amazon.de/gp/product/B0000525LB",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_VaxEzP8nO9x",
+    "deezer": "https://www.deezer.com/de/album/13687114"
+  },
+  "ids": {
+    "dreimetadaten": 93,
+    "appleMusic": "1112981466",
+    "spotify": "7a9rwqPkVdU4FC2cWFudVO",
+    "bookbeat": "534692",
+    "amazonMusic": "B01FILZH12",
+    "amazon": "B0000525LB",
+    "youTubeMusic": "MPREb_VaxEzP8nO9x",
+    "deezer": "13687114"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Bei Nacht und Nebel",
+          "start": 0,
+          "end": 738640
+        },
+        {
+          "titel": "Jagd auf das Geisterschiff",
+          "start": 738640,
+          "end": 1160040
+        },
+        {
+          "titel": "Duncan, der Finstere",
+          "start": 1160040,
+          "end": 1637547
+        },
+        {
+          "titel": "Das Tagebuch des Tyrannen",
+          "start": 1637547,
+          "end": 2011853
+        },
+        {
+          "titel": "Die Suche nach der Schatzkarte",
+          "start": 2011853,
+          "end": 2622520
+        },
+        {
+          "titel": "In Luft aufgelöst",
+          "start": 2622520,
+          "end": 3592133
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/093/rip_log.txt"
+    }
+  ]
+}

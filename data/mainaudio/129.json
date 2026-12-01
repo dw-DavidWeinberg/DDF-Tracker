@@ -1,0 +1,290 @@
+{
+  "nummer": 129,
+  "titel": "SMS aus dem Grab",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Als Rubbish George, der schrullige Stadtstreicher aus Rocky Beach, von einem Tag auf den anderen verschwindet, ahnen Justus, Peter und Bob sofort, dass hier etwas nicht mit rechten Dingen zugeht. Zwischen den wenigen Habseligkeiten des wunderlichen Mannes finden die drei Detektive einen rätselhaften Brief.\nDie Spur führt zu den Pyramiden in Ägypten! Welches Geheimnis aber will Rubbish George dort lüften?\nDie drei ??? begeben sich in das dunkle Reich der Sphinx – und geraten dabei in eine Falle!",
+  "beschreibung": "Als Rubbish George, der schrullige Stadtstreicher aus Rocky Beach, von einem Tag auf den anderen verschwindet, ahnen Justus, Peter und Bob sofort, dass hier etwas nicht mit rechten Dingen zugeht. Zwischen den wenigen Habseligkeiten des wunderlichen Mannes finden die drei Detektive einen rätselhaften Brief.\nDie Spur führt zu den Pyramiden in Ägypten! Welches Geheimnis aber will Rubbish George dort lüften?\nDie drei ??? begeben sich in das dunkle Reich der Sphinx – und geraten dabei in eine Falle!",
+  "veröffentlichungsdatum": "2009-03-13",
+  "gesamtdauer": 4734387,
+  "kapitel": [
+    {
+      "titel": "Verschwunden",
+      "start": 0,
+      "end": 244173
+    },
+    {
+      "titel": "Das Rätsel der Sphinx",
+      "start": 244173,
+      "end": 933920
+    },
+    {
+      "titel": "Widerstand zwecklos",
+      "start": 933920,
+      "end": 1119773
+    },
+    {
+      "titel": "Kamele",
+      "start": 1119773,
+      "end": 1292387
+    },
+    {
+      "titel": "In der Grabanlage",
+      "start": 1292387,
+      "end": 1551613
+    },
+    {
+      "titel": "Handelseinig",
+      "start": 1551613,
+      "end": 1644307
+    },
+    {
+      "titel": "Sonderbare Gravur",
+      "start": 1644307,
+      "end": 2129547
+    },
+    {
+      "titel": "Verfolgt",
+      "start": 2129547,
+      "end": 2380267
+    },
+    {
+      "titel": "Arabische Zeichen",
+      "start": 2380267,
+      "end": 2622853
+    },
+    {
+      "titel": "Entführt",
+      "start": 2622853,
+      "end": 2793120
+    },
+    {
+      "titel": "SMS aus dem Grab",
+      "start": 2793120,
+      "end": 2903520
+    },
+    {
+      "titel": "Angriff",
+      "start": 2903520,
+      "end": 3115373
+    },
+    {
+      "titel": "Die Königin der Weisheit",
+      "start": 3115373,
+      "end": 3554533
+    },
+    {
+      "titel": "Verschleiert",
+      "start": 3554533,
+      "end": 3838733
+    },
+    {
+      "titel": "Im Sendebereich",
+      "start": 3838733,
+      "end": 4066787
+    },
+    {
+      "titel": "Betäubt",
+      "start": 4066787,
+      "end": 4501560
+    },
+    {
+      "titel": "Letzte Fragen",
+      "start": 4501560,
+      "end": 4734387
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Layla",
+      "sprecher": "Saskia Weckler"
+    },
+    {
+      "rolle": "Alaa Edine",
+      "sprecher": "Abdul Kader-Diab"
+    },
+    {
+      "rolle": "Abazza",
+      "sprecher": "Robert Missler"
+    },
+    {
+      "rolle": "Kamelhändler",
+      "sprecher": "Wolf Frass"
+    },
+    {
+      "rolle": "Kamelführer",
+      "sprecher": "Fathi Farnazmatis"
+    },
+    {
+      "rolle": "Wärter",
+      "sprecher": "Gosta Liptow"
+    },
+    {
+      "rolle": "Ägypter",
+      "sprecher": "Lothar Grützner"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Rubbish George",
+      "sprecher": "Utz Richter"
+    },
+    {
+      "rolle": "Kommissar",
+      "sprecher": "Klaus Dittmann"
+    },
+    {
+      "rolle": "Aisha",
+      "sprecher": "Susanne von Loessl"
+    },
+    {
+      "rolle": "Verkäufer",
+      "sprecher": "Farhat Al Yhi"
+    },
+    {
+      "rolle": "Dick Vincent",
+      "sprecher": "Holger Löwenberg"
+    },
+    {
+      "rolle": "Taxifahrer",
+      "sprecher": "Wolf Pahlke"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/129/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/129/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/129/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/129/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/cd/cc/1b/cdcc1bb9-6ff9-1d92-336d-6f96fa8ea925/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111023012if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/5f/3f/bb/0828766712926.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_129.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/sms-aus-dem-grab",
+    "appleMusic": "https://music.apple.com/de/album/1148510004",
+    "spotify": "https://open.spotify.com/intl-de/album/1lD4RdnibVS7QhtZqCal9E",
+    "bookbeat": "https://www.bookbeat.com/de/book/534838",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ50UYC",
+    "amazon": "https://www.amazon.de/gp/product/B001P2T0NU",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_FruRmueIv9t",
+    "deezer": "https://www.deezer.com/de/album/14054176"
+  },
+  "ids": {
+    "dreimetadaten": 147,
+    "appleMusic": "1148510004",
+    "spotify": "1lD4RdnibVS7QhtZqCal9E",
+    "bookbeat": "534838",
+    "amazonMusic": "B01HQ50UYC",
+    "amazon": "B001P2T0NU",
+    "youTubeMusic": "MPREb_FruRmueIv9t",
+    "deezer": "14054176"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Verschwunden",
+          "start": 0,
+          "end": 244173
+        },
+        {
+          "titel": "Das Rätsel der Sphinx",
+          "start": 244173,
+          "end": 933920
+        },
+        {
+          "titel": "Widerstand zwecklos",
+          "start": 933920,
+          "end": 1119773
+        },
+        {
+          "titel": "Kamele",
+          "start": 1119773,
+          "end": 1292387
+        },
+        {
+          "titel": "In der Grabanlage",
+          "start": 1292387,
+          "end": 1551613
+        },
+        {
+          "titel": "Handelseinig",
+          "start": 1551613,
+          "end": 1644307
+        },
+        {
+          "titel": "Sonderbare Gravur",
+          "start": 1644307,
+          "end": 2129547
+        },
+        {
+          "titel": "Verfolgt",
+          "start": 2129547,
+          "end": 2380267
+        },
+        {
+          "titel": "Arabische Zeichen",
+          "start": 2380267,
+          "end": 2622853
+        },
+        {
+          "titel": "Entführt",
+          "start": 2622853,
+          "end": 2793120
+        },
+        {
+          "titel": "SMS aus dem Grab",
+          "start": 2793120,
+          "end": 2903520
+        },
+        {
+          "titel": "Angriff",
+          "start": 2903520,
+          "end": 3115373
+        },
+        {
+          "titel": "Die Königin der Weisheit",
+          "start": 3115373,
+          "end": 3554533
+        },
+        {
+          "titel": "Verschleiert",
+          "start": 3554533,
+          "end": 3838733
+        },
+        {
+          "titel": "Im Sendebereich",
+          "start": 3838733,
+          "end": 4066787
+        },
+        {
+          "titel": "Betäubt",
+          "start": 4066787,
+          "end": 4501560
+        },
+        {
+          "titel": "Letzte Fragen",
+          "start": 4501560,
+          "end": 4734387
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/129/rip_log.txt"
+    }
+  ]
+}

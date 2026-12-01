@@ -1,0 +1,200 @@
+{
+  "nummer": 173,
+  "titel": "Dämon der Rache",
+  "autor": "Hendrik Buchna",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Bei einer Ballonfahrt entdeckt Peter in der Nähe einer abgelegenen Villa ein Monster. Eindeutig ein neuer Fall für die drei ???! Ihre Ermittlungen führen die Detektive zur seltsamen Mrs. Pembroke und ihrem Neffen Luke. Die beiden werden von einer grässlichen Gestalt bedroht. Luke bittet Justus, Peter und Bob um Hilfe. Doch schnell wird klar: Der Dämon der Rache ist nicht aufzuhalten …",
+  "beschreibung": "Bei einer Ballonfahrt entdeckt Peter in der Nähe einer abgelegenen Villa ein Monster. Eindeutig ein neuer Fall für die drei ???! Ihre Ermittlungen führen die Detektive zur seltsamen Mrs. Pembroke und ihrem Neffen Luke. Die beiden werden von einer grässlichen Gestalt bedroht. Luke bittet Justus, Peter und Bob um Hilfe. Doch schnell wird klar: Der Dämon der Rache ist nicht aufzuhalten …",
+  "veröffentlichungsdatum": "2015-01-16",
+  "gesamtdauer": 4225213,
+  "kapitel": [
+    {
+      "titel": "Der einzige Zeuge",
+      "start": 0,
+      "end": 197480
+    },
+    {
+      "titel": "Das Dunkelhaus",
+      "start": 197480,
+      "end": 588307
+    },
+    {
+      "titel": "Bei Tageslicht",
+      "start": 588307,
+      "end": 1443960
+    },
+    {
+      "titel": "In der Dämmerung",
+      "start": 1443960,
+      "end": 1644800
+    },
+    {
+      "titel": "Monsternacht",
+      "start": 1644800,
+      "end": 2412000
+    },
+    {
+      "titel": "Im Kleiderschrank",
+      "start": 2412000,
+      "end": 2609013
+    },
+    {
+      "titel": "Die Trinität der Geist-Vögel",
+      "start": 2609013,
+      "end": 3006667
+    },
+    {
+      "titel": "Der Fluch des Harpuniers",
+      "start": 3006667,
+      "end": 3340213
+    },
+    {
+      "titel": "Hinterhalt",
+      "start": 3340213,
+      "end": 3654787
+    },
+    {
+      "titel": "Die große Versammlung",
+      "start": 3654787,
+      "end": 4225213
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Rupert",
+      "sprecher": "Udo Schenk"
+    },
+    {
+      "rolle": "Luke",
+      "sprecher": "Daniel Kirchberger"
+    },
+    {
+      "rolle": "Gwendolyn Pembroke",
+      "sprecher": "Aranka Jaenke-Mamero"
+    },
+    {
+      "rolle": "Lance Vaughn",
+      "sprecher": "Rainer Schmitt"
+    },
+    {
+      "rolle": "'The Destroyer'",
+      "sprecher": "Stephan Schad"
+    },
+    {
+      "rolle": "Darby Farnham",
+      "sprecher": "Christine Jensen"
+    },
+    {
+      "rolle": "Earl Forrester",
+      "sprecher": "Tobias Schmidt"
+    },
+    {
+      "rolle": "Alvin Cray",
+      "sprecher": "Michael Bideller"
+    },
+    {
+      "rolle": "Mr. Lloyd",
+      "sprecher": "Lutz Mackensy"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/173/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/173/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/173/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/173/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music122/v4/2b/a1/4d/2ba14d6b-6af1-15a0-d11f-c86a18e840e4/source",
+    "cover_kosmos": "http://web.archive.org/web/20220123153346if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/82/39/c1/0888430093126.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/5332758_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/damon-der-rache",
+    "appleMusic": "https://music.apple.com/de/album/1149354238",
+    "spotify": "https://open.spotify.com/intl-de/album/2ALDCHCHdawewN1sduWVQQ",
+    "bookbeat": "https://www.bookbeat.com/de/book/534822",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGXW00",
+    "amazon": "https://www.amazon.de/gp/product/B00P34RNJO",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_fOoyR0M22k1",
+    "deezer": "https://www.deezer.com/de/album/14587660"
+  },
+  "ids": {
+    "dreimetadaten": 223,
+    "appleMusic": "1149354238",
+    "spotify": "2ALDCHCHdawewN1sduWVQQ",
+    "bookbeat": "534822",
+    "amazonMusic": "B01HQGXW00",
+    "amazon": "B00P34RNJO",
+    "youTubeMusic": "MPREb_fOoyR0M22k1",
+    "deezer": "14587660"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der einzige Zeuge",
+          "start": 0,
+          "end": 197480
+        },
+        {
+          "titel": "Das Dunkelhaus",
+          "start": 197480,
+          "end": 588307
+        },
+        {
+          "titel": "Bei Tageslicht",
+          "start": 588307,
+          "end": 1443960
+        },
+        {
+          "titel": "In der Dämmerung",
+          "start": 1443960,
+          "end": 1644800
+        },
+        {
+          "titel": "Monsternacht",
+          "start": 1644800,
+          "end": 2412000
+        },
+        {
+          "titel": "Im Kleiderschrank",
+          "start": 2412000,
+          "end": 2609013
+        },
+        {
+          "titel": "Die Trinität der Geist-Vögel",
+          "start": 2609013,
+          "end": 3006667
+        },
+        {
+          "titel": "Der Fluch des Harpuniers",
+          "start": 3006667,
+          "end": 3340213
+        },
+        {
+          "titel": "Hinterhalt",
+          "start": 3340213,
+          "end": 3654787
+        },
+        {
+          "titel": "Die große Versammlung",
+          "start": 3654787,
+          "end": 4225213
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/173/rip_log.txt"
+    }
+  ]
+}

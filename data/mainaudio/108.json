@@ -1,0 +1,170 @@
+{
+  "nummer": 108,
+  "titel": "Die sieben Tore",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Wer ist der unheimliche Mr. Carter, der in einem düsteren Schloss lebt und aussieht wie ein abgemagerter Vogel? Auch sein Auftrag für die drei ??? ist mehr als seltsam: \"Findet das Versteck bei den sieben Toren.\" Was zunächst harmlos klingt, entpuppt sich als äußerst gefährliches Unterfangen. Justus, Peter und Bob müssen Räume betreten, deren Türen sie besser nicht geöffnet hätten, und entdecken dabei Unglaubliches …",
+  "beschreibung": "Wer ist der unheimliche Mr. Carter, der in einem düsteren Schloss lebt und aussieht wie ein abgemagerter Vogel? Auch sein Auftrag für die drei ??? ist mehr als seltsam: \"Findet das Versteck bei den sieben Toren.\" Was zunächst harmlos klingt, entpuppt sich als äußerst gefährliches Unterfangen. Justus, Peter und Bob müssen Räume betreten, deren Türen sie besser nicht geöffnet hätten, und entdecken dabei Unglaubliches …",
+  "veröffentlichungsdatum": "2003-04-07",
+  "gesamtdauer": 4004480,
+  "kapitel": [
+    {
+      "titel": "Die sieben Tore",
+      "start": 0,
+      "end": 539480
+    },
+    {
+      "titel": "Ein seltsamer Zeitgenosse",
+      "start": 539480,
+      "end": 674560
+    },
+    {
+      "titel": "Nächtliche Begegnung",
+      "start": 674560,
+      "end": 1356613
+    },
+    {
+      "titel": "Der Brief",
+      "start": 1356613,
+      "end": 1731560
+    },
+    {
+      "titel": "Rhetorische Meisterleistung",
+      "start": 1731560,
+      "end": 1882267
+    },
+    {
+      "titel": "Labiler Zustand",
+      "start": 1882267,
+      "end": 2568960
+    },
+    {
+      "titel": "Der heilige Skarabäus",
+      "start": 2568960,
+      "end": 3012053
+    },
+    {
+      "titel": "Soo-Ann",
+      "start": 3012053,
+      "end": 3290867
+    },
+    {
+      "titel": "Erinnerung",
+      "start": 3290867,
+      "end": 4004480
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Caspar Carter",
+      "sprecher": "Claus Wilcke"
+    },
+    {
+      "rolle": "Enid",
+      "sprecher": "Janina Richter"
+    },
+    {
+      "rolle": "Albert",
+      "sprecher": "Wolf Rahtjen"
+    },
+    {
+      "rolle": "Montgomery",
+      "sprecher": "Hans Sievers"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/108/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/108/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/108/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/108/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/a0/a0/9b/a0a09bed-8652-3b39-03ce-479a4800718f/source",
+    "cover_kosmos": "http://web.archive.org/web/20211231145709if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/40/7b/74/0743219432728.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_108.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-sieben-tore",
+    "appleMusic": "https://music.apple.com/de/album/1115207494",
+    "spotify": "https://open.spotify.com/intl-de/album/3v4W4AFaI8uO7J88ojaSkS",
+    "bookbeat": "https://www.bookbeat.com/de/book/534705",
+    "amazonMusic": "https://music.amazon.de/albums/B01FV2Y7HI",
+    "amazon": "https://www.amazon.de/gp/product/B00008O885",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_Vcxu1tftkBk",
+    "deezer": "https://www.deezer.com/de/album/13836086"
+  },
+  "ids": {
+    "dreimetadaten": 111,
+    "appleMusic": "1115207494",
+    "spotify": "3v4W4AFaI8uO7J88ojaSkS",
+    "bookbeat": "534705",
+    "amazonMusic": "B01FV2Y7HI",
+    "amazon": "B00008O885",
+    "youTubeMusic": "MPREb_Vcxu1tftkBk",
+    "deezer": "13836086"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Die sieben Tore",
+          "start": 0,
+          "end": 539480
+        },
+        {
+          "titel": "Ein seltsamer Zeitgenosse",
+          "start": 539480,
+          "end": 674560
+        },
+        {
+          "titel": "Nächtliche Begegnung",
+          "start": 674560,
+          "end": 1356613
+        },
+        {
+          "titel": "Der Brief",
+          "start": 1356613,
+          "end": 1731560
+        },
+        {
+          "titel": "Rhetorische Meisterleistung",
+          "start": 1731560,
+          "end": 1882267
+        },
+        {
+          "titel": "Labiler Zustand",
+          "start": 1882267,
+          "end": 2568960
+        },
+        {
+          "titel": "Der heilige Skarabäus",
+          "start": 2568960,
+          "end": 3012053
+        },
+        {
+          "titel": "Soo-Ann",
+          "start": 3012053,
+          "end": 3290867
+        },
+        {
+          "titel": "Erinnerung",
+          "start": 3290867,
+          "end": 4004480
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/108/rip_log.txt"
+    }
+  ]
+}

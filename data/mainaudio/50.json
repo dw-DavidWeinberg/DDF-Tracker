@@ -1,0 +1,172 @@
+{
+  "nummer": 50,
+  "titel": "und der verschwundene Filmstar",
+  "autor": "Megan & H. William Stine",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Ein Filmstar verschwindet – Diller Rourke, Hauptdarsteller im Horrorstreifen \"Atemberaubend II\", erscheint nicht zu den Dreharbeiten auf dem Friedhof. Die Zentrale der drei ??? wird überfallen und verwüstet. Trotzdem heften sie sich an die Fersen von Erfolgsproduzent Marty Morningbaum, seinem Regisseur und dem mysteriösen Kristallkugel-Guru mit dem dritten Auge. Eine knallharte Betrugsgeschichte, live aus dem glitzernden Show-Geschäft.",
+  "beschreibung": "Ein Filmstar verschwindet – Diller Rourke, Hauptdarsteller im Horrorstreifen \"Atemberaubend II\", erscheint nicht zu den Dreharbeiten auf dem Friedhof. Die Zentrale der drei ??? wird überfallen und verwüstet. Trotzdem heften sie sich an die Fersen von Erfolgsproduzent Marty Morningbaum, seinem Regisseur und dem mysteriösen Kristallkugel-Guru mit dem dritten Auge. Eine knallharte Betrugsgeschichte, live aus dem glitzernden Show-Geschäft.",
+  "veröffentlichungsdatum": "1991-03-19",
+  "gesamtdauer": 3435173,
+  "kapitel": [
+    {
+      "titel": "Chaos in der Strandvilla",
+      "start": 0,
+      "end": 548960
+    },
+    {
+      "titel": "Ein Unglück kommt selten allein",
+      "start": 548960,
+      "end": 947920
+    },
+    {
+      "titel": "Stars mit und ohne Maske",
+      "start": 947920,
+      "end": 1336107
+    },
+    {
+      "titel": "Rat vom großen Guru",
+      "start": 1336107,
+      "end": 1717547
+    },
+    {
+      "titel": "Der Kerl mit dem Koffer",
+      "start": 1717547,
+      "end": 2171933
+    },
+    {
+      "titel": "Nachteinsatz",
+      "start": 2171933,
+      "end": 2739760
+    },
+    {
+      "titel": "Total vermasselt!",
+      "start": 2739760,
+      "end": 3043307
+    },
+    {
+      "titel": "Ein Vampir kehrt zurück",
+      "start": 3043307,
+      "end": 3435173
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Jon Travis",
+      "sprecher": "Rolf Becker"
+    },
+    {
+      "rolle": "Marty Morningbaum",
+      "sprecher": "Helmut Ahner"
+    },
+    {
+      "rolle": "Diller Rourke",
+      "sprecher": "Michael Quiatkowsky"
+    },
+    {
+      "rolle": "Marble Ackbourne-Smith",
+      "sprecher": "Wolf Rahtjen"
+    },
+    {
+      "rolle": "Margo",
+      "sprecher": "Hanni Vanhaiden"
+    },
+    {
+      "rolle": "Kevin",
+      "sprecher": "Fred Maire"
+    },
+    {
+      "rolle": "Mr. Andrews",
+      "sprecher": "Günter König"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/050/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/050/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/050/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/050/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music18/v4/3b/13/ce/3b13cee9-0f9c-66c0-c0b8-fff0d058bb66/source",
+    "cover_kosmos": "http://web.archive.org/web/20220114180141if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/71/8a/c7/0743213885025.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_050.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-verschwundene-filmstar",
+    "appleMusic": "https://music.apple.com/de/album/1092502471",
+    "spotify": "https://open.spotify.com/intl-de/album/6DKfjDIB1BSYRGAi2YJYm3",
+    "bookbeat": "https://www.bookbeat.com/de/book/534561",
+    "amazonMusic": "https://music.amazon.de/albums/B01CULE89K",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4YV",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_X4obxflvk4v",
+    "deezer": "https://www.deezer.com/de/album/13211224"
+  },
+  "ids": {
+    "dreimetadaten": 50,
+    "appleMusic": "1092502471",
+    "spotify": "6DKfjDIB1BSYRGAi2YJYm3",
+    "bookbeat": "534561",
+    "amazonMusic": "B01CULE89K",
+    "amazon": "B00005Q4YV",
+    "youTubeMusic": "MPREb_X4obxflvk4v",
+    "deezer": "13211224"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Chaos in der Strandvilla",
+          "start": 0,
+          "end": 548960
+        },
+        {
+          "titel": "Ein Unglück kommt selten allein",
+          "start": 548960,
+          "end": 947920
+        },
+        {
+          "titel": "Stars mit und ohne Maske",
+          "start": 947920,
+          "end": 1336107
+        },
+        {
+          "titel": "Rat vom großen Guru",
+          "start": 1336107,
+          "end": 1717547
+        },
+        {
+          "titel": "Der Kerl mit dem Koffer",
+          "start": 1717547,
+          "end": 2171933
+        },
+        {
+          "titel": "Nachteinsatz",
+          "start": 2171933,
+          "end": 2739760
+        },
+        {
+          "titel": "Total vermasselt!",
+          "start": 2739760,
+          "end": 3043307
+        },
+        {
+          "titel": "Ein Vampir kehrt zurück",
+          "start": 3043307,
+          "end": 3435173
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/050/rip_log.txt"
+    }
+  ]
+}

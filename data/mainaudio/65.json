@@ -1,0 +1,192 @@
+{
+  "nummer": 65,
+  "titel": "Diamantenschmuggel",
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Ihren ersten Trip nach Europa haben sich Justus, Peter und Bob anders vorgestellt: Statt der erwarteten Vergnügungstour durch London werden sie in einen Diamantenschmuggel verwickelt und sogar – natürlich unfreiwillig und zunächst völlig ahnungslos – als Kuriere der heißen Ware benutzt. Schnell wird ihnen klar, dass die Reisegesellschaft, mit der sie einen Ausflug nach Rotterdam unternehmen, nicht nur aus erlebnishungrigen Touristen besteht. Welche Rolle spielt zum Beispiel der tolpatschige Mr. Thomas? Steckt er hinter den anonymen Briefen? Doch von solchen Einschüchterungsversuchen lassen sich die drei ??? bestimmt nicht abschrecken!",
+  "beschreibung": "Ihren ersten Trip nach Europa haben sich Justus, Peter und Bob anders vorgestellt: Statt der erwarteten Vergnügungstour durch London werden sie in einen Diamantenschmuggel verwickelt und sogar – natürlich unfreiwillig und zunächst völlig ahnungslos – als Kuriere der heißen Ware benutzt. Schnell wird ihnen klar, dass die Reisegesellschaft, mit der sie einen Ausflug nach Rotterdam unternehmen, nicht nur aus erlebnishungrigen Touristen besteht. Welche Rolle spielt zum Beispiel der tolpatschige Mr. Thomas? Steckt er hinter den anonymen Briefen? Doch von solchen Einschüchterungsversuchen lassen sich die drei ??? bestimmt nicht abschrecken!",
+  "veröffentlichungsdatum": "1995-12-04",
+  "gesamtdauer": 3579173,
+  "kapitel": [
+    {
+      "titel": "Gefangen!",
+      "start": 0,
+      "end": 358187
+    },
+    {
+      "titel": "Die ewigen Jagdgründe",
+      "start": 358187,
+      "end": 882280
+    },
+    {
+      "titel": "Beim Lügen ertappt",
+      "start": 882280,
+      "end": 1491027
+    },
+    {
+      "titel": "Ungebetener Besuch",
+      "start": 1491027,
+      "end": 1786093
+    },
+    {
+      "titel": "Schritte ins Nichts",
+      "start": 1786093,
+      "end": 2267360
+    },
+    {
+      "titel": "Endstation Europa",
+      "start": 2267360,
+      "end": 2636493
+    },
+    {
+      "titel": "Kommissar Zufall",
+      "start": 2636493,
+      "end": 2963173
+    },
+    {
+      "titel": "Eiskalt erwischt",
+      "start": 2963173,
+      "end": 3579173
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Alex Burlington",
+      "sprecher": "Klaus Sonnenschein"
+    },
+    {
+      "rolle": "Richard Applebloome",
+      "sprecher": "Tilman Madaus"
+    },
+    {
+      "rolle": "Robert Applebloome",
+      "sprecher": "Franz Rudnick"
+    },
+    {
+      "rolle": "Mary",
+      "sprecher": "Edith Hancke"
+    },
+    {
+      "rolle": "Elizabeth",
+      "sprecher": "Marianne Kehlau"
+    },
+    {
+      "rolle": "John Smith",
+      "sprecher": "Dirk Anton"
+    },
+    {
+      "rolle": "Jenkins",
+      "sprecher": "Douglas Welbat"
+    },
+    {
+      "rolle": "Thomas",
+      "sprecher": "Stephan Chrzescinski"
+    },
+    {
+      "rolle": "Andrew",
+      "sprecher": "Michael von Rospatt"
+    },
+    {
+      "rolle": "Mrs. Rodriguez",
+      "sprecher": "Katja Brügger"
+    },
+    {
+      "rolle": "Hoteldirektor",
+      "sprecher": "Hans Sievers"
+    },
+    {
+      "rolle": "Blondine",
+      "sprecher": "Veronika Neugebauer"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/065/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/065/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/065/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/065/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music18/v4/1a/1d/aa/1a1daabb-d03d-b221-8a11-21b72acb7f45/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115135412if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/05/8b/b6/0743213131528.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_065.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/diamantenschmuggel",
+    "appleMusic": "https://music.apple.com/de/album/1110776310",
+    "spotify": "https://open.spotify.com/intl-de/album/62z7yW4RKhhuAp0RklmNvc",
+    "bookbeat": "https://www.bookbeat.com/de/book/534659",
+    "amazonMusic": "https://music.amazon.de/albums/B01F6QI23E",
+    "amazon": "https://www.amazon.de/gp/product/B0000250O8",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_LPKbN6yer8H",
+    "deezer": "https://www.deezer.com/de/album/13373553"
+  },
+  "ids": {
+    "dreimetadaten": 65,
+    "appleMusic": "1110776310",
+    "spotify": "62z7yW4RKhhuAp0RklmNvc",
+    "bookbeat": "534659",
+    "amazonMusic": "B01F6QI23E",
+    "amazon": "B0000250O8",
+    "youTubeMusic": "MPREb_LPKbN6yer8H",
+    "deezer": "13373553"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Gefangen!",
+          "start": 0,
+          "end": 358187
+        },
+        {
+          "titel": "Die ewigen Jagdgründe",
+          "start": 358187,
+          "end": 882280
+        },
+        {
+          "titel": "Beim Lügen ertappt",
+          "start": 882280,
+          "end": 1491027
+        },
+        {
+          "titel": "Ungebetener Besuch",
+          "start": 1491027,
+          "end": 1786093
+        },
+        {
+          "titel": "Schritte ins Nichts",
+          "start": 1786093,
+          "end": 2267360
+        },
+        {
+          "titel": "Endstation Europa",
+          "start": 2267360,
+          "end": 2636493
+        },
+        {
+          "titel": "Kommissar Zufall",
+          "start": 2636493,
+          "end": 2963173
+        },
+        {
+          "titel": "Eiskalt erwischt",
+          "start": 2963173,
+          "end": 3579173
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/065/rip_log.txt"
+    }
+  ]
+}

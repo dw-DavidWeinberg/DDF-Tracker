@@ -1,0 +1,180 @@
+{
+  "nummer": 180,
+  "titel": "und die flüsternden Puppen",
+  "autor": "André Minninger",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Ein Mädchen wurde entführt! Am helllichten Tag, direkt vor einem Fitnessstudio!\nDer einzige Hinweis, den Bianca in Panik hinterlassen konnte, ist eine Botschaft auf einem alten Walkman. Die drei ??? verfolgen die Spur der Entführer bis zu einer verlassenen Hütte in Mexiko. Dort stoßen sie auf rätselhafte Dinge und bringen sich dabei selbst in Gefahr …",
+  "beschreibung": "Ein Mädchen wurde entführt! Am helllichten Tag, direkt vor einem Fitnessstudio!\nDer einzige Hinweis, den Bianca in Panik hinterlassen konnte, ist eine Botschaft auf einem alten Walkman. Die drei ??? verfolgen die Spur der Entführer bis zu einer verlassenen Hütte in Mexiko. Dort stoßen sie auf rätselhafte Dinge und bringen sich dabei selbst in Gefahr …",
+  "veröffentlichungsdatum": "2016-03-04",
+  "gesamtdauer": 4667840,
+  "kapitel": [
+    {
+      "titel": "Eine Leiche im Sessel",
+      "start": 0,
+      "end": 397987
+    },
+    {
+      "titel": "Bianca",
+      "start": 397987,
+      "end": 892067
+    },
+    {
+      "titel": "In einer anderen Welt",
+      "start": 892067,
+      "end": 1160013
+    },
+    {
+      "titel": "Im dunklen Nirgendwo",
+      "start": 1160013,
+      "end": 2146773
+    },
+    {
+      "titel": "Tote Augen",
+      "start": 2146773,
+      "end": 2489973
+    },
+    {
+      "titel": "Aus drei mach eins",
+      "start": 2489973,
+      "end": 2952200
+    },
+    {
+      "titel": "Sicheres Todesurteil",
+      "start": 2952200,
+      "end": 3273373
+    },
+    {
+      "titel": "Die 7. Zeugin",
+      "start": 3273373,
+      "end": 4667840
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Michael Rompa",
+      "sprecher": "Mario Ramos"
+    },
+    {
+      "rolle": "Afton",
+      "sprecher": "Julia Fölster"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Michael Harck"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    },
+    {
+      "rolle": "Chef",
+      "sprecher": "Erik Schäffler"
+    },
+    {
+      "rolle": "Ron",
+      "sprecher": "Gordon Piedesack"
+    },
+    {
+      "rolle": "Ansage",
+      "sprecher": "Joachim Langer"
+    },
+    {
+      "rolle": "Oma",
+      "sprecher": "Renate Pichler"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/180/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/180/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/180/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/180/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music49/v4/58/d1/08/58d10887-deb4-9900-0d2e-afa745b2fb57/source",
+    "cover_kosmos": "http://web.archive.org/web/20211231145703if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/54/6b/c5/0888430093928.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/6009994_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-flusternden-puppen",
+    "appleMusic": "https://music.apple.com/de/album/1149352111",
+    "spotify": "https://open.spotify.com/intl-de/album/6tioH9PNiZbmUT54MsiX5k",
+    "bookbeat": "https://www.bookbeat.com/de/book/534758",
+    "amazonMusic": "https://music.amazon.de/albums/B01DPX0OEU",
+    "amazon": "https://www.amazon.de/gp/product/B019JL716G",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_jXCTlzS2i74",
+    "deezer": "https://www.deezer.com/de/album/14650198"
+  },
+  "ids": {
+    "dreimetadaten": 233,
+    "appleMusic": "1149352111",
+    "spotify": "6tioH9PNiZbmUT54MsiX5k",
+    "bookbeat": "534758",
+    "amazonMusic": "B01DPX0OEU",
+    "amazon": "B019JL716G",
+    "youTubeMusic": "MPREb_jXCTlzS2i74",
+    "deezer": "14650198"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Eine Leiche im Sessel",
+          "start": 0,
+          "end": 397987
+        },
+        {
+          "titel": "Bianca",
+          "start": 397987,
+          "end": 892067
+        },
+        {
+          "titel": "In einer anderen Welt",
+          "start": 892067,
+          "end": 1160013
+        },
+        {
+          "titel": "Im dunklen Nirgendwo",
+          "start": 1160013,
+          "end": 2146773
+        },
+        {
+          "titel": "Tote Augen",
+          "start": 2146773,
+          "end": 2489973
+        },
+        {
+          "titel": "Aus drei mach eins",
+          "start": 2489973,
+          "end": 2952200
+        },
+        {
+          "titel": "Sicheres Todesurteil",
+          "start": 2952200,
+          "end": 3273373
+        },
+        {
+          "titel": "Die 7. Zeugin",
+          "start": 3273373,
+          "end": 4667840
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/180/rip_log.txt"
+    }
+  ]
+}

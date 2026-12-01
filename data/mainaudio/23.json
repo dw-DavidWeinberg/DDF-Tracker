@@ -1,0 +1,193 @@
+{
+  "nummer": 23,
+  "titel": "und das Aztekenschwert",
+  "autor": "William Arden",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Die Brüder Pico und Diego Alvaro verlieren durch ein Feuer ihren ganzen Besitz. Eine wahrhaft unrealistische, aber von den drei ??? gehegte Hoffnung könnte die Lage zum Guten wenden: Wenn sich nämlich das juwelenbesetzte sogenannte \"Aztekenschwert\" finden ließe, das ein Alvaro-Ahn seinerzeit von Cortez persönlich geschenkt bekam. Mühselige und teilweise lebensgefährliche Ermittlungen – und immer verfolgt von undurchsichtigen Fremden – bringen die drei ??? und Diego auf eine heiße Spur. Wird es den vier Jungen gelingen, noch vor ihren Verfolgern das legendäre Cortez-Schwert zu finden?",
+  "beschreibung": "Die Brüder Pico und Diego Alvaro verlieren durch ein Feuer ihren ganzen Besitz. Eine wahrhaft unrealistische, aber von den drei ??? gehegte Hoffnung könnte die Lage zum Guten wenden: Wenn sich nämlich das juwelenbesetzte sogenannte \"Aztekenschwert\" finden ließe, das ein Alvaro-Ahn seinerzeit von Cortez persönlich geschenkt bekam. Mühselige und teilweise lebensgefährliche Ermittlungen – und immer verfolgt von undurchsichtigen Fremden – bringen die drei ??? und Diego auf eine heiße Spur. Wird es den vier Jungen gelingen, noch vor ihren Verfolgern das legendäre Cortez-Schwert zu finden?",
+  "veröffentlichungsdatum": "1981-05-14",
+  "gesamtdauer": 2565680,
+  "kapitel": [
+    {
+      "titel": "Es geht hart auf hart",
+      "start": 0,
+      "end": 307133
+    },
+    {
+      "titel": "Feuer!",
+      "start": 307133,
+      "end": 665760
+    },
+    {
+      "titel": "Die Suche beginnt",
+      "start": 665760,
+      "end": 949947
+    },
+    {
+      "titel": "Die alte Landkarte",
+      "start": 949947,
+      "end": 1275560
+    },
+    {
+      "titel": "Der Sheriff waltet seines Amtes",
+      "start": 1275560,
+      "end": 1587587
+    },
+    {
+      "titel": "Entdeckung in der Brandruine",
+      "start": 1587587,
+      "end": 1914053
+    },
+    {
+      "titel": "Das Versteck",
+      "start": 1914053,
+      "end": 2245960
+    },
+    {
+      "titel": "Das Schwert des Cortez",
+      "start": 2245960,
+      "end": 2565680
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Cody",
+      "sprecher": "Wolfgang Kaven",
+      "pseudonym": "Simon Schuchardt"
+    },
+    {
+      "rolle": "Diego Alvaro",
+      "sprecher": "Jan Odle"
+    },
+    {
+      "rolle": "Pico Alvaro",
+      "sprecher": "Mathias Lorenz"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Assistent",
+      "sprecher": "Gernot Endemann",
+      "pseudonym": "Claes Holmcrantz"
+    },
+    {
+      "rolle": "Sheriff",
+      "sprecher": "Franz-Josef Steffens"
+    },
+    {
+      "rolle": "Tulsa",
+      "sprecher": "Siegfried Wald",
+      "pseudonym": "Klaus Klein"
+    },
+    {
+      "rolle": "Cap",
+      "sprecher": "Joachim Wolff",
+      "pseudonym": "Fritz Wegely"
+    },
+    {
+      "rolle": "Pike",
+      "sprecher": "Franz-Josef Steffens",
+      "pseudonym": "Philip Mehringer"
+    },
+    {
+      "rolle": "Mr. Shaw",
+      "sprecher": "Franz-Josef Steffens"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/023/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/023/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/023/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/023/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/77/07/ad/7707ad56-d0ce-2603-164d-1fab8c7f40ee/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111023021if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/bb/ba/9d/0743213882321.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_023.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-aztekenschwert",
+    "appleMusic": "https://music.apple.com/de/album/1092538233",
+    "spotify": "https://open.spotify.com/intl-de/album/67qFOAxbhNRHEIeOjQ9Zkp",
+    "bookbeat": "https://www.bookbeat.com/de/book/534631",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1BDGU",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XP",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_SJmOMNBOcA9",
+    "deezer": "https://www.deezer.com/de/album/12926348"
+  },
+  "ids": {
+    "dreimetadaten": 23,
+    "appleMusic": "1092538233",
+    "spotify": "67qFOAxbhNRHEIeOjQ9Zkp",
+    "bookbeat": "534631",
+    "amazonMusic": "B01CV1BDGU",
+    "amazon": "B00005Q4XP",
+    "youTubeMusic": "MPREb_SJmOMNBOcA9",
+    "deezer": "12926348"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Es geht hart auf hart",
+          "start": 0,
+          "end": 307133
+        },
+        {
+          "titel": "Feuer!",
+          "start": 307133,
+          "end": 665760
+        },
+        {
+          "titel": "Die Suche beginnt",
+          "start": 665760,
+          "end": 949947
+        },
+        {
+          "titel": "Die alte Landkarte",
+          "start": 949947,
+          "end": 1275560
+        },
+        {
+          "titel": "Der Sheriff waltet seines Amtes",
+          "start": 1275560,
+          "end": 1587587
+        },
+        {
+          "titel": "Entdeckung in der Brandruine",
+          "start": 1587587,
+          "end": 1914053
+        },
+        {
+          "titel": "Das Versteck",
+          "start": 1914053,
+          "end": 2245960
+        },
+        {
+          "titel": "Das Schwert des Cortez",
+          "start": 2245960,
+          "end": 2565680
+        }
+      ]
+    }
+  ]
+}

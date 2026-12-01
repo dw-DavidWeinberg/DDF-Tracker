@@ -1,0 +1,189 @@
+{
+  "nummer": 8,
+  "titel": "und der grüne Geist",
+  "autor": "Robert Arthur",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Merkwürdig, dass an diesem Abend anscheinend nicht nur Peter und Bob zufällig das Haus des längst verstorbenen Mathias Green besichtigen, das abgerissen werden soll. Mehr als merkwürdig, nämlich höchst gruselig, wenn dann plötzlich ein grün schimmernder Geist erscheint, was außer den beiden Detektiven immerhin sechs ausgewachsene Männer (oder waren es sieben?) bezeugen können. Justus dagegen findet den Bericht seiner Freunde weder sehr merkwürdig, noch sehr gruselig, sondern sehr verdächtig – und schon bald stecken die drei ??? in den Ermittlungen zu einem neuen Fall. Bald stellt sich heraus, dass irgendjemand hinter einer wertvollen Perlenkette her ist, die in dem Abbruchhaus gefunden wurde. Sie ist dem Unbekannten sogar eine Entführung wert, wie Peter, Bob und ein neuer Freund am eigenen Leibe zu spüren bekommen. Doch Justus wäre nicht Justus, käme ihm nicht gerade rechtzeitig die rettende Erleuchtung …",
+  "beschreibung": "Merkwürdig, dass an diesem Abend anscheinend nicht nur Peter und Bob zufällig das Haus des längst verstorbenen Mathias Green besichtigen, das abgerissen werden soll. Mehr als merkwürdig, nämlich höchst gruselig, wenn dann plötzlich ein grün schimmernder Geist erscheint, was außer den beiden Detektiven immerhin sechs ausgewachsene Männer (oder waren es sieben?) bezeugen können. Justus dagegen findet den Bericht seiner Freunde weder sehr merkwürdig, noch sehr gruselig, sondern sehr verdächtig – und schon bald stecken die drei ??? in den Ermittlungen zu einem neuen Fall. Bald stellt sich heraus, dass irgendjemand hinter einer wertvollen Perlenkette her ist, die in dem Abbruchhaus gefunden wurde. Sie ist dem Unbekannten sogar eine Entführung wert, wie Peter, Bob und ein neuer Freund am eigenen Leibe zu spüren bekommen. Doch Justus wäre nicht Justus, käme ihm nicht gerade rechtzeitig die rettende Erleuchtung …",
+  "veröffentlichungsdatum": "1979-11-01",
+  "gesamtdauer": 3203720,
+  "kapitel": [
+    {
+      "titel": "Ein Schrei in der Nacht",
+      "start": 0,
+      "end": 334267
+    },
+    {
+      "titel": "Die Geheimniskammer",
+      "start": 334267,
+      "end": 807813
+    },
+    {
+      "titel": "Der Geist kehrt wieder",
+      "start": 807813,
+      "end": 1253213
+    },
+    {
+      "titel": "Ein Pferd geht durch",
+      "start": 1253213,
+      "end": 1600080
+    },
+    {
+      "titel": "Wohin mit den Geisterperlen?",
+      "start": 1600080,
+      "end": 1860920
+    },
+    {
+      "titel": "Das Geheimnis der Geisterperlen",
+      "start": 1860920,
+      "end": 2460773
+    },
+    {
+      "titel": "Justus findet eine Spur",
+      "start": 2460773,
+      "end": 2810333
+    },
+    {
+      "titel": "Die rätselhafte 39",
+      "start": 2810333,
+      "end": 3203720
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Chang",
+      "sprecher": "Torsten Sense"
+    },
+    {
+      "rolle": "Patrick Kenneth",
+      "sprecher": "Wolfgang Kubach"
+    },
+    {
+      "rolle": "Miss Lydia Green",
+      "sprecher": "Marianne Kehlau"
+    },
+    {
+      "rolle": "Harold Carlson",
+      "sprecher": "Peter Kirchberger",
+      "pseudonym": "Alexander Stubbe"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Horst Frank"
+    },
+    {
+      "rolle": "Jensen",
+      "sprecher": "Rolf Mamero"
+    },
+    {
+      "rolle": "Won",
+      "sprecher": "Ernst von Klipstein",
+      "pseudonym": "Victor Bernard"
+    },
+    {
+      "rolle": "Wongs Diener",
+      "sprecher": "Karl-Ulrich Meves"
+    },
+    {
+      "rolle": "Li",
+      "sprecher": "Renate Pichler"
+    },
+    {
+      "rolle": "Männer bei Greens Haus",
+      "sprecher": "Reiner Brönneke, Gernot Endemann"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Peter Buchholz"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/008/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/008/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/008/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/008/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music22/v4/63/98/91/639891fc-8d20-3c32-78a9-5f12e7919932/source",
+    "cover_kosmos": "http://web.archive.org/web/20220123153428if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/1b/d3/1c/0743213880822.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_008.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-grune-geist",
+    "appleMusic": "https://music.apple.com/de/album/1092538504",
+    "spotify": "https://open.spotify.com/intl-de/album/6MRsf5IcfqJIogaNqtESnh",
+    "bookbeat": "https://www.bookbeat.com/de/book/534694",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1DCNW",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4X7",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_o7lnsCv7pdf",
+    "deezer": "https://www.deezer.com/de/album/12761840"
+  },
+  "ids": {
+    "dreimetadaten": 8,
+    "appleMusic": "1092538504",
+    "spotify": "6MRsf5IcfqJIogaNqtESnh",
+    "bookbeat": "534694",
+    "amazonMusic": "B01CV1DCNW",
+    "amazon": "B00005Q4X7",
+    "youTubeMusic": "MPREb_o7lnsCv7pdf",
+    "deezer": "12761840"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein Schrei in der Nacht",
+          "start": 0,
+          "end": 334267
+        },
+        {
+          "titel": "Die Geheimniskammer",
+          "start": 334267,
+          "end": 807813
+        },
+        {
+          "titel": "Der Geist kehrt wieder",
+          "start": 807813,
+          "end": 1253213
+        },
+        {
+          "titel": "Ein Pferd geht durch",
+          "start": 1253213,
+          "end": 1600080
+        },
+        {
+          "titel": "Wohin mit den Geisterperlen?",
+          "start": 1600080,
+          "end": 1860920
+        },
+        {
+          "titel": "Das Geheimnis der Geisterperlen",
+          "start": 1860920,
+          "end": 2460773
+        },
+        {
+          "titel": "Justus findet eine Spur",
+          "start": 2460773,
+          "end": 2810333
+        },
+        {
+          "titel": "Die rätselhafte 39",
+          "start": 2810333,
+          "end": 3203720
+        }
+      ]
+    }
+  ]
+}

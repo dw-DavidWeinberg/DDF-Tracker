@@ -1,0 +1,436 @@
+{
+  "nummer": 200,
+  "titel": "Feuriges Auge",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Justus Jonas ist verschwunden!\nWährend Peter und Bob den Ersten Detektiv verzweifelt suchen, stolpern sie über Spuren aus ihrer eigenen Vergangenheit. Haben die drei ??? vor Jahren den \"Fluch des Rubins\" wirklich gebannt und hat Justus' Verschwinden etwas mit diesem längst zu den Akten gelegten Fall um den mysteriösen Edelstein zu tun? Schnell steht fest, dass das Feurige Auge mehr Geheimnisse birgt, als die drei ??? ahnen können …",
+  "beschreibung": "Justus Jonas ist verschwunden!\nWährend Peter und Bob den Ersten Detektiv verzweifelt suchen, stolpern sie über Spuren aus ihrer eigenen Vergangenheit. Haben die drei ??? vor Jahren den \"Fluch des Rubins\" wirklich gebannt und hat Justus' Verschwinden etwas mit diesem längst zu den Akten gelegten Fall um den mysteriösen Edelstein zu tun? Schnell steht fest, dass das Feurige Auge mehr Geheimnisse birgt, als die drei ??? ahnen können …",
+  "veröffentlichungsdatum": "2019-07-19",
+  "gesamtdauer": 17712107,
+  "kapitel": [
+    {
+      "titel": "Ohne Ausweg",
+      "start": 0,
+      "end": 641493
+    },
+    {
+      "titel": "\"Hilfe!\"",
+      "start": 641493,
+      "end": 1326867
+    },
+    {
+      "titel": "Leute verschwinden",
+      "start": 1326867,
+      "end": 2030093
+    },
+    {
+      "titel": "Aus Bobs Archiv",
+      "start": 2030093,
+      "end": 2717587
+    },
+    {
+      "titel": "Überfall",
+      "start": 2717587,
+      "end": 3376480
+    },
+    {
+      "titel": "Der Blick der blauen Gottheit",
+      "start": 3376480,
+      "end": 4340627
+    },
+    {
+      "titel": "Geheimagent Blake Turner",
+      "start": 4340627,
+      "end": 5171707
+    },
+    {
+      "titel": "Whites Geheimnisse",
+      "start": 5171707,
+      "end": 5920907
+    },
+    {
+      "titel": "Es piept",
+      "start": 5920907,
+      "end": 6316427
+    },
+    {
+      "titel": "Besuch aus der Vergangenheit",
+      "start": 6316427,
+      "end": 7051413
+    },
+    {
+      "titel": "Nächtliche Verfolgung",
+      "start": 7051413,
+      "end": 7736000
+    },
+    {
+      "titel": "Befreiung",
+      "start": 7736000,
+      "end": 8614147
+    },
+    {
+      "titel": "Im Kerker",
+      "start": 8614147,
+      "end": 9831067
+    },
+    {
+      "titel": "Das rote Leuchten",
+      "start": 9831067,
+      "end": 10357053
+    },
+    {
+      "titel": "Nach Dalton",
+      "start": 10357053,
+      "end": 10997640
+    },
+    {
+      "titel": "Licht und Dunkelheit",
+      "start": 10997640,
+      "end": 11785053
+    },
+    {
+      "titel": "Entkommen!",
+      "start": 11785053,
+      "end": 12325333
+    },
+    {
+      "titel": "Das 13. Buch",
+      "start": 12325333,
+      "end": 13056840
+    },
+    {
+      "titel": "Horatios Geheimnis",
+      "start": 13056840,
+      "end": 13782333
+    },
+    {
+      "titel": "Gold und Edelsteine",
+      "start": 13782333,
+      "end": 14491440
+    },
+    {
+      "titel": "Pleshiwar",
+      "start": 14491440,
+      "end": 15419147
+    },
+    {
+      "titel": "Der Elefantenkopf",
+      "start": 15419147,
+      "end": 15926467
+    },
+    {
+      "titel": "Das Feurige Auge",
+      "start": 15926467,
+      "end": 16969160
+    },
+    {
+      "titel": "Berg ohne Wiederkehr",
+      "start": 16969160,
+      "end": 17712107
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Off-Sprecher",
+      "sprecher": "Udo Schenk"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Timothy",
+      "sprecher": "Peter Buchholz"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Rüdiger Schulzki"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    },
+    {
+      "rolle": "Rubbish George",
+      "sprecher": "Hans Peter Korff"
+    },
+    {
+      "rolle": "Vikram",
+      "sprecher": "Michael Deffert"
+    },
+    {
+      "rolle": "Bonnie Newman",
+      "sprecher": "Carla Becker"
+    },
+    {
+      "rolle": "Mr. August",
+      "sprecher": "Carlo von Tiedemann"
+    },
+    {
+      "rolle": "Gus August",
+      "sprecher": "Stephan Chrzescinski"
+    },
+    {
+      "rolle": "Helena",
+      "sprecher": "Neda Rahmanian"
+    },
+    {
+      "rolle": "Mr. Anderson",
+      "sprecher": "Hubertus Meyer-Burckhardt"
+    },
+    {
+      "rolle": "Gabriel White",
+      "sprecher": "Till Hagen"
+    },
+    {
+      "rolle": "Solomon Charles",
+      "sprecher": "Jürgen Thormann"
+    },
+    {
+      "rolle": "Mr. Dwiggins",
+      "sprecher": "Hanns-Jörg Krumpholz"
+    },
+    {
+      "rolle": "Mr. Randur",
+      "sprecher": "Eckart Dux"
+    },
+    {
+      "rolle": "Beaver",
+      "sprecher": "Peter Franke"
+    },
+    {
+      "rolle": "Jariwala",
+      "sprecher": "Till Demtrøder"
+    },
+    {
+      "rolle": "Shakrabati",
+      "sprecher": "Sonny Pathak"
+    },
+    {
+      "rolle": "Shekinah",
+      "sprecher": "Madeleine Weingart"
+    },
+    {
+      "rolle": "Nachtwächter",
+      "sprecher": "Wolfgang Häntsch"
+    },
+    {
+      "rolle": "Maria",
+      "sprecher": "Caroline Kiesewetter"
+    },
+    {
+      "rolle": "Bruce",
+      "sprecher": "Michael Lott"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Marcel Saibert"
+    },
+    {
+      "rolle": "Officer",
+      "sprecher": "Helge Halvé"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/200/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/200/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/200/artwork.webp",
+    "artwork2": [
+      "http://dreimetadaten.de/data/Serie/200/artwork2.webp",
+      "http://dreimetadaten.de/data/Serie/200/artwork3.webp",
+      "http://dreimetadaten.de/data/Serie/200/artwork4.webp",
+      "http://dreimetadaten.de/data/Serie/200/artwork5.webp",
+      "http://dreimetadaten.de/data/Serie/200/artwork6.webp"
+    ],
+    "cover": "http://dreimetadaten.de/data/Serie/200/cover.png",
+    "cover2": [
+      "http://dreimetadaten.de/data/Serie/200/cover2.png",
+      "http://dreimetadaten.de/data/Serie/200/cover3.png",
+      "http://dreimetadaten.de/data/Serie/200/cover4.png",
+      "http://dreimetadaten.de/data/Serie/200/cover5.png",
+      "http://dreimetadaten.de/data/Serie/200/cover6.png"
+    ],
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music123/v4/cc/f3/30/ccf3301d-50d4-1ebc-99f8-32fae788aeb7/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_200.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/feuriges-auge",
+    "appleMusic": "https://music.apple.com/de/album/1462398864",
+    "spotify": "https://open.spotify.com/intl-de/album/09Ckx1JLgPsQHHGuSIt2j3",
+    "bookbeat": "https://www.bookbeat.com/de/book/534865",
+    "amazonMusic": "https://music.amazon.de/albums/B07RF8FSNS",
+    "amazon": "https://www.amazon.de/gp/product/B07RP4V3JM",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_IwhrCEOD8VK",
+    "deezer": "https://www.deezer.com/de/album/99919292"
+  },
+  "ids": {
+    "dreimetadaten": 272,
+    "appleMusic": "1462398864",
+    "spotify": "09Ckx1JLgPsQHHGuSIt2j3",
+    "bookbeat": "534865",
+    "amazonMusic": "B07RF8FSNS",
+    "amazon": "B07RP4V3JM",
+    "youTubeMusic": "MPREb_IwhrCEOD8VK",
+    "deezer": "99919292"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ohne Ausweg",
+          "start": 0,
+          "end": 641493
+        },
+        {
+          "titel": "\"Hilfe!\"",
+          "start": 641493,
+          "end": 1326867
+        },
+        {
+          "titel": "Leute verschwinden",
+          "start": 1326867,
+          "end": 2030093
+        },
+        {
+          "titel": "Aus Bobs Archiv",
+          "start": 2030093,
+          "end": 2717587
+        },
+        {
+          "titel": "Überfall",
+          "start": 2717587,
+          "end": 3376480
+        },
+        {
+          "titel": "Der Blick der blauen Gottheit",
+          "start": 3376480,
+          "end": 4340627
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/200/rip_log1.txt"
+    },
+    {
+      "tracks": [
+        {
+          "titel": "Geheimagent Blake Turner",
+          "start": 0,
+          "end": 831080
+        },
+        {
+          "titel": "Whites Geheimnisse",
+          "start": 831080,
+          "end": 1580280
+        },
+        {
+          "titel": "Es piept",
+          "start": 1580280,
+          "end": 1975800
+        },
+        {
+          "titel": "Besuch aus der Vergangenheit",
+          "start": 1975800,
+          "end": 2710786
+        },
+        {
+          "titel": "Nächtliche Verfolgung",
+          "start": 2710786,
+          "end": 3395373
+        },
+        {
+          "titel": "Befreiung",
+          "start": 3395373,
+          "end": 4273520
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/200/rip_log2.txt"
+    },
+    {
+      "tracks": [
+        {
+          "titel": "Im Kerker",
+          "start": 0,
+          "end": 1216920
+        },
+        {
+          "titel": "Das rote Leuchten",
+          "start": 1216920,
+          "end": 1742906
+        },
+        {
+          "titel": "Nach Dalton",
+          "start": 1742906,
+          "end": 2383493
+        },
+        {
+          "titel": "Licht und Dunkelheit",
+          "start": 2383493,
+          "end": 3170906
+        },
+        {
+          "titel": "Entkommen!",
+          "start": 3170906,
+          "end": 3711186
+        },
+        {
+          "titel": "Das 13. Buch",
+          "start": 3711186,
+          "end": 4442693
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/200/rip_log3.txt"
+    },
+    {
+      "tracks": [
+        {
+          "titel": "Horatios Geheimnis",
+          "start": 0,
+          "end": 725493
+        },
+        {
+          "titel": "Gold und Edelsteine",
+          "start": 725493,
+          "end": 1434600
+        },
+        {
+          "titel": "Pleshiwar",
+          "start": 1434600,
+          "end": 2362307
+        },
+        {
+          "titel": "Der Elefantenkopf",
+          "start": 2362307,
+          "end": 2869627
+        },
+        {
+          "titel": "Das Feurige Auge",
+          "start": 2869627,
+          "end": 3912320
+        },
+        {
+          "titel": "Berg ohne Wiederkehr",
+          "start": 3912320,
+          "end": 4655267
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/200/rip_log4.txt"
+    }
+  ]
+}

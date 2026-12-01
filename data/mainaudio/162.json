@@ -1,0 +1,210 @@
+{
+  "nummer": 162,
+  "titel": "und der schreiende Nebel",
+  "autor": "Hendrik Buchna",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Als die drei ??? Post von einem alten Bekannten erhalten, ahnen sie noch nicht, was für ein gefährliches Abenteuer sie erwartet. Der rätselhafte Hilferuf führt sie mitten in die Einöde von South Dakota. Dort werden sie Zeugen unfassbarer Ereignisse, die eine abgelegene Prärie-Ortschaft heimsuchen. Welches dunkle Geheimnis steckt hinter dem unheimlichen Nebel, der die Einwohner in Angst und Schrecken versetzt? Und was hat es mit den grässlichen Schreien auf sich, die immer wieder aus den weißen Schwaden dringen? Die drei Detektive nehmen die Ermittlungen auf – und geraten selbst in die Fänge des Nebels …",
+  "beschreibung": "Als die drei ??? Post von einem alten Bekannten erhalten, ahnen sie noch nicht, was für ein gefährliches Abenteuer sie erwartet. Der rätselhafte Hilferuf führt sie mitten in die Einöde von South Dakota. Dort werden sie Zeugen unfassbarer Ereignisse, die eine abgelegene Prärie-Ortschaft heimsuchen. Welches dunkle Geheimnis steckt hinter dem unheimlichen Nebel, der die Einwohner in Angst und Schrecken versetzt? Und was hat es mit den grässlichen Schreien auf sich, die immer wieder aus den weißen Schwaden dringen? Die drei Detektive nehmen die Ermittlungen auf – und geraten selbst in die Fänge des Nebels …",
+  "veröffentlichungsdatum": "2013-07-12",
+  "gesamtdauer": 4365707,
+  "kapitel": [
+    {
+      "titel": "Warnung aus South Dakota",
+      "start": 0,
+      "end": 474747
+    },
+    {
+      "titel": "Fort Stockburn",
+      "start": 474747,
+      "end": 663840
+    },
+    {
+      "titel": "Phase 1",
+      "start": 663840,
+      "end": 954333
+    },
+    {
+      "titel": "Fremde unerwünscht",
+      "start": 954333,
+      "end": 1567147
+    },
+    {
+      "titel": "Phase 2",
+      "start": 1567147,
+      "end": 1771973
+    },
+    {
+      "titel": "Dem Grauen auf der Spur",
+      "start": 1771973,
+      "end": 2055200
+    },
+    {
+      "titel": "Schwierige Recherchen",
+      "start": 2055200,
+      "end": 2439800
+    },
+    {
+      "titel": "Die große Bedrohung",
+      "start": 2439800,
+      "end": 2745893
+    },
+    {
+      "titel": "Schatten der Vergangenheit",
+      "start": 2745893,
+      "end": 3128360
+    },
+    {
+      "titel": "Furcht und Hoffnung",
+      "start": 3128360,
+      "end": 3613520
+    },
+    {
+      "titel": "Der Nebel lichtet sich",
+      "start": 3613520,
+      "end": 4365707
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Prof. Arnold Brewster",
+      "sprecher": "Horst Naumann"
+    },
+    {
+      "rolle": "Miss Daggett",
+      "sprecher": "Ingeborg Christiansen"
+    },
+    {
+      "rolle": "Hold",
+      "sprecher": "Christian Rode"
+    },
+    {
+      "rolle": "Hank Tornby",
+      "sprecher": "Edgar Hoppe"
+    },
+    {
+      "rolle": "Mike Cobble",
+      "sprecher": "Gordon Piedesack"
+    },
+    {
+      "rolle": "Martin Ishniak",
+      "sprecher": "Erkki Hopf"
+    },
+    {
+      "rolle": "Samuel Cobble",
+      "sprecher": "Eckart Dux"
+    },
+    {
+      "rolle": "William Prescott",
+      "sprecher": "Eberhard Haar"
+    },
+    {
+      "rolle": "Jim Sesto",
+      "sprecher": "Gustav-Adolph Artz"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/162/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/162/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/162/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/162/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/a3/37/c9/a337c9f9-455b-d36a-5431-c336dd4a4552/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111212302if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/70/82/91/0887254003229.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_162.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-schreiende-nebel",
+    "appleMusic": "https://music.apple.com/de/album/1149330399",
+    "spotify": "https://open.spotify.com/intl-de/album/7beppYTqtHAEPKoXyodssF",
+    "bookbeat": "https://www.bookbeat.com/de/book/534800",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGWSJG",
+    "amazon": "https://www.amazon.de/gp/product/B00CJPRI5E",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_Ia1xixURwDy",
+    "deezer": "https://www.deezer.com/de/album/14466692"
+  },
+  "ids": {
+    "dreimetadaten": 203,
+    "appleMusic": "1149330399",
+    "spotify": "7beppYTqtHAEPKoXyodssF",
+    "bookbeat": "534800",
+    "amazonMusic": "B01HQGWSJG",
+    "amazon": "B00CJPRI5E",
+    "youTubeMusic": "MPREb_Ia1xixURwDy",
+    "deezer": "14466692"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Warnung aus South Dakota",
+          "start": 0,
+          "end": 474747
+        },
+        {
+          "titel": "Fort Stockburn",
+          "start": 474747,
+          "end": 663840
+        },
+        {
+          "titel": "Phase 1",
+          "start": 663840,
+          "end": 954333
+        },
+        {
+          "titel": "Fremde unerwünscht",
+          "start": 954333,
+          "end": 1567147
+        },
+        {
+          "titel": "Phase 2",
+          "start": 1567147,
+          "end": 1771973
+        },
+        {
+          "titel": "Dem Grauen auf der Spur",
+          "start": 1771973,
+          "end": 2055200
+        },
+        {
+          "titel": "Schwierige Recherchen",
+          "start": 2055200,
+          "end": 2439800
+        },
+        {
+          "titel": "Die große Bedrohung",
+          "start": 2439800,
+          "end": 2745893
+        },
+        {
+          "titel": "Schatten der Vergangenheit",
+          "start": 2745893,
+          "end": 3128360
+        },
+        {
+          "titel": "Furcht und Hoffnung",
+          "start": 3128360,
+          "end": 3613520
+        },
+        {
+          "titel": "Der Nebel lichtet sich",
+          "start": 3613520,
+          "end": 4365707
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/162/rip_log.txt"
+    }
+  ]
+}

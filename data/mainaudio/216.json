@@ -1,0 +1,185 @@
+{
+  "nummer": 216,
+  "titel": "Die Schwingen des Unheils",
+  "autor": "Hendrik Buchna",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "XFLR-7 – ein geheimes Forschungsprojekt – ist in Gefahr! Unbekannte Gangster scheinen den Diebstahl der geheimen Unterlagen zu planen, doch der einzige Zeuge, den Justus, Peter und Bob befragen können, ist ein Halsbandsittich namens Huxley. Damit die Konstruktionspläne von XFLR-7 nicht in die falschen Hände geraten, müssen die drei ??? ihr Können unter Beweis stellen. Werden die Detektive das Geheimprojekt retten?",
+  "beschreibung": "XFLR-7 – ein geheimes Forschungsprojekt – ist in Gefahr! Unbekannte Gangster scheinen den Diebstahl der geheimen Unterlagen zu planen, doch der einzige Zeuge, den Justus, Peter und Bob befragen können, ist ein Halsbandsittich namens Huxley. Damit die Konstruktionspläne von XFLR-7 nicht in die falschen Hände geraten, müssen die drei ??? ihr Können unter Beweis stellen. Werden die Detektive das Geheimprojekt retten?",
+  "veröffentlichungsdatum": "2022-05-27",
+  "gesamtdauer": 3884267,
+  "kapitel": [
+    {
+      "titel": "XFLR-7",
+      "start": 0,
+      "end": 609813
+    },
+    {
+      "titel": "Suche nach einer Melodie",
+      "start": 609813,
+      "end": 1059640
+    },
+    {
+      "titel": "In Feindes Hand",
+      "start": 1059640,
+      "end": 1366147
+    },
+    {
+      "titel": "Heimlichtuerei",
+      "start": 1366147,
+      "end": 1939253
+    },
+    {
+      "titel": "Gefesselt",
+      "start": 1939253,
+      "end": 2317253
+    },
+    {
+      "titel": "Bob will Ärger",
+      "start": 2317253,
+      "end": 2781707
+    },
+    {
+      "titel": "Tödliche Flut",
+      "start": 2781707,
+      "end": 3240027
+    },
+    {
+      "titel": "Ablenkungsmanöver",
+      "start": 3240027,
+      "end": 3515293
+    },
+    {
+      "titel": "In der Schusslinie",
+      "start": 3515293,
+      "end": 3884267
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Kendra Bowman",
+      "sprecher": "Sandra Schwittau"
+    },
+    {
+      "rolle": "Huxley, Sittich",
+      "sprecher": "Achim Buch"
+    },
+    {
+      "rolle": "Matt",
+      "sprecher": "Manfred Liptow"
+    },
+    {
+      "rolle": "Carol",
+      "sprecher": "Gerlinde Dillge"
+    },
+    {
+      "rolle": "Trevor",
+      "sprecher": "Peter Kaempfe"
+    },
+    {
+      "rolle": "Officer",
+      "sprecher": "Torsten Münchow"
+    },
+    {
+      "rolle": "Reginald",
+      "sprecher": "Malte Janßen"
+    },
+    {
+      "rolle": "Blacky",
+      "sprecher": "Heikedine Körting"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/216/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/216/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/216/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/216/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music126/v4/eb/74/2f/eb742faa-8677-eded-4d52-fa45dbf62e8c/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/01_ab_213/01_ddf_216_cover_digital.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-schwingen-des-unheils",
+    "appleMusic": "https://music.apple.com/de/album/1612467355",
+    "spotify": "https://open.spotify.com/intl-de/album/2BkEUZY7Da7bqlUjmMA2Cq",
+    "bookbeat": "https://www.bookbeat.com/de/book/662396",
+    "amazonMusic": "https://music.amazon.de/albums/B09TXT7KPS",
+    "amazon": "https://www.amazon.de/gp/product/B09QFG5258",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_rIGIM1J0KZn",
+    "deezer": "https://www.deezer.com/de/album/299854567"
+  },
+  "ids": {
+    "dreimetadaten": 292,
+    "appleMusic": "1612467355",
+    "spotify": "2BkEUZY7Da7bqlUjmMA2Cq",
+    "bookbeat": "662396",
+    "amazonMusic": "B09TXT7KPS",
+    "amazon": "B09QFG5258",
+    "youTubeMusic": "MPREb_rIGIM1J0KZn",
+    "deezer": "299854567"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "XFLR-7",
+          "start": 0,
+          "end": 609813
+        },
+        {
+          "titel": "Suche nach einer Melodie",
+          "start": 609813,
+          "end": 1059640
+        },
+        {
+          "titel": "In Feindes Hand",
+          "start": 1059640,
+          "end": 1366147
+        },
+        {
+          "titel": "Heimlichtuerei",
+          "start": 1366147,
+          "end": 1939253
+        },
+        {
+          "titel": "Gefesselt",
+          "start": 1939253,
+          "end": 2317253
+        },
+        {
+          "titel": "Bob will Ärger",
+          "start": 2317253,
+          "end": 2781707
+        },
+        {
+          "titel": "Tödliche Flut",
+          "start": 2781707,
+          "end": 3240027
+        },
+        {
+          "titel": "Ablenkungsmanöver",
+          "start": 3240027,
+          "end": 3515293
+        },
+        {
+          "titel": "In der Schusslinie",
+          "start": 3515293,
+          "end": 3884267
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/216/rip_log.txt"
+    }
+  ]
+}

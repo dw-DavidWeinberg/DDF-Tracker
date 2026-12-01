@@ -1,0 +1,152 @@
+{
+  "nummer": 86,
+  "titel": "Nacht in Angst",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Freitag abend, 20:25 Uhr, Steadman-Museum, Los Angeles: Mr. Peacock, der freundliche, aber schusselige Museums-Direktor, betritt mit Justus, Peter und Bob das Gebäude. In wenigen Minuten werden die drei Detektive exklusiv den wertvollsten Diamanten der Welt sehen: das berühmte \"Feuer des Mondes\".\n20:28 Uhr: Im Museum gehen die Lichter aus. Stromausfall? Sabotage?\n20:30 Uhr: Fünf Gangster dringen in das Museum ein. Kurze Zeit später befinden sich Mr. Peacock und die drei ??? in ihrer Gewalt.\nDie Verbrecher wollen den Diamanten und sie sind bereit, dafür über Leichen zu gehen.",
+  "beschreibung": "Freitag abend, 20:25 Uhr, Steadman-Museum, Los Angeles: Mr. Peacock, der freundliche, aber schusselige Museums-Direktor, betritt mit Justus, Peter und Bob das Gebäude. In wenigen Minuten werden die drei Detektive exklusiv den wertvollsten Diamanten der Welt sehen: das berühmte \"Feuer des Mondes\".\n20:28 Uhr: Im Museum gehen die Lichter aus. Stromausfall? Sabotage?\n20:30 Uhr: Fünf Gangster dringen in das Museum ein. Kurze Zeit später befinden sich Mr. Peacock und die drei ??? in ihrer Gewalt.\nDie Verbrecher wollen den Diamanten und sie sind bereit, dafür über Leichen zu gehen.",
+  "veröffentlichungsdatum": "1999-08-09",
+  "gesamtdauer": 3457213,
+  "kapitel": [
+    {
+      "titel": "20:28 Uhr – Stromausfall",
+      "start": 0,
+      "end": 708707
+    },
+    {
+      "titel": "21:01 Uhr – Erwischt",
+      "start": 708707,
+      "end": 1014947
+    },
+    {
+      "titel": "21:47 Uhr – Lauschangriff",
+      "start": 1014947,
+      "end": 1727107
+    },
+    {
+      "titel": "22:36 Uhr – Das Geheimnis des Nachtwächters",
+      "start": 1727107,
+      "end": 2250627
+    },
+    {
+      "titel": "23:07 Uhr – Nichts als die Wahrheit",
+      "start": 2250627,
+      "end": 2726040
+    },
+    {
+      "titel": "00:00 Uhr – Enthüllung um Mitternacht",
+      "start": 2726040,
+      "end": 3457213
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Morton",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Mr. Peacock, Museumsdirektor",
+      "sprecher": "Helmut Ahner"
+    },
+    {
+      "rolle": "Alpha",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Beth",
+      "sprecher": "Katja Brügger"
+    },
+    {
+      "rolle": "Ernie",
+      "sprecher": "Wolfgang Hartmann"
+    },
+    {
+      "rolle": "Dog",
+      "sprecher": "Niko Minninger"
+    },
+    {
+      "rolle": "Ceewee",
+      "sprecher": "Michael Quiatkowsky"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/086/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/086/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/086/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/086/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music18/v4/4b/bf/24/4bbf241b-b0e4-cd3e-02bc-2095b94850ba/source",
+    "cover_kosmos": "http://web.archive.org/web/20220123153402if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/2d/6b/46/0743216568727.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_086.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-drei-86-nacht-in-angst",
+    "appleMusic": "https://music.apple.com/de/album/1112972382",
+    "spotify": "https://open.spotify.com/intl-de/album/4uF9MjchYgq5jjPi5x5YZy",
+    "bookbeat": "https://www.bookbeat.com/de/book/534739",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIM9686",
+    "amazon": "https://www.amazon.de/gp/product/B00002DFKR",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_MqR92Ip7xmT",
+    "deezer": "https://www.deezer.com/de/album/13638436"
+  },
+  "ids": {
+    "dreimetadaten": 86,
+    "appleMusic": "1112972382",
+    "spotify": "4uF9MjchYgq5jjPi5x5YZy",
+    "bookbeat": "534739",
+    "amazonMusic": "B01FIM9686",
+    "amazon": "B00002DFKR",
+    "youTubeMusic": "MPREb_MqR92Ip7xmT",
+    "deezer": "13638436"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "20:28 Uhr – Stromausfall",
+          "start": 0,
+          "end": 708707
+        },
+        {
+          "titel": "21:01 Uhr – Erwischt",
+          "start": 708707,
+          "end": 1014947
+        },
+        {
+          "titel": "21:47 Uhr – Lauschangriff",
+          "start": 1014947,
+          "end": 1727107
+        },
+        {
+          "titel": "22:36 Uhr – Das Geheimnis des Nachtwächters",
+          "start": 1727107,
+          "end": 2250627
+        },
+        {
+          "titel": "23:07 Uhr – Nichts als die Wahrheit",
+          "start": 2250627,
+          "end": 2726040
+        },
+        {
+          "titel": "00:00 Uhr – Enthüllung um Mitternacht",
+          "start": 2726040,
+          "end": 3457213
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/086/rip_log.txt"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "nummer": 81,
+  "titel": "Verdeckte Fouls",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Erfolgreiche Wochen liegen hinter einem deutschen Fußball-Team. Nun wollen sich die Spieler unter der Sonne Kaliforniens auf die Rückrunde vorbereiten. Aber schon bald wird die Harmonie durch merkwürdige Vorgänge erschüttert: Ein Unbekannter treibt in den Mannschaftsräumen sein böses Spiel. Welches Ziel verfolgt er mit dem Zerschneiden von Trikots und dem Aufsprayen geheimnisvoller Symbole? Die drei ??? nehmen die Ermittlungen auf.",
+  "beschreibung": "Erfolgreiche Wochen liegen hinter einem deutschen Fußball-Team. Nun wollen sich die Spieler unter der Sonne Kaliforniens auf die Rückrunde vorbereiten. Aber schon bald wird die Harmonie durch merkwürdige Vorgänge erschüttert: Ein Unbekannter treibt in den Mannschaftsräumen sein böses Spiel. Welches Ziel verfolgt er mit dem Zerschneiden von Trikots und dem Aufsprayen geheimnisvoller Symbole? Die drei ??? nehmen die Ermittlungen auf.",
+  "veröffentlichungsdatum": "1998-06-08",
+  "gesamtdauer": 2983827,
+  "kapitel": [
+    {
+      "titel": "Ein merkwürdiger Streich",
+      "start": 0,
+      "end": 495307
+    },
+    {
+      "titel": "Verdeckte Fouls",
+      "start": 495307,
+      "end": 1040640
+    },
+    {
+      "titel": "Der verschwundene Bruder",
+      "start": 1040640,
+      "end": 1485880
+    },
+    {
+      "titel": "Kellys Entdeckung",
+      "start": 1485880,
+      "end": 2043000
+    },
+    {
+      "titel": "Die Detektive gehen in die Offensive",
+      "start": 2043000,
+      "end": 2540480
+    },
+    {
+      "titel": "Foules Spiel",
+      "start": 2540480,
+      "end": 2983827
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Kelly Madigan",
+      "sprecher": "Juliane Szalay"
+    },
+    {
+      "rolle": "DaElba",
+      "sprecher": "Ozanan Rocha"
+    },
+    {
+      "rolle": "Alberto",
+      "sprecher": "Antonio Luz"
+    },
+    {
+      "rolle": "Mr. Toll",
+      "sprecher": "Balduin Baas"
+    },
+    {
+      "rolle": "Franke",
+      "sprecher": "Wolfgang Noack"
+    },
+    {
+      "rolle": "Mr. Andrews",
+      "sprecher": "Günter König"
+    },
+    {
+      "rolle": "Mr. Burt",
+      "sprecher": "Gerd Baltus"
+    },
+    {
+      "rolle": "Boris",
+      "sprecher": "Carlos Goiach"
+    },
+    {
+      "rolle": "Blacky",
+      "sprecher": "Heikedine Körting"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/081/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/081/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/081/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/081/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/ae/c5/9e/aec59ec2-7f1a-70f8-6f7d-9c2c0a11f067/source",
+    "cover_kosmos": "http://web.archive.org/web/20220114180128if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/a8/64/09/0743215476320.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_081.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/verdeckte-fouls",
+    "appleMusic": "https://music.apple.com/de/album/1112967702",
+    "spotify": "https://open.spotify.com/intl-de/album/2s5u6hCaMpTIvZtBRvQzha",
+    "bookbeat": "https://www.bookbeat.com/de/book/534653",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIMAUKO",
+    "amazon": "https://www.amazon.de/gp/product/B000024B03",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_MeygzPs9ST6",
+    "deezer": "https://www.deezer.com/de/album/13585833"
+  },
+  "ids": {
+    "dreimetadaten": 81,
+    "appleMusic": "1112967702",
+    "spotify": "2s5u6hCaMpTIvZtBRvQzha",
+    "bookbeat": "534653",
+    "amazonMusic": "B01FIMAUKO",
+    "amazon": "B000024B03",
+    "youTubeMusic": "MPREb_MeygzPs9ST6",
+    "deezer": "13585833"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein merkwürdiger Streich",
+          "start": 0,
+          "end": 495307
+        },
+        {
+          "titel": "Verdeckte Fouls",
+          "start": 495307,
+          "end": 1040640
+        },
+        {
+          "titel": "Der verschwundene Bruder",
+          "start": 1040640,
+          "end": 1485880
+        },
+        {
+          "titel": "Kellys Entdeckung",
+          "start": 1485880,
+          "end": 2043000
+        },
+        {
+          "titel": "Die Detektive gehen in die Offensive",
+          "start": 2043000,
+          "end": 2540480
+        },
+        {
+          "titel": "Foules Spiel",
+          "start": 2540480,
+          "end": 2983827
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/081/rip_log.txt"
+    }
+  ]
+}

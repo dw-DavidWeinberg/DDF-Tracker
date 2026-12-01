@@ -1,0 +1,244 @@
+{
+  "nummer": 152,
+  "titel": "Skateboardfieber",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Ein riesiges Skatertreffen findet in Rocky Beach statt. In der Stadt ist die Hölle los, und das nicht nur wegen des Skating-Events: Eine Reihe zwielichtiger Gestalten treibt sich in der Gegend herum, es fallen Schüsse, und niemand weiß genau, wer auf welcher Seite steht.\nEin alter Fall der drei ??? spielt auf einmal wieder eine wichtige Rolle. Und ohne die Hilfe ihrer alten und neuen Freunde könnte dies der letzte Fall für einen der drei Detektive werden …",
+  "beschreibung": "Ein riesiges Skatertreffen findet in Rocky Beach statt. In der Stadt ist die Hölle los, und das nicht nur wegen des Skating-Events: Eine Reihe zwielichtiger Gestalten treibt sich in der Gegend herum, es fallen Schüsse, und niemand weiß genau, wer auf welcher Seite steht.\nEin alter Fall der drei ??? spielt auf einmal wieder eine wichtige Rolle. Und ohne die Hilfe ihrer alten und neuen Freunde könnte dies der letzte Fall für einen der drei Detektive werden …",
+  "veröffentlichungsdatum": "2012-03-02",
+  "gesamtdauer": 3374867,
+  "kapitel": [
+    {
+      "titel": "Auf der Flucht",
+      "start": 0,
+      "end": 508827
+    },
+    {
+      "titel": "Erwischt",
+      "start": 508827,
+      "end": 708733
+    },
+    {
+      "titel": "Gestohlene Kamera",
+      "start": 708733,
+      "end": 957680
+    },
+    {
+      "titel": "Ein alter Fall",
+      "start": 957680,
+      "end": 1240053
+    },
+    {
+      "titel": "Das Verhör",
+      "start": 1240053,
+      "end": 1685000
+    },
+    {
+      "titel": "Niemandsland",
+      "start": 1685000,
+      "end": 2008773
+    },
+    {
+      "titel": "Alles auf eine Karte",
+      "start": 2008773,
+      "end": 2365853
+    },
+    {
+      "titel": "Verblüffung",
+      "start": 2365853,
+      "end": 2466347
+    },
+    {
+      "titel": "Auf Hippie-Tour",
+      "start": 2466347,
+      "end": 2586800
+    },
+    {
+      "titel": "Wiedersehen",
+      "start": 2586800,
+      "end": 2850880
+    },
+    {
+      "titel": "Doppelagent",
+      "start": 2850880,
+      "end": 3027013
+    },
+    {
+      "titel": "Fröhlich vereint",
+      "start": 3027013,
+      "end": 3374867
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Bert Young",
+      "sprecher": "Horst Stark"
+    },
+    {
+      "rolle": "Mrs. Johnson",
+      "sprecher": "Gabriele Libbach"
+    },
+    {
+      "rolle": "Chapman",
+      "sprecher": "Sascha Rotermund"
+    },
+    {
+      "rolle": "Tony",
+      "sprecher": "Reent Reins"
+    },
+    {
+      "rolle": "Blake",
+      "sprecher": "Wolfgang Rositzka"
+    },
+    {
+      "rolle": "Mr. Andrews",
+      "sprecher": "Henry König"
+    },
+    {
+      "rolle": "Rubbish George",
+      "sprecher": "Utz Richter"
+    },
+    {
+      "rolle": "Mann 1",
+      "sprecher": "Rasmus Borowski"
+    },
+    {
+      "rolle": "Mann 2",
+      "sprecher": "Joachim Kappl"
+    },
+    {
+      "rolle": "Verkäufer",
+      "sprecher": "Marcus Schönhoff"
+    },
+    {
+      "rolle": "Sunny",
+      "sprecher": "Rainer Schmitt"
+    },
+    {
+      "rolle": "Fernsehe-Sprecher",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Blacky",
+      "sprecher": "Heikedine Körting"
+    },
+    {
+      "rolle": "Francesco",
+      "sprecher": "Anton Sprick"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/152/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/152/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/152/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/152/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music91/v4/17/66/cd/1766cd28-f935-f51e-c3a0-3d85edcc2555/source",
+    "cover_kosmos": "http://web.archive.org/web/20220123153402if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/65/42/16/0886979232228.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_152.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/skateboardfieber",
+    "appleMusic": "https://music.apple.com/de/album/1149007296",
+    "spotify": "https://open.spotify.com/intl-de/album/5iNeANVy4supl8HowB9V2h",
+    "bookbeat": "https://www.bookbeat.com/de/book/534833",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ4ZPI4",
+    "amazon": "https://www.amazon.de/gp/product/B006N2Q7EM",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_FIsjTZgUNVi",
+    "deezer": "https://www.deezer.com/de/album/14350009"
+  },
+  "ids": {
+    "dreimetadaten": 180,
+    "appleMusic": "1149007296",
+    "spotify": "5iNeANVy4supl8HowB9V2h",
+    "bookbeat": "534833",
+    "amazonMusic": "B01HQ4ZPI4",
+    "amazon": "B006N2Q7EM",
+    "youTubeMusic": "MPREb_FIsjTZgUNVi",
+    "deezer": "14350009"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Auf der Flucht",
+          "start": 0,
+          "end": 508827
+        },
+        {
+          "titel": "Erwischt",
+          "start": 508827,
+          "end": 708733
+        },
+        {
+          "titel": "Gestohlene Kamera",
+          "start": 708733,
+          "end": 957680
+        },
+        {
+          "titel": "Ein alter Fall",
+          "start": 957680,
+          "end": 1240053
+        },
+        {
+          "titel": "Das Verhör",
+          "start": 1240053,
+          "end": 1685000
+        },
+        {
+          "titel": "Niemandsland",
+          "start": 1685000,
+          "end": 2008773
+        },
+        {
+          "titel": "Alles auf eine Karte",
+          "start": 2008773,
+          "end": 2365853
+        },
+        {
+          "titel": "Verblüffung",
+          "start": 2365853,
+          "end": 2466347
+        },
+        {
+          "titel": "Auf Hippie-Tour",
+          "start": 2466347,
+          "end": 2586800
+        },
+        {
+          "titel": "Wiedersehen",
+          "start": 2586800,
+          "end": 2850880
+        },
+        {
+          "titel": "Doppelagent",
+          "start": 2850880,
+          "end": 3027013
+        },
+        {
+          "titel": "Fröhlich vereint",
+          "start": 3027013,
+          "end": 3374867
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/152/rip_log.txt"
+    }
+  ]
+}

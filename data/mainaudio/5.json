@@ -1,0 +1,180 @@
+{
+  "nummer": 5,
+  "titel": "und der Fluch des Rubins",
+  "autor": "Robert Arthur",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Die drei ??? haben es mit einem seltsamen Vermächtnis zu tun: Onkel Horatio hat seinem Neffen etwas Wertvolles hinterlassen – aber was? Und vor allem wo? Die jungen Kriminalisten Justus, Peter und Bob sehen sich mit viel zu vielen Gipsköpfen, geheimnisvollen Herren und dem Wort August in mindestens fünf Bedeutungen konfrontiert. Werden Justus und seine Freunde mit diesem Fall nicht überfordert?",
+  "beschreibung": "Die drei ??? haben es mit einem seltsamen Vermächtnis zu tun: Onkel Horatio hat seinem Neffen etwas Wertvolles hinterlassen – aber was? Und vor allem wo? Die jungen Kriminalisten Justus, Peter und Bob sehen sich mit viel zu vielen Gipsköpfen, geheimnisvollen Herren und dem Wort August in mindestens fünf Bedeutungen konfrontiert. Werden Justus und seine Freunde mit diesem Fall nicht überfordert?",
+  "veröffentlichungsdatum": "1979-10-16",
+  "gesamtdauer": 2960987,
+  "kapitel": [
+    {
+      "titel": "Ein Anruf für die drei ???",
+      "start": 0,
+      "end": 314733
+    },
+    {
+      "titel": "Zu Hilfe!",
+      "start": 314733,
+      "end": 709453
+    },
+    {
+      "titel": "Dreipunkt taucht auf",
+      "start": 709453,
+      "end": 1031453
+    },
+    {
+      "titel": "Ein Herr mit schwarzem Schnurrbart",
+      "start": 1031453,
+      "end": 1480747
+    },
+    {
+      "titel": "Bob hat eine Erleuchtung",
+      "start": 1480747,
+      "end": 1801347
+    },
+    {
+      "titel": "Mädchenstimme am Telefon",
+      "start": 1801347,
+      "end": 2141040
+    },
+    {
+      "titel": "Des Rätsels Lösung",
+      "start": 2141040,
+      "end": 2547213
+    },
+    {
+      "titel": "Gebt mir das feurige Auge",
+      "start": 2547213,
+      "end": 2960987
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "August August, genannt Gus",
+      "sprecher": "Stephan Chrzescinski"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Mr. Dwiggins",
+      "sprecher": "Joachim Wolff"
+    },
+    {
+      "rolle": "Mr. Rhandur",
+      "sprecher": "Gottfried Kramer"
+    },
+    {
+      "rolle": "Joe",
+      "sprecher": "Peter Buchholz"
+    },
+    {
+      "rolle": "Lisa",
+      "sprecher": "Madeleine Stolze"
+    },
+    {
+      "rolle": "Mutter",
+      "sprecher": "Renate Pichler"
+    },
+    {
+      "rolle": "Patrick Kenneth",
+      "sprecher": "Wolfgang Kubach"
+    },
+    {
+      "rolle": "Bauarbeiter",
+      "sprecher": "Gernot Endemann"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/005/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/005/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/005/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/005/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/f5/4e/46/f54e4607-2ea1-d765-632e-8a1723d4ba61/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115152720if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/71/d2/32/0743213880525.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_005.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-fluch-des-rubins",
+    "appleMusic": "https://music.apple.com/de/album/1092528575",
+    "spotify": "https://open.spotify.com/intl-de/album/5YWM39RnabpxekZuHriTam",
+    "bookbeat": "https://www.bookbeat.com/de/book/534586",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1D94O",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4X4",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_VAk0Fcx0KaM",
+    "deezer": "https://www.deezer.com/de/album/12761820"
+  },
+  "ids": {
+    "dreimetadaten": 5,
+    "appleMusic": "1092528575",
+    "spotify": "5YWM39RnabpxekZuHriTam",
+    "bookbeat": "534586",
+    "amazonMusic": "B01CV1D94O",
+    "amazon": "B00005Q4X4",
+    "youTubeMusic": "MPREb_VAk0Fcx0KaM",
+    "deezer": "12761820"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein Anruf für die drei ???",
+          "start": 0,
+          "end": 314733
+        },
+        {
+          "titel": "Zu Hilfe!",
+          "start": 314733,
+          "end": 709453
+        },
+        {
+          "titel": "Dreipunkt taucht auf",
+          "start": 709453,
+          "end": 1031453
+        },
+        {
+          "titel": "Ein Herr mit schwarzem Schnurrbart",
+          "start": 1031453,
+          "end": 1480747
+        },
+        {
+          "titel": "Bob hat eine Erleuchtung",
+          "start": 1480747,
+          "end": 1801347
+        },
+        {
+          "titel": "Mädchenstimme am Telefon",
+          "start": 1801347,
+          "end": 2141040
+        },
+        {
+          "titel": "Des Rätsels Lösung",
+          "start": 2141040,
+          "end": 2547213
+        },
+        {
+          "titel": "Gebt mir das feurige Auge",
+          "start": 2547213,
+          "end": 2960987
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/005/rip_log.txt"
+    }
+  ]
+}

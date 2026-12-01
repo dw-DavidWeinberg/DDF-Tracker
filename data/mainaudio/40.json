@@ -1,0 +1,195 @@
+{
+  "nummer": 40,
+  "titel": "und der Automarder",
+  "autor": "William Arden",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Absicht oder Täuschung? Zersplitterte Autofenster und eine gestohlene Goldmünze sind die einzigen Spuren eines Vandalen, der in Rocky Beach sein Unwesen treibt. Ratlos tappt die Polizei im Dunkeln, während die drei ??? eine Falle stellen. Sie müssen nur aufpassen, dass sie nicht selbst darin gefangen werden, denn der Gegner ist gefährlich. Es ist, als ob jemand ihre Gedanken lesen kann!?",
+  "beschreibung": "Absicht oder Täuschung? Zersplitterte Autofenster und eine gestohlene Goldmünze sind die einzigen Spuren eines Vandalen, der in Rocky Beach sein Unwesen treibt. Ratlos tappt die Polizei im Dunkeln, während die drei ??? eine Falle stellen. Sie müssen nur aufpassen, dass sie nicht selbst darin gefangen werden, denn der Gegner ist gefährlich. Es ist, als ob jemand ihre Gedanken lesen kann!?",
+  "veröffentlichungsdatum": "1986-11-27",
+  "gesamtdauer": 2821360,
+  "kapitel": [
+    {
+      "titel": "Zerbrochene Scheiben",
+      "start": 0,
+      "end": 335080
+    },
+    {
+      "titel": "Justus entdeckt ein Schema",
+      "start": 335080,
+      "end": 644267
+    },
+    {
+      "titel": "Anklage gegen die drei ???",
+      "start": 644267,
+      "end": 915480
+    },
+    {
+      "titel": "Ein gestohlener Adler",
+      "start": 915480,
+      "end": 1411267
+    },
+    {
+      "titel": "Der Täter, der nicht auffällt",
+      "start": 1411267,
+      "end": 1731587
+    },
+    {
+      "titel": "Die nächste Telefonlawine rollt",
+      "start": 1731587,
+      "end": 2094680
+    },
+    {
+      "titel": "Wer ist der Täter?",
+      "start": 2094680,
+      "end": 2402280
+    },
+    {
+      "titel": "Ein Gewalttäter wird geschnappt",
+      "start": 2402280,
+      "end": 2821360
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mr. Jacobs",
+      "sprecher": "Horst Naumann"
+    },
+    {
+      "rolle": "Paul Jacobs",
+      "sprecher": "Sascha Draeger"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Gottfried Kramer"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingeborg Kallweit"
+    },
+    {
+      "rolle": "Mr. Temple",
+      "sprecher": "Jochen Sehrndt"
+    },
+    {
+      "rolle": "Sarah Temple",
+      "sprecher": "Svenja Pages"
+    },
+    {
+      "rolle": "Willard Temple",
+      "sprecher": "Ben Becker"
+    },
+    {
+      "rolle": "Polizeileutnant",
+      "sprecher": "Günter König"
+    },
+    {
+      "rolle": "Morton",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Günther Flesch"
+    },
+    {
+      "rolle": "Margon",
+      "sprecher": "Henry Kielmann"
+    },
+    {
+      "rolle": "William Margon",
+      "sprecher": "Michael Grimm"
+    },
+    {
+      "rolle": "Passanten",
+      "sprecher": "Lothar Grützner, Hans Hessling"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/040/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/040/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/040/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/040/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/e6/e1/67/e6e167a9-2ccb-ccde-ac21-12d7d3c59c72/source",
+    "cover_kosmos": "http://web.archive.org/web/20220123153430if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/d2/ef/31/0743213884028.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_040.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-drei-und-der-automarder",
+    "appleMusic": "https://music.apple.com/de/album/1092531916",
+    "spotify": "https://open.spotify.com/intl-de/album/2IIw1KESZrJQBFdZQAWcKY",
+    "bookbeat": "https://www.bookbeat.com/de/book/534572",
+    "amazonMusic": "https://music.amazon.de/albums/B01CUS2GQK",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4YB",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_9KPyir9pSi3",
+    "deezer": "https://www.deezer.com/de/album/13086876"
+  },
+  "ids": {
+    "dreimetadaten": 40,
+    "appleMusic": "1092531916",
+    "spotify": "2IIw1KESZrJQBFdZQAWcKY",
+    "bookbeat": "534572",
+    "amazonMusic": "B01CUS2GQK",
+    "amazon": "B00005Q4YB",
+    "youTubeMusic": "MPREb_9KPyir9pSi3",
+    "deezer": "13086876"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Zerbrochene Scheiben",
+          "start": 0,
+          "end": 335080
+        },
+        {
+          "titel": "Justus entdeckt ein Schema",
+          "start": 335080,
+          "end": 644267
+        },
+        {
+          "titel": "Anklage gegen die drei ???",
+          "start": 644267,
+          "end": 915480
+        },
+        {
+          "titel": "Ein gestohlener Adler",
+          "start": 915480,
+          "end": 1411267
+        },
+        {
+          "titel": "Der Täter, der nicht auffällt",
+          "start": 1411267,
+          "end": 1731587
+        },
+        {
+          "titel": "Die nächste Telefonlawine rollt",
+          "start": 1731587,
+          "end": 2094680
+        },
+        {
+          "titel": "Wer ist der Täter?",
+          "start": 2094680,
+          "end": 2402280
+        },
+        {
+          "titel": "Ein Gewalttäter wird geschnappt",
+          "start": 2402280,
+          "end": 2821360
+        }
+      ]
+    }
+  ]
+}

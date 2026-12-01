@@ -1,0 +1,140 @@
+{
+  "nummer": 91,
+  "titel": "Labyrinth der Götter",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Der Regisseur Edward Truman hat seinen skandalumwitterten Film kurz vor der Premiere zurückgezogen und an einem geheimen Ort versteckt. Der Hinweis einer alten Schauspielerin führt Justus, Peter und Bob, die drei Detektive aus Rocky Beach, zu Trumans Grundstück. Doch dieses ist umgeben von einem undurchdringlichen Heckenlabyrinth. Die Kombinationsfähigkeit der drei ??? wird auf eine harte Probe gestellt. Rätselhafte Götterstatuen scheinen den Weg durch den Irrgarten zu weisen. Doch irgendjemand legt falsche Spuren, sodass die Detektive die Orientierung verlieren. Wo ist der Ausgang aus dem Labyrinth der Götter?",
+  "beschreibung": "Der Regisseur Edward Truman hat seinen skandalumwitterten Film kurz vor der Premiere zurückgezogen und an einem geheimen Ort versteckt. Der Hinweis einer alten Schauspielerin führt Justus, Peter und Bob, die drei Detektive aus Rocky Beach, zu Trumans Grundstück. Doch dieses ist umgeben von einem undurchdringlichen Heckenlabyrinth. Die Kombinationsfähigkeit der drei ??? wird auf eine harte Probe gestellt. Rätselhafte Götterstatuen scheinen den Weg durch den Irrgarten zu weisen. Doch irgendjemand legt falsche Spuren, sodass die Detektive die Orientierung verlieren. Wo ist der Ausgang aus dem Labyrinth der Götter?",
+  "veröffentlichungsdatum": "2000-08-14",
+  "gesamtdauer": 3597147,
+  "kapitel": [
+    {
+      "titel": "Fragen Sie die Götter",
+      "start": 0,
+      "end": 535480
+    },
+    {
+      "titel": "Im Labyrinth",
+      "start": 535480,
+      "end": 1273893
+    },
+    {
+      "titel": "\"Utopia\"",
+      "start": 1273893,
+      "end": 1801853
+    },
+    {
+      "titel": "Im Planetarium",
+      "start": 1801853,
+      "end": 2096373
+    },
+    {
+      "titel": "Römisch-Griechisch",
+      "start": 2096373,
+      "end": 2905720
+    },
+    {
+      "titel": "Die ganze Wahrheit",
+      "start": 2905720,
+      "end": 3597147
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Stanley Truman",
+      "sprecher": "Horst Stark"
+    },
+    {
+      "rolle": "Mr. Shaw",
+      "sprecher": "Eberhard Haar"
+    },
+    {
+      "rolle": "Mrs. Jones",
+      "sprecher": "Gisela Trowe"
+    },
+    {
+      "rolle": "Mrs. Shoemaker",
+      "sprecher": "Barbara Schipper"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/091/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/091/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/091/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/091/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music18/v4/42/f8/da/42f8daf5-c652-9690-283f-2a0bad5da32d/source",
+    "cover_kosmos": "http://web.archive.org/web/20211227022653if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/43/20/e3/0743217797928.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_091.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/labyrinth-der-gotter",
+    "appleMusic": "https://music.apple.com/de/album/1112977101",
+    "spotify": "https://open.spotify.com/intl-de/album/0Jh7gzQaOscoFndb3raq2l",
+    "bookbeat": "https://www.bookbeat.com/de/book/534722",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIM2CFU",
+    "amazon": "https://www.amazon.de/gp/product/B00004W15N",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_DUvHb3QUm2s",
+    "deezer": "https://www.deezer.com/de/album/13686976"
+  },
+  "ids": {
+    "dreimetadaten": 91,
+    "appleMusic": "1112977101",
+    "spotify": "0Jh7gzQaOscoFndb3raq2l",
+    "bookbeat": "534722",
+    "amazonMusic": "B01FIM2CFU",
+    "amazon": "B00004W15N",
+    "youTubeMusic": "MPREb_DUvHb3QUm2s",
+    "deezer": "13686976"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Fragen Sie die Götter",
+          "start": 0,
+          "end": 535480
+        },
+        {
+          "titel": "Im Labyrinth",
+          "start": 535480,
+          "end": 1273893
+        },
+        {
+          "titel": "\"Utopia\"",
+          "start": 1273893,
+          "end": 1801853
+        },
+        {
+          "titel": "Im Planetarium",
+          "start": 1801853,
+          "end": 2096373
+        },
+        {
+          "titel": "Römisch-Griechisch",
+          "start": 2096373,
+          "end": 2905720
+        },
+        {
+          "titel": "Die ganze Wahrheit",
+          "start": 2905720,
+          "end": 3597147
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/091/rip_log.txt"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "nummer": 145,
+  "titel": "und die Rache der Samurai",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Auf dem Internat Shadow Stone geht es nicht mit rechten Dingen zu. Ein Schüler ist spurlos verschwunden, und die Mitglieder der Samurai-AG, die mit alten japanischen Schwertern kämpfen, verhalten sich mehr als merkwürdig. Um den Fall zu klären, schleusen sich die drei ??? in die Schule ein. Doch schnell bekommen sie zu spüren, dass sie hier unerwünscht sind. Und dann durchschneidet mit gefährlichem Schwung ein Schwert die Luft! – Warum bloß haben die drei Detektive diesen Auftrag angenommen? Warum bloß?",
+  "beschreibung": "Auf dem Internat Shadow Stone geht es nicht mit rechten Dingen zu. Ein Schüler ist spurlos verschwunden, und die Mitglieder der Samurai-AG, die mit alten japanischen Schwertern kämpfen, verhalten sich mehr als merkwürdig. Um den Fall zu klären, schleusen sich die drei ??? in die Schule ein. Doch schnell bekommen sie zu spüren, dass sie hier unerwünscht sind. Und dann durchschneidet mit gefährlichem Schwung ein Schwert die Luft! – Warum bloß haben die drei Detektive diesen Auftrag angenommen? Warum bloß?",
+  "veröffentlichungsdatum": "2011-03-04",
+  "gesamtdauer": 3722547,
+  "kapitel": [
+    {
+      "titel": "Worum geht es?",
+      "start": 0,
+      "end": 138133
+    },
+    {
+      "titel": "Verdeckte Ermittlungen",
+      "start": 138133,
+      "end": 456227
+    },
+    {
+      "titel": "Sicher ist sicher",
+      "start": 456227,
+      "end": 707467
+    },
+    {
+      "titel": "Ein Laden mit Schwertern",
+      "start": 707467,
+      "end": 900467
+    },
+    {
+      "titel": "In Kontakt",
+      "start": 900467,
+      "end": 988333
+    },
+    {
+      "titel": "Kalter Empfang",
+      "start": 988333,
+      "end": 1339040
+    },
+    {
+      "titel": "Unerwünscht",
+      "start": 1339040,
+      "end": 1786600
+    },
+    {
+      "titel": "Das Geheimnis im Turm",
+      "start": 1786600,
+      "end": 1966747
+    },
+    {
+      "titel": "Am Abgrund",
+      "start": 1966747,
+      "end": 2114560
+    },
+    {
+      "titel": "Die Botschaft des Meisters",
+      "start": 2114560,
+      "end": 2618800
+    },
+    {
+      "titel": "Das goldene Schwert",
+      "start": 2618800,
+      "end": 3005440
+    },
+    {
+      "titel": "Angst",
+      "start": 3005440,
+      "end": 3722547
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Takasi Yukawa",
+      "sprecher": "Wilfried Dziallas"
+    },
+    {
+      "rolle": "Frank Hektor",
+      "sprecher": "Michael Lott"
+    },
+    {
+      "rolle": "Sean Doherty",
+      "sprecher": "Leonhard Mahlich"
+    },
+    {
+      "rolle": "Mandy",
+      "sprecher": "Jasmin Wagner"
+    },
+    {
+      "rolle": "Zeno Daniels",
+      "sprecher": "Philipp Baltus"
+    },
+    {
+      "rolle": "Percy",
+      "sprecher": "Jesse Grimm"
+    },
+    {
+      "rolle": "Keko",
+      "sprecher": "Jens Wendland"
+    },
+    {
+      "rolle": "Anthony Fender",
+      "sprecher": "Peter Buchholz"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/145/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/145/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/145/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/145/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/1a/d7/e3/1ad7e31d-1aac-3bc6-c7eb-2a8b27612e77/source",
+    "cover_kosmos": "http://web.archive.org/web/20211227022652if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/c0/7e/6d/0886978014528.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_145.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-rache-der-samurai",
+    "appleMusic": "https://music.apple.com/de/album/1148999599",
+    "spotify": "https://open.spotify.com/intl-de/album/6TjzBTmeDakBgh5NOGj1BC",
+    "bookbeat": "https://www.bookbeat.com/de/book/534832",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ50V14",
+    "amazon": "https://www.amazon.de/gp/product/B004GNH578",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_97OWSH2CP4X",
+    "deezer": "https://www.deezer.com/de/album/14236084"
+  },
+  "ids": {
+    "dreimetadaten": 167,
+    "appleMusic": "1148999599",
+    "spotify": "6TjzBTmeDakBgh5NOGj1BC",
+    "bookbeat": "534832",
+    "amazonMusic": "B01HQ50V14",
+    "amazon": "B004GNH578",
+    "youTubeMusic": "MPREb_97OWSH2CP4X",
+    "deezer": "14236084"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Worum geht es?",
+          "start": 0,
+          "end": 138133
+        },
+        {
+          "titel": "Verdeckte Ermittlungen",
+          "start": 138133,
+          "end": 456227
+        },
+        {
+          "titel": "Sicher ist sicher",
+          "start": 456227,
+          "end": 707467
+        },
+        {
+          "titel": "Ein Laden mit Schwertern",
+          "start": 707467,
+          "end": 900467
+        },
+        {
+          "titel": "In Kontakt",
+          "start": 900467,
+          "end": 988333
+        },
+        {
+          "titel": "Kalter Empfang",
+          "start": 988333,
+          "end": 1339040
+        },
+        {
+          "titel": "Unerwünscht",
+          "start": 1339040,
+          "end": 1786600
+        },
+        {
+          "titel": "Das Geheimnis im Turm",
+          "start": 1786600,
+          "end": 1966747
+        },
+        {
+          "titel": "Am Abgrund",
+          "start": 1966747,
+          "end": 2114560
+        },
+        {
+          "titel": "Die Botschaft des Meisters",
+          "start": 2114560,
+          "end": 2618800
+        },
+        {
+          "titel": "Das goldene Schwert",
+          "start": 2618800,
+          "end": 3005440
+        },
+        {
+          "titel": "Angst",
+          "start": 3005440,
+          "end": 3722547
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/145/rip_log.txt"
+    }
+  ]
+}

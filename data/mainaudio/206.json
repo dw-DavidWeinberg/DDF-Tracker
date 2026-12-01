@@ -1,0 +1,151 @@
+{
+  "nummer": 206,
+  "titel": "und der Mottenmann",
+  "autor": "Christoph Dittert",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "In Rocky Beach taucht eine schaurige Gestalt auf: ein geflügeltes Wesen mit leuchtend roten Augen. Zeitgleich häufen sich die Unglücksfälle und Diebstähle in der beschaulichen Küstenstadt.\nJustus, Peter und Bob vermuten einen Zusammenhang und stürzen sich in die Ermittlungen, um das Geheimnis des Mottenmanns zu lüften.",
+  "beschreibung": "In Rocky Beach taucht eine schaurige Gestalt auf: ein geflügeltes Wesen mit leuchtend roten Augen. Zeitgleich häufen sich die Unglücksfälle und Diebstähle in der beschaulichen Küstenstadt.\nJustus, Peter und Bob vermuten einen Zusammenhang und stürzen sich in die Ermittlungen, um das Geheimnis des Mottenmanns zu lüften.",
+  "veröffentlichungsdatum": "2020-07-17",
+  "gesamtdauer": 3762867,
+  "kapitel": [
+    {
+      "titel": "\"Hüte dich vor dem Mottenmann!\"",
+      "start": 0,
+      "end": 562933
+    },
+    {
+      "titel": "Kwakwaka'wakw oder Nuu-cha-nulth?",
+      "start": 562933,
+      "end": 1172267
+    },
+    {
+      "titel": "Brennender Puppenwagen",
+      "start": 1172267,
+      "end": 1597760
+    },
+    {
+      "titel": "Laothoe populi und andere Spuren",
+      "start": 1597760,
+      "end": 2311107
+    },
+    {
+      "titel": "Das große Vergessen",
+      "start": 2311107,
+      "end": 3220400
+    },
+    {
+      "titel": "Heilig",
+      "start": 3220400,
+      "end": 3762867
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mr. Mason Huntington",
+      "sprecher": "Wolfgang Häntsch"
+    },
+    {
+      "rolle": "Mrs. Brankle",
+      "sprecher": "Mignon Remé"
+    },
+    {
+      "rolle": "Xeni",
+      "sprecher": "Lina Maria Millat"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Mrs. Seymore-Wrightson",
+      "sprecher": "Rosemarie Wohlbauer"
+    },
+    {
+      "rolle": "Franklyn Seymore",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Liane Shore",
+      "sprecher": "Sandra Keck"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/206/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/206/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/206/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/206/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music123/v4/b2/d4/57/b2d457c8-a56d-debd-e5cf-75d998ef9d85/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktcover/ddf_cd_206.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-mottenmann",
+    "appleMusic": "https://music.apple.com/de/album/1508160053",
+    "spotify": "https://open.spotify.com/intl-de/album/7khAMIQlYBmW7mI9cphDhJ",
+    "bookbeat": "https://www.bookbeat.com/de/book/534812",
+    "amazonMusic": "https://music.amazon.de/albums/B0875QLY3R",
+    "amazon": "https://www.amazon.de/gp/product/B086PVSM6P",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_17H4HcDXF0p",
+    "deezer": "https://www.deezer.com/de/album/151375642"
+  },
+  "ids": {
+    "dreimetadaten": 280,
+    "appleMusic": "1508160053",
+    "spotify": "7khAMIQlYBmW7mI9cphDhJ",
+    "bookbeat": "534812",
+    "amazonMusic": "B0875QLY3R",
+    "amazon": "B086PVSM6P",
+    "youTubeMusic": "MPREb_17H4HcDXF0p",
+    "deezer": "151375642"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "\"Hüte dich vor dem Mottenmann!\"",
+          "start": 0,
+          "end": 562933
+        },
+        {
+          "titel": "Kwakwaka'wakw oder Nuu-cha-nulth?",
+          "start": 562933,
+          "end": 1172267
+        },
+        {
+          "titel": "Brennender Puppenwagen",
+          "start": 1172267,
+          "end": 1597760
+        },
+        {
+          "titel": "Laothoe populi und andere Spuren",
+          "start": 1597760,
+          "end": 2311107
+        },
+        {
+          "titel": "Das große Vergessen",
+          "start": 2311107,
+          "end": 3220400
+        },
+        {
+          "titel": "Heilig",
+          "start": 3220400,
+          "end": 3762867
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/206/rip_log.txt"
+    }
+  ]
+}

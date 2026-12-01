@@ -1,0 +1,182 @@
+{
+  "nummer": 45,
+  "titel": "und das Gold der Wikinger",
+  "autor": "William Arden",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Auf der Insel Ragnarson Rock geschehen geheimnisvolle Dinge! Fotos, die Bob gemacht hat, müssen der Schlüssel sein. Doch Justus, Peter und Bob – die drei Detektive – können zunächst nichts Besonderes darauf entdecken. Aber dann heult ein Wolf auf der Insel und Justus spitzt die Ohren. Kommt er dem Geheimnis auf die Spur?",
+  "beschreibung": "Auf der Insel Ragnarson Rock geschehen geheimnisvolle Dinge! Fotos, die Bob gemacht hat, müssen der Schlüssel sein. Doch Justus, Peter und Bob – die drei Detektive – können zunächst nichts Besonderes darauf entdecken. Aber dann heult ein Wolf auf der Insel und Justus spitzt die Ohren. Kommt er dem Geheimnis auf die Spur?",
+  "veröffentlichungsdatum": "1989-04-01",
+  "gesamtdauer": 2827347,
+  "kapitel": [
+    {
+      "titel": "Von Wikingern und Indianern",
+      "start": 0,
+      "end": 363960
+    },
+    {
+      "titel": "Unter Tränen",
+      "start": 363960,
+      "end": 780533
+    },
+    {
+      "titel": "Tätowierte Jungfrau",
+      "start": 780533,
+      "end": 1099573
+    },
+    {
+      "titel": "Kapitän aus grauer Vorzeit",
+      "start": 1099573,
+      "end": 1423587
+    },
+    {
+      "titel": "Geistergestalten und Wölfe",
+      "start": 1423587,
+      "end": 1736333
+    },
+    {
+      "titel": "Lichtsignale im Nebel",
+      "start": 1736333,
+      "end": 2050573
+    },
+    {
+      "titel": "Zerfetzte Jacke",
+      "start": 2050573,
+      "end": 2424400
+    },
+    {
+      "titel": "Eiskalter Betrug",
+      "start": 2424400,
+      "end": 2827347
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Ingmar Ragnarson",
+      "sprecher": "Rolf E. Schenker"
+    },
+    {
+      "rolle": "Karl Ragnarson",
+      "sprecher": "Utz Richter"
+    },
+    {
+      "rolle": "Sam Ragnarson",
+      "sprecher": "Lutz Harder",
+      "pseudonym": "Marco Kröger"
+    },
+    {
+      "rolle": "Mr. Manning",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Mrs. Manning",
+      "sprecher": "Micaëla Kreißler",
+      "pseudonym": "Julia Mahnkopf"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Wolfgang Draeger"
+    },
+    {
+      "rolle": "Mrs. Andrews",
+      "sprecher": "Anne Schermutzki"
+    },
+    {
+      "rolle": "Mr. Andrews",
+      "sprecher": "Günter König",
+      "pseudonym": "Manfred Bendixen"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ursula Vogel"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/045/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/045/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/045/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/045/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music20/v4/18/8c/da/188cda31-fe30-44dc-67c3-4077061b2563/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115152722if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/ba/75/9c/0743213884523.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_045.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-gold-der-wikinger",
+    "appleMusic": "https://music.apple.com/de/album/1092504628",
+    "spotify": "https://open.spotify.com/intl-de/album/39mWWzaUZp0AXyN9Vnp4od",
+    "bookbeat": "https://www.bookbeat.com/de/book/534624",
+    "amazonMusic": "https://music.amazon.de/albums/B01CULD0R6",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4YL",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_tQm8w2k2L36",
+    "deezer": "https://www.deezer.com/de/album/13150562"
+  },
+  "ids": {
+    "dreimetadaten": 45,
+    "appleMusic": "1092504628",
+    "spotify": "39mWWzaUZp0AXyN9Vnp4od",
+    "bookbeat": "534624",
+    "amazonMusic": "B01CULD0R6",
+    "amazon": "B00005Q4YL",
+    "youTubeMusic": "MPREb_tQm8w2k2L36",
+    "deezer": "13150562"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Von Wikingern und Indianern",
+          "start": 0,
+          "end": 363960
+        },
+        {
+          "titel": "Unter Tränen",
+          "start": 363960,
+          "end": 780533
+        },
+        {
+          "titel": "Tätowierte Jungfrau",
+          "start": 780533,
+          "end": 1099573
+        },
+        {
+          "titel": "Kapitän aus grauer Vorzeit",
+          "start": 1099573,
+          "end": 1423587
+        },
+        {
+          "titel": "Geistergestalten und Wölfe",
+          "start": 1423587,
+          "end": 1736333
+        },
+        {
+          "titel": "Lichtsignale im Nebel",
+          "start": 1736333,
+          "end": 2050573
+        },
+        {
+          "titel": "Zerfetzte Jacke",
+          "start": 2050573,
+          "end": 2424400
+        },
+        {
+          "titel": "Eiskalter Betrug",
+          "start": 2424400,
+          "end": 2827347
+        }
+      ]
+    }
+  ]
+}

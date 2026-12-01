@@ -1,0 +1,184 @@
+{
+  "nummer": 110,
+  "titel": "Panik im Park",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Panik in Rocky Beach! Plötzlich werden im Stadtpark harmlose Hunde zu wilden Bestien, die sogar Menschen angreifen. Hat der seltsame schwarze Stein, den die drei ??? im Park entdecken, etwas mit dem gefährlichen Verhalten der Tiere zu tun? Wo kommt er her? Welches Geheimnis birgt er? Justus, Peter und Bob machen sich mit Feuereifer auf die Suche. Unversehens geraten sie in ein neues atemberaubendes und gefährliches Abenteuer. Aber sind sie tatsächlich auf der richtigen Spur?",
+  "beschreibung": "Panik in Rocky Beach! Plötzlich werden im Stadtpark harmlose Hunde zu wilden Bestien, die sogar Menschen angreifen. Hat der seltsame schwarze Stein, den die drei ??? im Park entdecken, etwas mit dem gefährlichen Verhalten der Tiere zu tun? Wo kommt er her? Welches Geheimnis birgt er? Justus, Peter und Bob machen sich mit Feuereifer auf die Suche. Unversehens geraten sie in ein neues atemberaubendes und gefährliches Abenteuer. Aber sind sie tatsächlich auf der richtigen Spur?",
+  "veröffentlichungsdatum": "2003-06-10",
+  "gesamtdauer": 3310573,
+  "kapitel": [
+    {
+      "titel": "Das Monster im Park",
+      "start": 0,
+      "end": 406400
+    },
+    {
+      "titel": "Lauft!",
+      "start": 406400,
+      "end": 1030573
+    },
+    {
+      "titel": "Nicht von dieser Welt",
+      "start": 1030573,
+      "end": 1468880
+    },
+    {
+      "titel": "Die Hypothese",
+      "start": 1468880,
+      "end": 2056173
+    },
+    {
+      "titel": "Seuchenalarm",
+      "start": 2056173,
+      "end": 2541733
+    },
+    {
+      "titel": "Justus lässt nicht locker",
+      "start": 2541733,
+      "end": 2689973
+    },
+    {
+      "titel": "Kombinationsgabe",
+      "start": 2689973,
+      "end": 2891000
+    },
+    {
+      "titel": "Im Tunnel",
+      "start": 2891000,
+      "end": 3310573
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Pablo",
+      "sprecher": "Kai Henrik Möller"
+    },
+    {
+      "rolle": "Dr. Brolin",
+      "sprecher": "Karl-Friedrich Gerster"
+    },
+    {
+      "rolle": "Jenkins",
+      "sprecher": "Gustav-Adolph Artz"
+    },
+    {
+      "rolle": "Professor Clark",
+      "sprecher": "Thor W. Müller"
+    },
+    {
+      "rolle": "Bürgermeister Hoover",
+      "sprecher": "Michael Griem"
+    },
+    {
+      "rolle": "Margie",
+      "sprecher": "Susanna Leu"
+    },
+    {
+      "rolle": "Mike",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Clark",
+      "sprecher": "Wolf Rahtjen"
+    },
+    {
+      "rolle": "Wachmann",
+      "sprecher": "Kristian Kretschmer"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/110/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/110/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/110/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/110/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/f0/31/0c/f0310ce7-09a1-98b1-feb3-fc7a574e8921/source",
+    "cover_kosmos": "http://web.archive.org/web/20211227022655if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/7b/06/4a/0743219432926.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_110.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/panik-im-park",
+    "appleMusic": "https://music.apple.com/de/album/1115199675",
+    "spotify": "https://open.spotify.com/intl-de/album/1OBHPhBUih26oQTqxLvJTQ",
+    "bookbeat": "https://www.bookbeat.com/de/book/534711",
+    "amazonMusic": "https://music.amazon.de/albums/B01FV2YOSK",
+    "amazon": "https://www.amazon.de/gp/product/B00009KATV",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_Fl29xvwp7WN",
+    "deezer": "https://www.deezer.com/de/album/13836092"
+  },
+  "ids": {
+    "dreimetadaten": 113,
+    "appleMusic": "1115199675",
+    "spotify": "1OBHPhBUih26oQTqxLvJTQ",
+    "bookbeat": "534711",
+    "amazonMusic": "B01FV2YOSK",
+    "amazon": "B00009KATV",
+    "youTubeMusic": "MPREb_Fl29xvwp7WN",
+    "deezer": "13836092"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Das Monster im Park",
+          "start": 0,
+          "end": 406400
+        },
+        {
+          "titel": "Lauft!",
+          "start": 406400,
+          "end": 1030573
+        },
+        {
+          "titel": "Nicht von dieser Welt",
+          "start": 1030573,
+          "end": 1468880
+        },
+        {
+          "titel": "Die Hypothese",
+          "start": 1468880,
+          "end": 2056173
+        },
+        {
+          "titel": "Seuchenalarm",
+          "start": 2056173,
+          "end": 2541733
+        },
+        {
+          "titel": "Justus lässt nicht locker",
+          "start": 2541733,
+          "end": 2689973
+        },
+        {
+          "titel": "Kombinationsgabe",
+          "start": 2689973,
+          "end": 2891000
+        },
+        {
+          "titel": "Im Tunnel",
+          "start": 2891000,
+          "end": 3310573
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/110/rip_log.txt"
+    }
+  ]
+}

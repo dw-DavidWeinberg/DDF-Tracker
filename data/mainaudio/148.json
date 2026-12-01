@@ -1,0 +1,186 @@
+{
+  "nummer": 148,
+  "titel": "und die feurige Flut",
+  "autor": "Kari Erlhoff",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Ein schwerer Fluch lastet auf Allie Jamison, einer alten Bekannten der drei ???. Jedenfalls ist sie davon überzeugt. Schon in der nächsten Vollmondnacht soll etwas Schlimmes geschehen! Es gibt nur einen Ausweg: Justus, Peter und Bob müssen ein alchemistisches Rätsel lösen – in nur 24 Stunden. Ihre fieberhaften Ermittlungen führen die drei Detektive in eine Welt von Zauberern und Wahrsagern. Als Justus jedoch in einen Hinterhalt gelockt wird, ist klar: Dieser Fall ist lebensgefährlich!",
+  "beschreibung": "Ein schwerer Fluch lastet auf Allie Jamison, einer alten Bekannten der drei ???. Jedenfalls ist sie davon überzeugt. Schon in der nächsten Vollmondnacht soll etwas Schlimmes geschehen! Es gibt nur einen Ausweg: Justus, Peter und Bob müssen ein alchemistisches Rätsel lösen – in nur 24 Stunden. Ihre fieberhaften Ermittlungen führen die drei Detektive in eine Welt von Zauberern und Wahrsagern. Als Justus jedoch in einen Hinterhalt gelockt wird, ist klar: Dieser Fall ist lebensgefährlich!",
+  "veröffentlichungsdatum": "2011-08-19",
+  "gesamtdauer": 4011933,
+  "kapitel": [
+    {
+      "titel": "Verflucht",
+      "start": 0,
+      "end": 408987
+    },
+    {
+      "titel": "Der gläserne Safe",
+      "start": 408987,
+      "end": 1683253
+    },
+    {
+      "titel": "Neurotoxin",
+      "start": 1683253,
+      "end": 1922227
+    },
+    {
+      "titel": "Ein mysteriöses Paket",
+      "start": 1922227,
+      "end": 2386280
+    },
+    {
+      "titel": "Der Stern in der Dunkelheit",
+      "start": 2386280,
+      "end": 2623573
+    },
+    {
+      "titel": "Feurige Flut",
+      "start": 2623573,
+      "end": 2869640
+    },
+    {
+      "titel": "Kleines Rätsel",
+      "start": 2869640,
+      "end": 2971560
+    },
+    {
+      "titel": "SOS",
+      "start": 2971560,
+      "end": 3844640
+    },
+    {
+      "titel": "Zahltag",
+      "start": 3844640,
+      "end": 4011933
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Allie Jamison",
+      "sprecher": "Katrin Fröhlich"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Ursula Burns",
+      "sprecher": "Birke Bruck"
+    },
+    {
+      "rolle": "Emerald Pendragon",
+      "sprecher": "Monty Arnold"
+    },
+    {
+      "rolle": "Carl Parsley",
+      "sprecher": "Peter Weis"
+    },
+    {
+      "rolle": "Sunshine",
+      "sprecher": "Dagmar Dreke"
+    },
+    {
+      "rolle": "Mann 1",
+      "sprecher": "Tetje Mierendorf"
+    },
+    {
+      "rolle": "Mann 2",
+      "sprecher": "Gosta Liptow"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/148/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/148/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/148/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/148/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/89/c6/08/89c60854-6977-ef69-4dfb-aa7fc365a9b5/source",
+    "cover_kosmos": "http://web.archive.org/web/20211231145706if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/61/f9/53/0886978014825.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_148.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-feurige-flut",
+    "appleMusic": "https://music.apple.com/de/album/1149001129",
+    "spotify": "https://open.spotify.com/intl-de/album/2uOsf31oenHRd4DVxCSjn9",
+    "bookbeat": "https://www.bookbeat.com/de/book/534757",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ5364I",
+    "amazon": "https://www.amazon.de/gp/product/B0050F9Y3O",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_VM8HnZLWbsW",
+    "deezer": "https://www.deezer.com/de/album/14290422"
+  },
+  "ids": {
+    "dreimetadaten": 171,
+    "appleMusic": "1149001129",
+    "spotify": "2uOsf31oenHRd4DVxCSjn9",
+    "bookbeat": "534757",
+    "amazonMusic": "B01HQ5364I",
+    "amazon": "B0050F9Y3O",
+    "youTubeMusic": "MPREb_VM8HnZLWbsW",
+    "deezer": "14290422"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Verflucht",
+          "start": 0,
+          "end": 408987
+        },
+        {
+          "titel": "Der gläserne Safe",
+          "start": 408987,
+          "end": 1683253
+        },
+        {
+          "titel": "Neurotoxin",
+          "start": 1683253,
+          "end": 1922227
+        },
+        {
+          "titel": "Ein mysteriöses Paket",
+          "start": 1922227,
+          "end": 2386280
+        },
+        {
+          "titel": "Der Stern in der Dunkelheit",
+          "start": 2386280,
+          "end": 2623573
+        },
+        {
+          "titel": "Feurige Flut",
+          "start": 2623573,
+          "end": 2869640
+        },
+        {
+          "titel": "Kleines Rätsel",
+          "start": 2869640,
+          "end": 2971560
+        },
+        {
+          "titel": "SOS",
+          "start": 2971560,
+          "end": 3844640
+        },
+        {
+          "titel": "Zahltag",
+          "start": 3844640,
+          "end": 4011933
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/148/rip_log.txt"
+    }
+  ]
+}

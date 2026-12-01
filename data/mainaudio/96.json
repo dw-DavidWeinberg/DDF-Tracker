@@ -1,0 +1,176 @@
+{
+  "nummer": 96,
+  "titel": "und der rote Rächer",
+  "autor": "Katharina Fischer",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Es brennt! – Ein anonymer Anrufer meldet Justus ein Feuer am Hafen von Rocky Beach. Doch als er als Helfer in der Not am Brandort eintrifft, wendet sich das Blatt: Die Visitenkarte der drei ??? wird am Tatort gefunden und bringt Justus, Peter und Bob plötzlich in den Verdacht der Brandstiftung. Eine brenzlige Situation! Nur die Überführung des wahren Täters kann die drei Detektive entlasten. Doch der Spur des Brandstifters zu folgen ist ein gefährliches Unterfangen. Die drei ??? müssen scharf kombinieren und vor allem einen kühlen Kopf bewahren.",
+  "beschreibung": "Es brennt! – Ein anonymer Anrufer meldet Justus ein Feuer am Hafen von Rocky Beach. Doch als er als Helfer in der Not am Brandort eintrifft, wendet sich das Blatt: Die Visitenkarte der drei ??? wird am Tatort gefunden und bringt Justus, Peter und Bob plötzlich in den Verdacht der Brandstiftung. Eine brenzlige Situation! Nur die Überführung des wahren Täters kann die drei Detektive entlasten. Doch der Spur des Brandstifters zu folgen ist ein gefährliches Unterfangen. Die drei ??? müssen scharf kombinieren und vor allem einen kühlen Kopf bewahren.",
+  "veröffentlichungsdatum": "2001-04-09",
+  "gesamtdauer": 3191000,
+  "kapitel": [
+    {
+      "titel": "Ein anonymer Anruf",
+      "start": 0,
+      "end": 300547
+    },
+    {
+      "titel": "Angeklagt",
+      "start": 300547,
+      "end": 598627
+    },
+    {
+      "titel": "Fahrerflucht",
+      "start": 598627,
+      "end": 1171720
+    },
+    {
+      "titel": "Brandstiftung",
+      "start": 1171720,
+      "end": 1690280
+    },
+    {
+      "titel": "Im Zeichen des Feuers",
+      "start": 1690280,
+      "end": 2093080
+    },
+    {
+      "titel": "Auf heißer Spur",
+      "start": 2093080,
+      "end": 2369533
+    },
+    {
+      "titel": "Ein Geschenk für Tante Mathilda",
+      "start": 2369533,
+      "end": 2892000
+    },
+    {
+      "titel": "Enttarnt",
+      "start": 2892000,
+      "end": 3191000
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Detective Frank",
+      "sprecher": "Wolf Frass"
+    },
+    {
+      "rolle": "Dave Rawling",
+      "sprecher": "Helmut Gentsch"
+    },
+    {
+      "rolle": "Praktikantin Lesley",
+      "sprecher": "Ann Montenbruck"
+    },
+    {
+      "rolle": "Mrs. Shaw",
+      "sprecher": "Heikedine Körting"
+    },
+    {
+      "rolle": "Mr. Smith",
+      "sprecher": "Douglas Welbat"
+    },
+    {
+      "rolle": "Sheppard",
+      "sprecher": "Marius Kreissler"
+    },
+    {
+      "rolle": "Feuerwehrmann",
+      "sprecher": "Wolfgang Kaven"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/096/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/096/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/096/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/096/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music122/v4/cf/d7/30/cfd73035-3983-1635-426a-1a2895b7bd17/source",
+    "cover_kosmos": "http://web.archive.org/web/20220114180130if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/1e/15/a4/0743218398124.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_096.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-rote-racher",
+    "appleMusic": "https://music.apple.com/de/album/1112992823",
+    "spotify": "https://open.spotify.com/intl-de/album/5ub4r9Q0YVMrWuOEesu6dR",
+    "bookbeat": "https://www.bookbeat.com/de/book/534703",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIM4G68",
+    "amazon": "https://www.amazon.de/gp/product/B00005AT5T",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_Fg90mr3zk1d",
+    "deezer": "https://www.deezer.com/de/album/13731872"
+  },
+  "ids": {
+    "dreimetadaten": 96,
+    "appleMusic": "1112992823",
+    "spotify": "5ub4r9Q0YVMrWuOEesu6dR",
+    "bookbeat": "534703",
+    "amazonMusic": "B01FIM4G68",
+    "amazon": "B00005AT5T",
+    "youTubeMusic": "MPREb_Fg90mr3zk1d",
+    "deezer": "13731872"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein anonymer Anruf",
+          "start": 0,
+          "end": 300547
+        },
+        {
+          "titel": "Angeklagt",
+          "start": 300547,
+          "end": 598627
+        },
+        {
+          "titel": "Fahrerflucht",
+          "start": 598627,
+          "end": 1171720
+        },
+        {
+          "titel": "Brandstiftung",
+          "start": 1171720,
+          "end": 1690280
+        },
+        {
+          "titel": "Im Zeichen des Feuers",
+          "start": 1690280,
+          "end": 2093080
+        },
+        {
+          "titel": "Auf heißer Spur",
+          "start": 2093080,
+          "end": 2369533
+        },
+        {
+          "titel": "Ein Geschenk für Tante Mathilda",
+          "start": 2369533,
+          "end": 2892000
+        },
+        {
+          "titel": "Enttarnt",
+          "start": 2892000,
+          "end": 3191000
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/096/rip_log.txt"
+    }
+  ]
+}

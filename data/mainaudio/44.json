@@ -1,0 +1,176 @@
+{
+  "nummer": 44,
+  "titel": "und der gestohlene Preis",
+  "autor": "Marc Brandel",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Die Vergangenheit holt Justus wieder ein.\nEr hat als Kind in dem Film \"Die kleinen Strolche\" mitgespielt. Nun soll er noch einmal als \"Baby Fatso\" ins Licht der Öffentlichkeit treten. Das gefällt ihm überhaupt nicht, doch plötzlich entwickelt sich ein Fall für die drei Detektive daraus und ihr Interesse ist geweckt. Vor allem, als sie erfahren, dass es um 20.000 Dollar geht.",
+  "beschreibung": "Die Vergangenheit holt Justus wieder ein.\nEr hat als Kind in dem Film \"Die kleinen Strolche\" mitgespielt. Nun soll er noch einmal als \"Baby Fatso\" ins Licht der Öffentlichkeit treten. Das gefällt ihm überhaupt nicht, doch plötzlich entwickelt sich ein Fall für die drei Detektive daraus und ihr Interesse ist geweckt. Vor allem, als sie erfahren, dass es um 20.000 Dollar geht.",
+  "veröffentlichungsdatum": "1988-10-02",
+  "gesamtdauer": 3012147,
+  "kapitel": [
+    {
+      "titel": "Justus' geheime Vergangenheit",
+      "start": 0,
+      "end": 377787
+    },
+    {
+      "titel": "Überraschung in Studio Neun",
+      "start": 377787,
+      "end": 763613
+    },
+    {
+      "titel": "Fahndung hinter den Kulissen",
+      "start": 763613,
+      "end": 1081253
+    },
+    {
+      "titel": "Quiz Nummer eins",
+      "start": 1081253,
+      "end": 1514413
+    },
+    {
+      "titel": "Beschattungsmanöver in Hollywood",
+      "start": 1514413,
+      "end": 1883067
+    },
+    {
+      "titel": "Der Wind bringt es an den Tag",
+      "start": 1883067,
+      "end": 2191960
+    },
+    {
+      "titel": "Quiz Nummer zwei",
+      "start": 2191960,
+      "end": 2575160
+    },
+    {
+      "titel": "Licht an – Ton ab – Kamera läuft!",
+      "start": 2575160,
+      "end": 3012147
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Milton",
+      "sprecher": "Horst Naumann"
+    },
+    {
+      "rolle": "Bonehead",
+      "sprecher": "Sascha Draeger"
+    },
+    {
+      "rolle": "Peggy",
+      "sprecher": "Veronika Neugebauer"
+    },
+    {
+      "rolle": "Footsie",
+      "sprecher": "Niki Nowotny"
+    },
+    {
+      "rolle": "Bloodhound",
+      "sprecher": "Manou Lubowski"
+    },
+    {
+      "rolle": "Lomax",
+      "sprecher": "Wolf Rahtjen",
+      "pseudonym": "Peter Pantel"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Dorothea Kaiser"
+    },
+    {
+      "rolle": "Gordon Harker",
+      "sprecher": "Stefan Brönneke"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/044/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/044/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/044/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/044/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/ae/7e/db/ae7edb3e-2e14-1db9-0b66-0e4e974b9441/source",
+    "cover_kosmos": "http://web.archive.org/web/20220114180139if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/21/f5/4c/0743213884424.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_044.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-gestohlene-preis",
+    "appleMusic": "https://music.apple.com/de/album/1092532671",
+    "spotify": "https://open.spotify.com/intl-de/album/6JNNLdq9ELeKENK3RmxLWQ",
+    "bookbeat": "https://www.bookbeat.com/de/book/534609",
+    "amazonMusic": "https://music.amazon.de/albums/B01CULEB88",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4YJ",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_e0EJOgfm846",
+    "deezer": "https://www.deezer.com/de/album/13150686"
+  },
+  "ids": {
+    "dreimetadaten": 44,
+    "appleMusic": "1092532671",
+    "spotify": "6JNNLdq9ELeKENK3RmxLWQ",
+    "bookbeat": "534609",
+    "amazonMusic": "B01CULEB88",
+    "amazon": "B00005Q4YJ",
+    "youTubeMusic": "MPREb_e0EJOgfm846",
+    "deezer": "13150686"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Justus' geheime Vergangenheit",
+          "start": 0,
+          "end": 377787
+        },
+        {
+          "titel": "Überraschung in Studio Neun",
+          "start": 377787,
+          "end": 763613
+        },
+        {
+          "titel": "Fahndung hinter den Kulissen",
+          "start": 763613,
+          "end": 1081253
+        },
+        {
+          "titel": "Quiz Nummer eins",
+          "start": 1081253,
+          "end": 1514413
+        },
+        {
+          "titel": "Beschattungsmanöver in Hollywood",
+          "start": 1514413,
+          "end": 1883067
+        },
+        {
+          "titel": "Der Wind bringt es an den Tag",
+          "start": 1883067,
+          "end": 2191960
+        },
+        {
+          "titel": "Quiz Nummer zwei",
+          "start": 2191960,
+          "end": 2575160
+        },
+        {
+          "titel": "Licht an – Ton ab – Kamera läuft!",
+          "start": 2575160,
+          "end": 3012147
+        }
+      ]
+    }
+  ]
+}

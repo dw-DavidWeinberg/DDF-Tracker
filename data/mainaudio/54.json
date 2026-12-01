@@ -1,0 +1,181 @@
+{
+  "nummer": 54,
+  "titel": "Gefahr im Verzug",
+  "autor": "Peter Lerangis",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Anonyme Drohungen, umstürzende Kulissen, herumliegende Rasierklingen, eine Explosion:\nEs ist offensichtlich, dass irgendjemand George Brandon nach dem Leben trachtet. Der Star des Musicals \"Gefahr im Verzug\" entgeht den mysteriösen Unfällen nur um Haaresbreite. Aber die Show läuft weiter und entwickelt sich sogar zum Kassenschlager. Um unauffällig ermitteln zu können, schleusen sich Justus, Peter und Kelly als Statisten getarnt in den Theaterbetrieb ein.",
+  "beschreibung": "Anonyme Drohungen, umstürzende Kulissen, herumliegende Rasierklingen, eine Explosion:\nEs ist offensichtlich, dass irgendjemand George Brandon nach dem Leben trachtet. Der Star des Musicals \"Gefahr im Verzug\" entgeht den mysteriösen Unfällen nur um Haaresbreite. Aber die Show läuft weiter und entwickelt sich sogar zum Kassenschlager. Um unauffällig ermitteln zu können, schleusen sich Justus, Peter und Kelly als Statisten getarnt in den Theaterbetrieb ein.",
+  "veröffentlichungsdatum": "1992-02-17",
+  "gesamtdauer": 3048040,
+  "kapitel": [
+    {
+      "titel": "Ein denkenswerter Auftritt",
+      "start": 0,
+      "end": 390120
+    },
+    {
+      "titel": "Gefahr im Verzug",
+      "start": 390120,
+      "end": 711920
+    },
+    {
+      "titel": "Hinter den Kulissen",
+      "start": 711920,
+      "end": 954000
+    },
+    {
+      "titel": "Geisterbeschwörung",
+      "start": 954000,
+      "end": 1520760
+    },
+    {
+      "titel": "Eine klebrige Angelegenheit",
+      "start": 1520760,
+      "end": 1852587
+    },
+    {
+      "titel": "Ausverkauft",
+      "start": 1852587,
+      "end": 2188827
+    },
+    {
+      "titel": "Verfolgungsjagd",
+      "start": 2188827,
+      "end": 2724867
+    },
+    {
+      "titel": "Autogrammjäger",
+      "start": 2724867,
+      "end": 3048040
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Kelly",
+      "sprecher": "Juliane Szalay"
+    },
+    {
+      "rolle": "Buzz Newman",
+      "sprecher": "Manou Lubowski",
+      "pseudonym": "Christian Weber"
+    },
+    {
+      "rolle": "George Brandon",
+      "sprecher": "Fabian Harloff"
+    },
+    {
+      "rolle": "Jim Bernardie",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Firestone",
+      "sprecher": "Peter Schiff"
+    },
+    {
+      "rolle": "Crocker",
+      "sprecher": "Lothar Grützner"
+    },
+    {
+      "rolle": "Lovell Madeira",
+      "sprecher": "Rainer Schmitt"
+    },
+    {
+      "rolle": "Vic Hammell",
+      "sprecher": "Ben Tappé"
+    },
+    {
+      "rolle": "Dan",
+      "sprecher": "Henry König"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/054/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/054/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/054/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/054/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music20/v4/aa/32/4e/aa324e0b-7353-6a32-9fba-1ae05bd79312/source",
+    "cover_kosmos": "http://web.archive.org/web/20220124230940if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/82/19/6a/0743213885421.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_054.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/gefahr-im-verzug",
+    "appleMusic": "https://music.apple.com/de/album/1110318678",
+    "spotify": "https://open.spotify.com/intl-de/album/1Fg15cBLFliy6Kr60QqRan",
+    "bookbeat": "https://www.bookbeat.com/de/book/534577",
+    "amazonMusic": "https://music.amazon.de/albums/B01F43ZT30",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4Z3",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_6XjKEaoDbhn",
+    "deezer": "https://www.deezer.com/de/album/13264023"
+  },
+  "ids": {
+    "dreimetadaten": 54,
+    "appleMusic": "1110318678",
+    "spotify": "1Fg15cBLFliy6Kr60QqRan",
+    "bookbeat": "534577",
+    "amazonMusic": "B01F43ZT30",
+    "amazon": "B00005Q4Z3",
+    "youTubeMusic": "MPREb_6XjKEaoDbhn",
+    "deezer": "13264023"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein denkenswerter Auftritt",
+          "start": 0,
+          "end": 390120
+        },
+        {
+          "titel": "Gefahr im Verzug",
+          "start": 390120,
+          "end": 711920
+        },
+        {
+          "titel": "Hinter den Kulissen",
+          "start": 711920,
+          "end": 954000
+        },
+        {
+          "titel": "Geisterbeschwörung",
+          "start": 954000,
+          "end": 1520760
+        },
+        {
+          "titel": "Eine klebrige Angelegenheit",
+          "start": 1520760,
+          "end": 1852587
+        },
+        {
+          "titel": "Ausverkauft",
+          "start": 1852587,
+          "end": 2188827
+        },
+        {
+          "titel": "Verfolgungsjagd",
+          "start": 2188827,
+          "end": 2724867
+        },
+        {
+          "titel": "Autogrammjäger",
+          "start": 2724867,
+          "end": 3048040
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/054/rip_log.txt"
+    }
+  ]
+}

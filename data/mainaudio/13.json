@@ -1,0 +1,188 @@
+{
+  "nummer": 13,
+  "titel": "und der lachende Schatten",
+  "autor": "William Arden",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Schatten pflegen normalerweise zu schweigen.\nHier aber lacht ein Schatten – schrill und furchterregend! Doch nicht nur dieser höchst ungewöhnliche Schatten bereitet Justus, Peter und Bob Kopfzerbrechen. Auf dem Landsitz der alten Miss Sanchez scheinen auch sonst recht merkwürdige Dinge vorzugehen. Was hat es zum Beispiel mit dem Gerücht auf sich, dass ganz in der Nähe ein wertvoller Indianerschatz vergraben sein soll – \"an einem Ort, wo kein Mann ihn finden kann\"? Ehe die drei Jungen sich versehen, sind sie in einen ebenso gefährlichen, wie mysteriösen Fall verwickelt, denn der Indianerschatz existiert wirklich! Ein skrupelloser Gangster versucht ihn zu erbeuten und setzt dabei nicht nur das Leben von vier Indianerjungen aufs Spiel …",
+  "beschreibung": "Schatten pflegen normalerweise zu schweigen.\nHier aber lacht ein Schatten – schrill und furchterregend! Doch nicht nur dieser höchst ungewöhnliche Schatten bereitet Justus, Peter und Bob Kopfzerbrechen. Auf dem Landsitz der alten Miss Sanchez scheinen auch sonst recht merkwürdige Dinge vorzugehen. Was hat es zum Beispiel mit dem Gerücht auf sich, dass ganz in der Nähe ein wertvoller Indianerschatz vergraben sein soll – \"an einem Ort, wo kein Mann ihn finden kann\"? Ehe die drei Jungen sich versehen, sind sie in einen ebenso gefährlichen, wie mysteriösen Fall verwickelt, denn der Indianerschatz existiert wirklich! Ein skrupelloser Gangster versucht ihn zu erbeuten und setzt dabei nicht nur das Leben von vier Indianerjungen aufs Spiel …",
+  "veröffentlichungsdatum": "1980-03-31",
+  "gesamtdauer": 2640320,
+  "kapitel": [
+    {
+      "titel": "Es lacht in der Nacht",
+      "start": 0,
+      "end": 318947
+    },
+    {
+      "titel": "Überfall!",
+      "start": 318947,
+      "end": 638120
+    },
+    {
+      "titel": "Eine aufregende Mitteilung",
+      "start": 638120,
+      "end": 966907
+    },
+    {
+      "titel": "Nächtliche Gestalten",
+      "start": 966907,
+      "end": 1313267
+    },
+    {
+      "titel": "Gefangen!",
+      "start": 1313267,
+      "end": 1621427
+    },
+    {
+      "titel": "Justus geht ein Licht auf",
+      "start": 1621427,
+      "end": 1978587
+    },
+    {
+      "titel": "Die Steilwand hinab",
+      "start": 1978587,
+      "end": 2346280
+    },
+    {
+      "titel": "Der Schatz der Chumash",
+      "start": 2346280,
+      "end": 2640320
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Mr. Harris",
+      "sprecher": "Günther Heising"
+    },
+    {
+      "rolle": "Miss Sanchez",
+      "sprecher": "Cordula Hubrich",
+      "pseudonym": "Marlene Lindner"
+    },
+    {
+      "rolle": "Ted Sanchez",
+      "sprecher": "Nicolas Körting"
+    },
+    {
+      "rolle": "Sanders",
+      "sprecher": "Torsten Sense"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Natches",
+      "sprecher": "Gernot Endemann"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Horst Frank"
+    },
+    {
+      "rolle": "Prof. Meeker",
+      "sprecher": "Josef Dahmen"
+    },
+    {
+      "rolle": "Morton",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Joachim Wolff"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/013/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/013/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/013/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/013/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/35/d3/83/35d383d4-7cf8-4fc9-4a06-2197ae82f46b/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115045338if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/34/9e/1c/0743213881324.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_013.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-lachende-schatten-1",
+    "appleMusic": "https://music.apple.com/de/album/1092534668",
+    "spotify": "https://open.spotify.com/intl-de/album/2AZ7zFBophWEIuBPjAG60I",
+    "bookbeat": "https://www.bookbeat.com/de/book/534611",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1EMY0",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XE",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_BFErzMjyTt6",
+    "deezer": "https://www.deezer.com/de/album/12818212"
+  },
+  "ids": {
+    "dreimetadaten": 13,
+    "appleMusic": "1092534668",
+    "spotify": "2AZ7zFBophWEIuBPjAG60I",
+    "bookbeat": "534611",
+    "amazonMusic": "B01CV1EMY0",
+    "amazon": "B00005Q4XE",
+    "youTubeMusic": "MPREb_BFErzMjyTt6",
+    "deezer": "12818212"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Es lacht in der Nacht",
+          "start": 0,
+          "end": 318947
+        },
+        {
+          "titel": "Überfall!",
+          "start": 318947,
+          "end": 638120
+        },
+        {
+          "titel": "Eine aufregende Mitteilung",
+          "start": 638120,
+          "end": 966907
+        },
+        {
+          "titel": "Nächtliche Gestalten",
+          "start": 966907,
+          "end": 1313267
+        },
+        {
+          "titel": "Gefangen!",
+          "start": 1313267,
+          "end": 1621427
+        },
+        {
+          "titel": "Justus geht ein Licht auf",
+          "start": 1621427,
+          "end": 1978587
+        },
+        {
+          "titel": "Die Steilwand hinab",
+          "start": 1978587,
+          "end": 2346280
+        },
+        {
+          "titel": "Der Schatz der Chumash",
+          "start": 2346280,
+          "end": 2640320
+        }
+      ]
+    }
+  ]
+}

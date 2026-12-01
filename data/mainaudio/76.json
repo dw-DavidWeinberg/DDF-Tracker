@@ -1,0 +1,180 @@
+{
+  "nummer": 76,
+  "titel": "Stimmen aus dem Nichts",
+  "autor": "André Minninger",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "\"Meine Schwester will mich in den Tod treiben!\" Die alte Dame, die neben Justus im Wartezimmer sitzt, ist am Rande eines Nervenzusammenbruchs. Der erste Detektiv wittert einen neuen Fall für die drei ??? und bietet seine Hilfe an. Doch was er dann erfährt, lässt ihn erbleichen. Mrs. Holligan wird von ihrer Schwester bedroht, verfolgt, in den Wahnsinn getrieben. Doch ihre Schwester wurde vor drei Monaten beerdigt. Justus, Peter und Bob müssen sich bei der Aufklärung des Falles beeilen. Mrs. Holligan ist schwer herzkrank, jede neue Attacke kann ihrem Leben ein Ende setzen. Doch wer steckt wirklich hinter den mysteriösen Stimmen aus dem Jenseits?",
+  "beschreibung": "\"Meine Schwester will mich in den Tod treiben!\" Die alte Dame, die neben Justus im Wartezimmer sitzt, ist am Rande eines Nervenzusammenbruchs. Der erste Detektiv wittert einen neuen Fall für die drei ??? und bietet seine Hilfe an. Doch was er dann erfährt, lässt ihn erbleichen. Mrs. Holligan wird von ihrer Schwester bedroht, verfolgt, in den Wahnsinn getrieben. Doch ihre Schwester wurde vor drei Monaten beerdigt. Justus, Peter und Bob müssen sich bei der Aufklärung des Falles beeilen. Mrs. Holligan ist schwer herzkrank, jede neue Attacke kann ihrem Leben ein Ende setzen. Doch wer steckt wirklich hinter den mysteriösen Stimmen aus dem Jenseits?",
+  "veröffentlichungsdatum": "1997-09-08",
+  "gesamtdauer": 4184827,
+  "kapitel": [
+    {
+      "titel": "Der Schrei",
+      "start": 0,
+      "end": 662587
+    },
+    {
+      "titel": "Eindeutige Abfuhr",
+      "start": 662587,
+      "end": 981400
+    },
+    {
+      "titel": "Psychoanalysen",
+      "start": 981400,
+      "end": 1724707
+    },
+    {
+      "titel": "Gespräch unter vier Augen",
+      "start": 1724707,
+      "end": 2232707
+    },
+    {
+      "titel": "Dem Wahnsinn nahe",
+      "start": 2232707,
+      "end": 2906627
+    },
+    {
+      "titel": "Tiefenhypnose",
+      "start": 2906627,
+      "end": 3305613
+    },
+    {
+      "titel": "Der letzte Wille",
+      "start": 3305613,
+      "end": 3787227
+    },
+    {
+      "titel": "Das geschenkte Leben",
+      "start": 3787227,
+      "end": 4184827
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Abigail Holligan",
+      "sprecher": "Katharina Brauren"
+    },
+    {
+      "rolle": "Metzla Holligan",
+      "sprecher": "Beate Hasenau"
+    },
+    {
+      "rolle": "Clarissa Franklin",
+      "sprecher": "Judy Winter"
+    },
+    {
+      "rolle": "Dr. Miller",
+      "sprecher": "Marianne Kehlau"
+    },
+    {
+      "rolle": "Mrs. Petersen",
+      "sprecher": "Victoria Voncampe"
+    },
+    {
+      "rolle": "Sekretariat",
+      "sprecher": "\"Fettes Brot\""
+    },
+    {
+      "rolle": "Mr. Brian",
+      "sprecher": "Peter Schubert"
+    },
+    {
+      "rolle": "Mrs. Dream",
+      "sprecher": "Petra Ehlers"
+    },
+    {
+      "rolle": "Jack Cliffwater",
+      "sprecher": "Thomas Schüler"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/076/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/076/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/076/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/076/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music18/v4/69/c1/0d/69c10d68-81ae-f0d8-7280-891636c946b1/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111212319if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/06/64/bc/0743214285022.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_076.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/stimmen-aus-dem-nichts-1",
+    "appleMusic": "https://music.apple.com/de/album/1112958296",
+    "spotify": "https://open.spotify.com/intl-de/album/6RDPGc2budsdTw1lj8f2O5",
+    "bookbeat": "https://www.bookbeat.com/de/book/534667",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIMB8EQ",
+    "amazon": "https://www.amazon.de/gp/product/B0000263M1",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_95bq2dcVgBD",
+    "deezer": "https://www.deezer.com/de/album/13533015"
+  },
+  "ids": {
+    "dreimetadaten": 76,
+    "appleMusic": "1112958296",
+    "spotify": "6RDPGc2budsdTw1lj8f2O5",
+    "bookbeat": "534667",
+    "amazonMusic": "B01FIMB8EQ",
+    "amazon": "B0000263M1",
+    "youTubeMusic": "MPREb_95bq2dcVgBD",
+    "deezer": "13533015"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der Schrei",
+          "start": 0,
+          "end": 662587
+        },
+        {
+          "titel": "Eindeutige Abfuhr",
+          "start": 662587,
+          "end": 981400
+        },
+        {
+          "titel": "Psychoanalysen",
+          "start": 981400,
+          "end": 1724707
+        },
+        {
+          "titel": "Gespräch unter vier Augen",
+          "start": 1724707,
+          "end": 2232707
+        },
+        {
+          "titel": "Dem Wahnsinn nahe",
+          "start": 2232707,
+          "end": 2906627
+        },
+        {
+          "titel": "Tiefenhypnose",
+          "start": 2906627,
+          "end": 3305613
+        },
+        {
+          "titel": "Der letzte Wille",
+          "start": 3305613,
+          "end": 3787227
+        },
+        {
+          "titel": "Das geschenkte Leben",
+          "start": 3787227,
+          "end": 4184827
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/076/rip_log.txt"
+    }
+  ]
+}

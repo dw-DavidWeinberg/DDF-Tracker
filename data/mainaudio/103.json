@@ -1,0 +1,173 @@
+{
+  "nummer": 103,
+  "titel": "Das Erbe des Meisterdiebes",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Der berühmte Meisterdieb Victor Hugenay ist tot! In einem rätselhaften Testament hinterlässt er Hinweise auf bisher unentdecktes Diebesgut: einige wertvolle Gemälde. Eine Herausforderung für Justus' Superhirn! Aber der Erste Detektiv lässt sich diesmal von seiner Arbeit ablenken. Was ist los mit dem Kopf der drei Detektive? Als ein geheimnisvoller Unbekannter ebenfalls hinter dem Bilderversteck her zu sein scheint, müssen Justus, Peter und Bob zeigen, was in ihnen steckt.",
+  "beschreibung": "Der berühmte Meisterdieb Victor Hugenay ist tot! In einem rätselhaften Testament hinterlässt er Hinweise auf bisher unentdecktes Diebesgut: einige wertvolle Gemälde. Eine Herausforderung für Justus' Superhirn! Aber der Erste Detektiv lässt sich diesmal von seiner Arbeit ablenken. Was ist los mit dem Kopf der drei Detektive? Als ein geheimnisvoller Unbekannter ebenfalls hinter dem Bilderversteck her zu sein scheint, müssen Justus, Peter und Bob zeigen, was in ihnen steckt.",
+  "veröffentlichungsdatum": "2002-05-13",
+  "gesamtdauer": 3810187,
+  "kapitel": [
+    {
+      "titel": "Brittany",
+      "start": 0,
+      "end": 427240
+    },
+    {
+      "titel": "Grüße aus dem Jenseits",
+      "start": 427240,
+      "end": 1078653
+    },
+    {
+      "titel": "Das Bilderrätsel",
+      "start": 1078653,
+      "end": 1538347
+    },
+    {
+      "titel": "Alarm",
+      "start": 1538347,
+      "end": 1901600
+    },
+    {
+      "titel": "Geistlicher Beistand",
+      "start": 1901600,
+      "end": 2807613
+    },
+    {
+      "titel": "Abbild und Wirklichkeit",
+      "start": 2807613,
+      "end": 3028133
+    },
+    {
+      "titel": "Abwärts",
+      "start": 3028133,
+      "end": 3430280
+    },
+    {
+      "titel": "Klartext",
+      "start": 3430280,
+      "end": 3810187
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Brittany",
+      "sprecher": "Dorette Hugo"
+    },
+    {
+      "rolle": "Hugenay",
+      "sprecher": "Wolfgang Kubach",
+      "pseudonym": "Albert Giro"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Wilbur Graham",
+      "sprecher": "Thomas Bammer"
+    },
+    {
+      "rolle": "Bruder Raphael",
+      "sprecher": "Siegfried W. Kernen"
+    },
+    {
+      "rolle": "Inspektor Berger",
+      "sprecher": "Jan Buchwald"
+    },
+    {
+      "rolle": "Baldwin",
+      "sprecher": "Gerhart Hinze"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/103/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/103/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/103/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/103/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/24/05/89/24058925-dfab-6db6-4943-2dd961adb463/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111022950if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/b2/d0/f4/0743218754821.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_103.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/das-erbe-des-meisterdiebes",
+    "appleMusic": "https://music.apple.com/de/album/1112995942",
+    "spotify": "https://open.spotify.com/intl-de/album/4ADdmpObDUmBdvyJ9oNz5o",
+    "bookbeat": "https://www.bookbeat.com/de/book/534681",
+    "amazonMusic": "https://music.amazon.de/albums/B01FJ28B72",
+    "amazon": "https://www.amazon.de/gp/product/B0000646HU",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_JeQhWA3HsCh",
+    "deezer": "https://www.deezer.com/de/album/13783022"
+  },
+  "ids": {
+    "dreimetadaten": 106,
+    "appleMusic": "1112995942",
+    "spotify": "4ADdmpObDUmBdvyJ9oNz5o",
+    "bookbeat": "534681",
+    "amazonMusic": "B01FJ28B72",
+    "amazon": "B0000646HU",
+    "youTubeMusic": "MPREb_JeQhWA3HsCh",
+    "deezer": "13783022"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Brittany",
+          "start": 0,
+          "end": 427240
+        },
+        {
+          "titel": "Grüße aus dem Jenseits",
+          "start": 427240,
+          "end": 1078653
+        },
+        {
+          "titel": "Das Bilderrätsel",
+          "start": 1078653,
+          "end": 1538347
+        },
+        {
+          "titel": "Alarm",
+          "start": 1538347,
+          "end": 1901600
+        },
+        {
+          "titel": "Geistlicher Beistand",
+          "start": 1901600,
+          "end": 2807613
+        },
+        {
+          "titel": "Abbild und Wirklichkeit",
+          "start": 2807613,
+          "end": 3028133
+        },
+        {
+          "titel": "Abwärts",
+          "start": 3028133,
+          "end": 3430280
+        },
+        {
+          "titel": "Klartext",
+          "start": 3430280,
+          "end": 3810187
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/103/rip_log.txt"
+    }
+  ]
+}

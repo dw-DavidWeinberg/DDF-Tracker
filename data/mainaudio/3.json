@@ -1,0 +1,182 @@
+{
+  "nummer": 3,
+  "titel": "und der Karpatenhund",
+  "autor": "M. V. Carey",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "\"Bei mir spukt es!\" Mit diesem verzweifelten Ausruf von Mr. Prentice beginnt ein neues Abenteuer für die drei ???. Ein Abenteuer, das immer verwickelter wird und bei dem sogar der sonst so superschlaue Erste Detektiv, Justus Jonas, eine Zeitlang völlig im Dunkeln tappt. – Welche unheimliche Gestalt geht in der Wohnung von Mr. Prentice ein und aus und versetzt diesen in immer größere Ängste und Schrecken? Was ist die Quelle jener gespenstischen Lichtblitze in seinem Arbeitszimmer, sechs Meter über der Straße? Wer hat die wertvolle gläserne Skulptur des Karpatenhundes verschwinden lassen, und wer versucht, allen Mietern den Aufenthalt in dem großen Appartementhaus unmöglich zu machen? Die wenigen Spuren weisen in verschiedene Richtungen, und für unser Detektivtrio gilt es wieder einmal, eine harte Nuss zu knacken. Werden sie Licht in das Dunkel bringen? …",
+  "beschreibung": "\"Bei mir spukt es!\" Mit diesem verzweifelten Ausruf von Mr. Prentice beginnt ein neues Abenteuer für die drei ???. Ein Abenteuer, das immer verwickelter wird und bei dem sogar der sonst so superschlaue Erste Detektiv, Justus Jonas, eine Zeitlang völlig im Dunkeln tappt. – Welche unheimliche Gestalt geht in der Wohnung von Mr. Prentice ein und aus und versetzt diesen in immer größere Ängste und Schrecken? Was ist die Quelle jener gespenstischen Lichtblitze in seinem Arbeitszimmer, sechs Meter über der Straße? Wer hat die wertvolle gläserne Skulptur des Karpatenhundes verschwinden lassen, und wer versucht, allen Mietern den Aufenthalt in dem großen Appartementhaus unmöglich zu machen? Die wenigen Spuren weisen in verschiedene Richtungen, und für unser Detektivtrio gilt es wieder einmal, eine harte Nuss zu knacken. Werden sie Licht in das Dunkel bringen? …",
+  "veröffentlichungsdatum": "1979-10-14",
+  "gesamtdauer": 2748440,
+  "kapitel": [
+    {
+      "titel": "Es spukt bei Mr. Prentice",
+      "start": 0,
+      "end": 267507
+    },
+    {
+      "titel": "Die Paste mit der Zauberkraft",
+      "start": 267507,
+      "end": 573387
+    },
+    {
+      "titel": "Verräterische Flecken",
+      "start": 573387,
+      "end": 1003627
+    },
+    {
+      "titel": "Licht in der Kirche",
+      "start": 1003627,
+      "end": 1358413
+    },
+    {
+      "titel": "Diagnose: Vergiftung",
+      "start": 1358413,
+      "end": 1817307
+    },
+    {
+      "titel": "Es knallt!",
+      "start": 1817307,
+      "end": 2021613
+    },
+    {
+      "titel": "Es brennt!",
+      "start": 2021613,
+      "end": 2425933
+    },
+    {
+      "titel": "Ein perfektes Alibi",
+      "start": 2425933,
+      "end": 2748440
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mr. Prentice",
+      "sprecher": "Hans Hessling"
+    },
+    {
+      "rolle": "Niedland",
+      "sprecher": "Gerlach Fiedler"
+    },
+    {
+      "rolle": "Pfarrer",
+      "sprecher": "Ernst von Klipstein"
+    },
+    {
+      "rolle": "Mrs. Boogle",
+      "sprecher": "Katharina Brauren"
+    },
+    {
+      "rolle": "Sonny Elmquist",
+      "sprecher": "Gernot Endemann",
+      "pseudonym": "Philip Kunzmann"
+    },
+    {
+      "rolle": "Mr. Murphy",
+      "sprecher": "Karl-Ulrich Meves"
+    },
+    {
+      "rolle": "Miss Chalmers",
+      "sprecher": "Heikedine Körting",
+      "pseudonym": "Pamela Punti"
+    },
+    {
+      "rolle": "Mr. Hassel",
+      "sprecher": "Wolfgang Kubach",
+      "pseudonym": "Rolf Hundertwasser"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Rolf Mamero"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/003/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/003/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/003/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/003/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/a7/d8/54/a7d85469-a416-93a3-93ba-d8e82be2f8ae/source",
+    "cover_kosmos": "http://web.archive.org/web/20220124230925if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/f9/72/9a/0743213880327.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_003.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-karpatenhund-1",
+    "appleMusic": "https://music.apple.com/de/album/1092531572",
+    "spotify": "https://open.spotify.com/intl-de/album/61OtrnMm1lqoMgMRb1aw7g",
+    "bookbeat": "https://www.bookbeat.com/de/book/534584",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1DGTW",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4X1",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_P02M4rXCx1u",
+    "deezer": "https://www.deezer.com/de/album/12761824"
+  },
+  "ids": {
+    "dreimetadaten": 3,
+    "appleMusic": "1092531572",
+    "spotify": "61OtrnMm1lqoMgMRb1aw7g",
+    "bookbeat": "534584",
+    "amazonMusic": "B01CV1DGTW",
+    "amazon": "B00005Q4X1",
+    "youTubeMusic": "MPREb_P02M4rXCx1u",
+    "deezer": "12761824"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Es spukt bei Mr. Prentice",
+          "start": 0,
+          "end": 267507
+        },
+        {
+          "titel": "Die Paste mit der Zauberkraft",
+          "start": 267507,
+          "end": 573387
+        },
+        {
+          "titel": "Verräterische Flecken",
+          "start": 573387,
+          "end": 1003627
+        },
+        {
+          "titel": "Licht in der Kirche",
+          "start": 1003627,
+          "end": 1358413
+        },
+        {
+          "titel": "Diagnose: Vergiftung",
+          "start": 1358413,
+          "end": 1817307
+        },
+        {
+          "titel": "Es knallt!",
+          "start": 1817307,
+          "end": 2021613
+        },
+        {
+          "titel": "Es brennt!",
+          "start": 2021613,
+          "end": 2425933
+        },
+        {
+          "titel": "Ein perfektes Alibi",
+          "start": 2425933,
+          "end": 2748440
+        }
+      ]
+    }
+  ]
+}

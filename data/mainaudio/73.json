@@ -1,0 +1,176 @@
+{
+  "nummer": 73,
+  "titel": "Poltergeist",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Unheimliches geschieht im Haus von Mrs. Cartier: Klopfzeichen ertönen, Möbel bewegen sich, Tassen fliegen durch die Luft. Ein Fall ganz nach dem Geschmack von Justus, Peter und Bob! Die anfängliche Begeisterung der Detektive verwandelt sich aber bald in Angst und Entsetzen. Treibt da tatsächlich ein Poltergeist sein Unwesen? Eine natürliche Erklärung für diese Phänomene scheint es nicht zu geben …",
+  "beschreibung": "Unheimliches geschieht im Haus von Mrs. Cartier: Klopfzeichen ertönen, Möbel bewegen sich, Tassen fliegen durch die Luft. Ein Fall ganz nach dem Geschmack von Justus, Peter und Bob! Die anfängliche Begeisterung der Detektive verwandelt sich aber bald in Angst und Entsetzen. Treibt da tatsächlich ein Poltergeist sein Unwesen? Eine natürliche Erklärung für diese Phänomene scheint es nicht zu geben …",
+  "veröffentlichungsdatum": "1997-02-10",
+  "gesamtdauer": 3997320,
+  "kapitel": [
+    {
+      "titel": "Doppelte Abfuhr",
+      "start": 0,
+      "end": 578787
+    },
+    {
+      "titel": "Miss Madigans Medaillon",
+      "start": 578787,
+      "end": 998120
+    },
+    {
+      "titel": "Hilferuf in der Nacht",
+      "start": 998120,
+      "end": 1676827
+    },
+    {
+      "titel": "Poltergeister",
+      "start": 1676827,
+      "end": 1998627
+    },
+    {
+      "titel": "Terror hinter verschlossener Tür",
+      "start": 1998627,
+      "end": 2831720
+    },
+    {
+      "titel": "Schwebendes Geschirr",
+      "start": 2831720,
+      "end": 3177613
+    },
+    {
+      "titel": "Der Geistesblitz",
+      "start": 3177613,
+      "end": 3602987
+    },
+    {
+      "titel": "Ein alter Bekannter",
+      "start": 3602987,
+      "end": 3997320
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mrs. Madigan",
+      "sprecher": "Annemarie Marks-Rocke"
+    },
+    {
+      "rolle": "Eathon Easton, ihr Untermieter",
+      "sprecher": "Helgo Liebig"
+    },
+    {
+      "rolle": "Mrs. Lydia Cartier",
+      "sprecher": "Gerda Gmelin"
+    },
+    {
+      "rolle": "Sigourney, ihr Dienstmädchen",
+      "sprecher": "Susanne Beck"
+    },
+    {
+      "rolle": "Kelly",
+      "sprecher": "Juliane Szalay"
+    },
+    {
+      "rolle": "Inspektor Kershaw",
+      "sprecher": "Frank Felicetti"
+    },
+    {
+      "rolle": "Hugenay",
+      "sprecher": "Hans Irle"
+    },
+    {
+      "rolle": "Museumswärterin",
+      "sprecher": "Marianne Kehlau"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/073/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/073/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/073/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/073/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/09/a6/03/09a60380-38a0-05ce-3cd7-97a5f5047863/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115045339if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/ea/56/0a/0743214284728.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_073.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/poltergeist",
+    "appleMusic": "https://music.apple.com/de/album/1112954575",
+    "spotify": "https://open.spotify.com/intl-de/album/1K8kXLhNnHSdPvtUwf74DE",
+    "bookbeat": "https://www.bookbeat.com/de/book/534720",
+    "amazonMusic": "https://music.amazon.de/albums/B01FI96OHK",
+    "amazon": "https://www.amazon.de/gp/product/B000024I2H",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_quMhEQUfoZB",
+    "deezer": "https://www.deezer.com/de/album/13483161"
+  },
+  "ids": {
+    "dreimetadaten": 73,
+    "appleMusic": "1112954575",
+    "spotify": "1K8kXLhNnHSdPvtUwf74DE",
+    "bookbeat": "534720",
+    "amazonMusic": "B01FI96OHK",
+    "amazon": "B000024I2H",
+    "youTubeMusic": "MPREb_quMhEQUfoZB",
+    "deezer": "13483161"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Doppelte Abfuhr",
+          "start": 0,
+          "end": 578787
+        },
+        {
+          "titel": "Miss Madigans Medaillon",
+          "start": 578787,
+          "end": 998120
+        },
+        {
+          "titel": "Hilferuf in der Nacht",
+          "start": 998120,
+          "end": 1676827
+        },
+        {
+          "titel": "Poltergeister",
+          "start": 1676827,
+          "end": 1998627
+        },
+        {
+          "titel": "Terror hinter verschlossener Tür",
+          "start": 1998627,
+          "end": 2831720
+        },
+        {
+          "titel": "Schwebendes Geschirr",
+          "start": 2831720,
+          "end": 3177613
+        },
+        {
+          "titel": "Der Geistesblitz",
+          "start": 3177613,
+          "end": 3602987
+        },
+        {
+          "titel": "Ein alter Bekannter",
+          "start": 3602987,
+          "end": 3997320
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/073/rip_log.txt"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "nummer": 178,
+  "titel": "Der gefiederte Schrecken",
+  "autor": "Christoph Dittert",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Was hat ein seltsames Vogelwesen mit einem riesigen Aquarium zu tun? Wer hat ein Interesse daran, die gigantische Meereslandschaft des mürrischen Mr. Faring zu zerstören? Und vor allem warum? Schon am Anfang ihres neuesten Falls gibt es eine Menge Fragezeichen für Justus, Peter und Bob. Und am Tatort gilt es, nicht nur erstaunliche Kreaturen in Sicherheit zu bringen, sondern auch ein höchst merkwürdiges Rätsel zu lösen …",
+  "beschreibung": "Was hat ein seltsames Vogelwesen mit einem riesigen Aquarium zu tun? Wer hat ein Interesse daran, die gigantische Meereslandschaft des mürrischen Mr. Faring zu zerstören? Und vor allem warum? Schon am Anfang ihres neuesten Falls gibt es eine Menge Fragezeichen für Justus, Peter und Bob. Und am Tatort gilt es, nicht nur erstaunliche Kreaturen in Sicherheit zu bringen, sondern auch ein höchst merkwürdiges Rätsel zu lösen …",
+  "veröffentlichungsdatum": "2015-12-04",
+  "gesamtdauer": 3955933,
+  "kapitel": [
+    {
+      "titel": "Eine alte Bekannte",
+      "start": 0,
+      "end": 315320
+    },
+    {
+      "titel": "Meeresgetierrettungsaktion",
+      "start": 315320,
+      "end": 672373
+    },
+    {
+      "titel": "Überwacht",
+      "start": 672373,
+      "end": 871867
+    },
+    {
+      "titel": "Ornithologie der besonderen Art",
+      "start": 871867,
+      "end": 1593400
+    },
+    {
+      "titel": "Erpressung",
+      "start": 1593400,
+      "end": 1860600
+    },
+    {
+      "titel": "Blutige Federn",
+      "start": 1860600,
+      "end": 2474333
+    },
+    {
+      "titel": "Aus eins mach zwei",
+      "start": 2474333,
+      "end": 2990413
+    },
+    {
+      "titel": "In der Falle",
+      "start": 2990413,
+      "end": 3283293
+    },
+    {
+      "titel": "Die Federn fallen",
+      "start": 3283293,
+      "end": 3955933
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Barbara Mathewson",
+      "sprecher": "Tanja Geke"
+    },
+    {
+      "rolle": "Zacharias Faring",
+      "sprecher": "Olaf Reichmann"
+    },
+    {
+      "rolle": "Malone",
+      "sprecher": "Tilo Schmitz"
+    },
+    {
+      "rolle": "Ben Crane",
+      "sprecher": "Christian Rudolf"
+    },
+    {
+      "rolle": "Timothy Jackson",
+      "sprecher": "Nicolas König"
+    },
+    {
+      "rolle": "Reginald",
+      "sprecher": "Tobias Schmidt"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/178/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/178/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/178/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/178/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music19/v4/6b/f2/73/6bf27389-03bd-4df6-30d8-a3bc066ece4b/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115152700if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/7b/28/f7/0888430093720.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/5642486_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/der-gefiederte-schrecken",
+    "appleMusic": "https://music.apple.com/de/album/1149355884",
+    "spotify": "https://open.spotify.com/intl-de/album/3w5glP0mzKfTanzXpAjN27",
+    "bookbeat": "https://www.bookbeat.com/de/book/534923",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGYEXO",
+    "amazon": "https://www.amazon.de/gp/product/B013FOUV0G",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_EvJNCNejJb9",
+    "deezer": "https://www.deezer.com/de/album/14649934"
+  },
+  "ids": {
+    "dreimetadaten": 231,
+    "appleMusic": "1149355884",
+    "spotify": "3w5glP0mzKfTanzXpAjN27",
+    "bookbeat": "534923",
+    "amazonMusic": "B01HQGYEXO",
+    "amazon": "B013FOUV0G",
+    "youTubeMusic": "MPREb_EvJNCNejJb9",
+    "deezer": "14649934"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Eine alte Bekannte",
+          "start": 0,
+          "end": 315320
+        },
+        {
+          "titel": "Meeresgetierrettungsaktion",
+          "start": 315320,
+          "end": 672373
+        },
+        {
+          "titel": "Überwacht",
+          "start": 672373,
+          "end": 871867
+        },
+        {
+          "titel": "Ornithologie der besonderen Art",
+          "start": 871867,
+          "end": 1593400
+        },
+        {
+          "titel": "Erpressung",
+          "start": 1593400,
+          "end": 1860600
+        },
+        {
+          "titel": "Blutige Federn",
+          "start": 1860600,
+          "end": 2474333
+        },
+        {
+          "titel": "Aus eins mach zwei",
+          "start": 2474333,
+          "end": 2990413
+        },
+        {
+          "titel": "In der Falle",
+          "start": 2990413,
+          "end": 3283293
+        },
+        {
+          "titel": "Die Federn fallen",
+          "start": 3283293,
+          "end": 3955933
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/178/rip_log.txt"
+    }
+  ]
+}

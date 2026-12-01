@@ -1,0 +1,159 @@
+{
+  "nummer": 211,
+  "titel": "und der Jadekönig",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Haben die drei ??? etwas mit dem Diebstahl des \"Jadekönigs\" zu tun? Eine der wertvollsten Briefmarken der Welt ist verschwunden. Auf der Suche geraten die Detektive mitten hinein in ein lang gehütetes Familiengeheimnis. Können Justus, Peter und Bob den Jadekönig retten – oder werden sie sich an diesem Fall die Finger verbrennen?",
+  "beschreibung": "Haben die drei ??? etwas mit dem Diebstahl des \"Jadekönigs\" zu tun? Eine der wertvollsten Briefmarken der Welt ist verschwunden. Auf der Suche geraten die Detektive mitten hinein in ein lang gehütetes Familiengeheimnis. Können Justus, Peter und Bob den Jadekönig retten – oder werden sie sich an diesem Fall die Finger verbrennen?",
+  "veröffentlichungsdatum": "2021-07-16",
+  "gesamtdauer": 4321973,
+  "kapitel": [
+    {
+      "titel": "Der Anfang",
+      "start": 0,
+      "end": 452387
+    },
+    {
+      "titel": "Green British Nanda 2 Pence",
+      "start": 452387,
+      "end": 994880
+    },
+    {
+      "titel": "Rick und Marlow",
+      "start": 994880,
+      "end": 1676240
+    },
+    {
+      "titel": "Nächtlicher Besuch",
+      "start": 1676240,
+      "end": 2336853
+    },
+    {
+      "titel": "Ein Liebespaar",
+      "start": 2336853,
+      "end": 3260760
+    },
+    {
+      "titel": "In Flammen",
+      "start": 3260760,
+      "end": 4321973
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Jock",
+      "sprecher": "Christian Stark"
+    },
+    {
+      "rolle": "Gavin Sterling",
+      "sprecher": "Stephan Benson"
+    },
+    {
+      "rolle": "Judith Sterling",
+      "sprecher": "Hedi Kriegeskotte"
+    },
+    {
+      "rolle": "Leopold Nelson",
+      "sprecher": "Oliver Kalkofe"
+    },
+    {
+      "rolle": "Marlow",
+      "sprecher": "Janis Zaurins"
+    },
+    {
+      "rolle": "Rick",
+      "sprecher": "Daniel Welbat"
+    },
+    {
+      "rolle": "Mrs. Torres",
+      "sprecher": "Heidi Berndt"
+    },
+    {
+      "rolle": "Dark Blue D",
+      "sprecher": "Ivo Möller"
+    },
+    {
+      "rolle": "Busfahrerin",
+      "sprecher": "Rosemarie Wohlbauer"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/211/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/211/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/211/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/211/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music115/v4/b9/49/4f/b9494ff8-0fff-45c3-609b-1aef8010d5d1/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_211.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-jadekonig-1",
+    "appleMusic": "https://music.apple.com/de/album/1569609366",
+    "spotify": "https://open.spotify.com/intl-de/album/7pZotNNAYOkeHNvJRKzYRk",
+    "bookbeat": "https://www.bookbeat.com/de/book/542462",
+    "amazonMusic": "https://music.amazon.de/albums/B095Z1MNWM",
+    "amazon": "https://www.amazon.de/gp/product/B0923ZXVBV",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_HukcGnTxtRX",
+    "deezer": "https://www.deezer.com/de/album/242936332"
+  },
+  "ids": {
+    "dreimetadaten": 287,
+    "appleMusic": "1569609366",
+    "spotify": "7pZotNNAYOkeHNvJRKzYRk",
+    "bookbeat": "542462",
+    "amazonMusic": "B095Z1MNWM",
+    "amazon": "B0923ZXVBV",
+    "youTubeMusic": "MPREb_HukcGnTxtRX",
+    "deezer": "242936332"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der Anfang",
+          "start": 0,
+          "end": 452387
+        },
+        {
+          "titel": "Green British Nanda 2 Pence",
+          "start": 452387,
+          "end": 994880
+        },
+        {
+          "titel": "Rick und Marlow",
+          "start": 994880,
+          "end": 1676240
+        },
+        {
+          "titel": "Nächtlicher Besuch",
+          "start": 1676240,
+          "end": 2336853
+        },
+        {
+          "titel": "Ein Liebespaar",
+          "start": 2336853,
+          "end": 3260760
+        },
+        {
+          "titel": "In Flammen",
+          "start": 3260760,
+          "end": 4321973
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/211/rip_log.txt"
+    }
+  ]
+}

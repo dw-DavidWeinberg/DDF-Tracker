@@ -1,0 +1,193 @@
+{
+  "nummer": 74,
+  "titel": "und das brennende Schwert",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger, Dirk Anton",
+  "gesamtbeschreibung": "Onkel Titus hat allen Grund zur Freude: Er wird zu einer Testamentsvollstreckung eingeladen! Doch statt der erhofften Millionen erbt er einen wertlosen roten Kristall, den er an einen gewissen Beany weitergeben soll. Wer aber ist Beany?\nDie drei ??? nehmen die Ermittlungen auf.\nEin anonymer Anrufer bringt sie auf die Spur eines gefährlichen Geheimbundes. Und plötzlich geraten Justus, Peter und Bob in einen atemberaubenden Strudel aus Besessenheit, Wahnsinn und Aberglaube.",
+  "beschreibung": "Onkel Titus hat allen Grund zur Freude: Er wird zu einer Testamentsvollstreckung eingeladen! Doch statt der erhofften Millionen erbt er einen wertlosen roten Kristall, den er an einen gewissen Beany weitergeben soll. Wer aber ist Beany?\nDie drei ??? nehmen die Ermittlungen auf.\nEin anonymer Anrufer bringt sie auf die Spur eines gefährlichen Geheimbundes. Und plötzlich geraten Justus, Peter und Bob in einen atemberaubenden Strudel aus Besessenheit, Wahnsinn und Aberglaube.",
+  "veröffentlichungsdatum": "1997-02-10",
+  "gesamtdauer": 4442107,
+  "kapitel": [
+    {
+      "titel": "Eine geheimnisvolle Erbschaft",
+      "start": 0,
+      "end": 581480
+    },
+    {
+      "titel": "Gestohlene Informationen",
+      "start": 581480,
+      "end": 978013
+    },
+    {
+      "titel": "Ein alter Trick",
+      "start": 978013,
+      "end": 1335027
+    },
+    {
+      "titel": "Der undurchsichtige Mr. Whitehead",
+      "start": 1335027,
+      "end": 1989333
+    },
+    {
+      "titel": "In der Höhle des Löwen",
+      "start": 1989333,
+      "end": 2450600
+    },
+    {
+      "titel": "Das brennende Schwert",
+      "start": 2450600,
+      "end": 3003387
+    },
+    {
+      "titel": "Wenn Tag und Nacht sich vereinen",
+      "start": 3003387,
+      "end": 3823227
+    },
+    {
+      "titel": "Logische Schlussfolgerungen",
+      "start": 3823227,
+      "end": 4442107
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Mr. Whitehead",
+      "sprecher": "Uwe Friedrichsen"
+    },
+    {
+      "rolle": "Steven Robinshaw, Anwalt",
+      "sprecher": "Helgo Liebig"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Mary",
+      "sprecher": "Victoria Voncampe"
+    },
+    {
+      "rolle": "Stan",
+      "sprecher": "Georg Tryphon"
+    },
+    {
+      "rolle": "Jeffrey",
+      "sprecher": "Michael Quiatkowsky"
+    },
+    {
+      "rolle": "John",
+      "sprecher": "Andreas Martens"
+    },
+    {
+      "rolle": "Dr. Wright",
+      "sprecher": "Dietmar Mues"
+    },
+    {
+      "rolle": "Carrie Hanson",
+      "sprecher": "Hella von der Osten-Sacken"
+    },
+    {
+      "rolle": "Tim Conrad",
+      "sprecher": "Moritz Gentsch"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/074/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/074/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/074/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/074/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music20/v4/28/94/73/2894733d-f9a7-3efa-53b9-81a3be32e857/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115045313if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/42/ce/d1/0743214284827.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_074.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-brennende-schwert",
+    "appleMusic": "https://music.apple.com/de/album/1112953470",
+    "spotify": "https://open.spotify.com/intl-de/album/69VLqtWA1bpguYRCFRAxQl",
+    "bookbeat": "https://www.bookbeat.com/de/book/534701",
+    "amazonMusic": "https://music.amazon.de/albums/B01FILZ3LG",
+    "amazon": "https://www.amazon.de/gp/product/B000024I2K",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_cwZ5wuMR36Y",
+    "deezer": "https://www.deezer.com/de/album/13483129"
+  },
+  "ids": {
+    "dreimetadaten": 74,
+    "appleMusic": "1112953470",
+    "spotify": "69VLqtWA1bpguYRCFRAxQl",
+    "bookbeat": "534701",
+    "amazonMusic": "B01FILZ3LG",
+    "amazon": "B000024I2K",
+    "youTubeMusic": "MPREb_cwZ5wuMR36Y",
+    "deezer": "13483129"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Eine geheimnisvolle Erbschaft",
+          "start": 0,
+          "end": 581480
+        },
+        {
+          "titel": "Gestohlene Informationen",
+          "start": 581480,
+          "end": 978013
+        },
+        {
+          "titel": "Ein alter Trick",
+          "start": 978013,
+          "end": 1335027
+        },
+        {
+          "titel": "Der undurchsichtige Mr. Whitehead",
+          "start": 1335027,
+          "end": 1989333
+        },
+        {
+          "titel": "In der Höhle des Löwen",
+          "start": 1989333,
+          "end": 2450600
+        },
+        {
+          "titel": "Das brennende Schwert",
+          "start": 2450600,
+          "end": 3003387
+        },
+        {
+          "titel": "Wenn Tag und Nacht sich vereinen",
+          "start": 3003387,
+          "end": 3823227
+        },
+        {
+          "titel": "Logische Schlussfolgerungen",
+          "start": 3823227,
+          "end": 4442107
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/074/rip_log.txt"
+    }
+  ]
+}

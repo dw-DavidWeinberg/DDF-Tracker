@@ -1,0 +1,167 @@
+{
+  "nummer": 214,
+  "titel": "und der Geisterbunker",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Die drei ??? werden zu einem verlassenen Bunker an der Steilküste von Rocky Beach geschickt. Dort soll es spuken – und tatsächlich hören sie geisterhafte Stimmen. Beim Erkunden des Bunkers werden sie plötzlich eingesperrt. Können Justus, Peter und Bob sich aus dem Geisterbunker befreien? Ein nervenaufreibendes Abenteuer beginnt.",
+  "beschreibung": "Die drei ??? werden zu einem verlassenen Bunker an der Steilküste von Rocky Beach geschickt. Dort soll es spuken – und tatsächlich hören sie geisterhafte Stimmen. Beim Erkunden des Bunkers werden sie plötzlich eingesperrt. Können Justus, Peter und Bob sich aus dem Geisterbunker befreien? Ein nervenaufreibendes Abenteuer beginnt.",
+  "veröffentlichungsdatum": "2022-02-04",
+  "gesamtdauer": 3938600,
+  "kapitel": [
+    {
+      "titel": "Neue Fälle stapelweise",
+      "start": 0,
+      "end": 656000
+    },
+    {
+      "titel": "Geisterstimmen",
+      "start": 656000,
+      "end": 1042987
+    },
+    {
+      "titel": "Die Enttarnung",
+      "start": 1042987,
+      "end": 1644973
+    },
+    {
+      "titel": "Justus' Trick",
+      "start": 1644973,
+      "end": 2402027
+    },
+    {
+      "titel": "Die Insel des Todes",
+      "start": 2402027,
+      "end": 3456947
+    },
+    {
+      "titel": "Verhaftet",
+      "start": 3456947,
+      "end": 3938600
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Rüdiger Schulzki"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Kommissarin Lisa Merryweather",
+      "sprecher": "Caroline Peters"
+    },
+    {
+      "rolle": "Elena Fleckenstein",
+      "sprecher": "Christiane Leuchtmann"
+    },
+    {
+      "rolle": "Roderick Sanders",
+      "sprecher": "Albrecht Ganskopf"
+    },
+    {
+      "rolle": "Fahrerin",
+      "sprecher": "Elga Schütz"
+    },
+    {
+      "rolle": "Rubbish George",
+      "sprecher": "Hans Peter Korff"
+    },
+    {
+      "rolle": "Officer Brown",
+      "sprecher": "André Beyer"
+    },
+    {
+      "rolle": "Bote",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Alexander Mettin"
+    },
+    {
+      "rolle": "Angestellte im Altenheim",
+      "sprecher": "Barbara Schipper"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/214/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/214/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/214/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/214/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music126/v4/0f/7e/db/0f7edb85-4817-c615-bf6d-a767ed3b0536/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/01_ab_213/ddf_214_cover.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-geisterbunker-1",
+    "appleMusic": "https://music.apple.com/de/album/1593847687",
+    "spotify": "https://open.spotify.com/intl-de/album/1cJ3fNx6K47p4eDFqhnvsA",
+    "bookbeat": "https://www.bookbeat.com/de/book/619004",
+    "amazonMusic": "https://music.amazon.de/albums/B09L5142C5",
+    "amazon": "https://www.amazon.de/gp/product/B09FS2TQ56",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_qASQBtNpSkn",
+    "deezer": "https://www.deezer.com/de/album/275164702"
+  },
+  "ids": {
+    "dreimetadaten": 290,
+    "appleMusic": "1593847687",
+    "spotify": "1cJ3fNx6K47p4eDFqhnvsA",
+    "bookbeat": "619004",
+    "amazonMusic": "B09L5142C5",
+    "amazon": "B09FS2TQ56",
+    "youTubeMusic": "MPREb_qASQBtNpSkn",
+    "deezer": "275164702"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Neue Fälle stapelweise",
+          "start": 0,
+          "end": 656000
+        },
+        {
+          "titel": "Geisterstimmen",
+          "start": 656000,
+          "end": 1042987
+        },
+        {
+          "titel": "Die Enttarnung",
+          "start": 1042987,
+          "end": 1644973
+        },
+        {
+          "titel": "Justus' Trick",
+          "start": 1644973,
+          "end": 2402027
+        },
+        {
+          "titel": "Die Insel des Todes",
+          "start": 2402027,
+          "end": 3456947
+        },
+        {
+          "titel": "Verhaftet",
+          "start": 3456947,
+          "end": 3938600
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/214/rip_log.txt"
+    }
+  ]
+}

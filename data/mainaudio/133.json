@@ -1,0 +1,190 @@
+{
+  "nummer": 133,
+  "titel": "Fels der Dämonen",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Ein toller Sandstrand in einer einsamen Bucht, perfektes Surf-Wetter, ein schattiges Plätzchen für das Zelt:\nDie drei ??? freuen sich auf ein paar stressfreie Ferientage am Meer. Doch dann taucht ein völlig verängstigter Junge auf und berichtet von einem gruseligen schwarzen Zwerg, der ihn verfolgt. Als der Zweite Detektiv kurze Zeit darauf beim Wellenreiten eine mehr als unheimliche Begegnung im Wasser hat, ist klar: Hier bahnt sich ein neuer Fall für die drei Detektive an! Wer oder was treibt sein Unwesen in der abgelegenen Bucht? Werden Justus, Peter und Bob das Geheimnis um den \"Fels der Dämonen\" lüften?",
+  "beschreibung": "Ein toller Sandstrand in einer einsamen Bucht, perfektes Surf-Wetter, ein schattiges Plätzchen für das Zelt:\nDie drei ??? freuen sich auf ein paar stressfreie Ferientage am Meer. Doch dann taucht ein völlig verängstigter Junge auf und berichtet von einem gruseligen schwarzen Zwerg, der ihn verfolgt. Als der Zweite Detektiv kurze Zeit darauf beim Wellenreiten eine mehr als unheimliche Begegnung im Wasser hat, ist klar: Hier bahnt sich ein neuer Fall für die drei Detektive an! Wer oder was treibt sein Unwesen in der abgelegenen Bucht? Werden Justus, Peter und Bob das Geheimnis um den \"Fels der Dämonen\" lüften?",
+  "veröffentlichungsdatum": "2009-10-02",
+  "gesamtdauer": 3473893,
+  "kapitel": [
+    {
+      "titel": "Hilfe, ein Zwerg!",
+      "start": 0,
+      "end": 314427
+    },
+    {
+      "titel": "Das Grauen in der Tiefe",
+      "start": 314427,
+      "end": 662467
+    },
+    {
+      "titel": "Das Versteck",
+      "start": 662467,
+      "end": 827360
+    },
+    {
+      "titel": "Zwergenkunst",
+      "start": 827360,
+      "end": 971427
+    },
+    {
+      "titel": "Ein Käfer wird misshandelt",
+      "start": 971427,
+      "end": 1158573
+    },
+    {
+      "titel": "Flucht nach vorne!",
+      "start": 1158573,
+      "end": 1390053
+    },
+    {
+      "titel": "Abwärts",
+      "start": 1390053,
+      "end": 2051440
+    },
+    {
+      "titel": "Haifischfutter",
+      "start": 2051440,
+      "end": 2552107
+    },
+    {
+      "titel": "Ein tierisches Geheimnis",
+      "start": 2552107,
+      "end": 3473893
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Sergeant Ludlow",
+      "sprecher": "Dietmar Mues"
+    },
+    {
+      "rolle": "Banden-Chef",
+      "sprecher": "Eberhard Haar"
+    },
+    {
+      "rolle": "Eddy Reardon",
+      "sprecher": "Lukas T. Sperber"
+    },
+    {
+      "rolle": "Spanier",
+      "sprecher": "Erik Schäffler"
+    },
+    {
+      "rolle": "Jack",
+      "sprecher": "Fabian Harloff"
+    },
+    {
+      "rolle": "Italiener",
+      "sprecher": "Lutz Harder"
+    },
+    {
+      "rolle": "Gauner",
+      "sprecher": "Sven Dahlem"
+    },
+    {
+      "rolle": "Gehilfe",
+      "sprecher": "Gerhart Hinze"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Bertram Hiese"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/133/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/133/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/133/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/133/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/bf/3d/32/bf3d3231-9cb7-a40a-1637-069eda7a1671/source",
+    "cover_kosmos": "http://web.archive.org/web/20220124230858if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/a4/ac/b6/0886974413325.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_133.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/fels-der-damonen",
+    "appleMusic": "https://music.apple.com/de/album/1148646414",
+    "spotify": "https://open.spotify.com/intl-de/album/1juMQy6yZVmk9Za6HeiicB",
+    "bookbeat": "https://www.bookbeat.com/de/book/534830",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ4ZM8M",
+    "amazon": "https://www.amazon.de/gp/product/B002BF484Q",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_jivmSTp61F3",
+    "deezer": "https://www.deezer.com/de/album/14111816"
+  },
+  "ids": {
+    "dreimetadaten": 151,
+    "appleMusic": "1148646414",
+    "spotify": "1juMQy6yZVmk9Za6HeiicB",
+    "bookbeat": "534830",
+    "amazonMusic": "B01HQ4ZM8M",
+    "amazon": "B002BF484Q",
+    "youTubeMusic": "MPREb_jivmSTp61F3",
+    "deezer": "14111816"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Hilfe, ein Zwerg!",
+          "start": 0,
+          "end": 314427
+        },
+        {
+          "titel": "Das Grauen in der Tiefe",
+          "start": 314427,
+          "end": 662467
+        },
+        {
+          "titel": "Das Versteck",
+          "start": 662467,
+          "end": 827360
+        },
+        {
+          "titel": "Zwergenkunst",
+          "start": 827360,
+          "end": 971427
+        },
+        {
+          "titel": "Ein Käfer wird misshandelt",
+          "start": 971427,
+          "end": 1158573
+        },
+        {
+          "titel": "Flucht nach vorne!",
+          "start": 1158573,
+          "end": 1390053
+        },
+        {
+          "titel": "Abwärts",
+          "start": 1390053,
+          "end": 2051440
+        },
+        {
+          "titel": "Haifischfutter",
+          "start": 2051440,
+          "end": 2552107
+        },
+        {
+          "titel": "Ein tierisches Geheimnis",
+          "start": 2552107,
+          "end": 3473893
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/133/rip_log.txt"
+    }
+  ]
+}

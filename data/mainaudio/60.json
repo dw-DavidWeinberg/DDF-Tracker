@@ -1,0 +1,185 @@
+{
+  "nummer": 60,
+  "titel": "Dopingmixer",
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Sport lässt Justus normalerweise kalt. Besonders, wenn er an einem neuen Fall arbeitet. Aber was er da auf dem Sportplatz der Highschool von Rocky Beach erlebt, macht ihn stutzig. Einer der Jungs, die mit Peter für das Sportfest trainieren, läuft sensationell schnell! Und kaum versuchen die drei ??? der Sache auf den Grund zu gehen, taucht der Sprinter unter. Opfer gewinnsüchtiger Manager oder selbst ein gewiefter Doping-Betrüger? Wer hat da seine Finger im Spiel?",
+  "beschreibung": "Sport lässt Justus normalerweise kalt. Besonders, wenn er an einem neuen Fall arbeitet. Aber was er da auf dem Sportplatz der Highschool von Rocky Beach erlebt, macht ihn stutzig. Einer der Jungs, die mit Peter für das Sportfest trainieren, läuft sensationell schnell! Und kaum versuchen die drei ??? der Sache auf den Grund zu gehen, taucht der Sprinter unter. Opfer gewinnsüchtiger Manager oder selbst ein gewiefter Doping-Betrüger? Wer hat da seine Finger im Spiel?",
+  "veröffentlichungsdatum": "1994-08-11",
+  "gesamtdauer": 2826880,
+  "kapitel": [
+    {
+      "titel": "Randale im Treibhaus",
+      "start": 0,
+      "end": 344320
+    },
+    {
+      "titel": "Betrug in der Arena",
+      "start": 344320,
+      "end": 789440
+    },
+    {
+      "titel": "Überfall auf Miss Sharp",
+      "start": 789440,
+      "end": 1121053
+    },
+    {
+      "titel": "Verdächtiges Rendezvous",
+      "start": 1121053,
+      "end": 1458320
+    },
+    {
+      "titel": "Tante Mathilda spielt Detektiv",
+      "start": 1458320,
+      "end": 1748120
+    },
+    {
+      "titel": "Rauhe Schale, weicher Kern",
+      "start": 1748120,
+      "end": 2193827
+    },
+    {
+      "titel": "Glenn packt aus",
+      "start": 2193827,
+      "end": 2541507
+    },
+    {
+      "titel": "Tante Mathildas beste Freundin",
+      "start": 2541507,
+      "end": 2826880
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mr. Andrews",
+      "sprecher": "Günter König"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Glenn Miles",
+      "sprecher": "Christian Stark"
+    },
+    {
+      "rolle": "Benny",
+      "sprecher": "Tobias Pauls"
+    },
+    {
+      "rolle": "Tom Descanso, Trainer",
+      "sprecher": "Prof. Justus Frantz"
+    },
+    {
+      "rolle": "Field, Lehrer",
+      "sprecher": "Michael Quiatkowsky"
+    },
+    {
+      "rolle": "Hutchins, Sport-Reporter",
+      "sprecher": "Uwe Büschken"
+    },
+    {
+      "rolle": "Dr. Landman, Schuldirektor",
+      "sprecher": "Gerd Duwner"
+    },
+    {
+      "rolle": "Stan",
+      "sprecher": "Tilman Madaus"
+    },
+    {
+      "rolle": "Eleonore Sharp",
+      "sprecher": "Eva Maria Bauer",
+      "pseudonym": "Margot Linde"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/060/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/060/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/060/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/060/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music20/v4/a6/29/2b/a6292b27-fee9-d341-910e-7f7347e3a4dd/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115135401if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/82/1f/5f/0743211851428.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_060.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/dopingmixer",
+    "appleMusic": "https://music.apple.com/de/album/1110323342",
+    "spotify": "https://open.spotify.com/intl-de/album/7cBoiWgh1bTMZmCwJE0eMu",
+    "bookbeat": "https://www.bookbeat.com/de/book/534542",
+    "amazonMusic": "https://music.amazon.de/albums/B01F43Z90I",
+    "amazon": "https://www.amazon.de/gp/product/B00005QXM0",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_mresDC8YlOU",
+    "deezer": "https://www.deezer.com/de/album/13316847"
+  },
+  "ids": {
+    "dreimetadaten": 60,
+    "appleMusic": "1110323342",
+    "spotify": "7cBoiWgh1bTMZmCwJE0eMu",
+    "bookbeat": "534542",
+    "amazonMusic": "B01F43Z90I",
+    "amazon": "B00005QXM0",
+    "youTubeMusic": "MPREb_mresDC8YlOU",
+    "deezer": "13316847"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Randale im Treibhaus",
+          "start": 0,
+          "end": 344320
+        },
+        {
+          "titel": "Betrug in der Arena",
+          "start": 344320,
+          "end": 789440
+        },
+        {
+          "titel": "Überfall auf Miss Sharp",
+          "start": 789440,
+          "end": 1121053
+        },
+        {
+          "titel": "Verdächtiges Rendezvous",
+          "start": 1121053,
+          "end": 1458320
+        },
+        {
+          "titel": "Tante Mathilda spielt Detektiv",
+          "start": 1458320,
+          "end": 1748120
+        },
+        {
+          "titel": "Rauhe Schale, weicher Kern",
+          "start": 1748120,
+          "end": 2193827
+        },
+        {
+          "titel": "Glenn packt aus",
+          "start": 2193827,
+          "end": 2541507
+        },
+        {
+          "titel": "Tante Mathildas beste Freundin",
+          "start": 2541507,
+          "end": 2826880
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/060/rip_log.txt"
+    }
+  ]
+}

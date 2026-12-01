@@ -1,0 +1,194 @@
+{
+  "nummer": 120,
+  "titel": "Der schwarze Skorpion",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Laut gellen die Schreie durch das Stadion: \"Ein Skorpion … ein riesiger Skorpion!\" Unter den Zuschauern der Beachvolleyball-Weltmeisterschaft in Rocky Beach bricht Panik aus. Ken Parker, einer der Spieler, ist zusammengebrochen, weil er von dem giftigen Spinnentier gestochen wurde. Wie ist der schwarze Skorpion in den Sand des Spielfeldes geraten? Wollte jemand mit einem Anschlag den bevorstehenden Sieg der amerikanischen Mannschaft verhindern? Die drei ??? nehmen die Ermittlungen auf und bekommen es in diesem gefährlichen Abenteuer mit einer ganzen Reihe weiterer unheimlicher Tiere zu tun …",
+  "beschreibung": "Laut gellen die Schreie durch das Stadion: \"Ein Skorpion … ein riesiger Skorpion!\" Unter den Zuschauern der Beachvolleyball-Weltmeisterschaft in Rocky Beach bricht Panik aus. Ken Parker, einer der Spieler, ist zusammengebrochen, weil er von dem giftigen Spinnentier gestochen wurde. Wie ist der schwarze Skorpion in den Sand des Spielfeldes geraten? Wollte jemand mit einem Anschlag den bevorstehenden Sieg der amerikanischen Mannschaft verhindern? Die drei ??? nehmen die Ermittlungen auf und bekommen es in diesem gefährlichen Abenteuer mit einer ganzen Reihe weiterer unheimlicher Tiere zu tun …",
+  "veröffentlichungsdatum": "2005-01-10",
+  "gesamtdauer": 3528253,
+  "kapitel": [
+    {
+      "titel": "Panik!",
+      "start": 0,
+      "end": 265680
+    },
+    {
+      "titel": "Der Lebensretter",
+      "start": 265680,
+      "end": 547587
+    },
+    {
+      "titel": "Mehrere Todesopfer",
+      "start": 547587,
+      "end": 917427
+    },
+    {
+      "titel": "Im Tropeninstitut",
+      "start": 917427,
+      "end": 1488587
+    },
+    {
+      "titel": "Deep Throat",
+      "start": 1488587,
+      "end": 1763173
+    },
+    {
+      "titel": "Feueralarm",
+      "start": 1763173,
+      "end": 2156213
+    },
+    {
+      "titel": "Von Gifttieren attackiert",
+      "start": 2156213,
+      "end": 2388360
+    },
+    {
+      "titel": "Notruf",
+      "start": 2388360,
+      "end": 2828693
+    },
+    {
+      "titel": "Die Lösung",
+      "start": 2828693,
+      "end": 2994813
+    },
+    {
+      "titel": "Purer Sand",
+      "start": 2994813,
+      "end": 3251987
+    },
+    {
+      "titel": "Einfache Logik",
+      "start": 3251987,
+      "end": 3528253
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Ken Parker, Beachball-Spieler",
+      "sprecher": "Jürgen Holdorf"
+    },
+    {
+      "rolle": "Dr. Robinson",
+      "sprecher": "Heinz Lieven"
+    },
+    {
+      "rolle": "Mickey McQuire",
+      "sprecher": "Marco Sand"
+    },
+    {
+      "rolle": "Mrs. Bancroft",
+      "sprecher": "Ilka Kirsch"
+    },
+    {
+      "rolle": "Zuschauer",
+      "sprecher": "Alexander Müller"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/120/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/120/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/120/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/120/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/99/41/b1/9941b196-0ece-26a3-7b77-a9dbe07c05d2/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111212314if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/36/89/5b/0743219912022.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_120.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/der-schwarze-skorpion",
+    "appleMusic": "https://music.apple.com/de/album/1144029397",
+    "spotify": "https://open.spotify.com/intl-de/album/6fVTJQKJBku1yaOmZOnfwg",
+    "bookbeat": "https://www.bookbeat.com/de/book/534674",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ50KQK",
+    "amazon": "https://www.amazon.de/gp/product/B0006TRODQ",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_uneCtajybZ5",
+    "deezer": "https://www.deezer.com/de/album/13953850"
+  },
+  "ids": {
+    "dreimetadaten": 124,
+    "appleMusic": "1144029397",
+    "spotify": "6fVTJQKJBku1yaOmZOnfwg",
+    "bookbeat": "534674",
+    "amazonMusic": "B01HQ50KQK",
+    "amazon": "B0006TRODQ",
+    "youTubeMusic": "MPREb_uneCtajybZ5",
+    "deezer": "13953850"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Panik!",
+          "start": 0,
+          "end": 265680
+        },
+        {
+          "titel": "Der Lebensretter",
+          "start": 265680,
+          "end": 547587
+        },
+        {
+          "titel": "Mehrere Todesopfer",
+          "start": 547587,
+          "end": 917427
+        },
+        {
+          "titel": "Im Tropeninstitut",
+          "start": 917427,
+          "end": 1488587
+        },
+        {
+          "titel": "Deep Throat",
+          "start": 1488587,
+          "end": 1763173
+        },
+        {
+          "titel": "Feueralarm",
+          "start": 1763173,
+          "end": 2156213
+        },
+        {
+          "titel": "Von Gifttieren attackiert",
+          "start": 2156213,
+          "end": 2388360
+        },
+        {
+          "titel": "Notruf",
+          "start": 2388360,
+          "end": 2828693
+        },
+        {
+          "titel": "Die Lösung",
+          "start": 2828693,
+          "end": 2994813
+        },
+        {
+          "titel": "Purer Sand",
+          "start": 2994813,
+          "end": 3251987
+        },
+        {
+          "titel": "Einfache Logik",
+          "start": 3251987,
+          "end": 3528253
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/120/rip_log.txt"
+    }
+  ]
+}

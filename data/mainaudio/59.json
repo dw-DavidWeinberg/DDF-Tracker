@@ -1,0 +1,180 @@
+{
+  "nummer": 59,
+  "titel": "Giftiges Wasser",
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Die Nachricht trifft Justus, Peter und Bob wie eine Bombe: Ein Unbekannter droht, das gesamte Trinkwasser des verschlafenen Touristenstädtchens Sedona zu vergiften, sollte das geplante Rockfestival nicht abgesagt werden. Die Polizei ist ratlos. Die drei ??? übernehmen den Fall und geraten bald in brenzlige Situationen. Da meldet sich der Erpresser erneut – das Ultimatum läuft ab!",
+  "beschreibung": "Die Nachricht trifft Justus, Peter und Bob wie eine Bombe: Ein Unbekannter droht, das gesamte Trinkwasser des verschlafenen Touristenstädtchens Sedona zu vergiften, sollte das geplante Rockfestival nicht abgesagt werden. Die Polizei ist ratlos. Die drei ??? übernehmen den Fall und geraten bald in brenzlige Situationen. Da meldet sich der Erpresser erneut – das Ultimatum läuft ab!",
+  "veröffentlichungsdatum": "1994-08-10",
+  "gesamtdauer": 2667307,
+  "kapitel": [
+    {
+      "titel": "Eine Stadt wird erpresst",
+      "start": 0,
+      "end": 267880
+    },
+    {
+      "titel": "Auf Eis gelegt",
+      "start": 267880,
+      "end": 690600
+    },
+    {
+      "titel": "Trotz Regen – kein Wasser",
+      "start": 690600,
+      "end": 999907
+    },
+    {
+      "titel": "Flucht auf der Harley",
+      "start": 999907,
+      "end": 1328827
+    },
+    {
+      "titel": "Anweisung vom Erpresser",
+      "start": 1328827,
+      "end": 1644293
+    },
+    {
+      "titel": "Verbotener Handel",
+      "start": 1644293,
+      "end": 2044893
+    },
+    {
+      "titel": "Auf Drogenentzug",
+      "start": 2044893,
+      "end": 2361133
+    },
+    {
+      "titel": "Im Stich gelassen",
+      "start": 2361133,
+      "end": 2667307
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Ruth, Zeitungs-Journalistin",
+      "sprecher": "Hansi Jochmann"
+    },
+    {
+      "rolle": "Jean Baxter, TV-Journalistin",
+      "sprecher": "Heidrun von Goessel"
+    },
+    {
+      "rolle": "Van Well, Pressechef",
+      "sprecher": "Ulrich Faulhaber"
+    },
+    {
+      "rolle": "Sinagua, Indianerin",
+      "sprecher": "Samira Chanfir"
+    },
+    {
+      "rolle": "Chosmo, Journalist",
+      "sprecher": "Matthias Bullach"
+    },
+    {
+      "rolle": "Monsieur Jaubert",
+      "sprecher": "Michael Poelchau"
+    },
+    {
+      "rolle": "René Hancock",
+      "sprecher": "Thomas Schüler"
+    },
+    {
+      "rolle": "Joan Brown",
+      "sprecher": "Rebecca Völz"
+    },
+    {
+      "rolle": "Hendrik Walton, Fabrikant",
+      "sprecher": "Michael Mechel"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/059/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/059/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/059/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/059/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/6f/f4/79/6ff47958-586c-ebea-9cb7-a2a21468a1d0/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111212358if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/13/bc/39/0743211851329.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_059.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/giftiges-wasser",
+    "appleMusic": "https://music.apple.com/de/album/1110323285",
+    "spotify": "https://open.spotify.com/intl-de/album/2qcA1EqAoUsqxXqIivY6Zc",
+    "bookbeat": "https://www.bookbeat.com/de/book/534650",
+    "amazonMusic": "https://music.amazon.de/albums/B01F440UDS",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4WW",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_9tGSvUuhaFF",
+    "deezer": "https://www.deezer.com/de/album/13316711"
+  },
+  "ids": {
+    "dreimetadaten": 59,
+    "appleMusic": "1110323285",
+    "spotify": "2qcA1EqAoUsqxXqIivY6Zc",
+    "bookbeat": "534650",
+    "amazonMusic": "B01F440UDS",
+    "amazon": "B00005Q4WW",
+    "youTubeMusic": "MPREb_9tGSvUuhaFF",
+    "deezer": "13316711"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Eine Stadt wird erpresst",
+          "start": 0,
+          "end": 267880
+        },
+        {
+          "titel": "Auf Eis gelegt",
+          "start": 267880,
+          "end": 690600
+        },
+        {
+          "titel": "Trotz Regen – kein Wasser",
+          "start": 690600,
+          "end": 999907
+        },
+        {
+          "titel": "Flucht auf der Harley",
+          "start": 999907,
+          "end": 1328827
+        },
+        {
+          "titel": "Anweisung vom Erpresser",
+          "start": 1328827,
+          "end": 1644293
+        },
+        {
+          "titel": "Verbotener Handel",
+          "start": 1644293,
+          "end": 2044893
+        },
+        {
+          "titel": "Auf Drogenentzug",
+          "start": 2044893,
+          "end": 2361133
+        },
+        {
+          "titel": "Im Stich gelassen",
+          "start": 2361133,
+          "end": 2667307
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/059/rip_log.txt"
+    }
+  ]
+}

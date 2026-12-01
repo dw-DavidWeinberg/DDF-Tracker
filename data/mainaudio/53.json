@@ -1,0 +1,180 @@
+{
+  "nummer": 53,
+  "titel": "und die Automafia",
+  "autor": "William Arden",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Mit Autos kennt sich Justus' Vetter Ty Cassey einfach phantastisch aus. Ein bisschen zu gut, findet Kommissar Maxim vom Sonderdezernat Autodiebstähle und nimmt den verdächtigen jungen Mann vorläufig fest. Zugegeben, der geniale Mechaniker in den abgerissenen Klamotten, der die meiste Zeit durch die Gegend trampt, wirkt schon etwas ausgeflippt – aber ein Autodieb?\nDie drei ??? setzen alles dran, Tys Unschuld zu beweisen. Dabei bekommen sie es mit ausgekochten Profis zu tun, die vor nichts zurückschrecken.",
+  "beschreibung": "Mit Autos kennt sich Justus' Vetter Ty Cassey einfach phantastisch aus. Ein bisschen zu gut, findet Kommissar Maxim vom Sonderdezernat Autodiebstähle und nimmt den verdächtigen jungen Mann vorläufig fest. Zugegeben, der geniale Mechaniker in den abgerissenen Klamotten, der die meiste Zeit durch die Gegend trampt, wirkt schon etwas ausgeflippt – aber ein Autodieb?\nDie drei ??? setzen alles dran, Tys Unschuld zu beweisen. Dabei bekommen sie es mit ausgekochten Profis zu tun, die vor nichts zurückschrecken.",
+  "veröffentlichungsdatum": "1991-07-13",
+  "gesamtdauer": 3203173,
+  "kapitel": [
+    {
+      "titel": "Besuch aus New York",
+      "start": 0,
+      "end": 401867
+    },
+    {
+      "titel": "Festgenommen!",
+      "start": 401867,
+      "end": 854520
+    },
+    {
+      "titel": "Die Piranhas in Aktion",
+      "start": 854520,
+      "end": 1316040
+    },
+    {
+      "titel": "Bandleader oder Bandenchef?",
+      "start": 1316040,
+      "end": 1587480
+    },
+    {
+      "titel": "Gefährliche Begegnung",
+      "start": 1587480,
+      "end": 2078760
+    },
+    {
+      "titel": "Wer wird hier beschattet?",
+      "start": 2078760,
+      "end": 2493467
+    },
+    {
+      "titel": "Köderfalle Jaguar",
+      "start": 2493467,
+      "end": 2908813
+    },
+    {
+      "titel": "Der Hai gibt auf",
+      "start": 2908813,
+      "end": 3203173
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Kelly",
+      "sprecher": "Juliane Szalay"
+    },
+    {
+      "rolle": "Ty Cassey",
+      "sprecher": "Stefan Brönneke"
+    },
+    {
+      "rolle": "Inspektor Cole",
+      "sprecher": "Wolfgang Schimmelpfennig"
+    },
+    {
+      "rolle": "Kommissar Maxim",
+      "sprecher": "Peter Matić"
+    },
+    {
+      "rolle": "Gilbar",
+      "sprecher": "Rolf Becker"
+    },
+    {
+      "rolle": "Torres",
+      "sprecher": "Douglas Welbat"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Jake Hatch",
+      "sprecher": "Hans Barein"
+    },
+    {
+      "rolle": "Tiburon",
+      "sprecher": "Michael Quiatkowsky"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/053/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/053/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/053/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/053/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/a0/77/57/a077578d-eb5e-2c15-9fe7-a4c2aff6bbc1/source",
+    "cover_kosmos": "http://web.archive.org/web/20220106180939if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/46/c3/c4/0743213885322.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_053.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-automafia",
+    "appleMusic": "https://music.apple.com/de/album/1110316053",
+    "spotify": "https://open.spotify.com/intl-de/album/0F9ebKwTd5RNZZOu49lWuF",
+    "bookbeat": "https://www.bookbeat.com/de/book/534560",
+    "amazonMusic": "https://music.amazon.de/albums/B01DQ30FCU",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4Z1",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_9GkoEO2iOQ1",
+    "deezer": "https://www.deezer.com/de/album/13264019"
+  },
+  "ids": {
+    "dreimetadaten": 53,
+    "appleMusic": "1110316053",
+    "spotify": "0F9ebKwTd5RNZZOu49lWuF",
+    "bookbeat": "534560",
+    "amazonMusic": "B01DQ30FCU",
+    "amazon": "B00005Q4Z1",
+    "youTubeMusic": "MPREb_9GkoEO2iOQ1",
+    "deezer": "13264019"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Besuch aus New York",
+          "start": 0,
+          "end": 401867
+        },
+        {
+          "titel": "Festgenommen!",
+          "start": 401867,
+          "end": 854520
+        },
+        {
+          "titel": "Die Piranhas in Aktion",
+          "start": 854520,
+          "end": 1316040
+        },
+        {
+          "titel": "Bandleader oder Bandenchef?",
+          "start": 1316040,
+          "end": 1587480
+        },
+        {
+          "titel": "Gefährliche Begegnung",
+          "start": 1587480,
+          "end": 2078760
+        },
+        {
+          "titel": "Wer wird hier beschattet?",
+          "start": 2078760,
+          "end": 2493467
+        },
+        {
+          "titel": "Köderfalle Jaguar",
+          "start": 2493467,
+          "end": 2908813
+        },
+        {
+          "titel": "Der Hai gibt auf",
+          "start": 2908813,
+          "end": 3203173
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/053/rip_log.txt"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "nummer": 126,
+  "titel": "Schrecken aus dem Moor",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Glücklicherweise ruht der tote Körper aus der vorgeschichtlichen Eisenzeit als Ausstellungsstück in einem Glaskasten im Steadman Museum. Doch ausgerechnet während Peters Schicht als Nachtwächter scheint die gruselige Moorleiche zu erwachen und ihr Unwesen in den verlassenen Gängen des Museums zu treiben. An die plötzliche Auferstehung einer Jahrtausende alten Leiche können Justus, Peter und Bob natürlich nicht glauben – auch wenn alle Indizien genau darauf hinweisen …",
+  "beschreibung": "Glücklicherweise ruht der tote Körper aus der vorgeschichtlichen Eisenzeit als Ausstellungsstück in einem Glaskasten im Steadman Museum. Doch ausgerechnet während Peters Schicht als Nachtwächter scheint die gruselige Moorleiche zu erwachen und ihr Unwesen in den verlassenen Gängen des Museums zu treiben. An die plötzliche Auferstehung einer Jahrtausende alten Leiche können Justus, Peter und Bob natürlich nicht glauben – auch wenn alle Indizien genau darauf hinweisen …",
+  "veröffentlichungsdatum": "2008-11-14",
+  "gesamtdauer": 3992933,
+  "kapitel": [
+    {
+      "titel": "Stuarts Geheimnis",
+      "start": 0,
+      "end": 556333
+    },
+    {
+      "titel": "Hausdurchsuchung",
+      "start": 556333,
+      "end": 903907
+    },
+    {
+      "titel": "Von der Kamera erfasst",
+      "start": 903907,
+      "end": 1231520
+    },
+    {
+      "titel": "Abwechslung",
+      "start": 1231520,
+      "end": 1567253
+    },
+    {
+      "titel": "Spuren",
+      "start": 1567253,
+      "end": 2013760
+    },
+    {
+      "titel": "Beerdigt",
+      "start": 2013760,
+      "end": 2359960
+    },
+    {
+      "titel": "Verschwunden!",
+      "start": 2359960,
+      "end": 2456067
+    },
+    {
+      "titel": "Sonne und Mond",
+      "start": 2456067,
+      "end": 2776267
+    },
+    {
+      "titel": "Wandelnde Leiche",
+      "start": 2776267,
+      "end": 3030267
+    },
+    {
+      "titel": "Am Grunde böser Schreie",
+      "start": 3030267,
+      "end": 3609000
+    },
+    {
+      "titel": "Licht an!",
+      "start": 3609000,
+      "end": 3992933
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Dr. Chandler",
+      "sprecher": "Wolf Pahlke"
+    },
+    {
+      "rolle": "Max",
+      "sprecher": "Sven Dahlem"
+    },
+    {
+      "rolle": "Austin",
+      "sprecher": "Patrick Bach"
+    },
+    {
+      "rolle": "Dwain",
+      "sprecher": "Tim Knauer"
+    },
+    {
+      "rolle": "Mr. Monroe",
+      "sprecher": "Joachim Regelien"
+    },
+    {
+      "rolle": "Professor Rosenberg",
+      "sprecher": "Lothar Grützner"
+    },
+    {
+      "rolle": "Blacky",
+      "sprecher": "Heikedine Körting"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/126/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/126/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/126/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/126/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/2b/2b/cb/2b2bcbba-c651-e4ef-5eaa-53b0be45a8d5/source",
+    "cover_kosmos": "http://web.archive.org/web/20220124230900if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/8a/db/29/0828766712629.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_126.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/schrecken-aus-dem-moor",
+    "appleMusic": "https://music.apple.com/de/album/1148510489",
+    "spotify": "https://open.spotify.com/intl-de/album/0AnyLaLPx339iGaxjqVfob",
+    "bookbeat": "https://www.bookbeat.com/de/book/534802",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ53472",
+    "amazon": "https://www.amazon.de/gp/product/B001GHD3U0",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_7hdUgjJdGyn",
+    "deezer": "https://www.deezer.com/de/album/14054154"
+  },
+  "ids": {
+    "dreimetadaten": 144,
+    "appleMusic": "1148510489",
+    "spotify": "0AnyLaLPx339iGaxjqVfob",
+    "bookbeat": "534802",
+    "amazonMusic": "B01HQ53472",
+    "amazon": "B001GHD3U0",
+    "youTubeMusic": "MPREb_7hdUgjJdGyn",
+    "deezer": "14054154"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Stuarts Geheimnis",
+          "start": 0,
+          "end": 556333
+        },
+        {
+          "titel": "Hausdurchsuchung",
+          "start": 556333,
+          "end": 903907
+        },
+        {
+          "titel": "Von der Kamera erfasst",
+          "start": 903907,
+          "end": 1231520
+        },
+        {
+          "titel": "Abwechslung",
+          "start": 1231520,
+          "end": 1567253
+        },
+        {
+          "titel": "Spuren",
+          "start": 1567253,
+          "end": 2013760
+        },
+        {
+          "titel": "Beerdigt",
+          "start": 2013760,
+          "end": 2359960
+        },
+        {
+          "titel": "Verschwunden!",
+          "start": 2359960,
+          "end": 2456067
+        },
+        {
+          "titel": "Sonne und Mond",
+          "start": 2456067,
+          "end": 2776267
+        },
+        {
+          "titel": "Wandelnde Leiche",
+          "start": 2776267,
+          "end": 3030267
+        },
+        {
+          "titel": "Am Grunde böser Schreie",
+          "start": 3030267,
+          "end": 3609000
+        },
+        {
+          "titel": "Licht an!",
+          "start": 3609000,
+          "end": 3992933
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/126/rip_log.txt"
+    }
+  ]
+}

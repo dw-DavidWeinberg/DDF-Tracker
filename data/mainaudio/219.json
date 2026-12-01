@@ -1,0 +1,188 @@
+{
+  "nummer": 219,
+  "titel": "und die Teufelsklippe",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Peter Shaw – ein Mörder? Ganz bestimmt nicht! Da sind sich Justus und Bob sicher. Können die beiden die Unschuld des Zweiten Detektivs beweisen?\nPeter sieht ihn fallen, doch die Teufelsklippe gibt ihn nicht wieder her. Verschluckt von den tosenden Wellen bleibt der Mann verschwunden … Was ist passiert? Ausgerechnet der Zweite Detektiv wird beschuldigt, Paul Forsters ins Meer gestoßen zu haben. Im Verhör wird Peter bis ins kleinste Detail befragt. Justus und Bob versuchen derweil mehr über den seltsamen Fall herauszufinden. Können die beiden ihrem Freund helfen?",
+  "kurzbeschreibung": "Peter Shaw – ein Mörder? Ganz bestimmt nicht! Da sind sich Justus und Bob sicher. Können die beiden die Unschuld des Zweiten Detektivs beweisen?",
+  "beschreibung": "Peter sieht ihn fallen, doch die Teufelsklippe gibt ihn nicht wieder her. Verschluckt von den tosenden Wellen bleibt der Mann verschwunden … Was ist passiert? Ausgerechnet der Zweite Detektiv wird beschuldigt, Paul Forsters ins Meer gestoßen zu haben. Im Verhör wird Peter bis ins kleinste Detail befragt. Justus und Bob versuchen derweil mehr über den seltsamen Fall herauszufinden. Können die beiden ihrem Freund helfen?",
+  "veröffentlichungsdatum": "2022-11-18",
+  "gesamtdauer": 4189547,
+  "kapitel": [
+    {
+      "titel": "Sturz ins Meer",
+      "start": 0,
+      "end": 452693
+    },
+    {
+      "titel": "Unter Verdacht",
+      "start": 452693,
+      "end": 793640
+    },
+    {
+      "titel": "Justus will es wissen",
+      "start": 793640,
+      "end": 1532880
+    },
+    {
+      "titel": "Eine interessante Begegnung",
+      "start": 1532880,
+      "end": 1966933
+    },
+    {
+      "titel": "Auf der Teufelszunge",
+      "start": 1966933,
+      "end": 2607067
+    },
+    {
+      "titel": "Kunde 37",
+      "start": 2607067,
+      "end": 2928693
+    },
+    {
+      "titel": "Entführt",
+      "start": 2928693,
+      "end": 3430307
+    },
+    {
+      "titel": "Das letzte Geheimnis",
+      "start": 3430307,
+      "end": 4189547
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Detective Ella",
+      "sprecher": "Neda Rahmanian"
+    },
+    {
+      "rolle": "Officer James",
+      "sprecher": "Sascha Gutzeit"
+    },
+    {
+      "rolle": "Mr. Shaw",
+      "sprecher": "Michael Grimm"
+    },
+    {
+      "rolle": "Paul Forsters",
+      "sprecher": "Achim Buch"
+    },
+    {
+      "rolle": "Esprit",
+      "sprecher": "Matthias Keller"
+    },
+    {
+      "rolle": "Anthony Spring",
+      "sprecher": "Douglas Welbat"
+    },
+    {
+      "rolle": "Butch",
+      "sprecher": "Tom Pidde"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Blacky",
+      "sprecher": "Heikedine Körting"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Frank Meyer-Brockmann"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/219/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/219/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/219/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/219/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music112/v4/d0/fa/95/d0fa95d3-9318-de46-9413-504016bf071f/886449413300.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/01_ab_213/01_ddf_219_cover.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-teufelsklippe",
+    "appleMusic": "https://music.apple.com/de/album/1683339377",
+    "spotify": "https://open.spotify.com/intl-de/album/6ewdyVIW2LurJhYGU0UBAa",
+    "bookbeat": "https://www.bookbeat.com/de/book/860080",
+    "amazonMusic": "https://music.amazon.de/albums/B0C2ZP7GVB",
+    "amazon": "https://www.amazon.de/gp/product/B0B6792J65",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_O8PBlrDNMlN",
+    "deezer": "https://www.deezer.com/de/album/431878927"
+  },
+  "ids": {
+    "dreimetadaten": 296,
+    "appleMusic": "1683339377",
+    "spotify": "6ewdyVIW2LurJhYGU0UBAa",
+    "bookbeat": "860080",
+    "amazonMusic": "B0C2ZP7GVB",
+    "amazon": "B0B6792J65",
+    "youTubeMusic": "MPREb_O8PBlrDNMlN",
+    "deezer": "431878927"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Sturz ins Meer",
+          "start": 0,
+          "end": 452693
+        },
+        {
+          "titel": "Unter Verdacht",
+          "start": 452693,
+          "end": 793640
+        },
+        {
+          "titel": "Justus will es wissen",
+          "start": 793640,
+          "end": 1532880
+        },
+        {
+          "titel": "Eine interessante Begegnung",
+          "start": 1532880,
+          "end": 1966933
+        },
+        {
+          "titel": "Auf der Teufelszunge",
+          "start": 1966933,
+          "end": 2607067
+        },
+        {
+          "titel": "Kunde 37",
+          "start": 2607067,
+          "end": 2928693
+        },
+        {
+          "titel": "Entführt",
+          "start": 2928693,
+          "end": 3430307
+        },
+        {
+          "titel": "Das letzte Geheimnis",
+          "start": 3430307,
+          "end": 4189547
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/219/rip_log.txt"
+    }
+  ]
+}

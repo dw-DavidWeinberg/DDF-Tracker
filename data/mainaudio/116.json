@@ -1,0 +1,182 @@
+{
+  "nummer": 116,
+  "titel": "Codename: Cobra",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Kann ein Toter E-Mails versenden? Die 10-jährige Julia hat eine verschlüsselte E-Mail erhalten – von ihrem toten Bruder Ted! Sie bittet die drei ??? um Hilfe. Dann verschwindet das Mädchen plötzlich. Zurück bleibt eine E-Mail auf ihrem PC, die das grässliche Bild einer drohenden Kobra zeigt. Welche Bedeutung hat die Schlange? Wer ist der Absender der Nachricht? Was ist mit dem Mädchen geschehen? Die drei erfolgreichen Detektive aus Rocky Beach müssen haarscharf kombinieren, um den Schlüssel zur Lösung in diesem gefährlichen Fall zu finden.",
+  "beschreibung": "Kann ein Toter E-Mails versenden? Die 10-jährige Julia hat eine verschlüsselte E-Mail erhalten – von ihrem toten Bruder Ted! Sie bittet die drei ??? um Hilfe. Dann verschwindet das Mädchen plötzlich. Zurück bleibt eine E-Mail auf ihrem PC, die das grässliche Bild einer drohenden Kobra zeigt. Welche Bedeutung hat die Schlange? Wer ist der Absender der Nachricht? Was ist mit dem Mädchen geschehen? Die drei erfolgreichen Detektive aus Rocky Beach müssen haarscharf kombinieren, um den Schlüssel zur Lösung in diesem gefährlichen Fall zu finden.",
+  "veröffentlichungsdatum": "2004-06-14",
+  "gesamtdauer": 3724893,
+  "kapitel": [
+    {
+      "titel": "Schwierigkeiten",
+      "start": 0,
+      "end": 276147
+    },
+    {
+      "titel": "Autounfall",
+      "start": 276147,
+      "end": 1555733
+    },
+    {
+      "titel": "Ω, 4-14",
+      "start": 1555733,
+      "end": 1713280
+    },
+    {
+      "titel": "Verschlüsselt",
+      "start": 1713280,
+      "end": 2007867
+    },
+    {
+      "titel": "Abhauen!",
+      "start": 2007867,
+      "end": 2264573
+    },
+    {
+      "titel": "\"Memory\"",
+      "start": 2264573,
+      "end": 2654533
+    },
+    {
+      "titel": "Co.B.Ra",
+      "start": 2654533,
+      "end": 3219107
+    },
+    {
+      "titel": "Babylonia",
+      "start": 3219107,
+      "end": 3541933
+    },
+    {
+      "titel": "Rumpelstilzchenfaktor",
+      "start": 3541933,
+      "end": 3724893
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Mr. Applegate",
+      "sprecher": "Stephan Benson"
+    },
+    {
+      "rolle": "Julia Applegate",
+      "sprecher": "Sophie Lechtenbrink"
+    },
+    {
+      "rolle": "Teddy Applegate",
+      "sprecher": "Jona Mues"
+    },
+    {
+      "rolle": "Rafter",
+      "sprecher": "Volker Bogdan"
+    },
+    {
+      "rolle": "Archie",
+      "sprecher": "Bertram Hiese"
+    },
+    {
+      "rolle": "Jenny Collins",
+      "sprecher": "Anja Topf"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/116/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/116/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/116/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/116/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music42/v4/a6/65/01/a66501b9-5948-943a-34f4-191a44c23616/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115045247if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/e1/32/78/0743219911629.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_116.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/codename-cobra",
+    "appleMusic": "https://music.apple.com/de/album/1144029965",
+    "spotify": "https://open.spotify.com/intl-de/album/3piMnopGsrEAKd1EZxsU3i",
+    "bookbeat": "https://www.bookbeat.com/de/book/534690",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ0IJPE",
+    "amazon": "https://www.amazon.de/gp/product/B00026B27C",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_bW5ZeHHydip",
+    "deezer": "https://www.deezer.com/de/album/13953854"
+  },
+  "ids": {
+    "dreimetadaten": 119,
+    "appleMusic": "1144029965",
+    "spotify": "3piMnopGsrEAKd1EZxsU3i",
+    "bookbeat": "534690",
+    "amazonMusic": "B01HQ0IJPE",
+    "amazon": "B00026B27C",
+    "youTubeMusic": "MPREb_bW5ZeHHydip",
+    "deezer": "13953854"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Schwierigkeiten",
+          "start": 0,
+          "end": 276147
+        },
+        {
+          "titel": "Autounfall",
+          "start": 276147,
+          "end": 1555733
+        },
+        {
+          "titel": "Ω, 4-14",
+          "start": 1555733,
+          "end": 1713280
+        },
+        {
+          "titel": "Verschlüsselt",
+          "start": 1713280,
+          "end": 2007867
+        },
+        {
+          "titel": "Abhauen!",
+          "start": 2007867,
+          "end": 2264573
+        },
+        {
+          "titel": "\"Memory\"",
+          "start": 2264573,
+          "end": 2654533
+        },
+        {
+          "titel": "Co.B.Ra",
+          "start": 2654533,
+          "end": 3219107
+        },
+        {
+          "titel": "Babylonia",
+          "start": 3219107,
+          "end": 3541933
+        },
+        {
+          "titel": "Rumpelstilzchenfaktor",
+          "start": 3541933,
+          "end": 3724893
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/116/rip_log.txt"
+    }
+  ]
+}

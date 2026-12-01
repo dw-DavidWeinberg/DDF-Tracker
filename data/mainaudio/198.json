@@ -1,0 +1,203 @@
+{
+  "nummer": 198,
+  "titel": "Die Legende der Gaukler",
+  "autor": "Christoph Dittert",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Ein kleiner Zirkus hält Einzug in die Stadt und mit ihm die schaurige Legende der zwei Lebenden und der drei Toten. Doch die Gaukler schweigen eisern über die seltsamen Phänomene, die die drei ??? in den Bann ziehen – denn wer über die Legende spricht, den überkommt schreckliches Unheil. Keine guten Voraussetzungen für Justus, Peter und Bob, die sich außerdem fragen müssen, was es mit ihrem mysteriösen Auftraggeber auf sich hat. Können sie das Geheimnis der Gaukler lüften?",
+  "beschreibung": "Ein kleiner Zirkus hält Einzug in die Stadt und mit ihm die schaurige Legende der zwei Lebenden und der drei Toten. Doch die Gaukler schweigen eisern über die seltsamen Phänomene, die die drei ??? in den Bann ziehen – denn wer über die Legende spricht, den überkommt schreckliches Unheil. Keine guten Voraussetzungen für Justus, Peter und Bob, die sich außerdem fragen müssen, was es mit ihrem mysteriösen Auftraggeber auf sich hat. Können sie das Geheimnis der Gaukler lüften?",
+  "veröffentlichungsdatum": "2019-03-08",
+  "gesamtdauer": 4166400,
+  "kapitel": [
+    {
+      "titel": "\"Helft mir zu gewinnen!\"",
+      "start": 0,
+      "end": 564493
+    },
+    {
+      "titel": "Von Zwergen und Dieben",
+      "start": 564493,
+      "end": 998360
+    },
+    {
+      "titel": "Drei Tote",
+      "start": 998360,
+      "end": 1735493
+    },
+    {
+      "titel": "Zwei Lebende",
+      "start": 1735493,
+      "end": 1973867
+    },
+    {
+      "titel": "Unheil",
+      "start": 1973867,
+      "end": 2400587
+    },
+    {
+      "titel": "Unrat",
+      "start": 2400587,
+      "end": 3185547
+    },
+    {
+      "titel": "Ahnenforschung",
+      "start": 3185547,
+      "end": 3560507
+    },
+    {
+      "titel": "Fallensteller",
+      "start": 3560507,
+      "end": 4166400
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Elliot Littlehorn",
+      "sprecher": "Santiago Ziesmer"
+    },
+    {
+      "rolle": "Tobin Muller",
+      "sprecher": "Niko Minninger"
+    },
+    {
+      "rolle": "Amalia",
+      "sprecher": "Malin Steffen"
+    },
+    {
+      "rolle": "Zauberer Miller",
+      "sprecher": "Julian Horeyseck"
+    },
+    {
+      "rolle": "Kelvin Mitchell",
+      "sprecher": "Kai Mertens"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Leigh",
+      "sprecher": "Vivian Brünner"
+    },
+    {
+      "rolle": "Mutter",
+      "sprecher": "Tina Eschmann"
+    },
+    {
+      "rolle": "Zoey",
+      "sprecher": "Manuela Eifrig"
+    },
+    {
+      "rolle": "Mabel",
+      "sprecher": "Nicola Schäffler"
+    },
+    {
+      "rolle": "Glatzkopf",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Dustin Cooper",
+      "sprecher": "Claus Fuchs"
+    },
+    {
+      "rolle": "Wahrsagerin Susannah",
+      "sprecher": "Mia Diekow"
+    },
+    {
+      "rolle": "Dr. Benchfield",
+      "sprecher": "Harald Dietl"
+    },
+    {
+      "rolle": "Emily",
+      "sprecher": "Birte Kretschmer"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/198/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/198/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/198/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/198/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music124/v4/74/0a/2c/740a2ce8-3761-7bd4-a2c2-93e39a1873ff/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/7770148_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-legende-der-gaukler",
+    "appleMusic": "https://music.apple.com/de/album/1456265671",
+    "spotify": "https://open.spotify.com/intl-de/album/4piiNuehCc4VjN8NBIcnRt",
+    "bookbeat": "https://www.bookbeat.com/de/book/534808",
+    "amazonMusic": "https://music.amazon.de/albums/B07PMLSBX1",
+    "amazon": "https://www.amazon.de/gp/product/B07KLRS8X1",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_IulubClVR26",
+    "deezer": "https://www.deezer.com/de/album/90358862"
+  },
+  "ids": {
+    "dreimetadaten": 270,
+    "appleMusic": "1456265671",
+    "spotify": "4piiNuehCc4VjN8NBIcnRt",
+    "bookbeat": "534808",
+    "amazonMusic": "B07PMLSBX1",
+    "amazon": "B07KLRS8X1",
+    "youTubeMusic": "MPREb_IulubClVR26",
+    "deezer": "90358862"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "\"Helft mir zu gewinnen!\"",
+          "start": 0,
+          "end": 564493
+        },
+        {
+          "titel": "Von Zwergen und Dieben",
+          "start": 564493,
+          "end": 998360
+        },
+        {
+          "titel": "Drei Tote",
+          "start": 998360,
+          "end": 1735493
+        },
+        {
+          "titel": "Zwei Lebende",
+          "start": 1735493,
+          "end": 1973867
+        },
+        {
+          "titel": "Unheil",
+          "start": 1973867,
+          "end": 2400587
+        },
+        {
+          "titel": "Unrat",
+          "start": 2400587,
+          "end": 3185547
+        },
+        {
+          "titel": "Ahnenforschung",
+          "start": 3185547,
+          "end": 3560507
+        },
+        {
+          "titel": "Fallensteller",
+          "start": 3560507,
+          "end": 4166400
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/198/rip_log.txt"
+    }
+  ]
+}

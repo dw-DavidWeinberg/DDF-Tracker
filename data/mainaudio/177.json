@@ -1,0 +1,190 @@
+{
+  "nummer": 177,
+  "titel": "Der Geist des Goldgräbers",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Im menschenleeren Dead Man's Canyon begegnet den drei ??? plötzlich ein Goldgräber. Und zwar nicht irgendeiner, sondern John Dewey! Der aber kam vor über 100 Jahren zu Tode und verfluchte jeden, der seinem Gold jemals zu nahe kommen würde. Für Justus steht fest: alles Legende! Doch als in der darauffolgenden Nacht gespenstischer Besuch vor der Tür steht, erwacht die Legende zum Leben …",
+  "beschreibung": "Im menschenleeren Dead Man's Canyon begegnet den drei ??? plötzlich ein Goldgräber. Und zwar nicht irgendeiner, sondern John Dewey! Der aber kam vor über 100 Jahren zu Tode und verfluchte jeden, der seinem Gold jemals zu nahe kommen würde. Für Justus steht fest: alles Legende! Doch als in der darauffolgenden Nacht gespenstischer Besuch vor der Tür steht, erwacht die Legende zum Leben …",
+  "veröffentlichungsdatum": "2015-10-02",
+  "gesamtdauer": 4121080,
+  "kapitel": [
+    {
+      "titel": "Willkommen im Dead Man's Canyon",
+      "start": 0,
+      "end": 376120
+    },
+    {
+      "titel": "Sniffer",
+      "start": 376120,
+      "end": 1000640
+    },
+    {
+      "titel": "Alarm",
+      "start": 1000640,
+      "end": 1432240
+    },
+    {
+      "titel": "Mr. Sobek",
+      "start": 1432240,
+      "end": 2039133
+    },
+    {
+      "titel": "Verräterisches Schuhwerk",
+      "start": 2039133,
+      "end": 2531453
+    },
+    {
+      "titel": "Auf der Lauer",
+      "start": 2531453,
+      "end": 3030413
+    },
+    {
+      "titel": "Im Keller",
+      "start": 3030413,
+      "end": 3382960
+    },
+    {
+      "titel": "Geständnisse",
+      "start": 3382960,
+      "end": 3858933
+    },
+    {
+      "titel": "Sniffer freut sich",
+      "start": 3858933,
+      "end": 4121080
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Dusty Kirkpatrick",
+      "sprecher": "Hans Kahlert"
+    },
+    {
+      "rolle": "Miranda Kramer",
+      "sprecher": "Susanne Sternberg"
+    },
+    {
+      "rolle": "Barclay",
+      "sprecher": "Horst Stark"
+    },
+    {
+      "rolle": "Brian",
+      "sprecher": "Volker Hanisch"
+    },
+    {
+      "rolle": "Raven",
+      "sprecher": "Neda Rahmanian"
+    },
+    {
+      "rolle": "Dr. Hardwick",
+      "sprecher": "Till Huster"
+    },
+    {
+      "rolle": "Robert",
+      "sprecher": "Tim Kreuer"
+    },
+    {
+      "rolle": "Manolo",
+      "sprecher": "Wolfgang Berger"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Kai Henrik Möller"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/177/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/177/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/177/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/177/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music122/v4/40/a6/8f/40a68f11-474a-dded-654b-a5d62a9e62d1/source",
+    "cover_kosmos": "http://web.archive.org/web/20220106180902if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/94/26/19/0888430093522.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_177.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/der-geist-des-goldgrabers",
+    "appleMusic": "https://music.apple.com/de/album/1149354207",
+    "spotify": "https://open.spotify.com/intl-de/album/0w6Khy7kpqTXrEDITf0rZ0",
+    "bookbeat": "https://www.bookbeat.com/de/book/534879",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGWNHI",
+    "amazon": "https://www.amazon.de/gp/product/B011WEVVTG",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_P9umIvI58ic",
+    "deezer": "https://www.deezer.com/de/album/14650202"
+  },
+  "ids": {
+    "dreimetadaten": 230,
+    "appleMusic": "1149354207",
+    "spotify": "0w6Khy7kpqTXrEDITf0rZ0",
+    "bookbeat": "534879",
+    "amazonMusic": "B01HQGWNHI",
+    "amazon": "B011WEVVTG",
+    "youTubeMusic": "MPREb_P9umIvI58ic",
+    "deezer": "14650202"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Willkommen im Dead Man's Canyon",
+          "start": 0,
+          "end": 376120
+        },
+        {
+          "titel": "Sniffer",
+          "start": 376120,
+          "end": 1000640
+        },
+        {
+          "titel": "Alarm",
+          "start": 1000640,
+          "end": 1432240
+        },
+        {
+          "titel": "Mr. Sobek",
+          "start": 1432240,
+          "end": 2039133
+        },
+        {
+          "titel": "Verräterisches Schuhwerk",
+          "start": 2039133,
+          "end": 2531453
+        },
+        {
+          "titel": "Auf der Lauer",
+          "start": 2531453,
+          "end": 3030413
+        },
+        {
+          "titel": "Im Keller",
+          "start": 3030413,
+          "end": 3382960
+        },
+        {
+          "titel": "Geständnisse",
+          "start": 3382960,
+          "end": 3858933
+        },
+        {
+          "titel": "Sniffer freut sich",
+          "start": 3858933,
+          "end": 4121080
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/177/rip_log.txt"
+    }
+  ]
+}

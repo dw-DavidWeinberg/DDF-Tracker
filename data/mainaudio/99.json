@@ -1,0 +1,188 @@
+{
+  "nummer": 99,
+  "titel": "Rufmord",
+  "autor": "André Minninger",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "\"On Air\" – das rote Licht im Aufnahmestudio des Radiosenders von Rocky Beach leuchtet. Die drei ??? sind live auf Sendung. Und kein anderer als der berühmte Starmoderator Kevin Anderson führt mit witzigen Sprüchen durchs Programm. Justus, Peter und Bob berichten begeistert von ihrer Detektivarbeit – bis sich plötzlich ein anonymer Anrufer in die Sendung schaltet und mit verstellter Stimme eine unheilvolle Drohung ausspricht. Ein neuer Fall für die drei Detektive?",
+  "beschreibung": "\"On Air\" – das rote Licht im Aufnahmestudio des Radiosenders von Rocky Beach leuchtet. Die drei ??? sind live auf Sendung. Und kein anderer als der berühmte Starmoderator Kevin Anderson führt mit witzigen Sprüchen durchs Programm. Justus, Peter und Bob berichten begeistert von ihrer Detektivarbeit – bis sich plötzlich ein anonymer Anrufer in die Sendung schaltet und mit verstellter Stimme eine unheilvolle Drohung ausspricht. Ein neuer Fall für die drei Detektive?",
+  "veröffentlichungsdatum": "2001-09-10",
+  "gesamtdauer": 4573053,
+  "kapitel": [
+    {
+      "titel": "\"Prime-Time\"",
+      "start": 0,
+      "end": 513747
+    },
+    {
+      "titel": "Kälteschauer",
+      "start": 513747,
+      "end": 1123107
+    },
+    {
+      "titel": "Rufmord",
+      "start": 1123107,
+      "end": 1524067
+    },
+    {
+      "titel": "Reue",
+      "start": 1524067,
+      "end": 2089760
+    },
+    {
+      "titel": "Ausgetrickst",
+      "start": 2089760,
+      "end": 2708040
+    },
+    {
+      "titel": "Machtspiele",
+      "start": 2708040,
+      "end": 3361760
+    },
+    {
+      "titel": "In der Gummizelle",
+      "start": 3361760,
+      "end": 4007707
+    },
+    {
+      "titel": "Die Flügel der Nachtigall",
+      "start": 4007707,
+      "end": 4573053
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Kevin Anderson",
+      "sprecher": "Thomas Bug"
+    },
+    {
+      "rolle": "Clarissa Franklin",
+      "sprecher": "Judy Winter"
+    },
+    {
+      "rolle": "Dr. Freeman",
+      "sprecher": "Jürgen Thormann"
+    },
+    {
+      "rolle": "Mrs. Brighton",
+      "sprecher": "Monika Werner"
+    },
+    {
+      "rolle": "Mrs. Wheel",
+      "sprecher": "Ines Sawatzki"
+    },
+    {
+      "rolle": "Schwester Whitney",
+      "sprecher": "Andrea Lange"
+    },
+    {
+      "rolle": "Besucher",
+      "sprecher": "Eckart Dux"
+    },
+    {
+      "rolle": "Bote",
+      "sprecher": "Stefan Rüter"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/099/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/099/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/099/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/099/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/c2/65/4f/c2654fb0-412d-e6a7-b355-9ca5be368a01/source",
+    "cover_kosmos": "http://web.archive.org/web/20220106180910if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/a7/26/99/0743218398728.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_099.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/rufmord",
+    "appleMusic": "https://music.apple.com/de/album/1112993619",
+    "spotify": "https://open.spotify.com/intl-de/album/3haGZZ8x7PyaGxiqcLmLf9",
+    "bookbeat": "https://www.bookbeat.com/de/book/534670",
+    "amazonMusic": "https://music.amazon.de/albums/B01FILXTRQ",
+    "amazon": "https://www.amazon.de/gp/product/B00005NU3G",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_fyWPgLVJ46H",
+    "deezer": "https://www.deezer.com/de/album/13731876"
+  },
+  "ids": {
+    "dreimetadaten": 99,
+    "appleMusic": "1112993619",
+    "spotify": "3haGZZ8x7PyaGxiqcLmLf9",
+    "bookbeat": "534670",
+    "amazonMusic": "B01FILXTRQ",
+    "amazon": "B00005NU3G",
+    "youTubeMusic": "MPREb_fyWPgLVJ46H",
+    "deezer": "13731876"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "\"Prime-Time\"",
+          "start": 0,
+          "end": 513747
+        },
+        {
+          "titel": "Kälteschauer",
+          "start": 513747,
+          "end": 1123107
+        },
+        {
+          "titel": "Rufmord",
+          "start": 1123107,
+          "end": 1524067
+        },
+        {
+          "titel": "Reue",
+          "start": 1524067,
+          "end": 2089760
+        },
+        {
+          "titel": "Ausgetrickst",
+          "start": 2089760,
+          "end": 2708040
+        },
+        {
+          "titel": "Machtspiele",
+          "start": 2708040,
+          "end": 3361760
+        },
+        {
+          "titel": "In der Gummizelle",
+          "start": 3361760,
+          "end": 4007707
+        },
+        {
+          "titel": "Die Flügel der Nachtigall",
+          "start": 4007707,
+          "end": 4573053
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/099/rip_log.txt"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "nummer": 31,
+  "titel": "und das Narbengesicht",
+  "autor": "M. V. Carey",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Bob wundert sich über eine befremdliche Begegnung mit einem \"Blinden\" – oder ist er etwa ein \"Blender\", dieses Narbengesicht? Und schon haben die drei ??? wieder eine ganze Menge Puzzle-Teile zusammenzusetzen. Richtig gefährlich scheint die Sache allerdings zu werden, als plötzlich \"Wanzen\" auftauchen, von illegalem Handel die Rede ist und das \"Motel Seeblick\" mitsamt dem Berg ins Rutschen kommt …",
+  "beschreibung": "Bob wundert sich über eine befremdliche Begegnung mit einem \"Blinden\" – oder ist er etwa ein \"Blender\", dieses Narbengesicht? Und schon haben die drei ??? wieder eine ganze Menge Puzzle-Teile zusammenzusetzen. Richtig gefährlich scheint die Sache allerdings zu werden, als plötzlich \"Wanzen\" auftauchen, von illegalem Handel die Rede ist und das \"Motel Seeblick\" mitsamt dem Berg ins Rutschen kommt …",
+  "veröffentlichungsdatum": "1983-03-11",
+  "gesamtdauer": 2984573,
+  "kapitel": [
+    {
+      "titel": "Ein Blinder läuft davon",
+      "start": 0,
+      "end": 413907
+    },
+    {
+      "titel": "Ein neuer Fall für die drei ???",
+      "start": 413907,
+      "end": 800533
+    },
+    {
+      "titel": "Mr. Bonestells Bericht",
+      "start": 800533,
+      "end": 1205347
+    },
+    {
+      "titel": "Neue Fährten",
+      "start": 1205347,
+      "end": 1483067
+    },
+    {
+      "titel": "Die Terroristen",
+      "start": 1483067,
+      "end": 1816760
+    },
+    {
+      "titel": "Die Warnung",
+      "start": 1816760,
+      "end": 2102840
+    },
+    {
+      "titel": "Ernie macht Geschäfte",
+      "start": 2102840,
+      "end": 2558907
+    },
+    {
+      "titel": "Ein Alptraum wird wahr!",
+      "start": 2558907,
+      "end": 2984573
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Shelby Tuckerman",
+      "sprecher": "Pinkas Braun"
+    },
+    {
+      "rolle": "Mr. Hitfield",
+      "sprecher": "Manfred Steffen",
+      "pseudonym": "Christian Riege"
+    },
+    {
+      "rolle": "Mr. Bonestell",
+      "sprecher": "Joachim Richert"
+    },
+    {
+      "rolle": "Mrs. Denicola",
+      "sprecher": "Katharina Brauren"
+    },
+    {
+      "rolle": "Eileen",
+      "sprecher": "Ruth Niehaus"
+    },
+    {
+      "rolle": "Ernie",
+      "sprecher": "Helmut Zierl"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Harald Pages"
+    },
+    {
+      "rolle": "Hoang Van Dong",
+      "sprecher": "Volker Brandt",
+      "pseudonym": "Chen Lung Chung"
+    },
+    {
+      "rolle": "Frau an der Bushaltestelle",
+      "sprecher": "Ursula Vogel"
+    },
+    {
+      "rolle": "Nachrichtensprecher",
+      "sprecher": "Joachim Wolff"
+    },
+    {
+      "rolle": "Patrick",
+      "sprecher": "Joachim Richert"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/031/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/031/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/031/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/031/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/5c/21/69/5c21690c-22a5-0f5f-819b-f4fe055d2a66/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111212347if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/d7/fb/50/0743213883120.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_031.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-narbengesicht",
+    "appleMusic": "https://music.apple.com/de/album/1092535832",
+    "spotify": "https://open.spotify.com/intl-de/album/0tPetsUWuZIC0E85x6eVN5",
+    "bookbeat": "https://www.bookbeat.com/de/book/534619",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1C9Y0",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XY",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_XKZZanlrNtK",
+    "deezer": "https://www.deezer.com/de/album/13032734"
+  },
+  "ids": {
+    "dreimetadaten": 31,
+    "appleMusic": "1092535832",
+    "spotify": "0tPetsUWuZIC0E85x6eVN5",
+    "bookbeat": "534619",
+    "amazonMusic": "B01CV1C9Y0",
+    "amazon": "B00005Q4XY",
+    "youTubeMusic": "MPREb_XKZZanlrNtK",
+    "deezer": "13032734"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein Blinder läuft davon",
+          "start": 0,
+          "end": 413907
+        },
+        {
+          "titel": "Ein neuer Fall für die drei ???",
+          "start": 413907,
+          "end": 800533
+        },
+        {
+          "titel": "Mr. Bonestells Bericht",
+          "start": 800533,
+          "end": 1205347
+        },
+        {
+          "titel": "Neue Fährten",
+          "start": 1205347,
+          "end": 1483067
+        },
+        {
+          "titel": "Die Terroristen",
+          "start": 1483067,
+          "end": 1816760
+        },
+        {
+          "titel": "Die Warnung",
+          "start": 1816760,
+          "end": 2102840
+        },
+        {
+          "titel": "Ernie macht Geschäfte",
+          "start": 2102840,
+          "end": 2558907
+        },
+        {
+          "titel": "Ein Alptraum wird wahr!",
+          "start": 2558907,
+          "end": 2984573
+        }
+      ]
+    }
+  ]
+}

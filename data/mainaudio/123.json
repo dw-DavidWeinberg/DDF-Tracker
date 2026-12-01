@@ -1,0 +1,194 @@
+{
+  "nummer": 123,
+  "titel": "Fußballfieber",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Peter, der Zweite Detektiv, trainiert begeistert für die kalifornischen Schulfußballmeisterschaften. Zur gleichen Zeit erscheint ein Junge auf dem Schrottplatz und bittet die drei ??? um Hilfe:\nIm Haus seiner Großeltern geschehen unheimliche Dinge und die beiden alten Leute sind überzeugt, dass sie es mit den schrecklichen Vorzeichen des Todes zu tun haben.\nAls Justus, Peter und Bob die Ermittlungen aufnehmen, ahnen sie nicht, welche Gefahren noch auf sie zukommen werden …",
+  "beschreibung": "Peter, der Zweite Detektiv, trainiert begeistert für die kalifornischen Schulfußballmeisterschaften. Zur gleichen Zeit erscheint ein Junge auf dem Schrottplatz und bittet die drei ??? um Hilfe:\nIm Haus seiner Großeltern geschehen unheimliche Dinge und die beiden alten Leute sind überzeugt, dass sie es mit den schrecklichen Vorzeichen des Todes zu tun haben.\nAls Justus, Peter und Bob die Ermittlungen aufnehmen, ahnen sie nicht, welche Gefahren noch auf sie zukommen werden …",
+  "veröffentlichungsdatum": "2008-05-09",
+  "gesamtdauer": 3677213,
+  "kapitel": [
+    {
+      "titel": "Abergläubische Großeltern",
+      "start": 0,
+      "end": 305107
+    },
+    {
+      "titel": "Schock!",
+      "start": 305107,
+      "end": 851347
+    },
+    {
+      "titel": "Totenuhr im Wohnzimmer",
+      "start": 851347,
+      "end": 1144893
+    },
+    {
+      "titel": "Dunkler Punkt in der Vergangenheit",
+      "start": 1144893,
+      "end": 1515587
+    },
+    {
+      "titel": "Herzanfall!",
+      "start": 1515587,
+      "end": 1826600
+    },
+    {
+      "titel": "Verfluchte Grabkammer",
+      "start": 1826600,
+      "end": 2285080
+    },
+    {
+      "titel": "Völlig desorientiert",
+      "start": 2285080,
+      "end": 2477853
+    },
+    {
+      "titel": "In der Falle",
+      "start": 2477853,
+      "end": 2827893
+    },
+    {
+      "titel": "Der Schreck in den Gliedern",
+      "start": 2827893,
+      "end": 3109800
+    },
+    {
+      "titel": "Im Hexenkessel",
+      "start": 3109800,
+      "end": 3184333
+    },
+    {
+      "titel": "Angst und Abscheu",
+      "start": 3184333,
+      "end": 3677213
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Emiliano",
+      "sprecher": "Tobias Schmidt"
+    },
+    {
+      "rolle": "Pancho",
+      "sprecher": "Ben Hecker"
+    },
+    {
+      "rolle": "Esperanza",
+      "sprecher": "Ingeborg Christiansen"
+    },
+    {
+      "rolle": "Pedro",
+      "sprecher": "Anton Sprick"
+    },
+    {
+      "rolle": "Abelardo",
+      "sprecher": "Peter Heinrich Brix"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/123/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/123/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/123/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/123/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/4c/4b/56/4c4b56ab-d5a0-4eb8-bc41-0a319cde68ff/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115135342if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/c8/50/c6/0828766712322.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_123.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/fussballfieber",
+    "appleMusic": "https://music.apple.com/de/album/1146357190",
+    "spotify": "https://open.spotify.com/intl-de/album/3HgetGSMzg6bGM6b67YZcj",
+    "bookbeat": "https://www.bookbeat.com/de/book/534736",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ51LXQ",
+    "amazon": "https://www.amazon.de/gp/product/B0016ZMTFM",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_izG2JoiQRpI",
+    "deezer": "https://www.deezer.com/de/album/14002038"
+  },
+  "ids": {
+    "dreimetadaten": 138,
+    "appleMusic": "1146357190",
+    "spotify": "3HgetGSMzg6bGM6b67YZcj",
+    "bookbeat": "534736",
+    "amazonMusic": "B01HQ51LXQ",
+    "amazon": "B0016ZMTFM",
+    "youTubeMusic": "MPREb_izG2JoiQRpI",
+    "deezer": "14002038"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Abergläubische Großeltern",
+          "start": 0,
+          "end": 305107
+        },
+        {
+          "titel": "Schock!",
+          "start": 305107,
+          "end": 851347
+        },
+        {
+          "titel": "Totenuhr im Wohnzimmer",
+          "start": 851347,
+          "end": 1144893
+        },
+        {
+          "titel": "Dunkler Punkt in der Vergangenheit",
+          "start": 1144893,
+          "end": 1515587
+        },
+        {
+          "titel": "Herzanfall!",
+          "start": 1515587,
+          "end": 1826600
+        },
+        {
+          "titel": "Verfluchte Grabkammer",
+          "start": 1826600,
+          "end": 2285080
+        },
+        {
+          "titel": "Völlig desorientiert",
+          "start": 2285080,
+          "end": 2477853
+        },
+        {
+          "titel": "In der Falle",
+          "start": 2477853,
+          "end": 2827893
+        },
+        {
+          "titel": "Der Schreck in den Gliedern",
+          "start": 2827893,
+          "end": 3109800
+        },
+        {
+          "titel": "Im Hexenkessel",
+          "start": 3109800,
+          "end": 3184333
+        },
+        {
+          "titel": "Angst und Abscheu",
+          "start": 3184333,
+          "end": 3677213
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/123/rip_log.txt"
+    }
+  ]
+}

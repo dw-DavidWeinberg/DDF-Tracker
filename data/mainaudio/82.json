@@ -1,0 +1,144 @@
+{
+  "nummer": 82,
+  "titel": "Die Karten des Bösen",
+  "autor": "André Minninger",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Milva Summer glaubt an Schicksalsmächte. Bis die Karten eines Tages ihr nahes Ende prophezeien. In ihrer Todesangst wendet sie sich an Justus, Peter und Bob und bittet die jungen Detektive um Schutz vor dem drohenden Unglück. Können die drei ??? den Kräften des Tarots trotzen? Ist die Hollywood-Diva dem Tode geweiht?",
+  "beschreibung": "Milva Summer glaubt an Schicksalsmächte. Bis die Karten eines Tages ihr nahes Ende prophezeien. In ihrer Todesangst wendet sie sich an Justus, Peter und Bob und bittet die jungen Detektive um Schutz vor dem drohenden Unglück. Können die drei ??? den Kräften des Tarots trotzen? Ist die Hollywood-Diva dem Tode geweiht?",
+  "veröffentlichungsdatum": "1998-10-12",
+  "gesamtdauer": 4199867,
+  "kapitel": [
+    {
+      "titel": "Das Rad des Schicksals",
+      "start": 0,
+      "end": 606453
+    },
+    {
+      "titel": "Der Gehängte",
+      "start": 606453,
+      "end": 1173240
+    },
+    {
+      "titel": "Der Eremit",
+      "start": 1173240,
+      "end": 2099320
+    },
+    {
+      "titel": "Der Magier",
+      "start": 2099320,
+      "end": 2855627
+    },
+    {
+      "titel": "Der Tod",
+      "start": 2855627,
+      "end": 3486787
+    },
+    {
+      "titel": "Das Gericht",
+      "start": 3486787,
+      "end": 4199867
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Milva Summer, Astrologin",
+      "sprecher": "Elisabeth Volkmann"
+    },
+    {
+      "rolle": "Professor Steed, Tiermediziner",
+      "sprecher": "Henning Schlüter"
+    },
+    {
+      "rolle": "Daniel Art, Bodyguard",
+      "sprecher": "Monty Arnold"
+    },
+    {
+      "rolle": "Mike Hanson, Reporter",
+      "sprecher": "Corny Littmann"
+    },
+    {
+      "rolle": "Nachrichtensprecher",
+      "sprecher": "Werner Pohlenz"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/082/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/082/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/082/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/082/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/dd/b1/8e/ddb18e64-6121-1cbc-dc61-057c37a6313a/source",
+    "cover_kosmos": "http://web.archive.org/web/20220114180132if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/87/c8/fa/0743215476429.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_082.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-karten-des-bosen",
+    "appleMusic": "https://music.apple.com/de/album/1112971448",
+    "spotify": "https://open.spotify.com/intl-de/album/7iysTnwaaFrPPWAuUyyi0c",
+    "bookbeat": "https://www.bookbeat.com/de/book/534721",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIM52F2",
+    "amazon": "https://www.amazon.de/gp/product/B0000245M1",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_Wo4uFdKdbYm",
+    "deezer": "https://www.deezer.com/de/album/13585835"
+  },
+  "ids": {
+    "dreimetadaten": 82,
+    "appleMusic": "1112971448",
+    "spotify": "7iysTnwaaFrPPWAuUyyi0c",
+    "bookbeat": "534721",
+    "amazonMusic": "B01FIM52F2",
+    "amazon": "B0000245M1",
+    "youTubeMusic": "MPREb_Wo4uFdKdbYm",
+    "deezer": "13585835"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Das Rad des Schicksals",
+          "start": 0,
+          "end": 606453
+        },
+        {
+          "titel": "Der Gehängte",
+          "start": 606453,
+          "end": 1173240
+        },
+        {
+          "titel": "Der Eremit",
+          "start": 1173240,
+          "end": 2099320
+        },
+        {
+          "titel": "Der Magier",
+          "start": 2099320,
+          "end": 2855627
+        },
+        {
+          "titel": "Der Tod",
+          "start": 2855627,
+          "end": 3486787
+        },
+        {
+          "titel": "Das Gericht",
+          "start": 3486787,
+          "end": 4199867
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/082/rip_log.txt"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "nummer": 193,
+  "titel": "Schrecken aus der Tiefe",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Ein Angler kämpft in seinem kleinen Boot mit seinem Fang, geht über Bord und wird unter Wasser gezogen … Justus, Peter und Bob sind Augenzeugen dieser Szene und eilen prompt zu Hilfe. Als der Mann sich endlich in Sicherheit befindet, stammelt er schreckensbleich immer wieder dieselben Worte: \"Im See ist ein Monster!\" Aber jeder weiß: Monster gibt es nicht … Oder etwa doch?\nEin neuer Fall für die drei Detektive!",
+  "beschreibung": "Ein Angler kämpft in seinem kleinen Boot mit seinem Fang, geht über Bord und wird unter Wasser gezogen … Justus, Peter und Bob sind Augenzeugen dieser Szene und eilen prompt zu Hilfe. Als der Mann sich endlich in Sicherheit befindet, stammelt er schreckensbleich immer wieder dieselben Worte: \"Im See ist ein Monster!\" Aber jeder weiß: Monster gibt es nicht … Oder etwa doch?\nEin neuer Fall für die drei Detektive!",
+  "veröffentlichungsdatum": "2018-05-11",
+  "gesamtdauer": 4183227,
+  "kapitel": [
+    {
+      "titel": "Ausnahmezustand",
+      "start": 0,
+      "end": 475760
+    },
+    {
+      "titel": "Die Ermittlungen beginnen",
+      "start": 475760,
+      "end": 841120
+    },
+    {
+      "titel": "Gespräch der Lichter",
+      "start": 841120,
+      "end": 1464960
+    },
+    {
+      "titel": "Große Fische im Netz",
+      "start": 1464960,
+      "end": 1877600
+    },
+    {
+      "titel": "Beutemeute",
+      "start": 1877600,
+      "end": 2354467
+    },
+    {
+      "titel": "Peanuts in Gouda",
+      "start": 2354467,
+      "end": 2809173
+    },
+    {
+      "titel": "Tauchgang mit Folgen",
+      "start": 2809173,
+      "end": 3207547
+    },
+    {
+      "titel": "Verräterische Angst",
+      "start": 3207547,
+      "end": 4183227
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Angler",
+      "sprecher": "Stephan Chrzescinski"
+    },
+    {
+      "rolle": "Mac Anderson",
+      "sprecher": "Achim Buch"
+    },
+    {
+      "rolle": "Reporterin",
+      "sprecher": "Marion Gretchen Schmitz"
+    },
+    {
+      "rolle": "Mann",
+      "sprecher": "Sven Dahlem"
+    },
+    {
+      "rolle": "Grady",
+      "sprecher": "Werner Wilkening"
+    },
+    {
+      "rolle": "Pettengill",
+      "sprecher": "Peter Kirchberger"
+    },
+    {
+      "rolle": "Sheriff Rolins",
+      "sprecher": "Tommi Piper"
+    },
+    {
+      "rolle": "Farragut",
+      "sprecher": "Hanns-Jörg Krumpholz"
+    },
+    {
+      "rolle": "Leah",
+      "sprecher": "Antje Birnbaum"
+    },
+    {
+      "rolle": "Cynthia Wetmore",
+      "sprecher": "Dorothea Hagena"
+    },
+    {
+      "rolle": "Hotelier",
+      "sprecher": "Gordon Piedesack"
+    },
+    {
+      "rolle": "Frau",
+      "sprecher": "Maud Ackermann"
+    },
+    {
+      "rolle": "Junge",
+      "sprecher": "Tim Heuer"
+    },
+    {
+      "rolle": "Daniel",
+      "sprecher": "Jannik Schümann"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/193/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/193/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/193/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/193/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music118/v4/ed/a3/a1/eda3a179-4e94-e74a-bca0-fa72a742cad9/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/7258527_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/schrecken-aus-der-tiefe",
+    "appleMusic": "https://music.apple.com/de/album/1400669710",
+    "spotify": "https://open.spotify.com/intl-de/album/4m6VlVOWfrUVhWWrueMo7p",
+    "bookbeat": "https://www.bookbeat.com/de/book/534825",
+    "amazonMusic": "https://music.amazon.de/albums/B07DVW5KZM",
+    "amazon": "https://www.amazon.de/gp/product/B07B14J26K",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_JM0RdTW0ma9",
+    "deezer": "https://www.deezer.com/de/album/66121102"
+  },
+  "ids": {
+    "dreimetadaten": 257,
+    "appleMusic": "1400669710",
+    "spotify": "4m6VlVOWfrUVhWWrueMo7p",
+    "bookbeat": "534825",
+    "amazonMusic": "B07DVW5KZM",
+    "amazon": "B07B14J26K",
+    "youTubeMusic": "MPREb_JM0RdTW0ma9",
+    "deezer": "66121102"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ausnahmezustand",
+          "start": 0,
+          "end": 475760
+        },
+        {
+          "titel": "Die Ermittlungen beginnen",
+          "start": 475760,
+          "end": 841120
+        },
+        {
+          "titel": "Gespräch der Lichter",
+          "start": 841120,
+          "end": 1464960
+        },
+        {
+          "titel": "Große Fische im Netz",
+          "start": 1464960,
+          "end": 1877600
+        },
+        {
+          "titel": "Beutemeute",
+          "start": 1877600,
+          "end": 2354467
+        },
+        {
+          "titel": "Peanuts in Gouda",
+          "start": 2354467,
+          "end": 2809173
+        },
+        {
+          "titel": "Tauchgang mit Folgen",
+          "start": 2809173,
+          "end": 3207547
+        },
+        {
+          "titel": "Verräterische Angst",
+          "start": 3207547,
+          "end": 4183227
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/193/rip_log.txt"
+    }
+  ]
+}

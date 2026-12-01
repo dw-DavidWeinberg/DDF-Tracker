@@ -1,0 +1,187 @@
+{
+  "nummer": 25,
+  "titel": "und die singende Schlange",
+  "autor": "M. V. Carey",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Zugegeben, Mrs. Patricia Osborne ist eine etwas seltsame Dame. Ihrer Nichte Allie geht sie damit auf die Nerven, dass sie behauptet, Spinnweben seien hervorragende Heilkräuter, dass sie abends vor dem Schlafengehen mit einem Messer einen Kreis um ihr Bett zieht, um sich vor drohendem Unheil zu schützen und nachts zu geheimnisvollen Zusammenkünften einlädt. Allie bittet deshalb die drei ??? diesen Rätseln auf den Grund zu gehen. Unsere Detektive schleichen sich bei Mrs. Osborne ein und beobachten schauerliche Dinge. Was sie wohl gesehen haben?",
+  "beschreibung": "Zugegeben, Mrs. Patricia Osborne ist eine etwas seltsame Dame. Ihrer Nichte Allie geht sie damit auf die Nerven, dass sie behauptet, Spinnweben seien hervorragende Heilkräuter, dass sie abends vor dem Schlafengehen mit einem Messer einen Kreis um ihr Bett zieht, um sich vor drohendem Unheil zu schützen und nachts zu geheimnisvollen Zusammenkünften einlädt. Allie bittet deshalb die drei ??? diesen Rätseln auf den Grund zu gehen. Unsere Detektive schleichen sich bei Mrs. Osborne ein und beobachten schauerliche Dinge. Was sie wohl gesehen haben?",
+  "veröffentlichungsdatum": "1981-10-19",
+  "gesamtdauer": 2782427,
+  "kapitel": [
+    {
+      "titel": "Das Mädchen auf der Schimmelstute",
+      "start": 0,
+      "end": 329573
+    },
+    {
+      "titel": "Die singende Schlange",
+      "start": 329573,
+      "end": 685253
+    },
+    {
+      "titel": "Das Haus am Torrente Canyon",
+      "start": 685253,
+      "end": 1089413
+    },
+    {
+      "titel": "Ein Opfer der Schlange",
+      "start": 1089413,
+      "end": 1579707
+    },
+    {
+      "titel": "Bentleys Geheimakten",
+      "start": 1579707,
+      "end": 1869867
+    },
+    {
+      "titel": "Die Diamanten der Kaiserin",
+      "start": 1869867,
+      "end": 2104413
+    },
+    {
+      "titel": "Dr. Shaitans Geister",
+      "start": 2104413,
+      "end": 2420880
+    },
+    {
+      "titel": "Die Schlange bringt neues Unheil",
+      "start": 2420880,
+      "end": 2782427
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Allie Jamison",
+      "sprecher": "Katrin Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Asmodi",
+      "sprecher": "Rüdiger Schulzki"
+    },
+    {
+      "rolle": "Dr. Shaitan",
+      "sprecher": "Lutz Mackensy"
+    },
+    {
+      "rolle": "Noxworth",
+      "sprecher": "Christian Rode"
+    },
+    {
+      "rolle": "Morton",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Prof. Barrister",
+      "sprecher": "Franz-Josef Steffens"
+    },
+    {
+      "rolle": "Marie",
+      "sprecher": "Susanne Wulkow"
+    },
+    {
+      "rolle": "der \"Clochard\"",
+      "sprecher": "Karl-Heinz Gerdesmann"
+    },
+    {
+      "rolle": "Patricia Osborne",
+      "sprecher": "Barbara Focke"
+    },
+    {
+      "rolle": "Mann am Grundstück",
+      "sprecher": "Wolfgang Kaven"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/025/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/025/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/025/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/025/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music22/v4/ab/0f/a0/ab0fa07b-0c46-a978-cf16-bd81a917a253/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111212331if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/76/43/d3/0743213882529.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_025.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-singende-schlange",
+    "appleMusic": "https://music.apple.com/de/album/1092535345",
+    "spotify": "https://open.spotify.com/intl-de/album/6RXr8BmKNSK9Zk11k0I7Dl",
+    "bookbeat": "https://www.bookbeat.com/de/book/534589",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1CDBO",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XS",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_eDNZTFAAtVD",
+    "deezer": "https://www.deezer.com/de/album/12926346"
+  },
+  "ids": {
+    "dreimetadaten": 25,
+    "appleMusic": "1092535345",
+    "spotify": "6RXr8BmKNSK9Zk11k0I7Dl",
+    "bookbeat": "534589",
+    "amazonMusic": "B01CV1CDBO",
+    "amazon": "B00005Q4XS",
+    "youTubeMusic": "MPREb_eDNZTFAAtVD",
+    "deezer": "12926346"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Das Mädchen auf der Schimmelstute",
+          "start": 0,
+          "end": 329573
+        },
+        {
+          "titel": "Die singende Schlange",
+          "start": 329573,
+          "end": 685253
+        },
+        {
+          "titel": "Das Haus am Torrente Canyon",
+          "start": 685253,
+          "end": 1089413
+        },
+        {
+          "titel": "Ein Opfer der Schlange",
+          "start": 1089413,
+          "end": 1579707
+        },
+        {
+          "titel": "Bentleys Geheimakten",
+          "start": 1579707,
+          "end": 1869867
+        },
+        {
+          "titel": "Die Diamanten der Kaiserin",
+          "start": 1869867,
+          "end": 2104413
+        },
+        {
+          "titel": "Dr. Shaitans Geister",
+          "start": 2104413,
+          "end": 2420880
+        },
+        {
+          "titel": "Die Schlange bringt neues Unheil",
+          "start": 2420880,
+          "end": 2782427
+        }
+      ]
+    }
+  ]
+}

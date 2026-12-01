@@ -1,0 +1,185 @@
+{
+  "nummer": 63,
+  "titel": "Fußball-Gangster",
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Welches Interesse könnte ein Lebensmittelkonzern daran haben, eine ganze Fußballmannschaft unter seine Kontrolle zu bringen? Jimboy, Justus' Cousin, hat sich mächtig verändert, seit er Stürmer in dieser Elf ist. Und zwar nicht zu seinem Vorteil. Die drei ??? merken bald den Zusammenhang zwischen Jimboys Schweigsamkeit und seinen Erlebnissen im streng bewachten Trainingslager. Aber kaum haben sie Erfolg bei ihren Erkundigungen, schaltet sich Inspektor Cotta ein. Justus, Peter und Bob sollen die Finger von dem brandheißen Fall lassen. Das sehen die drei ??? entschieden anders …",
+  "beschreibung": "Welches Interesse könnte ein Lebensmittelkonzern daran haben, eine ganze Fußballmannschaft unter seine Kontrolle zu bringen? Jimboy, Justus' Cousin, hat sich mächtig verändert, seit er Stürmer in dieser Elf ist. Und zwar nicht zu seinem Vorteil. Die drei ??? merken bald den Zusammenhang zwischen Jimboys Schweigsamkeit und seinen Erlebnissen im streng bewachten Trainingslager. Aber kaum haben sie Erfolg bei ihren Erkundigungen, schaltet sich Inspektor Cotta ein. Justus, Peter und Bob sollen die Finger von dem brandheißen Fall lassen. Das sehen die drei ??? entschieden anders …",
+  "veröffentlichungsdatum": "1995-08-28",
+  "gesamtdauer": 4014467,
+  "kapitel": [
+    {
+      "titel": "Ballkünstler unter sich",
+      "start": 0,
+      "end": 412613
+    },
+    {
+      "titel": "Explosive Nachrichten",
+      "start": 412613,
+      "end": 960400
+    },
+    {
+      "titel": "Smell kauft Jimboy",
+      "start": 960400,
+      "end": 1348587
+    },
+    {
+      "titel": "Eisiger Empfang in den Bergen",
+      "start": 1348587,
+      "end": 2023547
+    },
+    {
+      "titel": "Foul auf Bestellung",
+      "start": 2023547,
+      "end": 2574587
+    },
+    {
+      "titel": "Aktion Earphone",
+      "start": 2574587,
+      "end": 3069533
+    },
+    {
+      "titel": "Ein riskanter Bluff",
+      "start": 3069533,
+      "end": 3325320
+    },
+    {
+      "titel": "Cotta mischt mit",
+      "start": 3325320,
+      "end": 4014467
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Jimboy-Jonas",
+      "sprecher": "Frank Meyer-Brockmann"
+    },
+    {
+      "rolle": "Mr. Bow",
+      "sprecher": "Klaus Sonnenschein"
+    },
+    {
+      "rolle": "Eric Randolph",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Elizabeth",
+      "sprecher": "Verena Großer"
+    },
+    {
+      "rolle": "Lys",
+      "sprecher": "Kerstin Draeger"
+    },
+    {
+      "rolle": "Kelly",
+      "sprecher": "Juliane Szalay"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Tamara Mostowsky",
+      "sprecher": "Astrid Kollex"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/063/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/063/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/063/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/063/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/f3/26/93/f3269335-43f5-7026-235f-671d7a5cb163/source",
+    "cover_kosmos": "http://web.archive.org/web/20220106180936if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/a5/8c/89/0743212482225.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_063.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/fussball-gangster",
+    "appleMusic": "https://music.apple.com/de/album/1110774845",
+    "spotify": "https://open.spotify.com/intl-de/album/5GPTZKrD7eaCp9p6VOBuIN",
+    "bookbeat": "https://www.bookbeat.com/de/book/534601",
+    "amazonMusic": "https://music.amazon.de/albums/B01F6QHLO0",
+    "amazon": "https://www.amazon.de/gp/product/B0000260G5",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_eDeggFnbAFg",
+    "deezer": "https://www.deezer.com/de/album/13373547"
+  },
+  "ids": {
+    "dreimetadaten": 63,
+    "appleMusic": "1110774845",
+    "spotify": "5GPTZKrD7eaCp9p6VOBuIN",
+    "bookbeat": "534601",
+    "amazonMusic": "B01F6QHLO0",
+    "amazon": "B0000260G5",
+    "youTubeMusic": "MPREb_eDeggFnbAFg",
+    "deezer": "13373547"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ballkünstler unter sich",
+          "start": 0,
+          "end": 412613
+        },
+        {
+          "titel": "Explosive Nachrichten",
+          "start": 412613,
+          "end": 960400
+        },
+        {
+          "titel": "Smell kauft Jimboy",
+          "start": 960400,
+          "end": 1348587
+        },
+        {
+          "titel": "Eisiger Empfang in den Bergen",
+          "start": 1348587,
+          "end": 2023547
+        },
+        {
+          "titel": "Foul auf Bestellung",
+          "start": 2023547,
+          "end": 2574587
+        },
+        {
+          "titel": "Aktion Earphone",
+          "start": 2574587,
+          "end": 3069533
+        },
+        {
+          "titel": "Ein riskanter Bluff",
+          "start": 3069533,
+          "end": 3325320
+        },
+        {
+          "titel": "Cotta mischt mit",
+          "start": 3325320,
+          "end": 4014467
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/063/rip_log.txt"
+    }
+  ]
+}

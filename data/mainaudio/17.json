@@ -1,0 +1,179 @@
+{
+  "nummer": 17,
+  "titel": "und die gefährliche Erbschaft",
+  "autor": "William Arden",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Der geheimnisvolle Einsiedler Marcus Towne, genannt Dingo, hinterlässt ein mysteriöses Testament. Es ist in Form einer mehrteiligen Rätselaufgabe abgefasst – das Vermögen soll demjenigen zufallen, der das Rätsel um diesen seltsamen \"letzten Willen\" löst. Warum setzte Dingo ein so verrücktes Testament auf? Wollte er damit eventuellen Erbschleichern einen Stein in den Weg legen? Die rechtmäßigen Erben wenden sich zusammen mit dem Rechtsanwalt an die drei ??? und bitten um Hilfe beim Rätsellösen. Rätsel für Rätsel beginnen nun die drei ??? zu entwirren. Sie stellen bald fest, dass man leicht in die Irre geht, wenn ein Rätsel- und Ränkeschmied zur Nachwelt spricht. Aber nicht nur das bereitet ihnen Kopfzerbrechen. Seit sie den Fall übernommen haben, sind sie von lauernden Gefahren und ungeahnten Bedrohungen umgeben …",
+  "beschreibung": "Der geheimnisvolle Einsiedler Marcus Towne, genannt Dingo, hinterlässt ein mysteriöses Testament. Es ist in Form einer mehrteiligen Rätselaufgabe abgefasst – das Vermögen soll demjenigen zufallen, der das Rätsel um diesen seltsamen \"letzten Willen\" löst. Warum setzte Dingo ein so verrücktes Testament auf? Wollte er damit eventuellen Erbschleichern einen Stein in den Weg legen? Die rechtmäßigen Erben wenden sich zusammen mit dem Rechtsanwalt an die drei ??? und bitten um Hilfe beim Rätsellösen. Rätsel für Rätsel beginnen nun die drei ??? zu entwirren. Sie stellen bald fest, dass man leicht in die Irre geht, wenn ein Rätsel- und Ränkeschmied zur Nachwelt spricht. Aber nicht nur das bereitet ihnen Kopfzerbrechen. Seit sie den Fall übernommen haben, sind sie von lauernden Gefahren und ungeahnten Bedrohungen umgeben …",
+  "veröffentlichungsdatum": "1980-10-02",
+  "gesamtdauer": 2524840,
+  "kapitel": [
+    {
+      "titel": "Dingo Townes Aufforderung zum Wettstreit",
+      "start": 0,
+      "end": 436107
+    },
+    {
+      "titel": "Wo der Windhund haust",
+      "start": 436107,
+      "end": 741333
+    },
+    {
+      "titel": "Ein gefährlicher Bubenstreich",
+      "start": 741333,
+      "end": 1003880
+    },
+    {
+      "titel": "Peter behält einen klaren Kopf",
+      "start": 1003880,
+      "end": 1259173
+    },
+    {
+      "titel": "Der Alte aus dem Busch",
+      "start": 1259173,
+      "end": 1622200
+    },
+    {
+      "titel": "Raus, wenn du kannst!",
+      "start": 1622200,
+      "end": 1981840
+    },
+    {
+      "titel": "Noch ein Rätsel gelöst",
+      "start": 1981840,
+      "end": 2286467
+    },
+    {
+      "titel": "Justus stellt eine Falle",
+      "start": 2286467,
+      "end": 2524840
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Horst Frank"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Nelly Towne",
+      "sprecher": "Heikedine Körting",
+      "pseudonym": "Pamela Punti"
+    },
+    {
+      "rolle": "Billy Towne",
+      "sprecher": "Peer Siegel"
+    },
+    {
+      "rolle": "Ordner",
+      "sprecher": "Lothar Grützner"
+    },
+    {
+      "rolle": "Lopez",
+      "sprecher": "Hans Irle"
+    },
+    {
+      "rolle": "Dillon",
+      "sprecher": "Gottfried Kramer"
+    },
+    {
+      "rolle": "Roger Callow",
+      "sprecher": "Hans Daniel"
+    },
+    {
+      "rolle": "Kellnerin",
+      "sprecher": "Heidi Schaffrath"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/017/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/017/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/017/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/017/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/c3/d1/54/c3d154da-ea87-eac1-9289-06338ff91f88/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_017.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-gefahrliche-erbschaft-1",
+    "appleMusic": "https://music.apple.com/de/album/1092539865",
+    "spotify": "https://open.spotify.com/intl-de/album/0CMsNalUakIcv6znyVLALr",
+    "bookbeat": "https://www.bookbeat.com/de/book/534660",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1DGV0",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XJ",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_X8GkYpVqSuR",
+    "deezer": "https://www.deezer.com/de/album/12870246"
+  },
+  "ids": {
+    "dreimetadaten": 17,
+    "appleMusic": "1092539865",
+    "spotify": "0CMsNalUakIcv6znyVLALr",
+    "bookbeat": "534660",
+    "amazonMusic": "B01CV1DGV0",
+    "amazon": "B00005Q4XJ",
+    "youTubeMusic": "MPREb_X8GkYpVqSuR",
+    "deezer": "12870246"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Dingo Townes Aufforderung zum Wettstreit",
+          "start": 0,
+          "end": 436107
+        },
+        {
+          "titel": "Wo der Windhund haust",
+          "start": 436107,
+          "end": 741333
+        },
+        {
+          "titel": "Ein gefährlicher Bubenstreich",
+          "start": 741333,
+          "end": 1003880
+        },
+        {
+          "titel": "Peter behält einen klaren Kopf",
+          "start": 1003880,
+          "end": 1259173
+        },
+        {
+          "titel": "Der Alte aus dem Busch",
+          "start": 1259173,
+          "end": 1622200
+        },
+        {
+          "titel": "Raus, wenn du kannst!",
+          "start": 1622200,
+          "end": 1981840
+        },
+        {
+          "titel": "Noch ein Rätsel gelöst",
+          "start": 1981840,
+          "end": 2286467
+        },
+        {
+          "titel": "Justus stellt eine Falle",
+          "start": 2286467,
+          "end": 2524840
+        }
+      ]
+    }
+  ]
+}

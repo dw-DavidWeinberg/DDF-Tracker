@@ -1,0 +1,255 @@
+{
+  "nummer": 115,
+  "titel": "Auf tödlichem Kurs",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Die drei erfolgreichen Detektive aus Rocky Beach stehen vor einem Rätsel: Wer könnte Interesse an dem wertlosen Ölbild haben, das ihrem alten Freund, Kommissar Reynolds, entwendet wurde? Welches Geheimnis verbirgt sich hinter dem Bild, auf dem die Segelyacht \"Gwendolyn\" zu sehen ist? Die Ermittlungen führen Justus, Peter und Bob unversehens in ein gefährliches Abenteuer.",
+  "beschreibung": "Die drei erfolgreichen Detektive aus Rocky Beach stehen vor einem Rätsel: Wer könnte Interesse an dem wertlosen Ölbild haben, das ihrem alten Freund, Kommissar Reynolds, entwendet wurde? Welches Geheimnis verbirgt sich hinter dem Bild, auf dem die Segelyacht \"Gwendolyn\" zu sehen ist? Die Ermittlungen führen Justus, Peter und Bob unversehens in ein gefährliches Abenteuer.",
+  "veröffentlichungsdatum": "2004-04-05",
+  "gesamtdauer": 4200627,
+  "kapitel": [
+    {
+      "titel": "Ein alter Bekannter",
+      "start": 0,
+      "end": 519307
+    },
+    {
+      "titel": "Diebesgut",
+      "start": 519307,
+      "end": 680947
+    },
+    {
+      "titel": "Ein paar Jahre auf dem Buckel",
+      "start": 680947,
+      "end": 772400
+    },
+    {
+      "titel": "Entwischt",
+      "start": 772400,
+      "end": 971653
+    },
+    {
+      "titel": "Kindheitsträume",
+      "start": 971653,
+      "end": 1080227
+    },
+    {
+      "titel": "Zeichen und Symbole",
+      "start": 1080227,
+      "end": 1191613
+    },
+    {
+      "titel": "Neugierige Rechtsanwältin",
+      "start": 1191613,
+      "end": 1272347
+    },
+    {
+      "titel": "Wichtige Information",
+      "start": 1272347,
+      "end": 1367227
+    },
+    {
+      "titel": "Das Gemälde mit dem Schiff",
+      "start": 1367227,
+      "end": 1459933
+    },
+    {
+      "titel": "Schlüssel zur Herkunft",
+      "start": 1459933,
+      "end": 1875693
+    },
+    {
+      "titel": "Der Gründer von \"Rothman-Oil\"",
+      "start": 1875693,
+      "end": 2695667
+    },
+    {
+      "titel": "Herzanfall",
+      "start": 2695667,
+      "end": 3050160
+    },
+    {
+      "titel": "Entscheidende Phase",
+      "start": 3050160,
+      "end": 3342893
+    },
+    {
+      "titel": "Einbruch",
+      "start": 3342893,
+      "end": 3427853
+    },
+    {
+      "titel": "Die letzte Fahrt der \"Gwendolyn\"",
+      "start": 3427853,
+      "end": 4200627
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Wolfgang Draeger"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Escovedo",
+      "sprecher": "Ignacio Descalzo"
+    },
+    {
+      "rolle": "Anita Caballero",
+      "sprecher": "Isabel Navarro"
+    },
+    {
+      "rolle": "Lesley Dimple",
+      "sprecher": "Rica Blunck"
+    },
+    {
+      "rolle": "Regina Pearson",
+      "sprecher": "Ingeborg Kallweit"
+    },
+    {
+      "rolle": "Mr. Horowitz",
+      "sprecher": "Rolf Jülich"
+    },
+    {
+      "rolle": "Mr. Rothman",
+      "sprecher": "Peter Weis"
+    },
+    {
+      "rolle": "Mrs. O'Rien",
+      "sprecher": "Victoria Trauttmansdorff"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/115/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/115/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/115/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/115/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music18/v4/ef/67/49/ef67493f-c2f5-1971-f9fe-0e8ed9b1c7b3/source",
+    "cover_kosmos": "http://web.archive.org/web/20220114180117if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/1b/61/c2/0743219911520.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_115.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/auf-todlichem-kurs",
+    "appleMusic": "https://music.apple.com/de/album/1115207538",
+    "spotify": "https://open.spotify.com/intl-de/album/5Hafee7JOUqNVqtsrCtrTZ",
+    "bookbeat": "https://www.bookbeat.com/de/book/534734",
+    "amazonMusic": "https://music.amazon.de/albums/B01FV2X7LU",
+    "amazon": "https://www.amazon.de/gp/product/B0001M6GFA",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_5syYODAGIMH",
+    "deezer": "https://www.deezer.com/de/album/13895614"
+  },
+  "ids": {
+    "dreimetadaten": 118,
+    "appleMusic": "1115207538",
+    "spotify": "5Hafee7JOUqNVqtsrCtrTZ",
+    "bookbeat": "534734",
+    "amazonMusic": "B01FV2X7LU",
+    "amazon": "B0001M6GFA",
+    "youTubeMusic": "MPREb_5syYODAGIMH",
+    "deezer": "13895614"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein alter Bekannter",
+          "start": 0,
+          "end": 519307
+        },
+        {
+          "titel": "Diebesgut",
+          "start": 519307,
+          "end": 680947
+        },
+        {
+          "titel": "Ein paar Jahre auf dem Buckel",
+          "start": 680947,
+          "end": 772400
+        },
+        {
+          "titel": "Entwischt",
+          "start": 772400,
+          "end": 971653
+        },
+        {
+          "titel": "Kindheitsträume",
+          "start": 971653,
+          "end": 1080227
+        },
+        {
+          "titel": "Zeichen und Symbole",
+          "start": 1080227,
+          "end": 1191613
+        },
+        {
+          "titel": "Neugierige Rechtsanwältin",
+          "start": 1191613,
+          "end": 1272347
+        },
+        {
+          "titel": "Wichtige Information",
+          "start": 1272347,
+          "end": 1367227
+        },
+        {
+          "titel": "Das Gemälde mit dem Schiff",
+          "start": 1367227,
+          "end": 1459933
+        },
+        {
+          "titel": "Schlüssel zur Herkunft",
+          "start": 1459933,
+          "end": 1875693
+        },
+        {
+          "titel": "Der Gründer von \"Rothman-Oil\"",
+          "start": 1875693,
+          "end": 2695667
+        },
+        {
+          "titel": "Herzanfall",
+          "start": 2695667,
+          "end": 3050160
+        },
+        {
+          "titel": "Entscheidende Phase",
+          "start": 3050160,
+          "end": 3342893
+        },
+        {
+          "titel": "Einbruch",
+          "start": 3342893,
+          "end": 3427853
+        },
+        {
+          "titel": "Die letzte Fahrt der \"Gwendolyn\"",
+          "start": 3427853,
+          "end": 4200627
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/115/rip_log.txt"
+    }
+  ]
+}

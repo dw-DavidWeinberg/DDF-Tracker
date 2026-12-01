@@ -1,0 +1,176 @@
+{
+  "nummer": 66,
+  "titel": "und die Schattenmänner",
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Aus einem harmlosen Ausflug nach Rom wird für die drei ??? ein ganz heißer Fall. Direkt vor ihren Augen ereignen sich dreiste Überfälle an sorglosen Spaziergängern. Die Geschwindigkeit und Routine der Diebstähle macht klar: Hier sind Profis am Werk.\nKeine Frage, dass Justus, Peter und Bob die Verfolgung aufnehmen. Als sie jedoch den wahren Drahtziehern auf die Spur kommen, wird die Situation für sie mehr als brenzlig …",
+  "beschreibung": "Aus einem harmlosen Ausflug nach Rom wird für die drei ??? ein ganz heißer Fall. Direkt vor ihren Augen ereignen sich dreiste Überfälle an sorglosen Spaziergängern. Die Geschwindigkeit und Routine der Diebstähle macht klar: Hier sind Profis am Werk.\nKeine Frage, dass Justus, Peter und Bob die Verfolgung aufnehmen. Als sie jedoch den wahren Drahtziehern auf die Spur kommen, wird die Situation für sie mehr als brenzlig …",
+  "veröffentlichungsdatum": "1995-12-04",
+  "gesamtdauer": 3555013,
+  "kapitel": [
+    {
+      "titel": "Räuber in Rom",
+      "start": 0,
+      "end": 858480
+    },
+    {
+      "titel": "Abgestürzt",
+      "start": 858480,
+      "end": 1204493
+    },
+    {
+      "titel": "Ein Fotograph gibt sich verschwiegen",
+      "start": 1204493,
+      "end": 1593573
+    },
+    {
+      "titel": "Fahndung nach Justus",
+      "start": 1593573,
+      "end": 2086493
+    },
+    {
+      "titel": "Unerwartete Begegnung",
+      "start": 2086493,
+      "end": 2245947
+    },
+    {
+      "titel": "Entführt",
+      "start": 2245947,
+      "end": 2705040
+    },
+    {
+      "titel": "Die Beichte der Spinne",
+      "start": 2705040,
+      "end": 2995160
+    },
+    {
+      "titel": "Der Mann im Schatten",
+      "start": 2995160,
+      "end": 3555013
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Alberto Bergamelli, Fotograf",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Alexandra",
+      "sprecher": "Reinhilt Schneider"
+    },
+    {
+      "rolle": "Ignazio, Pensionswirt",
+      "sprecher": "Leonardo Cusenza"
+    },
+    {
+      "rolle": "Sofia, Pensionswirtin",
+      "sprecher": "Maria Chirivi"
+    },
+    {
+      "rolle": "Franca",
+      "sprecher": "Samira Chanfir"
+    },
+    {
+      "rolle": "Italienerin",
+      "sprecher": "Francesca Chiavon"
+    },
+    {
+      "rolle": "Italiener 1",
+      "sprecher": "Marcello Grassi"
+    },
+    {
+      "rolle": "Italiener 2",
+      "sprecher": "Luigi Pane"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/066/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/066/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/066/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/066/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music20/v4/3b/8d/c9/3b8dc904-52da-f3cd-d361-933b4dce7753/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115135355if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/0e/01/10/0743213131627.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_066.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-schattenmanner",
+    "appleMusic": "https://music.apple.com/de/album/1110777991",
+    "spotify": "https://open.spotify.com/intl-de/album/6qj4LD0zotutkIgEg9OvDj",
+    "bookbeat": "https://www.bookbeat.com/de/book/534615",
+    "amazonMusic": "https://music.amazon.de/albums/B01F6QGL1E",
+    "amazon": "https://www.amazon.de/gp/product/B0000250OA",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_hcpgTvrjsk7",
+    "deezer": "https://www.deezer.com/de/album/13427513"
+  },
+  "ids": {
+    "dreimetadaten": 66,
+    "appleMusic": "1110777991",
+    "spotify": "6qj4LD0zotutkIgEg9OvDj",
+    "bookbeat": "534615",
+    "amazonMusic": "B01F6QGL1E",
+    "amazon": "B0000250OA",
+    "youTubeMusic": "MPREb_hcpgTvrjsk7",
+    "deezer": "13427513"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Räuber in Rom",
+          "start": 0,
+          "end": 858480
+        },
+        {
+          "titel": "Abgestürzt",
+          "start": 858480,
+          "end": 1204493
+        },
+        {
+          "titel": "Ein Fotograph gibt sich verschwiegen",
+          "start": 1204493,
+          "end": 1593573
+        },
+        {
+          "titel": "Fahndung nach Justus",
+          "start": 1593573,
+          "end": 2086493
+        },
+        {
+          "titel": "Unerwartete Begegnung",
+          "start": 2086493,
+          "end": 2245947
+        },
+        {
+          "titel": "Entführt",
+          "start": 2245947,
+          "end": 2705040
+        },
+        {
+          "titel": "Die Beichte der Spinne",
+          "start": 2705040,
+          "end": 2995160
+        },
+        {
+          "titel": "Der Mann im Schatten",
+          "start": 2995160,
+          "end": 3555013
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/066/rip_log.txt"
+    }
+  ]
+}

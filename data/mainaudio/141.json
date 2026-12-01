@@ -1,0 +1,243 @@
+{
+  "nummer": 141,
+  "titel": "und die Fußball-Falle",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Der Fußballstar Jeffrey Seaman und seine Mannschaft bereiten sich in Rocky Beach auf ein Mehrländerturnier vor. Doch merkwürdige Zwischenfälle stören das Training und versetzen die Spieler in Angst und Schrecken. Als auch noch der ägyptische Totengott Anubis in den Katakomben unter dem Fußballstadion auftaucht und sein Unwesen treibt, ist klar: Die drei ??? müssen all ihren detektivischen Spürsinn aufbieten, um diesen Fall zu lösen!",
+  "beschreibung": "Der Fußballstar Jeffrey Seaman und seine Mannschaft bereiten sich in Rocky Beach auf ein Mehrländerturnier vor. Doch merkwürdige Zwischenfälle stören das Training und versetzen die Spieler in Angst und Schrecken. Als auch noch der ägyptische Totengott Anubis in den Katakomben unter dem Fußballstadion auftaucht und sein Unwesen treibt, ist klar: Die drei ??? müssen all ihren detektivischen Spürsinn aufbieten, um diesen Fall zu lösen!",
+  "veröffentlichungsdatum": "2010-10-01",
+  "gesamtdauer": 3562347,
+  "kapitel": [
+    {
+      "titel": "In die Höhe getrieben",
+      "start": 0,
+      "end": 515053
+    },
+    {
+      "titel": "Mädchen für alles",
+      "start": 515053,
+      "end": 850187
+    },
+    {
+      "titel": "Ein neuer Auftrag",
+      "start": 850187,
+      "end": 1073267
+    },
+    {
+      "titel": "Stimmen",
+      "start": 1073267,
+      "end": 1393200
+    },
+    {
+      "titel": "Pop-Art",
+      "start": 1393200,
+      "end": 1489160
+    },
+    {
+      "titel": "Vertrocknete Blüte",
+      "start": 1489160,
+      "end": 1632027
+    },
+    {
+      "titel": "Das Grauen in den Katakomben",
+      "start": 1632027,
+      "end": 1953987
+    },
+    {
+      "titel": "Totengericht",
+      "start": 1953987,
+      "end": 2050547
+    },
+    {
+      "titel": "Ägyptische Flüche",
+      "start": 2050547,
+      "end": 2163893
+    },
+    {
+      "titel": "Durch die Blume",
+      "start": 2163893,
+      "end": 2317587
+    },
+    {
+      "titel": "Fix und alle",
+      "start": 2317587,
+      "end": 2511587
+    },
+    {
+      "titel": "Barocke Meisterwerke",
+      "start": 2511587,
+      "end": 3126160
+    },
+    {
+      "titel": "Sprechende Pflanzen",
+      "start": 3126160,
+      "end": 3562347
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Jeffrey Seaman",
+      "sprecher": "Daniel Welbat"
+    },
+    {
+      "rolle": "Steven",
+      "sprecher": "Oliver Böttcher"
+    },
+    {
+      "rolle": "Eric",
+      "sprecher": "Patrick Bach"
+    },
+    {
+      "rolle": "Mr. Settler",
+      "sprecher": "Christian Senger"
+    },
+    {
+      "rolle": "Auktionator",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Frau",
+      "sprecher": "Hilla Fitzen"
+    },
+    {
+      "rolle": "Patrick O'Brian",
+      "sprecher": "Wolfgang Riehm"
+    },
+    {
+      "rolle": "William de Haas",
+      "sprecher": "Jörg Gillner"
+    },
+    {
+      "rolle": "Theodor Brewster",
+      "sprecher": "Tobias Meister"
+    },
+    {
+      "rolle": "Butler",
+      "sprecher": "Olaf Kreutzenbeck"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/141/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/141/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/141/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/141/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/0b/86/cf/0b86cfe8-1001-8e9d-8c92-95e041739eaf/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115152703if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/42/c9/1e/0886978014122.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_141.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-fussball-falle",
+    "appleMusic": "https://music.apple.com/de/album/1148996010",
+    "spotify": "https://open.spotify.com/intl-de/album/6gxj68DOHRSVlEM4xzwtRy",
+    "bookbeat": "https://www.bookbeat.com/de/book/534774",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGZAAK",
+    "amazon": "https://www.amazon.de/gp/product/B003HEE4M6",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_qJh3CMeJLMd",
+    "deezer": "https://www.deezer.com/de/album/14236014"
+  },
+  "ids": {
+    "dreimetadaten": 159,
+    "appleMusic": "1148996010",
+    "spotify": "6gxj68DOHRSVlEM4xzwtRy",
+    "bookbeat": "534774",
+    "amazonMusic": "B01HQGZAAK",
+    "amazon": "B003HEE4M6",
+    "youTubeMusic": "MPREb_qJh3CMeJLMd",
+    "deezer": "14236014"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "In die Höhe getrieben",
+          "start": 0,
+          "end": 515053
+        },
+        {
+          "titel": "Mädchen für alles",
+          "start": 515053,
+          "end": 850187
+        },
+        {
+          "titel": "Ein neuer Auftrag",
+          "start": 850187,
+          "end": 1073267
+        },
+        {
+          "titel": "Stimmen",
+          "start": 1073267,
+          "end": 1393200
+        },
+        {
+          "titel": "Pop-Art",
+          "start": 1393200,
+          "end": 1489160
+        },
+        {
+          "titel": "Vertrocknete Blüte",
+          "start": 1489160,
+          "end": 1632027
+        },
+        {
+          "titel": "Das Grauen in den Katakomben",
+          "start": 1632027,
+          "end": 1953987
+        },
+        {
+          "titel": "Totengericht",
+          "start": 1953987,
+          "end": 2050547
+        },
+        {
+          "titel": "Ägyptische Flüche",
+          "start": 2050547,
+          "end": 2163893
+        },
+        {
+          "titel": "Durch die Blume",
+          "start": 2163893,
+          "end": 2317587
+        },
+        {
+          "titel": "Fix und alle",
+          "start": 2317587,
+          "end": 2511587
+        },
+        {
+          "titel": "Barocke Meisterwerke",
+          "start": 2511587,
+          "end": 3126160
+        },
+        {
+          "titel": "Sprechende Pflanzen",
+          "start": 3126160,
+          "end": 3562347
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/141/rip_log.txt"
+    }
+  ]
+}

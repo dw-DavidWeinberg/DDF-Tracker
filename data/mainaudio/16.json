@@ -1,0 +1,176 @@
+{
+  "nummer": 16,
+  "titel": "und der Zauberspiegel",
+  "autor": "M. V. Carey",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Justus, Peter und Bob sind ja glücklicherweise schon allerlei gewohnt. Wenn also jemand erzählt, in einem riesigen, spanischen Spiegel, der Mrs. Darnley gehört, spuke es, und wenn dann nachts in Mrs. Darnleys Haus seltsame Geräusche zu hören sind, dann kriegt zumindest Justus weniger eine Gänsehaut, als vielmehr Lust, der Sache auf den Grund zu gehen. Kaum beginnen die drei ??? zu ermitteln, stoßen sie auch schon auf jede Menge Verdächtiges: Ein Spanier, der sich für den Spiegel interessiert, wird zusammengeschlagen; der Präsident des Staates Ruffino weiß Geheimnisvolles vom Spiegel und warnt vor einem gewissen Juan Gomez; politische Intrigen scheinen sich am Spiegel zu entzünden – schließlich wird sogar ein Junge entführt! Und das alles wegen eines alten Spiegels? Sehr merkwürdig! Doch unsere drei cleveren Detektive werden die Wahrheit herausfinden – wetten?",
+  "beschreibung": "Justus, Peter und Bob sind ja glücklicherweise schon allerlei gewohnt. Wenn also jemand erzählt, in einem riesigen, spanischen Spiegel, der Mrs. Darnley gehört, spuke es, und wenn dann nachts in Mrs. Darnleys Haus seltsame Geräusche zu hören sind, dann kriegt zumindest Justus weniger eine Gänsehaut, als vielmehr Lust, der Sache auf den Grund zu gehen. Kaum beginnen die drei ??? zu ermitteln, stoßen sie auch schon auf jede Menge Verdächtiges: Ein Spanier, der sich für den Spiegel interessiert, wird zusammengeschlagen; der Präsident des Staates Ruffino weiß Geheimnisvolles vom Spiegel und warnt vor einem gewissen Juan Gomez; politische Intrigen scheinen sich am Spiegel zu entzünden – schließlich wird sogar ein Junge entführt! Und das alles wegen eines alten Spiegels? Sehr merkwürdig! Doch unsere drei cleveren Detektive werden die Wahrheit herausfinden – wetten?",
+  "veröffentlichungsdatum": "1980-10-01",
+  "gesamtdauer": 2551347,
+  "kapitel": [
+    {
+      "titel": "Haltet den Dieb!",
+      "start": 0,
+      "end": 387133
+    },
+    {
+      "titel": "Chiavos Fluch",
+      "start": 387133,
+      "end": 639960
+    },
+    {
+      "titel": "Justus wittert ein Geheimnis",
+      "start": 639960,
+      "end": 916000
+    },
+    {
+      "titel": "Spuk im Spiegel",
+      "start": 916000,
+      "end": 1268573
+    },
+    {
+      "titel": "Ein rätselhafter Brief",
+      "start": 1268573,
+      "end": 1570680
+    },
+    {
+      "titel": "Verräterisches Glockenspiel",
+      "start": 1570680,
+      "end": 1927947
+    },
+    {
+      "titel": "Wettlauf gegen die Uhr",
+      "start": 1927947,
+      "end": 2204560
+    },
+    {
+      "titel": "Der Spiegel gibt sein Geheimnis preis",
+      "start": 2204560,
+      "end": 2551347
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mrs. Darnley",
+      "sprecher": "Gisela Trowe"
+    },
+    {
+      "rolle": "Jeff Darnley",
+      "sprecher": "Mike Henning"
+    },
+    {
+      "rolle": "Jenny Darnley",
+      "sprecher": "Marlen Krause"
+    },
+    {
+      "rolle": "Senior Santora",
+      "sprecher": "Jürgen Thormann"
+    },
+    {
+      "rolle": "Morton",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Gomez",
+      "sprecher": "Karl-Heinz Gerdesmann"
+    },
+    {
+      "rolle": "Brotverkäufer",
+      "sprecher": "Harald Pages"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/016/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/016/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/016/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/016/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music22/v4/1d/6e/77/1d6e77a2-74de-ec6f-f1a7-00e72c4c5587/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115045334if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/42/6a/06/0743213881621.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_016.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-zauberspiegel",
+    "appleMusic": "https://music.apple.com/de/album/1092539968",
+    "spotify": "https://open.spotify.com/intl-de/album/16dOhg07DVqoSxlS7ToLM5",
+    "bookbeat": "https://www.bookbeat.com/de/book/534685",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1AFPK",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XH",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_aT0GPmm8zrt",
+    "deezer": "https://www.deezer.com/de/album/12870250"
+  },
+  "ids": {
+    "dreimetadaten": 16,
+    "appleMusic": "1092539968",
+    "spotify": "16dOhg07DVqoSxlS7ToLM5",
+    "bookbeat": "534685",
+    "amazonMusic": "B01CV1AFPK",
+    "amazon": "B00005Q4XH",
+    "youTubeMusic": "MPREb_aT0GPmm8zrt",
+    "deezer": "12870250"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Haltet den Dieb!",
+          "start": 0,
+          "end": 387133
+        },
+        {
+          "titel": "Chiavos Fluch",
+          "start": 387133,
+          "end": 639960
+        },
+        {
+          "titel": "Justus wittert ein Geheimnis",
+          "start": 639960,
+          "end": 916000
+        },
+        {
+          "titel": "Spuk im Spiegel",
+          "start": 916000,
+          "end": 1268573
+        },
+        {
+          "titel": "Ein rätselhafter Brief",
+          "start": 1268573,
+          "end": 1570680
+        },
+        {
+          "titel": "Verräterisches Glockenspiel",
+          "start": 1570680,
+          "end": 1927947
+        },
+        {
+          "titel": "Wettlauf gegen die Uhr",
+          "start": 1927947,
+          "end": 2204560
+        },
+        {
+          "titel": "Der Spiegel gibt sein Geheimnis preis",
+          "start": 2204560,
+          "end": 2551347
+        }
+      ]
+    }
+  ]
+}

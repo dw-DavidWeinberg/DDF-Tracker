@@ -1,0 +1,254 @@
+{
+  "nummer": 156,
+  "titel": "Im Netz des Drachen",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "\"Dragoncourt\", das Anwesen des exzentrischen Spiele-Programmierers Stephen Baron, steht zum Verkauf.\nDer Mann ist schwer erkrankt und hat sich nach Europa zurückgezogen. Doch der mit dem Verkauf der Immobilie beauftragte Makler ist verzweifelt, denn seltsame Dinge geschehen auf \"Dragoncourt\". Ganz klar: Hier müssen die drei erfolgreichen Detektive aus Rocky Beach ermitteln! Die Recherchen führen Justus, Bob und Peter in die fantastische Welt des Online-Games \"Im Land der Drachen\". Und schnell wird aus einem scheinbar harmlosen Spiel eine tödliche Gefahr: Alles deutet darauf hin, dass die virtuellen Figuren den Weg in die Wirklichkeit gefunden haben und hier ihr Unwesen treiben …",
+  "beschreibung": "\"Dragoncourt\", das Anwesen des exzentrischen Spiele-Programmierers Stephen Baron, steht zum Verkauf.\nDer Mann ist schwer erkrankt und hat sich nach Europa zurückgezogen. Doch der mit dem Verkauf der Immobilie beauftragte Makler ist verzweifelt, denn seltsame Dinge geschehen auf \"Dragoncourt\". Ganz klar: Hier müssen die drei erfolgreichen Detektive aus Rocky Beach ermitteln! Die Recherchen führen Justus, Bob und Peter in die fantastische Welt des Online-Games \"Im Land der Drachen\". Und schnell wird aus einem scheinbar harmlosen Spiel eine tödliche Gefahr: Alles deutet darauf hin, dass die virtuellen Figuren den Weg in die Wirklichkeit gefunden haben und hier ihr Unwesen treiben …",
+  "veröffentlichungsdatum": "2012-08-24",
+  "gesamtdauer": 4331240,
+  "kapitel": [
+    {
+      "titel": "Das Monster im Wald",
+      "start": 0,
+      "end": 282240
+    },
+    {
+      "titel": "Schwierige Jungs",
+      "start": 282240,
+      "end": 457387
+    },
+    {
+      "titel": "Der schwarze Ritter",
+      "start": 457387,
+      "end": 870160
+    },
+    {
+      "titel": "Dragoncourt",
+      "start": 870160,
+      "end": 1056360
+    },
+    {
+      "titel": "In der Falle",
+      "start": 1056360,
+      "end": 1171547
+    },
+    {
+      "titel": "Im Land des Drachen",
+      "start": 1171547,
+      "end": 1676560
+    },
+    {
+      "titel": "Zwei Welten",
+      "start": 1676560,
+      "end": 2117187
+    },
+    {
+      "titel": "Ein alter Freund der Familie",
+      "start": 2117187,
+      "end": 2256827
+    },
+    {
+      "titel": "Gimli und Guinevere",
+      "start": 2256827,
+      "end": 2832133
+    },
+    {
+      "titel": "Ganoven",
+      "start": 2832133,
+      "end": 3130013
+    },
+    {
+      "titel": "Am Abgrund",
+      "start": 3130013,
+      "end": 3485293
+    },
+    {
+      "titel": "Die Höhle des Drachen",
+      "start": 3485293,
+      "end": 3683947
+    },
+    {
+      "titel": "Guinevere",
+      "start": 3683947,
+      "end": 3854200
+    },
+    {
+      "titel": "???",
+      "start": 3854200,
+      "end": 4168787
+    },
+    {
+      "titel": "Die letzte Antwort",
+      "start": 4168787,
+      "end": 4331240
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Ryan Holbrooke",
+      "sprecher": "Manfred Reddemann"
+    },
+    {
+      "rolle": "Sheriff Pickett",
+      "sprecher": "Gerhart Hinze"
+    },
+    {
+      "rolle": "Stephen Baron",
+      "sprecher": "Patrick Elias"
+    },
+    {
+      "rolle": "Zyklon",
+      "sprecher": "Wolfgang Berger"
+    },
+    {
+      "rolle": "Al Dahab",
+      "sprecher": "Neil Malik Abdullah"
+    },
+    {
+      "rolle": "Frau",
+      "sprecher": "Regine Lamster"
+    },
+    {
+      "rolle": "Matthew",
+      "sprecher": "Mike Olsowski"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Zabriski",
+      "sprecher": "Volker Bogdan"
+    },
+    {
+      "rolle": "Fred",
+      "sprecher": "Oliver Mink"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/156/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/156/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/156/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/156/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/d3/04/70/d304706a-e440-a98e-b198-fb94c5be8527/source",
+    "cover_kosmos": "http://web.archive.org/web/20220114180113if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/be/a6/7c/0886979232624.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_156.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/im-netz-des-drachen",
+    "appleMusic": "https://music.apple.com/de/album/1149012208",
+    "spotify": "https://open.spotify.com/intl-de/album/78wUIvkGT2CdWW0ngeEy8V",
+    "bookbeat": "https://www.bookbeat.com/de/book/534857",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGY2J0",
+    "amazon": "https://www.amazon.de/gp/product/B0071J4AYK",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_ECEvZojXScN",
+    "deezer": "https://www.deezer.com/de/album/14408278"
+  },
+  "ids": {
+    "dreimetadaten": 184,
+    "appleMusic": "1149012208",
+    "spotify": "78wUIvkGT2CdWW0ngeEy8V",
+    "bookbeat": "534857",
+    "amazonMusic": "B01HQGY2J0",
+    "amazon": "B0071J4AYK",
+    "youTubeMusic": "MPREb_ECEvZojXScN",
+    "deezer": "14408278"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Das Monster im Wald",
+          "start": 0,
+          "end": 282240
+        },
+        {
+          "titel": "Schwierige Jungs",
+          "start": 282240,
+          "end": 457387
+        },
+        {
+          "titel": "Der schwarze Ritter",
+          "start": 457387,
+          "end": 870160
+        },
+        {
+          "titel": "Dragoncourt",
+          "start": 870160,
+          "end": 1056360
+        },
+        {
+          "titel": "In der Falle",
+          "start": 1056360,
+          "end": 1171547
+        },
+        {
+          "titel": "Im Land des Drachen",
+          "start": 1171547,
+          "end": 1676560
+        },
+        {
+          "titel": "Zwei Welten",
+          "start": 1676560,
+          "end": 2117187
+        },
+        {
+          "titel": "Ein alter Freund der Familie",
+          "start": 2117187,
+          "end": 2256827
+        },
+        {
+          "titel": "Gimli und Guinevere",
+          "start": 2256827,
+          "end": 2832133
+        },
+        {
+          "titel": "Ganoven",
+          "start": 2832133,
+          "end": 3130013
+        },
+        {
+          "titel": "Am Abgrund",
+          "start": 3130013,
+          "end": 3485293
+        },
+        {
+          "titel": "Die Höhle des Drachen",
+          "start": 3485293,
+          "end": 3683947
+        },
+        {
+          "titel": "Guinevere",
+          "start": 3683947,
+          "end": 3854200
+        },
+        {
+          "titel": "???",
+          "start": 3854200,
+          "end": 4168787
+        },
+        {
+          "titel": "Die letzte Antwort",
+          "start": 4168787,
+          "end": 4331240
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/156/rip_log.txt"
+    }
+  ]
+}

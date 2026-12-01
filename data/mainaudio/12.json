@@ -1,0 +1,195 @@
+{
+  "nummer": 12,
+  "titel": "und der seltsame Wecker",
+  "autor": "Robert Arthur",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Es gibt Wecker, die klingeln, Wecker, die schnarren, Wecker, die Musik ertönen lassen oder einen mit Glöckchengeläut aus dem Schlaf holen. Einen Wecker aber, der einen furchterregend schrillen Schrei ausstößt, haben Justus, Peter und Bob noch nie erlebt. Und ein solches Unding haben sie soeben auf dem Schrottplatz aufgestöbert! Kein Wunder, dass diese seltsame Konstruktion die Neugier und die Phantasie der drei Detektive anstachelt: Wer hat einen solchen Wecker gebaut und warum? Als sie das herauszufinden versuchen, geraten sie unversehens auf die Spur eines raffinierten Kunstraubes. Doch ehe sie ihn aufklären können, gibt es manche harte Rätselnuss zu knacken …",
+  "beschreibung": "Es gibt Wecker, die klingeln, Wecker, die schnarren, Wecker, die Musik ertönen lassen oder einen mit Glöckchengeläut aus dem Schlaf holen. Einen Wecker aber, der einen furchterregend schrillen Schrei ausstößt, haben Justus, Peter und Bob noch nie erlebt. Und ein solches Unding haben sie soeben auf dem Schrottplatz aufgestöbert! Kein Wunder, dass diese seltsame Konstruktion die Neugier und die Phantasie der drei Detektive anstachelt: Wer hat einen solchen Wecker gebaut und warum? Als sie das herauszufinden versuchen, geraten sie unversehens auf die Spur eines raffinierten Kunstraubes. Doch ehe sie ihn aufklären können, gibt es manche harte Rätselnuss zu knacken …",
+  "veröffentlichungsdatum": "1980-03-03",
+  "gesamtdauer": 2736347,
+  "kapitel": [
+    {
+      "titel": "Der Schrei aus dem Wecker",
+      "start": 0,
+      "end": 340360
+    },
+    {
+      "titel": "Das Zimmer der Uhren",
+      "start": 340360,
+      "end": 779387
+    },
+    {
+      "titel": "Wer ist Rex?",
+      "start": 779387,
+      "end": 1168693
+    },
+    {
+      "titel": "Rätsel über Rätsel",
+      "start": 1168693,
+      "end": 1780667
+    },
+    {
+      "titel": "Der arme Gerald",
+      "start": 1780667,
+      "end": 2065293
+    },
+    {
+      "titel": "Fragen ohne Antwort",
+      "start": 2065293,
+      "end": 2260053
+    },
+    {
+      "titel": "Der Gegner hat die Oberhand",
+      "start": 2260053,
+      "end": 2513507
+    },
+    {
+      "titel": "Überraschende Enthüllungen",
+      "start": 2513507,
+      "end": 2736347
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Felix",
+      "sprecher": "Karl-Ulrich Meves"
+    },
+    {
+      "rolle": "Mrs. Smith",
+      "sprecher": "Brigitte Alexis",
+      "pseudonym": "Maria Benders"
+    },
+    {
+      "rolle": "Harry",
+      "sprecher": "Marco Beddies"
+    },
+    {
+      "rolle": "Mrs. King",
+      "sprecher": "Helga Bammert"
+    },
+    {
+      "rolle": "Julie Taylor",
+      "sprecher": "Renate Pichler"
+    },
+    {
+      "rolle": "Martha Harris",
+      "sprecher": "Eva Gelb"
+    },
+    {
+      "rolle": "Carlos",
+      "sprecher": "Günther Heising",
+      "pseudonym": "Hans-Werner Kuhn"
+    },
+    {
+      "rolle": "Gerald Cramer",
+      "sprecher": "Volker Brandt"
+    },
+    {
+      "rolle": "Gerald Watson",
+      "sprecher": "Werner Cartano",
+      "pseudonym": "Werner van Thiel"
+    },
+    {
+      "rolle": "Hugenay",
+      "sprecher": "Wolfgang Kubach",
+      "pseudonym": "Albert Giro"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Horst Frank"
+    },
+    {
+      "rolle": "Mr. Jankins",
+      "sprecher": "Lothar Zibell"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/012/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/012/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/012/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/012/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music41/v4/79/3c/bb/793cbb57-e901-d11c-6d90-671e09e02f3b/source",
+    "cover_kosmos": "http://web.archive.org/web/20220104131540if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/c9/4d/9d/0743213881225.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_012.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-seltsame-wecker-2",
+    "appleMusic": "https://music.apple.com/de/album/1092537786",
+    "spotify": "https://open.spotify.com/intl-de/album/0bSrvyOjOzFoFJfx3uaFgk",
+    "bookbeat": "https://www.bookbeat.com/de/book/534620",
+    "amazonMusic": "https://music.amazon.de/albums/B01CUS2QP6",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XD",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_BbmRcHYuDce",
+    "deezer": "https://www.deezer.com/de/album/12818210"
+  },
+  "ids": {
+    "dreimetadaten": 12,
+    "appleMusic": "1092537786",
+    "spotify": "0bSrvyOjOzFoFJfx3uaFgk",
+    "bookbeat": "534620",
+    "amazonMusic": "B01CUS2QP6",
+    "amazon": "B00005Q4XD",
+    "youTubeMusic": "MPREb_BbmRcHYuDce",
+    "deezer": "12818210"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der Schrei aus dem Wecker",
+          "start": 0,
+          "end": 340360
+        },
+        {
+          "titel": "Das Zimmer der Uhren",
+          "start": 340360,
+          "end": 779387
+        },
+        {
+          "titel": "Wer ist Rex?",
+          "start": 779387,
+          "end": 1168693
+        },
+        {
+          "titel": "Rätsel über Rätsel",
+          "start": 1168693,
+          "end": 1780667
+        },
+        {
+          "titel": "Der arme Gerald",
+          "start": 1780667,
+          "end": 2065293
+        },
+        {
+          "titel": "Fragen ohne Antwort",
+          "start": 2065293,
+          "end": 2260053
+        },
+        {
+          "titel": "Der Gegner hat die Oberhand",
+          "start": 2260053,
+          "end": 2513507
+        },
+        {
+          "titel": "Überraschende Enthüllungen",
+          "start": 2513507,
+          "end": 2736347
+        }
+      ]
+    }
+  ]
+}

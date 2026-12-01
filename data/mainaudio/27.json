@@ -1,0 +1,180 @@
+{
+  "nummer": 27,
+  "titel": "und der magische Kreis",
+  "autor": "M. V. Carey",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "In Santa Monica geschehen an einem Abend gleich zwei folgenschwere Ereignisse: Ein Verlag geht in Flammen auf – und im benachbarten Filmlabor werden sämtliche Filme der bekannten Schauspielerin Madeleine Bainbridge gestohlen. Als dann auch noch das Manuskript der Memoiren Madeleine Bainbridges verschwindet, ist den drei ???, Justus, Peter und Bob, klar, dass hier etwas nicht mit rechten Dingen zugeht.\nDie Nachforschungen, die sie anstellen, führen die drei Detektive in das unheimliche Reich der Magie. Alles erscheint undurchschaubar. Was bedeutet der magische Kreis, in dem die Zahl 13 eine so große Rolle spielt? Was verbirgt sich hinter Madeleine Bainbridges rätselhafter Vergangenheit und was ist wahr an der Behauptung, sie sei eine Hexe? Gibt es den Mord durch Magie?",
+  "beschreibung": "In Santa Monica geschehen an einem Abend gleich zwei folgenschwere Ereignisse: Ein Verlag geht in Flammen auf – und im benachbarten Filmlabor werden sämtliche Filme der bekannten Schauspielerin Madeleine Bainbridge gestohlen. Als dann auch noch das Manuskript der Memoiren Madeleine Bainbridges verschwindet, ist den drei ???, Justus, Peter und Bob, klar, dass hier etwas nicht mit rechten Dingen zugeht.\nDie Nachforschungen, die sie anstellen, führen die drei Detektive in das unheimliche Reich der Magie. Alles erscheint undurchschaubar. Was bedeutet der magische Kreis, in dem die Zahl 13 eine so große Rolle spielt? Was verbirgt sich hinter Madeleine Bainbridges rätselhafter Vergangenheit und was ist wahr an der Behauptung, sie sei eine Hexe? Gibt es den Mord durch Magie?",
+  "veröffentlichungsdatum": "1981-10-21",
+  "gesamtdauer": 3108893,
+  "kapitel": [
+    {
+      "titel": "Feuer!",
+      "start": 0,
+      "end": 404307
+    },
+    {
+      "titel": "Ein Unglück kommt selten allein",
+      "start": 404307,
+      "end": 794467
+    },
+    {
+      "titel": "Ist Hexerei im Spiel?",
+      "start": 794467,
+      "end": 1096667
+    },
+    {
+      "titel": "Der magische Kreis",
+      "start": 1096667,
+      "end": 1555480
+    },
+    {
+      "titel": "Endstation Kofferraum",
+      "start": 1555480,
+      "end": 1978227
+    },
+    {
+      "titel": "Dornröschen",
+      "start": 1978227,
+      "end": 2297867
+    },
+    {
+      "titel": "Eine Verschwörung",
+      "start": 2297867,
+      "end": 2662400
+    },
+    {
+      "titel": "Party mit Überraschungseffekt",
+      "start": 2662400,
+      "end": 3108893
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Horace Tremayne",
+      "sprecher": "Karl-Ulrich Meves"
+    },
+    {
+      "rolle": "William Tremayne",
+      "sprecher": "Günther Flesch"
+    },
+    {
+      "rolle": "Marvin Gray",
+      "sprecher": "Horst Stark"
+    },
+    {
+      "rolle": "Madeline Bainbridge",
+      "sprecher": "Ursula Vogel"
+    },
+    {
+      "rolle": "Mr. Thomas",
+      "sprecher": "Lothar Grützner"
+    },
+    {
+      "rolle": "Jefferson",
+      "sprecher": "Christian Rode"
+    },
+    {
+      "rolle": "Clara Adams",
+      "sprecher": "Ingeburg Kanstein"
+    },
+    {
+      "rolle": "Grean",
+      "sprecher": "Rüdiger Schulzki",
+      "pseudonym": "Manuel Hümpel"
+    },
+    {
+      "rolle": "Schrottplatzwart",
+      "sprecher": "Siegfried Wald"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/027/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/027/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/027/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/027/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music22/v4/55/80/ff/5580ff01-dd66-4c6b-6789-04833fb6f7de/source",
+    "cover_kosmos": "http://web.archive.org/web/20220106180941if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/5f/96/aa/0743213882727.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_027.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-magische-kreis",
+    "appleMusic": "https://music.apple.com/de/album/1092535830",
+    "spotify": "https://open.spotify.com/intl-de/album/2AisAUu4deLpNi6g6qlTLC",
+    "bookbeat": "https://www.bookbeat.com/de/book/534593",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1C20Q",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XU",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_A6o8yrRRNDE",
+    "deezer": "https://www.deezer.com/de/album/12985256"
+  },
+  "ids": {
+    "dreimetadaten": 27,
+    "appleMusic": "1092535830",
+    "spotify": "2AisAUu4deLpNi6g6qlTLC",
+    "bookbeat": "534593",
+    "amazonMusic": "B01CV1C20Q",
+    "amazon": "B00005Q4XU",
+    "youTubeMusic": "MPREb_A6o8yrRRNDE",
+    "deezer": "12985256"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Feuer!",
+          "start": 0,
+          "end": 404307
+        },
+        {
+          "titel": "Ein Unglück kommt selten allein",
+          "start": 404307,
+          "end": 794467
+        },
+        {
+          "titel": "Ist Hexerei im Spiel?",
+          "start": 794467,
+          "end": 1096667
+        },
+        {
+          "titel": "Der magische Kreis",
+          "start": 1096667,
+          "end": 1555480
+        },
+        {
+          "titel": "Endstation Kofferraum",
+          "start": 1555480,
+          "end": 1978227
+        },
+        {
+          "titel": "Dornröschen",
+          "start": 1978227,
+          "end": 2297867
+        },
+        {
+          "titel": "Eine Verschwörung",
+          "start": 2297867,
+          "end": 2662400
+        },
+        {
+          "titel": "Party mit Überraschungseffekt",
+          "start": 2662400,
+          "end": 3108893
+        }
+      ]
+    }
+  ]
+}

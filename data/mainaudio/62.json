@@ -1,0 +1,184 @@
+{
+  "nummer": 62,
+  "titel": "Spuk im Hotel",
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Seltsame Dinge geschehen im Hotel der exzentrischen Amanda Black. Ein Unbekannter treibt seine Spielchen mit der ehemaligen Schauspielerin. Über Nacht verschwinden Erinnerungsstücke, die an denkbar merkwürdigen Stellen wieder auftauchen. Doch als schließlich ein Nebengebäude in Flammen aufgeht, sind sich Justus, Peter und Bob einig: Das ist bitterer Ernst! Die drei ??? entschließen sich, dem Täter eine Falle zu stellen.",
+  "beschreibung": "Seltsame Dinge geschehen im Hotel der exzentrischen Amanda Black. Ein Unbekannter treibt seine Spielchen mit der ehemaligen Schauspielerin. Über Nacht verschwinden Erinnerungsstücke, die an denkbar merkwürdigen Stellen wieder auftauchen. Doch als schließlich ein Nebengebäude in Flammen aufgeht, sind sich Justus, Peter und Bob einig: Das ist bitterer Ernst! Die drei ??? entschließen sich, dem Täter eine Falle zu stellen.",
+  "veröffentlichungsdatum": "1995-02-28",
+  "gesamtdauer": 3563227,
+  "kapitel": [
+    {
+      "titel": "Knobeln mit Folgen",
+      "start": 0,
+      "end": 297440
+    },
+    {
+      "titel": "Amandas \"Old Star\"",
+      "start": 297440,
+      "end": 871373
+    },
+    {
+      "titel": "Der Dieb schlägt wieder zu",
+      "start": 871373,
+      "end": 1448307
+    },
+    {
+      "titel": "Amandas Geheimnis",
+      "start": 1448307,
+      "end": 1782720
+    },
+    {
+      "titel": "Geister und Ganoven",
+      "start": 1782720,
+      "end": 2377627
+    },
+    {
+      "titel": "Diebin in Aktion",
+      "start": 2377627,
+      "end": 2859707
+    },
+    {
+      "titel": "Feuer",
+      "start": 2859707,
+      "end": 3265613
+    },
+    {
+      "titel": "Zur Feier des Tages",
+      "start": 3265613,
+      "end": 3563227
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Amanda Black",
+      "sprecher": "Beate Hasenau"
+    },
+    {
+      "rolle": "Mrs. Silverstone",
+      "sprecher": "Barbara Ratthey"
+    },
+    {
+      "rolle": "Mr. Garfield",
+      "sprecher": "Utz Richter"
+    },
+    {
+      "rolle": "Mr. Hartford",
+      "sprecher": "Hans Hessling"
+    },
+    {
+      "rolle": "Mrs. Hartford",
+      "sprecher": "Ursula Sieg"
+    },
+    {
+      "rolle": "Mrs. Green",
+      "sprecher": "Monika Werner"
+    },
+    {
+      "rolle": "Henry",
+      "sprecher": "Lutz Schnell"
+    },
+    {
+      "rolle": "Lys",
+      "sprecher": "Kerstin Draeger"
+    },
+    {
+      "rolle": "Linda",
+      "sprecher": "Janina Richter"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Willem Fricke"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/062/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/062/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/062/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/062/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/8a/0c/d8/8a0cd85a-830a-47ff-58b3-afb4d07d5906/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115152725if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/01/7d/4e/0743212358322.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_062.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/spuk-im-hotel",
+    "appleMusic": "https://music.apple.com/de/album/1110774403",
+    "spotify": "https://open.spotify.com/intl-de/album/0biXUv1uGUaVsPcw8nAZCY",
+    "bookbeat": "https://www.bookbeat.com/de/book/534723",
+    "amazonMusic": "https://music.amazon.de/albums/B01F6D2NJQ",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4WY",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_2y3O67Xbcqs",
+    "deezer": "https://www.deezer.com/de/album/13373563"
+  },
+  "ids": {
+    "dreimetadaten": 62,
+    "appleMusic": "1110774403",
+    "spotify": "0biXUv1uGUaVsPcw8nAZCY",
+    "bookbeat": "534723",
+    "amazonMusic": "B01F6D2NJQ",
+    "amazon": "B00005Q4WY",
+    "youTubeMusic": "MPREb_2y3O67Xbcqs",
+    "deezer": "13373563"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Knobeln mit Folgen",
+          "start": 0,
+          "end": 297440
+        },
+        {
+          "titel": "Amandas \"Old Star\"",
+          "start": 297440,
+          "end": 871373
+        },
+        {
+          "titel": "Der Dieb schlägt wieder zu",
+          "start": 871373,
+          "end": 1448307
+        },
+        {
+          "titel": "Amandas Geheimnis",
+          "start": 1448307,
+          "end": 1782720
+        },
+        {
+          "titel": "Geister und Ganoven",
+          "start": 1782720,
+          "end": 2377627
+        },
+        {
+          "titel": "Diebin in Aktion",
+          "start": 2377627,
+          "end": 2859707
+        },
+        {
+          "titel": "Feuer",
+          "start": 2859707,
+          "end": 3265613
+        },
+        {
+          "titel": "Zur Feier des Tages",
+          "start": 3265613,
+          "end": 3563227
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/062/rip_log.txt"
+    }
+  ]
+}

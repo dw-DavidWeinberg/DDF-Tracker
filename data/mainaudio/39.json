@@ -1,0 +1,155 @@
+{
+  "nummer": 39,
+  "titel": "und die Perlenvögel",
+  "autor": "Marc Brandel",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Eigentlich haben die drei ??? ja Ferien – aber zum Ausruhen sollen sie nicht so schnell kommen. Alles beginnt damit, dass sie Blinky, den Mann mit dem Zwinker-Tick, kennen lernen, und dass Blinky dabei eine Kiste vergisst … Vögel und Perlen spielen die Hauptrollen bei den Nachforschungen, die die drei Detektive jetzt anstellen und die sie mehr als einmal in gefährliche Situationen bringen. Was hat Parker Frisbee, der teuerste Juwelier am Platz, damit zu tun? Und was steht in der japanischen Botschaft? Justus schmiedet einen Plan …",
+  "beschreibung": "Eigentlich haben die drei ??? ja Ferien – aber zum Ausruhen sollen sie nicht so schnell kommen. Alles beginnt damit, dass sie Blinky, den Mann mit dem Zwinker-Tick, kennen lernen, und dass Blinky dabei eine Kiste vergisst … Vögel und Perlen spielen die Hauptrollen bei den Nachforschungen, die die drei Detektive jetzt anstellen und die sie mehr als einmal in gefährliche Situationen bringen. Was hat Parker Frisbee, der teuerste Juwelier am Platz, damit zu tun? Und was steht in der japanischen Botschaft? Justus schmiedet einen Plan …",
+  "veröffentlichungsdatum": "1986-03-18",
+  "gesamtdauer": 2873960,
+  "kapitel": [
+    {
+      "titel": "Der Mann mit dem Zwinker-Tick",
+      "start": 0,
+      "end": 439920
+    },
+    {
+      "titel": "Die Frau mit dem Vogel-Tick",
+      "start": 439920,
+      "end": 788440
+    },
+    {
+      "titel": "Ein Mörder raubt Vögel",
+      "start": 788440,
+      "end": 1168840
+    },
+    {
+      "titel": "Wo ist das Bindeglied?",
+      "start": 1168840,
+      "end": 1431160
+    },
+    {
+      "titel": "Vergiftet?",
+      "start": 1431160,
+      "end": 1803747
+    },
+    {
+      "titel": "Bewaffnete Aufsicht",
+      "start": 1803747,
+      "end": 2148827
+    },
+    {
+      "titel": "Wer mit wem?",
+      "start": 2148827,
+      "end": 2537520
+    },
+    {
+      "titel": "Hände hoch!",
+      "start": 2537520,
+      "end": 2873960
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Blinky",
+      "sprecher": "Günter König"
+    },
+    {
+      "rolle": "Miss Melody",
+      "sprecher": "Gisela Trowe"
+    },
+    {
+      "rolle": "Frisbee",
+      "sprecher": "Hans Paetsch"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/039/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/039/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/039/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/039/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/be/a6/25/bea6258e-0108-4aee-9b8e-4ad4ca8aff3b/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115152712if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/9c/f1/eb/0743213883922.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_039.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-perlenvogel",
+    "appleMusic": "https://music.apple.com/de/album/1092538232",
+    "spotify": "https://open.spotify.com/intl-de/album/0AKPkUh4ElyZNipc0lZoiR",
+    "bookbeat": "https://www.bookbeat.com/de/book/534684",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1BL8U",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4Y9",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_Iq3yq5Qh2mo",
+    "deezer": "https://www.deezer.com/de/album/13086886"
+  },
+  "ids": {
+    "dreimetadaten": 39,
+    "appleMusic": "1092538232",
+    "spotify": "0AKPkUh4ElyZNipc0lZoiR",
+    "bookbeat": "534684",
+    "amazonMusic": "B01CV1BL8U",
+    "amazon": "B00005Q4Y9",
+    "youTubeMusic": "MPREb_Iq3yq5Qh2mo",
+    "deezer": "13086886"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der Mann mit dem Zwinker-Tick",
+          "start": 0,
+          "end": 439920
+        },
+        {
+          "titel": "Die Frau mit dem Vogel-Tick",
+          "start": 439920,
+          "end": 788440
+        },
+        {
+          "titel": "Ein Mörder raubt Vögel",
+          "start": 788440,
+          "end": 1168840
+        },
+        {
+          "titel": "Wo ist das Bindeglied?",
+          "start": 1168840,
+          "end": 1431160
+        },
+        {
+          "titel": "Vergiftet?",
+          "start": 1431160,
+          "end": 1803747
+        },
+        {
+          "titel": "Bewaffnete Aufsicht",
+          "start": 1803747,
+          "end": 2148827
+        },
+        {
+          "titel": "Wer mit wem?",
+          "start": 2148827,
+          "end": 2537520
+        },
+        {
+          "titel": "Hände hoch!",
+          "start": 2537520,
+          "end": 2873960
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "nummer": 20,
+  "titel": "und die flammende Spur",
+  "autor": "M. V. Carey",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Warum sind die beiden undurchsichtigen Fremden, sowie ein weiterer Verdächtiger, alle hinter dem Symbol eines zweiköpfigen Adlers her – so einem Adler, wie ihn der spurlos verschwundene alte Töpfer – genannt \"der Potter\" – um den Hals hängen hat? Flammende Fußspuren im Potterschen Haus bringen die Tochter des Potters an den Rand der Hysterie. Mit gewohntem Forscherdrang und üblicher Tatkraft versuchen die drei ??? hinter das Geheimnis zu kommen.",
+  "beschreibung": "Warum sind die beiden undurchsichtigen Fremden, sowie ein weiterer Verdächtiger, alle hinter dem Symbol eines zweiköpfigen Adlers her – so einem Adler, wie ihn der spurlos verschwundene alte Töpfer – genannt \"der Potter\" – um den Hals hängen hat? Flammende Fußspuren im Potterschen Haus bringen die Tochter des Potters an den Rand der Hysterie. Mit gewohntem Forscherdrang und üblicher Tatkraft versuchen die drei ??? hinter das Geheimnis zu kommen.",
+  "veröffentlichungsdatum": "1980-10-09",
+  "gesamtdauer": 2816907,
+  "kapitel": [
+    {
+      "titel": "»Der Potter« tritt auf – und wieder ab",
+      "start": 0,
+      "end": 460560
+    },
+    {
+      "titel": "Zu viele Neue auf der Szene",
+      "start": 460560,
+      "end": 815293
+    },
+    {
+      "titel": "Morton wird eingeschaltet",
+      "start": 815293,
+      "end": 1052973
+    },
+    {
+      "titel": "Das Haus auf dem Hügel",
+      "start": 1052973,
+      "end": 1399293
+    },
+    {
+      "titel": "Es spukt schon wieder",
+      "start": 1399293,
+      "end": 1731107
+    },
+    {
+      "titel": "Fischt der feine Angler im Trüben?",
+      "start": 1731107,
+      "end": 1996360
+    },
+    {
+      "titel": "Die Falle schnappt zu",
+      "start": 1996360,
+      "end": 2307520
+    },
+    {
+      "titel": "Man wird handelseinig",
+      "start": 2307520,
+      "end": 2816907
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Horst Frank"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Mihai Eftimin",
+      "sprecher": "Volker Brandt"
+    },
+    {
+      "rolle": "Dr. Radulescu",
+      "sprecher": "Günther Flesch"
+    },
+    {
+      "rolle": "Potter",
+      "sprecher": "Karl-Heinz Gerdesmann"
+    },
+    {
+      "rolle": "Mrs. Dobson",
+      "sprecher": "Marianne Kehlau"
+    },
+    {
+      "rolle": "Tom Dobson",
+      "sprecher": "Alexander Körting"
+    },
+    {
+      "rolle": "Farrier",
+      "sprecher": "Gottfried Kramer"
+    },
+    {
+      "rolle": "Morton",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Hans Irle"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/020/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/020/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/020/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/020/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/9c/22/48/9c22487b-4a6d-cdcd-73a1-9dedb817a74b/source",
+    "cover_kosmos": "http://web.archive.org/web/20220106180923if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/dd/c7/0a/0743213882024.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_020.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-flammende-spur",
+    "appleMusic": "https://music.apple.com/de/album/1092533372",
+    "spotify": "https://open.spotify.com/intl-de/album/5ilbdbGu5eQRUIsbslyiLe",
+    "bookbeat": "https://www.bookbeat.com/de/book/534532",
+    "amazonMusic": "https://music.amazon.de/albums/B01CUS18ZU",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XM",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_77xOrc1sEuN",
+    "deezer": "https://www.deezer.com/de/album/12870400"
+  },
+  "ids": {
+    "dreimetadaten": 20,
+    "appleMusic": "1092533372",
+    "spotify": "5ilbdbGu5eQRUIsbslyiLe",
+    "bookbeat": "534532",
+    "amazonMusic": "B01CUS18ZU",
+    "amazon": "B00005Q4XM",
+    "youTubeMusic": "MPREb_77xOrc1sEuN",
+    "deezer": "12870400"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "»Der Potter« tritt auf – und wieder ab",
+          "start": 0,
+          "end": 460560
+        },
+        {
+          "titel": "Zu viele Neue auf der Szene",
+          "start": 460560,
+          "end": 815293
+        },
+        {
+          "titel": "Morton wird eingeschaltet",
+          "start": 815293,
+          "end": 1052973
+        },
+        {
+          "titel": "Das Haus auf dem Hügel",
+          "start": 1052973,
+          "end": 1399293
+        },
+        {
+          "titel": "Es spukt schon wieder",
+          "start": 1399293,
+          "end": 1731107
+        },
+        {
+          "titel": "Fischt der feine Angler im Trüben?",
+          "start": 1731107,
+          "end": 1996360
+        },
+        {
+          "titel": "Die Falle schnappt zu",
+          "start": 1996360,
+          "end": 2307520
+        },
+        {
+          "titel": "Man wird handelseinig",
+          "start": 2307520,
+          "end": 2816907
+        }
+      ]
+    }
+  ]
+}

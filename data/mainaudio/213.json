@@ -1,0 +1,185 @@
+{
+  "nummer": 213,
+  "titel": "Der Fluch der Medusa",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Ein Brief mit einer unverständlichen Abfolge von Buchstaben und Zahlen – Jojo weiß mit dieser kryptischen Botschaft nichts anzufangen. Dabei möchte er doch unbedingt herausfinden, wo sein Vater ist. Der bekannte Enthüllungsjournalist ist auf einer Recherchereise verschwunden. Die drei ??? geraten in eine verzwickte Rätseljagd. War der Journalist einem Politskandal auf der Spur? Und werden die drei Detektive ihn finden, bevor seine Gegner es tun?",
+  "beschreibung": "Ein Brief mit einer unverständlichen Abfolge von Buchstaben und Zahlen – Jojo weiß mit dieser kryptischen Botschaft nichts anzufangen. Dabei möchte er doch unbedingt herausfinden, wo sein Vater ist. Der bekannte Enthüllungsjournalist ist auf einer Recherchereise verschwunden. Die drei ??? geraten in eine verzwickte Rätseljagd. War der Journalist einem Politskandal auf der Spur? Und werden die drei Detektive ihn finden, bevor seine Gegner es tun?",
+  "veröffentlichungsdatum": "2021-11-26",
+  "gesamtdauer": 4378267,
+  "kapitel": [
+    {
+      "titel": "An Messers Schneide",
+      "start": 0,
+      "end": 586013
+    },
+    {
+      "titel": "Weiskopfadlr",
+      "start": 586013,
+      "end": 1335907
+    },
+    {
+      "titel": "Das Auge des Außerirdischen",
+      "start": 1335907,
+      "end": 2011347
+    },
+    {
+      "titel": "Naknek",
+      "start": 2011347,
+      "end": 2498373
+    },
+    {
+      "titel": "Zombie-Alarm",
+      "start": 2498373,
+      "end": 2919427
+    },
+    {
+      "titel": "Verstellte Stimme",
+      "start": 2919427,
+      "end": 3345640
+    },
+    {
+      "titel": "Das Geheimnis der Medusa",
+      "start": 3345640,
+      "end": 4378267
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Jojo",
+      "sprecher": "Lovis Harloff"
+    },
+    {
+      "rolle": "Mrs. Carmichael",
+      "sprecher": "Anne Moll"
+    },
+    {
+      "rolle": "Mr. Jeremiah Carmichael",
+      "sprecher": "Peter Bieringer"
+    },
+    {
+      "rolle": "Gravedigger",
+      "sprecher": "Lutz Mackensy"
+    },
+    {
+      "rolle": "Kruger",
+      "sprecher": "Gordon Piedesack"
+    },
+    {
+      "rolle": "Annabelle Delaney",
+      "sprecher": "Sabine Kaack"
+    },
+    {
+      "rolle": "Claire Delaney",
+      "sprecher": "Theresa Underberg"
+    },
+    {
+      "rolle": "Ace Hall",
+      "sprecher": "Patrick Berg"
+    },
+    {
+      "rolle": "Vince Buchanan",
+      "sprecher": "Joachim Kretzer"
+    },
+    {
+      "rolle": "Neal Buchanan",
+      "sprecher": "Marek Harloff"
+    },
+    {
+      "rolle": "Moderator",
+      "sprecher": "Holger Wemhoff"
+    },
+    {
+      "rolle": "Pearson",
+      "sprecher": "Till Huster"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/213/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/213/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/213/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/213/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music125/v4/aa/93/82/aa938236-7558-e880-fe67-d2992bb3ae21/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/01_ab_213/01_ddf_213_cover_digital.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/der-fluch-der-medusa-2",
+    "appleMusic": "https://music.apple.com/de/album/1585776843",
+    "spotify": "https://open.spotify.com/intl-de/album/4BZfSV9maCil4l4yftT74F",
+    "bookbeat": "https://www.bookbeat.com/de/book/589622",
+    "amazonMusic": "https://music.amazon.de/albums/B09G6NG43Q",
+    "amazon": "https://www.amazon.de/gp/product/B095GNPF4F",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_AIlPRxntO6S",
+    "deezer": "https://www.deezer.com/de/album/264850382"
+  },
+  "ids": {
+    "dreimetadaten": 289,
+    "appleMusic": "1585776843",
+    "spotify": "4BZfSV9maCil4l4yftT74F",
+    "bookbeat": "589622",
+    "amazonMusic": "B09G6NG43Q",
+    "amazon": "B095GNPF4F",
+    "youTubeMusic": "MPREb_AIlPRxntO6S",
+    "deezer": "264850382"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "An Messers Schneide",
+          "start": 0,
+          "end": 586013
+        },
+        {
+          "titel": "Weiskopfadlr",
+          "start": 586013,
+          "end": 1335907
+        },
+        {
+          "titel": "Das Auge des Außerirdischen",
+          "start": 1335907,
+          "end": 2011347
+        },
+        {
+          "titel": "Naknek",
+          "start": 2011347,
+          "end": 2498373
+        },
+        {
+          "titel": "Zombie-Alarm",
+          "start": 2498373,
+          "end": 2919427
+        },
+        {
+          "titel": "Verstellte Stimme",
+          "start": 2919427,
+          "end": 3345640
+        },
+        {
+          "titel": "Das Geheimnis der Medusa",
+          "start": 3345640,
+          "end": 4378267
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/213/rip_log.txt"
+    }
+  ]
+}

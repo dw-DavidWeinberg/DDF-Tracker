@@ -1,0 +1,186 @@
+{
+  "nummer": 9,
+  "titel": "und die rätselhaften Bilder",
+  "autor": "William Arden",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Allzu viel ist es ja nicht, was der alte Maler Joshua Cameron hinterlassen hat – und obendrein blieb er die Miete schuldig! Aber ein merkwürdiger Kauz muss er gewesen sein: Zeigen doch die 20 nummerierten Ölbilder aus seinem Nachlass alle dasselbe Motiv, nämlich sein Wohnhaus. Dies und die Tatsache, dass sich nicht nur eine Gräfin und ihr Verwalter, sondern auch mehrere Unbekannte und ein Kunsthändler auffällig für die Bilder interessieren, bringen die drei ??? auf den Plan. Sind die Gemälde vielleicht doch nicht ganz so wertlos? Vielleicht besteht da auch irgendein Zusammenhang mit den wirren Worten, die Cameron vor seinem Tod im Fieber gestammelt hatte … Während Justus, Peter und Bob ermitteln, versucht ihr alter Rivale Skinny Norris, ihnen Steine in den Weg zu legen. Das wird am Ende für ihn selbst gefährlich. Nur gut, dass Justus rechtzeitig eine Erleuchtung kommt!",
+  "beschreibung": "Allzu viel ist es ja nicht, was der alte Maler Joshua Cameron hinterlassen hat – und obendrein blieb er die Miete schuldig! Aber ein merkwürdiger Kauz muss er gewesen sein: Zeigen doch die 20 nummerierten Ölbilder aus seinem Nachlass alle dasselbe Motiv, nämlich sein Wohnhaus. Dies und die Tatsache, dass sich nicht nur eine Gräfin und ihr Verwalter, sondern auch mehrere Unbekannte und ein Kunsthändler auffällig für die Bilder interessieren, bringen die drei ??? auf den Plan. Sind die Gemälde vielleicht doch nicht ganz so wertlos? Vielleicht besteht da auch irgendein Zusammenhang mit den wirren Worten, die Cameron vor seinem Tod im Fieber gestammelt hatte … Während Justus, Peter und Bob ermitteln, versucht ihr alter Rivale Skinny Norris, ihnen Steine in den Weg zu legen. Das wird am Ende für ihn selbst gefährlich. Nur gut, dass Justus rechtzeitig eine Erleuchtung kommt!",
+  "veröffentlichungsdatum": "1979-11-02",
+  "gesamtdauer": 2832680,
+  "kapitel": [
+    {
+      "titel": "Eine schwarze Gestalt",
+      "start": 0,
+      "end": 329240
+    },
+    {
+      "titel": "Kundschaft auf dem Schrottplatz",
+      "start": 329240,
+      "end": 705533
+    },
+    {
+      "titel": "Der Hinkende",
+      "start": 705533,
+      "end": 1105853
+    },
+    {
+      "titel": "Gefangen!",
+      "start": 1105853,
+      "end": 1396213
+    },
+    {
+      "titel": "Ein schwarzes Loch",
+      "start": 1396213,
+      "end": 1779253
+    },
+    {
+      "titel": "Justus kombiniert",
+      "start": 1779253,
+      "end": 2396333
+    },
+    {
+      "titel": "Zick oder Zack?",
+      "start": 2396333,
+      "end": 2590587
+    },
+    {
+      "titel": "Justus bringt es an den Tag",
+      "start": 2590587,
+      "end": 2832680
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Professor Carswell",
+      "sprecher": "Volker Bogdan",
+      "pseudonym": "Theodor Anzinger"
+    },
+    {
+      "rolle": "Hal Carswell",
+      "sprecher": "Oliver Mink"
+    },
+    {
+      "rolle": "Gräfin",
+      "sprecher": "Gisela Trowe",
+      "pseudonym": "Henriette Bischoff"
+    },
+    {
+      "rolle": "Armand Marechal",
+      "sprecher": "Joachim Wolff"
+    },
+    {
+      "rolle": "De Groot",
+      "sprecher": "René Genesis"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Maxwell James",
+      "sprecher": "Werner Cartano"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Horst Frank"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/009/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/009/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/009/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/009/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music41/v4/63/ed/85/63ed8571-c32d-cc88-3bf2-6b1921c9023b/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111212351if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/a9/6e/17/0743213880921.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_009.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-ratselhaften-bilder",
+    "appleMusic": "https://music.apple.com/de/album/1092538040",
+    "spotify": "https://open.spotify.com/intl-de/album/0aNqdp5ayuUNsOdUwu8x0b",
+    "bookbeat": "https://www.bookbeat.com/de/book/534715",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1CFDU",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4X8",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_XzL1YgEYcOH",
+    "deezer": "https://www.deezer.com/de/album/12761858"
+  },
+  "ids": {
+    "dreimetadaten": 9,
+    "appleMusic": "1092538040",
+    "spotify": "0aNqdp5ayuUNsOdUwu8x0b",
+    "bookbeat": "534715",
+    "amazonMusic": "B01CV1CFDU",
+    "amazon": "B00005Q4X8",
+    "youTubeMusic": "MPREb_XzL1YgEYcOH",
+    "deezer": "12761858"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Eine schwarze Gestalt",
+          "start": 0,
+          "end": 329240
+        },
+        {
+          "titel": "Kundschaft auf dem Schrottplatz",
+          "start": 329240,
+          "end": 705533
+        },
+        {
+          "titel": "Der Hinkende",
+          "start": 705533,
+          "end": 1105853
+        },
+        {
+          "titel": "Gefangen!",
+          "start": 1105853,
+          "end": 1396213
+        },
+        {
+          "titel": "Ein schwarzes Loch",
+          "start": 1396213,
+          "end": 1779253
+        },
+        {
+          "titel": "Justus kombiniert",
+          "start": 1779253,
+          "end": 2396333
+        },
+        {
+          "titel": "Zick oder Zack?",
+          "start": 2396333,
+          "end": 2590587
+        },
+        {
+          "titel": "Justus bringt es an den Tag",
+          "start": 2590587,
+          "end": 2832680
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "nummer": 215,
+  "titel": "und die verlorene Zeit",
+  "autor": "Christoph Dittert",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Entführung auf dem Schrottplatz – Arnold Grasso beauftragt die drei ??? gerade mit einem Fall, als er vor ihren Augen entführt wird. Und das ausgerechnet von seiner eigenen Familie. Sie beschuldigt ihn, ein wertvolles Gemälde gestohlen zu haben, das seit langer Zeit in ihrem Besitz ist. Können die drei Detektive ihren Auftraggeber finden und seine Unschuld beweisen? Justus, Peter und Bob dürfen keine Zeit verlieren …",
+  "beschreibung": "Entführung auf dem Schrottplatz – Arnold Grasso beauftragt die drei ??? gerade mit einem Fall, als er vor ihren Augen entführt wird. Und das ausgerechnet von seiner eigenen Familie. Sie beschuldigt ihn, ein wertvolles Gemälde gestohlen zu haben, das seit langer Zeit in ihrem Besitz ist. Können die drei Detektive ihren Auftraggeber finden und seine Unschuld beweisen? Justus, Peter und Bob dürfen keine Zeit verlieren …",
+  "veröffentlichungsdatum": "2022-03-25",
+  "gesamtdauer": 3954893,
+  "kapitel": [
+    {
+      "titel": "Ein Gemälde, das es gar nicht geben kann",
+      "start": 0,
+      "end": 539067
+    },
+    {
+      "titel": "3582",
+      "start": 539067,
+      "end": 966160
+    },
+    {
+      "titel": "Der 9. Oktober 1582",
+      "start": 966160,
+      "end": 1776080
+    },
+    {
+      "titel": "Platzhalter",
+      "start": 1776080,
+      "end": 2506427
+    },
+    {
+      "titel": "(Un)bekannter Verfolger",
+      "start": 2506427,
+      "end": 2842187
+    },
+    {
+      "titel": "Einbruch",
+      "start": 2842187,
+      "end": 3227760
+    },
+    {
+      "titel": "Erwischt",
+      "start": 3227760,
+      "end": 3546960
+    },
+    {
+      "titel": "Zusammentreffen",
+      "start": 3546960,
+      "end": 3954893
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Arnold Grasso",
+      "sprecher": "Patrick Berg"
+    },
+    {
+      "rolle": "Amalia",
+      "sprecher": "Verena Frost"
+    },
+    {
+      "rolle": "Sarah",
+      "sprecher": "Jana Catharina Schmidt"
+    },
+    {
+      "rolle": "Eric",
+      "sprecher": "Rasmus Borowski"
+    },
+    {
+      "rolle": "Nicolas",
+      "sprecher": "Lukas T. Sperber"
+    },
+    {
+      "rolle": "Dennis",
+      "sprecher": "Detlef Tams"
+    },
+    {
+      "rolle": "Dale Congden",
+      "sprecher": "Peter Kaempfe"
+    },
+    {
+      "rolle": "Professor Hogan",
+      "sprecher": "Hannes Hellmann"
+    },
+    {
+      "rolle": "Officer",
+      "sprecher": "Torsten Münchow"
+    },
+    {
+      "rolle": "Ansage",
+      "sprecher": "Anne Moll"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/215/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/215/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/215/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/215/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music116/v4/5c/da/a0/5cdaa0d3-b590-a858-c44d-760b4603cb5f/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/01_ab_213/ddf_215.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-verlorene-zeit",
+    "appleMusic": "https://music.apple.com/de/album/1606130509",
+    "spotify": "https://open.spotify.com/intl-de/album/76pYNMMVZTiuNy3IoXcavU",
+    "bookbeat": "https://www.bookbeat.com/de/book/642464",
+    "amazonMusic": "https://music.amazon.de/albums/B09QSXWW5H",
+    "amazon": "https://www.amazon.de/gp/product/B09KN9YWBW",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_17RtMp1snzb",
+    "deezer": "https://www.deezer.com/de/album/289107292"
+  },
+  "ids": {
+    "dreimetadaten": 291,
+    "appleMusic": "1606130509",
+    "spotify": "76pYNMMVZTiuNy3IoXcavU",
+    "bookbeat": "642464",
+    "amazonMusic": "B09QSXWW5H",
+    "amazon": "B09KN9YWBW",
+    "youTubeMusic": "MPREb_17RtMp1snzb",
+    "deezer": "289107292"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein Gemälde, das es gar nicht geben kann",
+          "start": 0,
+          "end": 539067
+        },
+        {
+          "titel": "3582",
+          "start": 539067,
+          "end": 966160
+        },
+        {
+          "titel": "Der 9. Oktober 1582",
+          "start": 966160,
+          "end": 1776080
+        },
+        {
+          "titel": "Platzhalter",
+          "start": 1776080,
+          "end": 2506427
+        },
+        {
+          "titel": "(Un)bekannter Verfolger",
+          "start": 2506427,
+          "end": 2842187
+        },
+        {
+          "titel": "Einbruch",
+          "start": 2842187,
+          "end": 3227760
+        },
+        {
+          "titel": "Erwischt",
+          "start": 3227760,
+          "end": 3546960
+        },
+        {
+          "titel": "Zusammentreffen",
+          "start": 3546960,
+          "end": 3954893
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/215/rip_log.txt"
+    }
+  ]
+}

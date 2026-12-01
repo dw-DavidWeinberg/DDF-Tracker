@@ -1,0 +1,181 @@
+{
+  "nummer": 58,
+  "titel": "und der verrückte Maler",
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Tante Mathilda ist wütend! Wie kann Onkel Titus es nur wagen, dieses grauenhafte Gemälde einfach in ihr Wohnzimmer zu hängen! Noch in derselben Nacht versucht jemand den Ölschinken zu klauen. Grund genug für Justus, Peter und Bob sich einzuschalten. Drohanrufe, nächtliche Überfälle und eine verdächtige Safefirma führen die drei Junior-Detektive über das Meer zu einem einsam gelegenen Haus an der Küste. Dort erwartet sie eine gefährliche Überraschung.",
+  "beschreibung": "Tante Mathilda ist wütend! Wie kann Onkel Titus es nur wagen, dieses grauenhafte Gemälde einfach in ihr Wohnzimmer zu hängen! Noch in derselben Nacht versucht jemand den Ölschinken zu klauen. Grund genug für Justus, Peter und Bob sich einzuschalten. Drohanrufe, nächtliche Überfälle und eine verdächtige Safefirma führen die drei Junior-Detektive über das Meer zu einem einsam gelegenen Haus an der Küste. Dort erwartet sie eine gefährliche Überraschung.",
+  "veröffentlichungsdatum": "1994-07-18",
+  "gesamtdauer": 2711893,
+  "kapitel": [
+    {
+      "titel": "Der Kamelhaarmann tritt auf",
+      "start": 0,
+      "end": 448067
+    },
+    {
+      "titel": "Bobs Alleingang",
+      "start": 448067,
+      "end": 739453
+    },
+    {
+      "titel": "Ein Fiesling am Telefon",
+      "start": 739453,
+      "end": 1062853
+    },
+    {
+      "titel": "Onkel Titus' großer Auftritt",
+      "start": 1062853,
+      "end": 1359627
+    },
+    {
+      "titel": "Ein Engel mit Revolver",
+      "start": 1359627,
+      "end": 1663560
+    },
+    {
+      "titel": "Die Dinge kommen ins Rollen",
+      "start": 1663560,
+      "end": 2106773
+    },
+    {
+      "titel": "Familienkrieg",
+      "start": 2106773,
+      "end": 2379027
+    },
+    {
+      "titel": "Das Geheimnis des gelben Gemäldes",
+      "start": 2379027,
+      "end": 2711893
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "William Ashley",
+      "sprecher": "Franz Rudnick"
+    },
+    {
+      "rolle": "Burt Ashley",
+      "sprecher": "Knut Basewitz"
+    },
+    {
+      "rolle": "Pecker, Angestellter",
+      "sprecher": "Lutz Büschken"
+    },
+    {
+      "rolle": "Axel",
+      "sprecher": "Tobias Pauls"
+    },
+    {
+      "rolle": "Lys",
+      "sprecher": "Kerstin Draeger"
+    },
+    {
+      "rolle": "Mrs. Bloomingdale",
+      "sprecher": "Eva Zlonitzky"
+    },
+    {
+      "rolle": "Stella",
+      "sprecher": "Rebecca Völz"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/058/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/058/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/058/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/058/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/1e/e8/56/1ee856ec-b33b-7b5e-ce59-f55ee0741436/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115045321if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/03/52/8a/0743211851220.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_058.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-verruckte-maler",
+    "appleMusic": "https://music.apple.com/de/album/1110322633",
+    "spotify": "https://open.spotify.com/intl-de/album/6DWykdlgf60Mq02hPAGYVD",
+    "bookbeat": "https://www.bookbeat.com/de/book/534621",
+    "amazonMusic": "https://music.amazon.de/albums/B01F441NWK",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4WV",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_Wkuvj6nRlNx",
+    "deezer": "https://www.deezer.com/de/album/13316857"
+  },
+  "ids": {
+    "dreimetadaten": 58,
+    "appleMusic": "1110322633",
+    "spotify": "6DWykdlgf60Mq02hPAGYVD",
+    "bookbeat": "534621",
+    "amazonMusic": "B01F441NWK",
+    "amazon": "B00005Q4WV",
+    "youTubeMusic": "MPREb_Wkuvj6nRlNx",
+    "deezer": "13316857"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der Kamelhaarmann tritt auf",
+          "start": 0,
+          "end": 448067
+        },
+        {
+          "titel": "Bobs Alleingang",
+          "start": 448067,
+          "end": 739453
+        },
+        {
+          "titel": "Ein Fiesling am Telefon",
+          "start": 739453,
+          "end": 1062853
+        },
+        {
+          "titel": "Onkel Titus' großer Auftritt",
+          "start": 1062853,
+          "end": 1359627
+        },
+        {
+          "titel": "Ein Engel mit Revolver",
+          "start": 1359627,
+          "end": 1663560
+        },
+        {
+          "titel": "Die Dinge kommen ins Rollen",
+          "start": 1663560,
+          "end": 2106773
+        },
+        {
+          "titel": "Familienkrieg",
+          "start": 2106773,
+          "end": 2379027
+        },
+        {
+          "titel": "Das Geheimnis des gelben Gemäldes",
+          "start": 2379027,
+          "end": 2711893
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/058/rip_log.txt"
+    }
+  ]
+}

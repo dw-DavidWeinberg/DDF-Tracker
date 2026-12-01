@@ -1,0 +1,211 @@
+{
+  "nummer": 117,
+  "titel": "Der finstere Rivale",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Mitten in der Nacht wird von einem Unbekannten ein geheimnisvoller Koffer über den Zaun des Schrottplatzes geworfen. Justus, Peter und Bob trauen ihren Augen kaum, als sie feststellen, was das Fundstück enthält. Wer hat den Koffer über den Zaun geworfen? Und warum? Für wen war er eigentlich bestimmt? Die drei ??? stürzen sich in die Ermittlungen. Doch erst als auf dem Schrottplatz ein Feuer ausbricht, realisieren die Detektive, dass sie in großer Gefahr schweben …",
+  "beschreibung": "Mitten in der Nacht wird von einem Unbekannten ein geheimnisvoller Koffer über den Zaun des Schrottplatzes geworfen. Justus, Peter und Bob trauen ihren Augen kaum, als sie feststellen, was das Fundstück enthält. Wer hat den Koffer über den Zaun geworfen? Und warum? Für wen war er eigentlich bestimmt? Die drei ??? stürzen sich in die Ermittlungen. Doch erst als auf dem Schrottplatz ein Feuer ausbricht, realisieren die Detektive, dass sie in großer Gefahr schweben …",
+  "veröffentlichungsdatum": "2004-09-06",
+  "gesamtdauer": 3640027,
+  "kapitel": [
+    {
+      "titel": "Kommt ein Koffer geflogen …",
+      "start": 0,
+      "end": 632720
+    },
+    {
+      "titel": "Feuer!",
+      "start": 632720,
+      "end": 836907
+    },
+    {
+      "titel": "Hinterher!",
+      "start": 836907,
+      "end": 1171240
+    },
+    {
+      "titel": "Kontrolle ist besser",
+      "start": 1171240,
+      "end": 1756587
+    },
+    {
+      "titel": "Der Pakt",
+      "start": 1756587,
+      "end": 2356800
+    },
+    {
+      "titel": "Operation Geldkoffer",
+      "start": 2356800,
+      "end": 2508120
+    },
+    {
+      "titel": "Reisepläne",
+      "start": 2508120,
+      "end": 2601440
+    },
+    {
+      "titel": "In der Klemme",
+      "start": 2601440,
+      "end": 3065427
+    },
+    {
+      "titel": "Verschwunden",
+      "start": 3065427,
+      "end": 3196347
+    },
+    {
+      "titel": "Falschgeld",
+      "start": 3196347,
+      "end": 3370160
+    },
+    {
+      "titel": "Ein ehrlicher Staatsbürger",
+      "start": 3370160,
+      "end": 3640027
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    },
+    {
+      "rolle": "Wagner",
+      "sprecher": "Jürgen Thormann"
+    },
+    {
+      "rolle": "Beaumont",
+      "sprecher": "Douglas Welbat"
+    },
+    {
+      "rolle": "Calhoon",
+      "sprecher": "Bernd Stephan"
+    },
+    {
+      "rolle": "Mike",
+      "sprecher": "Arndt Schmöle"
+    },
+    {
+      "rolle": "Zia",
+      "sprecher": "Brigitte Böttrich"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/117/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/117/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/117/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/117/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/a7/8d/f7/a78df76d-dea3-81fe-a2c0-e8dc753f10ef/source",
+    "cover_kosmos": "http://web.archive.org/web/20220106180902if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/51/9b/21/0743219911728.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_117.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/der-finstere-rivale",
+    "appleMusic": "https://music.apple.com/de/album/1144029626",
+    "spotify": "https://open.spotify.com/intl-de/album/3rxr4SLE2EG0EAlpSeI99o",
+    "bookbeat": "https://www.bookbeat.com/de/book/534746",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ54ZPC",
+    "amazon": "https://www.amazon.de/gp/product/B0002V1YLQ",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_somoWcJ0a1g",
+    "deezer": "https://www.deezer.com/de/album/13953882"
+  },
+  "ids": {
+    "dreimetadaten": 120,
+    "appleMusic": "1144029626",
+    "spotify": "3rxr4SLE2EG0EAlpSeI99o",
+    "bookbeat": "534746",
+    "amazonMusic": "B01HQ54ZPC",
+    "amazon": "B0002V1YLQ",
+    "youTubeMusic": "MPREb_somoWcJ0a1g",
+    "deezer": "13953882"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Kommt ein Koffer geflogen …",
+          "start": 0,
+          "end": 632720
+        },
+        {
+          "titel": "Feuer!",
+          "start": 632720,
+          "end": 836907
+        },
+        {
+          "titel": "Hinterher!",
+          "start": 836907,
+          "end": 1171240
+        },
+        {
+          "titel": "Kontrolle ist besser",
+          "start": 1171240,
+          "end": 1756587
+        },
+        {
+          "titel": "Der Pakt",
+          "start": 1756587,
+          "end": 2356800
+        },
+        {
+          "titel": "Operation Geldkoffer",
+          "start": 2356800,
+          "end": 2508120
+        },
+        {
+          "titel": "Reisepläne",
+          "start": 2508120,
+          "end": 2601440
+        },
+        {
+          "titel": "In der Klemme",
+          "start": 2601440,
+          "end": 3065427
+        },
+        {
+          "titel": "Verschwunden",
+          "start": 3065427,
+          "end": 3196347
+        },
+        {
+          "titel": "Falschgeld",
+          "start": 3196347,
+          "end": 3370160
+        },
+        {
+          "titel": "Ein ehrlicher Staatsbürger",
+          "start": 3370160,
+          "end": 3640027
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/117/rip_log.txt"
+    }
+  ]
+}

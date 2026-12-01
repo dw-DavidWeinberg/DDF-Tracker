@@ -1,0 +1,184 @@
+{
+  "nummer": 55,
+  "titel": "Gekaufte Spieler",
+  "autor": "Megan & H. William Stine",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Kaum zu fassen! Trainer Duggan bietet Peter das begehrte Stipendium am Shoremont College an. Die einzige Bedingung: Er soll in der dortigen Basketball-Mannschaft mitspielen. Das ist die Chance für den begeisterten Sportler. Wenig später findet er einen dicken Briefumschlag mit Hundert-Dollar-Scheinen in seinem Auto. Wie sich herausstellt, ist Peter nicht der einzige, der Bestechungsgelder erhält. Was steckt dahinter? Um den Skandal der gekauften Spieler aufzudecken, wird Justus sogar zum Papagei.",
+  "beschreibung": "Kaum zu fassen! Trainer Duggan bietet Peter das begehrte Stipendium am Shoremont College an. Die einzige Bedingung: Er soll in der dortigen Basketball-Mannschaft mitspielen. Das ist die Chance für den begeisterten Sportler. Wenig später findet er einen dicken Briefumschlag mit Hundert-Dollar-Scheinen in seinem Auto. Wie sich herausstellt, ist Peter nicht der einzige, der Bestechungsgelder erhält. Was steckt dahinter? Um den Skandal der gekauften Spieler aufzudecken, wird Justus sogar zum Papagei.",
+  "veröffentlichungsdatum": "1992-02-18",
+  "gesamtdauer": 3056533,
+  "kapitel": [
+    {
+      "titel": "Durch die Hintertür",
+      "start": 0,
+      "end": 484507
+    },
+    {
+      "titel": "Ganz cool",
+      "start": 484507,
+      "end": 903667
+    },
+    {
+      "titel": "Ein Haufen Geld",
+      "start": 903667,
+      "end": 1198307
+    },
+    {
+      "titel": "Eine Bombenparty",
+      "start": 1198307,
+      "end": 1812520
+    },
+    {
+      "titel": "Verhörmethoden",
+      "start": 1812520,
+      "end": 2218707
+    },
+    {
+      "titel": "Die Falle",
+      "start": 2218707,
+      "end": 2530613
+    },
+    {
+      "titel": "Volltreffer",
+      "start": 2530613,
+      "end": 2795867
+    },
+    {
+      "titel": "VIP",
+      "start": 2795867,
+      "end": 3056533
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Wolfgang Draeger"
+    },
+    {
+      "rolle": "Kelly",
+      "sprecher": "Juliane Szalay"
+    },
+    {
+      "rolle": "Trainer Tong",
+      "sprecher": "Michael Harck"
+    },
+    {
+      "rolle": "Trainer Duggan",
+      "sprecher": "Douglas Welbat"
+    },
+    {
+      "rolle": "Präsident Harper",
+      "sprecher": "Eric Vaessen"
+    },
+    {
+      "rolle": "Jerri",
+      "sprecher": "Samira Chanfir"
+    },
+    {
+      "rolle": "Nora",
+      "sprecher": "Ann Montenbruck"
+    },
+    {
+      "rolle": "Cory",
+      "sprecher": "Ben Tappé"
+    },
+    {
+      "rolle": "Norman",
+      "sprecher": "Henry König"
+    },
+    {
+      "rolle": "Powers",
+      "sprecher": "Hans Clarin"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/055/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/055/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/055/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/055/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/52/03/bf/5203bf9b-f1a0-b8d5-94ab-4ba2df90c4b0/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111023028if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/33/69/b0/0743213885520.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_055.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/gekaufte-spieler",
+    "appleMusic": "https://music.apple.com/de/album/1110318637",
+    "spotify": "https://open.spotify.com/intl-de/album/4oH2GUWlSSsSgVkxyPVHX1",
+    "bookbeat": "https://www.bookbeat.com/de/book/534672",
+    "amazonMusic": "https://music.amazon.de/albums/B01F440B8M",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4Z5",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_y28GSHgDDM7",
+    "deezer": "https://www.deezer.com/de/album/13263857"
+  },
+  "ids": {
+    "dreimetadaten": 55,
+    "appleMusic": "1110318637",
+    "spotify": "4oH2GUWlSSsSgVkxyPVHX1",
+    "bookbeat": "534672",
+    "amazonMusic": "B01F440B8M",
+    "amazon": "B00005Q4Z5",
+    "youTubeMusic": "MPREb_y28GSHgDDM7",
+    "deezer": "13263857"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Durch die Hintertür",
+          "start": 0,
+          "end": 484507
+        },
+        {
+          "titel": "Ganz cool",
+          "start": 484507,
+          "end": 903667
+        },
+        {
+          "titel": "Ein Haufen Geld",
+          "start": 903667,
+          "end": 1198307
+        },
+        {
+          "titel": "Eine Bombenparty",
+          "start": 1198307,
+          "end": 1812520
+        },
+        {
+          "titel": "Verhörmethoden",
+          "start": 1812520,
+          "end": 2218707
+        },
+        {
+          "titel": "Die Falle",
+          "start": 2218707,
+          "end": 2530613
+        },
+        {
+          "titel": "Volltreffer",
+          "start": 2530613,
+          "end": 2795867
+        },
+        {
+          "titel": "VIP",
+          "start": 2795867,
+          "end": 3056533
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/055/rip_log.txt"
+    }
+  ]
+}

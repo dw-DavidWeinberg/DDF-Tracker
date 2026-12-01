@@ -1,0 +1,230 @@
+{
+  "nummer": 153,
+  "titel": "und das Fußballphantom",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Das Fußballstadion brodelt. Die \"Los Angeles Hawks\" spielen gegen die \"Philadelphia Tornados\" um den amerikanischen Highschool-Meisterschaftstitel. Peter gerät durch eine Fehlvermittlung zufällig in ein fremdes Handygespräch. Was er mithört, lässt ihm das Blut in den Adern gefrieren. Unversehens müssen die drei ??? einem gefährlichen Erpresser das Handwerk legen. Werden sie die seltsamen Rätsel des Fußballphantoms lösen können? Sie müssen. Das Leben eines Menschen draußen auf dem Spielfeld hängt davon ab.",
+  "beschreibung": "Das Fußballstadion brodelt. Die \"Los Angeles Hawks\" spielen gegen die \"Philadelphia Tornados\" um den amerikanischen Highschool-Meisterschaftstitel. Peter gerät durch eine Fehlvermittlung zufällig in ein fremdes Handygespräch. Was er mithört, lässt ihm das Blut in den Adern gefrieren. Unversehens müssen die drei ??? einem gefährlichen Erpresser das Handwerk legen. Werden sie die seltsamen Rätsel des Fußballphantoms lösen können? Sie müssen. Das Leben eines Menschen draußen auf dem Spielfeld hängt davon ab.",
+  "veröffentlichungsdatum": "2012-04-13",
+  "gesamtdauer": 3243960,
+  "kapitel": [
+    {
+      "titel": "Konferenzschaltung",
+      "start": 0,
+      "end": 431987
+    },
+    {
+      "titel": "Pseudonyme",
+      "start": 431987,
+      "end": 692773
+    },
+    {
+      "titel": "Schlechter Empfang",
+      "start": 692773,
+      "end": 979827
+    },
+    {
+      "titel": "Genie-Streich",
+      "start": 979827,
+      "end": 1301000
+    },
+    {
+      "titel": "Neues Rätsel",
+      "start": 1301000,
+      "end": 1477173
+    },
+    {
+      "titel": "Homepage",
+      "start": 1477173,
+      "end": 1748720
+    },
+    {
+      "titel": "50.000",
+      "start": 1748720,
+      "end": 1934987
+    },
+    {
+      "titel": "Störung",
+      "start": 1934987,
+      "end": 2136827
+    },
+    {
+      "titel": "Schuss",
+      "start": 2136827,
+      "end": 2471973
+    },
+    {
+      "titel": "Griechische Tragödie",
+      "start": 2471973,
+      "end": 2858640
+    },
+    {
+      "titel": "Kalte Dusche",
+      "start": 2858640,
+      "end": 3243960
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Sean O'Donnell",
+      "sprecher": "Till Demtrøder"
+    },
+    {
+      "rolle": "Alexander Chilton",
+      "sprecher": "Rüdiger Schulzki"
+    },
+    {
+      "rolle": "Mann im Stadion",
+      "sprecher": "Eric Förster"
+    },
+    {
+      "rolle": "Ordner",
+      "sprecher": "Matthias Treder"
+    },
+    {
+      "rolle": "Frau im Police Department",
+      "sprecher": "Corinna Wodrich"
+    },
+    {
+      "rolle": "Mrs. Gardiner",
+      "sprecher": "Elisa Linnemann"
+    },
+    {
+      "rolle": "Sekretärin",
+      "sprecher": "Susan Jarling"
+    },
+    {
+      "rolle": "Inspektor Craig",
+      "sprecher": "Gustav-Adolph Artz"
+    },
+    {
+      "rolle": "Tom Chilton",
+      "sprecher": "Christopher Arndt"
+    },
+    {
+      "rolle": "Junger Mann auf der Pier",
+      "sprecher": "Christian Senger"
+    },
+    {
+      "rolle": "Junge im Stadion",
+      "sprecher": "Johann Gutjahr"
+    },
+    {
+      "rolle": "Live-Kommentator",
+      "sprecher": "Ulrich Potofski"
+    },
+    {
+      "rolle": "Ansager",
+      "sprecher": "Frank Wintjen"
+    },
+    {
+      "rolle": "Frau auf dem Pier",
+      "sprecher": "Katinka Körting"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/153/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/153/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/153/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/153/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/47/de/60/47de6085-acdd-0cf4-2459-4aef848fdbc5/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115045250if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/06/2e/16/0886979232327.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_153.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-fussballphantom",
+    "appleMusic": "https://music.apple.com/de/album/1149006848",
+    "spotify": "https://open.spotify.com/intl-de/album/7nxSEeJiQwI34VwnWT83C9",
+    "bookbeat": "https://www.bookbeat.com/de/book/534755",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ4Y45Y",
+    "amazon": "https://www.amazon.de/gp/product/B006ZJJ7T0",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_YxJwgUP4OyV",
+    "deezer": "https://www.deezer.com/de/album/14350081"
+  },
+  "ids": {
+    "dreimetadaten": 181,
+    "appleMusic": "1149006848",
+    "spotify": "7nxSEeJiQwI34VwnWT83C9",
+    "bookbeat": "534755",
+    "amazonMusic": "B01HQ4Y45Y",
+    "amazon": "B006ZJJ7T0",
+    "youTubeMusic": "MPREb_YxJwgUP4OyV",
+    "deezer": "14350081"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Konferenzschaltung",
+          "start": 0,
+          "end": 431987
+        },
+        {
+          "titel": "Pseudonyme",
+          "start": 431987,
+          "end": 692773
+        },
+        {
+          "titel": "Schlechter Empfang",
+          "start": 692773,
+          "end": 979827
+        },
+        {
+          "titel": "Genie-Streich",
+          "start": 979827,
+          "end": 1301000
+        },
+        {
+          "titel": "Neues Rätsel",
+          "start": 1301000,
+          "end": 1477173
+        },
+        {
+          "titel": "Homepage",
+          "start": 1477173,
+          "end": 1748720
+        },
+        {
+          "titel": "50.000",
+          "start": 1748720,
+          "end": 1934987
+        },
+        {
+          "titel": "Störung",
+          "start": 1934987,
+          "end": 2136827
+        },
+        {
+          "titel": "Schuss",
+          "start": 2136827,
+          "end": 2471973
+        },
+        {
+          "titel": "Griechische Tragödie",
+          "start": 2471973,
+          "end": 2858640
+        },
+        {
+          "titel": "Kalte Dusche",
+          "start": 2858640,
+          "end": 3243960
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/153/rip_log.txt"
+    }
+  ]
+}

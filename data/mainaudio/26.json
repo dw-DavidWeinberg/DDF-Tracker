@@ -1,0 +1,175 @@
+{
+  "nummer": 26,
+  "titel": "und die Silbermine",
+  "autor": "M. V. Carey",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Allie Jamison kann die drei ??? schon manchmal aufregen, starrköpfig und voreingenommen, wie sie ist! Oder sollte sie etwa recht haben mit ihrer Vermutung, dass bei Wesley Thurgood, dem neuen Nachbarn ihres Onkels, etwas nicht stimmt?\nEigentlich wollten die drei ??? während der Sommerferien nur Allies Onkel beim Bäumeschneiden helfen. Aber je mehr merkwürdige Dinge geschehen, desto spannender und gefährlicher wird es auch für unsere Freunde. Ist es nicht seltsam, dass der steinreiche Thurgood ausgerechnet die alte, verlassene Silbermine gekauft hat, die berüchtigte \"Todesfalle\"? Und warum wird er gleich so zornig, als Allie versucht, das Bergwerk zu erforschen? Ahnt er vielleicht etwas von dem schaurigen Fund, den die drei ??? und Allie dort machen werden?",
+  "beschreibung": "Allie Jamison kann die drei ??? schon manchmal aufregen, starrköpfig und voreingenommen, wie sie ist! Oder sollte sie etwa recht haben mit ihrer Vermutung, dass bei Wesley Thurgood, dem neuen Nachbarn ihres Onkels, etwas nicht stimmt?\nEigentlich wollten die drei ??? während der Sommerferien nur Allies Onkel beim Bäumeschneiden helfen. Aber je mehr merkwürdige Dinge geschehen, desto spannender und gefährlicher wird es auch für unsere Freunde. Ist es nicht seltsam, dass der steinreiche Thurgood ausgerechnet die alte, verlassene Silbermine gekauft hat, die berüchtigte \"Todesfalle\"? Und warum wird er gleich so zornig, als Allie versucht, das Bergwerk zu erforschen? Ahnt er vielleicht etwas von dem schaurigen Fund, den die drei ??? und Allie dort machen werden?",
+  "veröffentlichungsdatum": "1981-10-20",
+  "gesamtdauer": 2628080,
+  "kapitel": [
+    {
+      "titel": "Die Einladung",
+      "start": 0,
+      "end": 317267
+    },
+    {
+      "titel": "Schüsse im Dunkeln",
+      "start": 317267,
+      "end": 695920
+    },
+    {
+      "titel": "Die Todesfalle!",
+      "start": 695920,
+      "end": 1133680
+    },
+    {
+      "titel": "Da schleicht einer durch die Nacht",
+      "start": 1133680,
+      "end": 1310427
+    },
+    {
+      "titel": "Glimmer oder Gold?",
+      "start": 1310427,
+      "end": 1531093
+    },
+    {
+      "titel": "Mundraub",
+      "start": 1531093,
+      "end": 1795573
+    },
+    {
+      "titel": "Der Wachhund, der nicht bellte",
+      "start": 1795573,
+      "end": 2214640
+    },
+    {
+      "titel": "Wo ist die Beute?",
+      "start": 2214640,
+      "end": 2628080
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Allie Jamison",
+      "sprecher": "Katrin Fröhlich"
+    },
+    {
+      "rolle": "Harrison Osborne",
+      "sprecher": "Franz-Josef Steffens"
+    },
+    {
+      "rolle": "Thurgood",
+      "sprecher": "Jürgen Thormann"
+    },
+    {
+      "rolle": "Sheriff",
+      "sprecher": "Gottfried Kramer"
+    },
+    {
+      "rolle": "Mrs. Macomber",
+      "sprecher": "Gisela Trowe"
+    },
+    {
+      "rolle": "Atkinson",
+      "sprecher": "Klaus Stieringer"
+    },
+    {
+      "rolle": "Manny",
+      "sprecher": "Lothar Grützner"
+    },
+    {
+      "rolle": "Gasper",
+      "sprecher": "Rolf Mamero"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/026/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/026/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/026/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/026/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/7a/bd/28/7abd289d-5bdf-7801-c118-0411b9e0a3a3/source",
+    "cover_kosmos": "http://web.archive.org/web/20220123153411if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/d6/3c/62/0743213882628.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_026.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-silbermine",
+    "appleMusic": "https://music.apple.com/de/album/1092541382",
+    "spotify": "https://open.spotify.com/intl-de/album/2NSreywe8UbWo7BJVY3Spk",
+    "bookbeat": "https://www.bookbeat.com/de/book/534648",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1DECG",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XT",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_CRW9L6JmCS4",
+    "deezer": "https://www.deezer.com/de/album/12985260"
+  },
+  "ids": {
+    "dreimetadaten": 26,
+    "appleMusic": "1092541382",
+    "spotify": "2NSreywe8UbWo7BJVY3Spk",
+    "bookbeat": "534648",
+    "amazonMusic": "B01CV1DECG",
+    "amazon": "B00005Q4XT",
+    "youTubeMusic": "MPREb_CRW9L6JmCS4",
+    "deezer": "12985260"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Die Einladung",
+          "start": 0,
+          "end": 317267
+        },
+        {
+          "titel": "Schüsse im Dunkeln",
+          "start": 317267,
+          "end": 695920
+        },
+        {
+          "titel": "Die Todesfalle!",
+          "start": 695920,
+          "end": 1133680
+        },
+        {
+          "titel": "Da schleicht einer durch die Nacht",
+          "start": 1133680,
+          "end": 1310427
+        },
+        {
+          "titel": "Glimmer oder Gold?",
+          "start": 1310427,
+          "end": 1531093
+        },
+        {
+          "titel": "Mundraub",
+          "start": 1531093,
+          "end": 1795573
+        },
+        {
+          "titel": "Der Wachhund, der nicht bellte",
+          "start": 1795573,
+          "end": 2214640
+        },
+        {
+          "titel": "Wo ist die Beute?",
+          "start": 2214640,
+          "end": 2628080
+        }
+      ]
+    }
+  ]
+}

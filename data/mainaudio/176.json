@@ -1,0 +1,220 @@
+{
+  "nummer": 176,
+  "titel": "und der gestohlene Sieg",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Zwei Tore liegen das Frauenteam der LA Strikers zurück – zehn Minuten vor Abpfiff. Nicht nur die drei ??? glauben das Fußballspiel gegen die haushoch überlegenen Rochester Ravens sei schon entschieden. Doch plötzlich wendet sich das Blatt und die Strikers nehmen den Pokal mit nach Hause! Ein zweifelhafter Sieg, finden auch die drei Detektive. War Bestechung im Spiel? Anpfiff für die Ermittlungen! Diese bringen Justus, Peter und Bob auf die Spur eines skrupellosen Erpressers …",
+  "beschreibung": "Zwei Tore liegen das Frauenteam der LA Strikers zurück – zehn Minuten vor Abpfiff. Nicht nur die drei ??? glauben das Fußballspiel gegen die haushoch überlegenen Rochester Ravens sei schon entschieden. Doch plötzlich wendet sich das Blatt und die Strikers nehmen den Pokal mit nach Hause! Ein zweifelhafter Sieg, finden auch die drei Detektive. War Bestechung im Spiel? Anpfiff für die Ermittlungen! Diese bringen Justus, Peter und Bob auf die Spur eines skrupellosen Erpressers …",
+  "veröffentlichungsdatum": "2015-07-10",
+  "gesamtdauer": 4064107,
+  "kapitel": [
+    {
+      "titel": "Ein dämlicher Löwe",
+      "start": 0,
+      "end": 221627
+    },
+    {
+      "titel": "Bluthunde",
+      "start": 221627,
+      "end": 395427
+    },
+    {
+      "titel": "Lieblingsbär",
+      "start": 395427,
+      "end": 697280
+    },
+    {
+      "titel": "Dünne Faktenlage",
+      "start": 697280,
+      "end": 832547
+    },
+    {
+      "titel": "Adlernase",
+      "start": 832547,
+      "end": 1126760
+    },
+    {
+      "titel": "Geflügelte Affen",
+      "start": 1126760,
+      "end": 1610533
+    },
+    {
+      "titel": "Grinsekatze",
+      "start": 1610533,
+      "end": 2300720
+    },
+    {
+      "titel": "Zwinkernde Augen",
+      "start": 2300720,
+      "end": 2541453
+    },
+    {
+      "titel": "Der böse Wolf",
+      "start": 2541453,
+      "end": 2851093
+    },
+    {
+      "titel": "Bienenzimmer",
+      "start": 2851093,
+      "end": 3612187
+    },
+    {
+      "titel": "Kein Papagei, sondern …?",
+      "start": 3612187,
+      "end": 3882627
+    },
+    {
+      "titel": "Und was es sonst noch so im Zoo gibt",
+      "start": 3882627,
+      "end": 4064107
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Sidney",
+      "sprecher": "Dorothee Sturz"
+    },
+    {
+      "rolle": "Tiffany",
+      "sprecher": "Maureen Havlena"
+    },
+    {
+      "rolle": "Salma Hutchinson",
+      "sprecher": "Tina Eschmann"
+    },
+    {
+      "rolle": "Trevor Pomery",
+      "sprecher": "Ben Hecker"
+    },
+    {
+      "rolle": "Beatrice",
+      "sprecher": "Ursula Sieg"
+    },
+    {
+      "rolle": "Claire",
+      "sprecher": "Karin Eckhold"
+    },
+    {
+      "rolle": "Pflegerin",
+      "sprecher": "Susanne Wulkow"
+    },
+    {
+      "rolle": "Roger Wolf",
+      "sprecher": "Stephan Schad"
+    },
+    {
+      "rolle": "Menge Fußballstadion",
+      "sprecher": "Die Gäste der Record-Release-Party am 22.02.2015 in Dortmund. (Wir danken euch für's Mitmachen!)"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/176/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/176/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/176/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/176/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music122/v4/3d/a3/6f/3da36fd6-b627-8563-9b74-27376e5994ff/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111022948if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/0c/ec/90/0888430093423.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/5449624_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-gestohlene-sieg",
+    "appleMusic": "https://music.apple.com/de/album/1149349243",
+    "spotify": "https://open.spotify.com/intl-de/album/4qbxSVpr3NxRjdIVC411ue",
+    "bookbeat": "https://www.bookbeat.com/de/book/534884",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGVAAY",
+    "amazon": "https://www.amazon.de/gp/product/B00WNJ0Y9S",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_eFXsrU1WF3r",
+    "deezer": "https://www.deezer.com/de/album/14649908"
+  },
+  "ids": {
+    "dreimetadaten": 229,
+    "appleMusic": "1149349243",
+    "spotify": "4qbxSVpr3NxRjdIVC411ue",
+    "bookbeat": "534884",
+    "amazonMusic": "B01HQGVAAY",
+    "amazon": "B00WNJ0Y9S",
+    "youTubeMusic": "MPREb_eFXsrU1WF3r",
+    "deezer": "14649908"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein dämlicher Löwe",
+          "start": 0,
+          "end": 221627
+        },
+        {
+          "titel": "Bluthunde",
+          "start": 221627,
+          "end": 395427
+        },
+        {
+          "titel": "Lieblingsbär",
+          "start": 395427,
+          "end": 697280
+        },
+        {
+          "titel": "Dünne Faktenlage",
+          "start": 697280,
+          "end": 832547
+        },
+        {
+          "titel": "Adlernase",
+          "start": 832547,
+          "end": 1126760
+        },
+        {
+          "titel": "Geflügelte Affen",
+          "start": 1126760,
+          "end": 1610533
+        },
+        {
+          "titel": "Grinsekatze",
+          "start": 1610533,
+          "end": 2300720
+        },
+        {
+          "titel": "Zwinkernde Augen",
+          "start": 2300720,
+          "end": 2541453
+        },
+        {
+          "titel": "Der böse Wolf",
+          "start": 2541453,
+          "end": 2851093
+        },
+        {
+          "titel": "Bienenzimmer",
+          "start": 2851093,
+          "end": 3612187
+        },
+        {
+          "titel": "Kein Papagei, sondern …?",
+          "start": 3612187,
+          "end": 3882627
+        },
+        {
+          "titel": "Und was es sonst noch so im Zoo gibt",
+          "start": 3882627,
+          "end": 4064107
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/176/rip_log.txt"
+    }
+  ]
+}

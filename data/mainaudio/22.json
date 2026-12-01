@@ -1,0 +1,194 @@
+{
+  "nummer": 22,
+  "titel": "und der verschwundene Schatz",
+  "autor": "Robert Arthur",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Gerade als Justus, Peter und Bob eine Ausstellung japanischer Kunstschätze besuchen, wird dort ein besonders wertvoller juwelenbesetzter Gürtel gestohlen. Zu dumm, dass der japanische Sicherheitsbeamte die drei jungen Detektive nicht bei der Aufklärung des dreisten Diebstahls helfen lassen will! Aber dafür gibt es einen neuen, ziemlich mysteriösen Fall für sie: Eine alte Dame wird angeblich Tag und Nacht von kleinen \"Gnomen\" belästigt. Versteht sich, dass die drei ??? nicht an Gnomen glauben – aber was sind es dann für merkwürdige kleine Gestalten, die sie mit eigenen Augen beobachten?\nWährend sie noch rätseln, sitzen sie plötzlich in der Falle und werden ohnmächtige Zeugen eines raffinierten Bankraubes …",
+  "beschreibung": "Gerade als Justus, Peter und Bob eine Ausstellung japanischer Kunstschätze besuchen, wird dort ein besonders wertvoller juwelenbesetzter Gürtel gestohlen. Zu dumm, dass der japanische Sicherheitsbeamte die drei jungen Detektive nicht bei der Aufklärung des dreisten Diebstahls helfen lassen will! Aber dafür gibt es einen neuen, ziemlich mysteriösen Fall für sie: Eine alte Dame wird angeblich Tag und Nacht von kleinen \"Gnomen\" belästigt. Versteht sich, dass die drei ??? nicht an Gnomen glauben – aber was sind es dann für merkwürdige kleine Gestalten, die sie mit eigenen Augen beobachten?\nWährend sie noch rätseln, sitzen sie plötzlich in der Falle und werden ohnmächtige Zeugen eines raffinierten Bankraubes …",
+  "veröffentlichungsdatum": "1981-05-13",
+  "gesamtdauer": 2635960,
+  "kapitel": [
+    {
+      "titel": "Aufregung im Museum",
+      "start": 0,
+      "end": 252413
+    },
+    {
+      "titel": "Spuk am Fenster",
+      "start": 252413,
+      "end": 562747
+    },
+    {
+      "titel": "Von Gnomen und Zwergen",
+      "start": 562747,
+      "end": 943533
+    },
+    {
+      "titel": "Ein unerwarteter Besuch",
+      "start": 943533,
+      "end": 1308347
+    },
+    {
+      "titel": "Ein finsterer Plan wird enthüllt",
+      "start": 1308347,
+      "end": 1615907
+    },
+    {
+      "titel": "Bob sucht seine Freunde",
+      "start": 1615907,
+      "end": 1922760
+    },
+    {
+      "titel": "Die Spur verliert sich",
+      "start": 1922760,
+      "end": 2286347
+    },
+    {
+      "titel": "Überraschungsangriff",
+      "start": 2286347,
+      "end": 2635960
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Rawley",
+      "sprecher": "Horst Stark"
+    },
+    {
+      "rolle": "Mr. Frank",
+      "sprecher": "Siegfried Wald"
+    },
+    {
+      "rolle": "Mr. Togati",
+      "sprecher": "Reiner Brönneke"
+    },
+    {
+      "rolle": "Taro",
+      "sprecher": "Stefan Brönneke"
+    },
+    {
+      "rolle": "Patrick",
+      "sprecher": "Wolfgang Kubach"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Miss Agawam",
+      "sprecher": "Ursula Vogel"
+    },
+    {
+      "rolle": "Jordan",
+      "sprecher": "Franz-Josef Steffens",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Chuck",
+      "sprecher": "Wolfgang Kaven",
+      "pseudonym": "Roland Fabricius"
+    },
+    {
+      "rolle": "Liliputaner",
+      "sprecher": "Joachim Wolff",
+      "pseudonym": "Erich Büttner"
+    },
+    {
+      "rolle": "Wachmann im Museum",
+      "sprecher": "Gottfried Kramer"
+    },
+    {
+      "rolle": "Hafenpolizist",
+      "sprecher": "Peter Kirchberger"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/022/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/022/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/022/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/022/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/3b/78/bd/3b78bd6b-42d9-ce61-5d48-51cd97dc1481/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115152724if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/2b/74/1b/0743213882222.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_022.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-verschwundene-schatz",
+    "appleMusic": "https://music.apple.com/de/album/1092530263",
+    "spotify": "https://open.spotify.com/intl-de/album/7i50aK2wKvszWNnay4DtxP",
+    "bookbeat": "https://www.bookbeat.com/de/book/534552",
+    "amazonMusic": "https://music.amazon.de/albums/B01CUS2X6I",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XO",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_7tMvVQ1Hp5e",
+    "deezer": "https://www.deezer.com/de/album/12926342"
+  },
+  "ids": {
+    "dreimetadaten": 22,
+    "appleMusic": "1092530263",
+    "spotify": "7i50aK2wKvszWNnay4DtxP",
+    "bookbeat": "534552",
+    "amazonMusic": "B01CUS2X6I",
+    "amazon": "B00005Q4XO",
+    "youTubeMusic": "MPREb_7tMvVQ1Hp5e",
+    "deezer": "12926342"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Aufregung im Museum",
+          "start": 0,
+          "end": 252413
+        },
+        {
+          "titel": "Spuk am Fenster",
+          "start": 252413,
+          "end": 562747
+        },
+        {
+          "titel": "Von Gnomen und Zwergen",
+          "start": 562747,
+          "end": 943533
+        },
+        {
+          "titel": "Ein unerwarteter Besuch",
+          "start": 943533,
+          "end": 1308347
+        },
+        {
+          "titel": "Ein finsterer Plan wird enthüllt",
+          "start": 1308347,
+          "end": 1615907
+        },
+        {
+          "titel": "Bob sucht seine Freunde",
+          "start": 1615907,
+          "end": 1922760
+        },
+        {
+          "titel": "Die Spur verliert sich",
+          "start": 1922760,
+          "end": 2286347
+        },
+        {
+          "titel": "Überraschungsangriff",
+          "start": 2286347,
+          "end": 2635960
+        }
+      ]
+    }
+  ]
+}

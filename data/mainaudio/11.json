@@ -1,0 +1,164 @@
+{
+  "nummer": 11,
+  "titel": "und das Gespensterschloss",
+  "autor": "Robert Arthur",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Die drei ???, hinter denen sich die jungen Detektive Justus, Peter und Bob verbergen, helfen unwahrscheinliche Ereignisse zu klären. Wer könnte ein Interesse daran haben, den Spuk im Schloss zu veranstalten?\nWer möchte unbedingt Besucher vom Schloss fernhalten? Zusammen mit seinen Freunden versucht Justus dem Geheimnis auf die Spur zu kommen. Werden sie es schaffen, sich als jüngste Detektei ihre Sporen zu verdienen? Wird es ihnen gelingen, das Geheimnis des Gespensterschlosses aufzuklären?",
+  "beschreibung": "Die drei ???, hinter denen sich die jungen Detektive Justus, Peter und Bob verbergen, helfen unwahrscheinliche Ereignisse zu klären. Wer könnte ein Interesse daran haben, den Spuk im Schloss zu veranstalten?\nWer möchte unbedingt Besucher vom Schloss fernhalten? Zusammen mit seinen Freunden versucht Justus dem Geheimnis auf die Spur zu kommen. Werden sie es schaffen, sich als jüngste Detektei ihre Sporen zu verdienen? Wird es ihnen gelingen, das Geheimnis des Gespensterschlosses aufzuklären?",
+  "veröffentlichungsdatum": "1980-03-02",
+  "gesamtdauer": 2894907,
+  "kapitel": [
+    {
+      "titel": "Man spricht vom Gespensterschloss",
+      "start": 0,
+      "end": 305493
+    },
+    {
+      "titel": "Echo aus dem Jenseits",
+      "start": 305493,
+      "end": 666893
+    },
+    {
+      "titel": "In der Falle!",
+      "start": 666893,
+      "end": 1071107
+    },
+    {
+      "titel": "Der Mann mit der Narbe",
+      "start": 1071107,
+      "end": 1449360
+    },
+    {
+      "titel": "Die Warnung der Zigeunerin",
+      "start": 1449360,
+      "end": 1776747
+    },
+    {
+      "titel": "Das blaue Phantom",
+      "start": 1776747,
+      "end": 2224040
+    },
+    {
+      "titel": "Im Verlies",
+      "start": 2224040,
+      "end": 2548187
+    },
+    {
+      "titel": "Interview mit einem Gespenst",
+      "start": 2548187,
+      "end": 2894907
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Stephen Terrill",
+      "sprecher": "Wolf Rahtjen"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Mr. Grant",
+      "sprecher": "Horst Breiter"
+    },
+    {
+      "rolle": "Morton",
+      "sprecher": "Andreas von der Meden"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/011/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/011/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/011/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/011/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/cd/c3/65/cdc36537-ec11-9175-81ba-869e45908266/source",
+    "cover_kosmos": "http://web.archive.org/web/20211227022658if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/f6/90/5e/0743213881126.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_011.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-gespensterschloss",
+    "appleMusic": "https://music.apple.com/de/album/1092535180",
+    "spotify": "https://open.spotify.com/intl-de/album/07EhJ6uxWcQQWKeXJ1e8Lb",
+    "bookbeat": "https://www.bookbeat.com/de/book/534599",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1BC6Q",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XB",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_qLEQBcswZYD",
+    "deezer": "https://www.deezer.com/de/album/12818214"
+  },
+  "ids": {
+    "dreimetadaten": 11,
+    "appleMusic": "1092535180",
+    "spotify": "07EhJ6uxWcQQWKeXJ1e8Lb",
+    "bookbeat": "534599",
+    "amazonMusic": "B01CV1BC6Q",
+    "amazon": "B00005Q4XB",
+    "youTubeMusic": "MPREb_qLEQBcswZYD",
+    "deezer": "12818214"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Man spricht vom Gespensterschloss",
+          "start": 0,
+          "end": 305493
+        },
+        {
+          "titel": "Echo aus dem Jenseits",
+          "start": 305493,
+          "end": 666893
+        },
+        {
+          "titel": "In der Falle!",
+          "start": 666893,
+          "end": 1071107
+        },
+        {
+          "titel": "Der Mann mit der Narbe",
+          "start": 1071107,
+          "end": 1449360
+        },
+        {
+          "titel": "Die Warnung der Zigeunerin",
+          "start": 1449360,
+          "end": 1776747
+        },
+        {
+          "titel": "Das blaue Phantom",
+          "start": 1776747,
+          "end": 2224040
+        },
+        {
+          "titel": "Im Verlies",
+          "start": 2224040,
+          "end": 2548187
+        },
+        {
+          "titel": "Interview mit einem Gespenst",
+          "start": 2548187,
+          "end": 2894907
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/011/rip_log.txt"
+    }
+  ]
+}

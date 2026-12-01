@@ -1,0 +1,175 @@
+{
+  "nummer": 37,
+  "titel": "und der heimliche Hehler",
+  "autor": "M. V. Carey",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Das Verschwinden des fünfjährigen Teddy bringt einige Ungereimtheiten mit sich: Welches Geheimnis birgt eine Zimmerflucht des seit Jahren geschlossenen Hotels \"Mermaid Inn\", in dem der Geist einer berühmten Schauspielerin umgehen soll? Wer macht sich an zahlreichen Kunstgegenständen zu schaffen? Die drei ??? setzen alles daran, den kleinen Jungen wieder zu finden, und dem heimlichen Hehler sein Handwerk zu legen.",
+  "beschreibung": "Das Verschwinden des fünfjährigen Teddy bringt einige Ungereimtheiten mit sich: Welches Geheimnis birgt eine Zimmerflucht des seit Jahren geschlossenen Hotels \"Mermaid Inn\", in dem der Geist einer berühmten Schauspielerin umgehen soll? Wer macht sich an zahlreichen Kunstgegenständen zu schaffen? Die drei ??? setzen alles daran, den kleinen Jungen wieder zu finden, und dem heimlichen Hehler sein Handwerk zu legen.",
+  "veröffentlichungsdatum": "1985-11-01",
+  "gesamtdauer": 3293027,
+  "kapitel": [
+    {
+      "titel": "Der kleine Ausreißer",
+      "start": 0,
+      "end": 548107
+    },
+    {
+      "titel": "Es kommt ganz schlimm!",
+      "start": 548107,
+      "end": 984133
+    },
+    {
+      "titel": "Böse Zungen",
+      "start": 984133,
+      "end": 1282507
+    },
+    {
+      "titel": "Ein Dieb geht baden",
+      "start": 1282507,
+      "end": 1615600
+    },
+    {
+      "titel": "Grauen unter Wasser!",
+      "start": 1615600,
+      "end": 2036120
+    },
+    {
+      "titel": "Antworten werfen neue Fragen auf",
+      "start": 2036120,
+      "end": 2404280
+    },
+    {
+      "titel": "Ein verborgener Schatz!",
+      "start": 2404280,
+      "end": 2763693
+    },
+    {
+      "titel": "Justus entwickelt eine Theorie",
+      "start": 2763693,
+      "end": 3293027
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Regina",
+      "sprecher": "Ursela Monn"
+    },
+    {
+      "rolle": "Teddy",
+      "sprecher": "Simon Jäger"
+    },
+    {
+      "rolle": "Mrs. Peabody",
+      "sprecher": "Gisela Trowe"
+    },
+    {
+      "rolle": "Burton",
+      "sprecher": "Günter Pfitzmann"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Günther Flesch"
+    },
+    {
+      "rolle": "Mooch",
+      "sprecher": "Joachim Richert"
+    },
+    {
+      "rolle": "Mr. Conine",
+      "sprecher": "Wolfgang Draeger"
+    },
+    {
+      "rolle": "Fergus",
+      "sprecher": "Günther Dockerill"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/037/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/037/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/037/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/037/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music18/v4/af/96/79/af967933-55d0-04c2-2c3d-9c7f7fb0ff8f/source",
+    "cover_kosmos": "http://web.archive.org/web/20220104131543if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/d3/d7/8a/0743213883724.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_037.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-heimliche-hehler",
+    "appleMusic": "https://music.apple.com/de/album/1092529767",
+    "spotify": "https://open.spotify.com/intl-de/album/6R4gnRHXKgw2cxneWgTiEL",
+    "bookbeat": "https://www.bookbeat.com/de/book/534566",
+    "amazonMusic": "https://music.amazon.de/albums/B01CURZX1G",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4Y6",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_C7XAzcd3232",
+    "deezer": "https://www.deezer.com/de/album/13086878"
+  },
+  "ids": {
+    "dreimetadaten": 37,
+    "appleMusic": "1092529767",
+    "spotify": "6R4gnRHXKgw2cxneWgTiEL",
+    "bookbeat": "534566",
+    "amazonMusic": "B01CURZX1G",
+    "amazon": "B00005Q4Y6",
+    "youTubeMusic": "MPREb_C7XAzcd3232",
+    "deezer": "13086878"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der kleine Ausreißer",
+          "start": 0,
+          "end": 548107
+        },
+        {
+          "titel": "Es kommt ganz schlimm!",
+          "start": 548107,
+          "end": 984133
+        },
+        {
+          "titel": "Böse Zungen",
+          "start": 984133,
+          "end": 1282507
+        },
+        {
+          "titel": "Ein Dieb geht baden",
+          "start": 1282507,
+          "end": 1615600
+        },
+        {
+          "titel": "Grauen unter Wasser!",
+          "start": 1615600,
+          "end": 2036120
+        },
+        {
+          "titel": "Antworten werfen neue Fragen auf",
+          "start": 2036120,
+          "end": 2404280
+        },
+        {
+          "titel": "Ein verborgener Schatz!",
+          "start": 2404280,
+          "end": 2763693
+        },
+        {
+          "titel": "Justus entwickelt eine Theorie",
+          "start": 2763693,
+          "end": 3293027
+        }
+      ]
+    }
+  ]
+}

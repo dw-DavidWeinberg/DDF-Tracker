@@ -1,0 +1,172 @@
+{
+  "nummer": 104,
+  "titel": "Gift per E-Mail",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Achtung Feuerquallen! – Beim Tauchen vor der Küste von Rocky Beach kann Mrs. Baker den giftigen Tieren in letzter Sekunde entkommen. Aber dann erscheinen die Quallen plötzlich per E-Mail auf Mrs. Bakers Computerbildschirm und bedrohen nicht nur ihre Dateien, sondern auch ihr Leben. Mit Hilfe von Tom Wood – einem Computerspezialisten – nehmen die drei ??? die Spur des anonymen Absenders auf. Wenn da nur nicht Dick Perry wäre, ein überheblicher Detektiv aus Santa Monica, der Justus, Peter und Bob die Ermittlungen mehr als schwer macht …",
+  "beschreibung": "Achtung Feuerquallen! – Beim Tauchen vor der Küste von Rocky Beach kann Mrs. Baker den giftigen Tieren in letzter Sekunde entkommen. Aber dann erscheinen die Quallen plötzlich per E-Mail auf Mrs. Bakers Computerbildschirm und bedrohen nicht nur ihre Dateien, sondern auch ihr Leben. Mit Hilfe von Tom Wood – einem Computerspezialisten – nehmen die drei ??? die Spur des anonymen Absenders auf. Wenn da nur nicht Dick Perry wäre, ein überheblicher Detektiv aus Santa Monica, der Justus, Peter und Bob die Ermittlungen mehr als schwer macht …",
+  "veröffentlichungsdatum": "2002-07-08",
+  "gesamtdauer": 4138120,
+  "kapitel": [
+    {
+      "titel": "Detektiv gesucht",
+      "start": 0,
+      "end": 745920
+    },
+    {
+      "titel": "Gift per E-Mail",
+      "start": 745920,
+      "end": 1119947
+    },
+    {
+      "titel": "Eine Qualle für Tom",
+      "start": 1119947,
+      "end": 1414453
+    },
+    {
+      "titel": "Ein Fall für Dick Perry",
+      "start": 1414453,
+      "end": 1751627
+    },
+    {
+      "titel": "Toms Rätsel",
+      "start": 1751627,
+      "end": 2416880
+    },
+    {
+      "titel": "Pelagia noctiluca",
+      "start": 2416880,
+      "end": 2949333
+    },
+    {
+      "titel": "Des Rätsels Lösung",
+      "start": 2949333,
+      "end": 3431733
+    },
+    {
+      "titel": "Falsches Spiel",
+      "start": 3431733,
+      "end": 4138120
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Dick Perry",
+      "sprecher": "Ernst H. Hilbich"
+    },
+    {
+      "rolle": "Mrs. Meg Baker",
+      "sprecher": "Lotti Krekel"
+    },
+    {
+      "rolle": "Mrs. Wood",
+      "sprecher": "Elga Schütz"
+    },
+    {
+      "rolle": "Jack Sharky",
+      "sprecher": "Stefan Babic"
+    },
+    {
+      "rolle": "Betty Shutton",
+      "sprecher": "Regina Pressler"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/104/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/104/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/104/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/104/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/58/16/57/581657a6-edcf-0fb6-65a9-55872658347c/source",
+    "cover_kosmos": "http://web.archive.org/web/20220123153400if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/90/96/ce/0743218754920.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_104.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/gift-per-e-mail",
+    "appleMusic": "https://music.apple.com/de/album/1112998433",
+    "spotify": "https://open.spotify.com/intl-de/album/6joRNVLN69v3eSnxM86BSM",
+    "bookbeat": "https://www.bookbeat.com/de/book/534676",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIM5ORS",
+    "amazon": "https://www.amazon.de/gp/product/B000068VRY",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_uVfspNkoZew",
+    "deezer": "https://www.deezer.com/de/album/13782856"
+  },
+  "ids": {
+    "dreimetadaten": 107,
+    "appleMusic": "1112998433",
+    "spotify": "6joRNVLN69v3eSnxM86BSM",
+    "bookbeat": "534676",
+    "amazonMusic": "B01FIM5ORS",
+    "amazon": "B000068VRY",
+    "youTubeMusic": "MPREb_uVfspNkoZew",
+    "deezer": "13782856"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Detektiv gesucht",
+          "start": 0,
+          "end": 745920
+        },
+        {
+          "titel": "Gift per E-Mail",
+          "start": 745920,
+          "end": 1119947
+        },
+        {
+          "titel": "Eine Qualle für Tom",
+          "start": 1119947,
+          "end": 1414453
+        },
+        {
+          "titel": "Ein Fall für Dick Perry",
+          "start": 1414453,
+          "end": 1751627
+        },
+        {
+          "titel": "Toms Rätsel",
+          "start": 1751627,
+          "end": 2416880
+        },
+        {
+          "titel": "Pelagia noctiluca",
+          "start": 2416880,
+          "end": 2949333
+        },
+        {
+          "titel": "Des Rätsels Lösung",
+          "start": 2949333,
+          "end": 3431733
+        },
+        {
+          "titel": "Falsches Spiel",
+          "start": 3431733,
+          "end": 4138120
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/104/rip_log.txt"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "nummer": 18,
+  "titel": "und die Geisterinsel",
+  "autor": "Robert Arthur",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Ein Flug quer über den amerikanischen Kontinent – das ist eine nicht zu verachtende Abwechslung für die drei jungen Detektive Justus, Peter und Bob. Wenn außerdem ein Auftrag dabei herausspringt, umso besser: Sie sollen nämlich klären, wer hinter den Diebstählen und Sabotageakten steckt, die einer Filmgesellschaft auf Skeleton Island zu schaffen machen. Auch sonst gibt es einige merkwürdige Dinge auf dieser Insel. Die Einheimischen sind von einer alten Geistergeschichte beunruhigt, munkeln von einem verschollenen Piratenschatz, der im Meer versenkt worden sein soll, und beargwöhnen misstrauisch den jungen Griechen Chris mit seinem kranken Vater. Sollten vielleicht diese \"Fremden\" für die Diebstähle bei der Filmgesellschaft verantwortlich sein?",
+  "beschreibung": "Ein Flug quer über den amerikanischen Kontinent – das ist eine nicht zu verachtende Abwechslung für die drei jungen Detektive Justus, Peter und Bob. Wenn außerdem ein Auftrag dabei herausspringt, umso besser: Sie sollen nämlich klären, wer hinter den Diebstählen und Sabotageakten steckt, die einer Filmgesellschaft auf Skeleton Island zu schaffen machen. Auch sonst gibt es einige merkwürdige Dinge auf dieser Insel. Die Einheimischen sind von einer alten Geistergeschichte beunruhigt, munkeln von einem verschollenen Piratenschatz, der im Meer versenkt worden sein soll, und beargwöhnen misstrauisch den jungen Griechen Chris mit seinem kranken Vater. Sollten vielleicht diese \"Fremden\" für die Diebstähle bei der Filmgesellschaft verantwortlich sein?",
+  "veröffentlichungsdatum": "1980-10-03",
+  "gesamtdauer": 2606493,
+  "kapitel": [
+    {
+      "titel": "Unerwarteter Empfang",
+      "start": 0,
+      "end": 367720
+    },
+    {
+      "titel": "Das Gespenst tritt auf",
+      "start": 367720,
+      "end": 694373
+    },
+    {
+      "titel": "Endlich auf der Geisterinsel",
+      "start": 694373,
+      "end": 881747
+    },
+    {
+      "titel": "Ein Totenschädel spricht",
+      "start": 881747,
+      "end": 1304760
+    },
+    {
+      "titel": "Der erste Fund",
+      "start": 1304760,
+      "end": 1726600
+    },
+    {
+      "titel": "Die Katastrophe",
+      "start": 1726600,
+      "end": 2005240
+    },
+    {
+      "titel": "Eine aufregende Entdeckung",
+      "start": 2005240,
+      "end": 2340840
+    },
+    {
+      "titel": "Rettung in letzter Minute",
+      "start": 2340840,
+      "end": 2606493
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Sam",
+      "sprecher": "Joachim Wolff"
+    },
+    {
+      "rolle": "Chris Markos",
+      "sprecher": "Stephan Chrzescinski"
+    },
+    {
+      "rolle": "Kommissar Nostigon",
+      "sprecher": "Volker Brandt"
+    },
+    {
+      "rolle": "Mr. Shaw",
+      "sprecher": "Joachim Richert"
+    },
+    {
+      "rolle": "Denton",
+      "sprecher": "Karl-Heinz Gerdesmann"
+    },
+    {
+      "rolle": "Farraday",
+      "sprecher": "Gottfried Kramer"
+    },
+    {
+      "rolle": "Jeff",
+      "sprecher": "Harald Pages"
+    },
+    {
+      "rolle": "Bill Ballinger",
+      "sprecher": "Günther Flesch"
+    },
+    {
+      "rolle": "Jim Ballinger",
+      "sprecher": "Hans Irle",
+      "pseudonym": "Heinz Werder"
+    },
+    {
+      "rolle": "Mr. Norris",
+      "sprecher": "Horst Schick"
+    },
+    {
+      "rolle": "Mrs. Barton",
+      "sprecher": "Marianne Kehlau"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/018/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/018/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/018/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/018/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music22/v4/c6/cb/bf/c6cbbf0e-39a0-59c0-1e63-897891edc918/source",
+    "cover_kosmos": "http://web.archive.org/web/20220124230941if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/d9/e0/b4/0743213881829.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_018.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-geisterinsel-1",
+    "appleMusic": "https://music.apple.com/de/album/1092529766",
+    "spotify": "https://open.spotify.com/intl-de/album/1yqICFWBL4l7fJkrFWvfWL",
+    "bookbeat": "https://www.bookbeat.com/de/book/534513",
+    "amazonMusic": "https://music.amazon.de/albums/B01CUS0VYO",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XK",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_ZSlMg6bNpmj",
+    "deezer": "https://www.deezer.com/de/album/12870398"
+  },
+  "ids": {
+    "dreimetadaten": 18,
+    "appleMusic": "1092529766",
+    "spotify": "1yqICFWBL4l7fJkrFWvfWL",
+    "bookbeat": "534513",
+    "amazonMusic": "B01CUS0VYO",
+    "amazon": "B00005Q4XK",
+    "youTubeMusic": "MPREb_ZSlMg6bNpmj",
+    "deezer": "12870398"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Unerwarteter Empfang",
+          "start": 0,
+          "end": 367720
+        },
+        {
+          "titel": "Das Gespenst tritt auf",
+          "start": 367720,
+          "end": 694373
+        },
+        {
+          "titel": "Endlich auf der Geisterinsel",
+          "start": 694373,
+          "end": 881747
+        },
+        {
+          "titel": "Ein Totenschädel spricht",
+          "start": 881747,
+          "end": 1304760
+        },
+        {
+          "titel": "Der erste Fund",
+          "start": 1304760,
+          "end": 1726600
+        },
+        {
+          "titel": "Die Katastrophe",
+          "start": 1726600,
+          "end": 2005240
+        },
+        {
+          "titel": "Eine aufregende Entdeckung",
+          "start": 2005240,
+          "end": 2340840
+        },
+        {
+          "titel": "Rettung in letzter Minute",
+          "start": 2340840,
+          "end": 2606493
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "nummer": 204,
+  "titel": "Der dunkle Wächter",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Eigentlich sollte Bob in dem einsam gelegenen Haus nur die Katzen von Mr. Pinches füttern. Doch dann läuft etwas furchtbar schief. Als sich der dritte Detektiv nicht mehr meldet, tappen Justus und Peter im Dunkeln. Steckt etwa der verschrobene Besitzer des Hauses dahinter?",
+  "beschreibung": "Eigentlich sollte Bob in dem einsam gelegenen Haus nur die Katzen von Mr. Pinches füttern. Doch dann läuft etwas furchtbar schief. Als sich der dritte Detektiv nicht mehr meldet, tappen Justus und Peter im Dunkeln. Steckt etwa der verschrobene Besitzer des Hauses dahinter?",
+  "veröffentlichungsdatum": "2020-03-13",
+  "gesamtdauer": 4144067,
+  "kapitel": [
+    {
+      "titel": "Der Auftrag",
+      "start": 0,
+      "end": 645507
+    },
+    {
+      "titel": "Überraschungsgast",
+      "start": 645507,
+      "end": 1409787
+    },
+    {
+      "titel": "Lebenszeichen",
+      "start": 1409787,
+      "end": 2141507
+    },
+    {
+      "titel": "Überraschende Nachricht",
+      "start": 2141507,
+      "end": 2731773
+    },
+    {
+      "titel": "Auf leisen Sohlen",
+      "start": 2731773,
+      "end": 3328347
+    },
+    {
+      "titel": "In der Hölle",
+      "start": 3328347,
+      "end": 4144067
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mary",
+      "sprecher": "Marion Gretchen Schmitz"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Rüdiger Schulzki"
+    },
+    {
+      "rolle": "Potato-Fred",
+      "sprecher": "Peter Weis"
+    },
+    {
+      "rolle": "Mr. Pinches",
+      "sprecher": "Jürgen Uter"
+    },
+    {
+      "rolle": "Carter Bridou",
+      "sprecher": "Peter G. Dirmeier"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/204/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/204/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/204/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/204/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music123/v4/ea/6c/b8/ea6cb899-c301-3b96-7d45-86011cfa1289/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_204.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/der-dunkle-wachter",
+    "appleMusic": "https://music.apple.com/de/album/1494861137",
+    "spotify": "https://open.spotify.com/intl-de/album/1yMMjH3tDN9GyXiADzTkL9",
+    "bookbeat": "https://www.bookbeat.com/de/book/534871",
+    "amazonMusic": "https://music.amazon.de/albums/B083V4GQS5",
+    "amazon": "https://www.amazon.de/gp/product/B082BVMW5P",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_GIwb66Fn7nK",
+    "deezer": "https://www.deezer.com/de/album/129216362"
+  },
+  "ids": {
+    "dreimetadaten": 278,
+    "appleMusic": "1494861137",
+    "spotify": "1yMMjH3tDN9GyXiADzTkL9",
+    "bookbeat": "534871",
+    "amazonMusic": "B083V4GQS5",
+    "amazon": "B082BVMW5P",
+    "youTubeMusic": "MPREb_GIwb66Fn7nK",
+    "deezer": "129216362"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der Auftrag",
+          "start": 0,
+          "end": 645507
+        },
+        {
+          "titel": "Überraschungsgast",
+          "start": 645507,
+          "end": 1409787
+        },
+        {
+          "titel": "Lebenszeichen",
+          "start": 1409787,
+          "end": 2141507
+        },
+        {
+          "titel": "Überraschende Nachricht",
+          "start": 2141507,
+          "end": 2731773
+        },
+        {
+          "titel": "Auf leisen Sohlen",
+          "start": 2731773,
+          "end": 3328347
+        },
+        {
+          "titel": "In der Hölle",
+          "start": 3328347,
+          "end": 4144067
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/204/rip_log.txt"
+    }
+  ]
+}

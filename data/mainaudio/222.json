@@ -1,0 +1,188 @@
+{
+  "nummer": 222,
+  "titel": "und die Gesetzlosen",
+  "autor": "Kari Erlhoff",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Peter wird in der Rocky Beach Highschool unfreiwillig Zeuge eines dubiosen Telefonats. Hat seine Lehrerin Amanda Blunt ein dunkles Geheimnis?\nAls die unscheinbare Frau dann auch noch verdächtige Utensilien in ihr Auto packt und losfährt, nimmt Peter die Verfolgung auf. Natürlich nicht ohne seine beiden Freunde zu informieren. Die drei ??? begeben sich auf einen gefährlichen Roadtrip durch die verlassene Prärie. Hoffentlich wird ihnen diese Fahrt nicht zum Verhängnis …",
+  "kurzbeschreibung": "Peter wird in der Rocky Beach Highschool unfreiwillig Zeuge eines dubiosen Telefonats. Hat seine Lehrerin Amanda Blunt ein dunkles Geheimnis?",
+  "beschreibung": "Als die unscheinbare Frau dann auch noch verdächtige Utensilien in ihr Auto packt und losfährt, nimmt Peter die Verfolgung auf. Natürlich nicht ohne seine beiden Freunde zu informieren. Die drei ??? begeben sich auf einen gefährlichen Roadtrip durch die verlassene Prärie. Hoffentlich wird ihnen diese Fahrt nicht zum Verhängnis …",
+  "veröffentlichungsdatum": "2023-05-12",
+  "gesamtdauer": 4615480,
+  "kapitel": [
+    {
+      "titel": "Das Grauen in Pink",
+      "start": 0,
+      "end": 397733
+    },
+    {
+      "titel": "Entführung",
+      "start": 397733,
+      "end": 799173
+    },
+    {
+      "titel": "Warnung",
+      "start": 799173,
+      "end": 1508667
+    },
+    {
+      "titel": "Sacramento",
+      "start": 1508667,
+      "end": 1948347
+    },
+    {
+      "titel": "Stichwort: Wahrheit",
+      "start": 1948347,
+      "end": 2595200
+    },
+    {
+      "titel": "Gleichungen mit drei Unbekannten",
+      "start": 2595200,
+      "end": 3546747
+    },
+    {
+      "titel": "Jede Menge Geld",
+      "start": 3546747,
+      "end": 3909253
+    },
+    {
+      "titel": "Schlangenjagd",
+      "start": 3909253,
+      "end": 4615480
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Amanda Blunt",
+      "sprecher": "Katy Karrenbauer"
+    },
+    {
+      "rolle": "Quinn",
+      "sprecher": "Till Hagen"
+    },
+    {
+      "rolle": "Lyn",
+      "sprecher": "Henrike Fehrs"
+    },
+    {
+      "rolle": "Opossum",
+      "sprecher": "Reinhold Kammerer"
+    },
+    {
+      "rolle": "Nancy",
+      "sprecher": "Britta Steffenhagen"
+    },
+    {
+      "rolle": "Odo",
+      "sprecher": "Sebastian König"
+    },
+    {
+      "rolle": "Dimwitt",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Telefonstimme",
+      "sprecher": "Nicolas König"
+    },
+    {
+      "rolle": "Colstone",
+      "sprecher": "Peter G. Dirmeier"
+    },
+    {
+      "rolle": "Moderatorin",
+      "sprecher": "Petra Kleinert"
+    },
+    {
+      "rolle": "Sheriff",
+      "sprecher": "Konstantin Graudus"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/222/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/222/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/222/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/222/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music126/v4/a7/67/37/a7673797-8db6-01f7-da10-d19466f06130/196589194695.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf-222.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-gesetzlosen-1",
+    "appleMusic": "https://music.apple.com/de/album/1752443158",
+    "spotify": "https://open.spotify.com/intl-de/album/3o2Gwvg8lqLNRnlV1v1s5K",
+    "bookbeat": "https://www.bookbeat.com/de/book/1086938",
+    "amazonMusic": "https://music.amazon.de/albums/B0C46L44ZK",
+    "amazon": "https://www.amazon.de/gp/product/B0BRJRSNGX",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_8Loo1oIUKQG",
+    "deezer": "https://www.deezer.com/de/album/602764112"
+  },
+  "ids": {
+    "dreimetadaten": 299,
+    "appleMusic": "1752443158",
+    "spotify": "3o2Gwvg8lqLNRnlV1v1s5K",
+    "bookbeat": "1086938",
+    "amazonMusic": "B0C46L44ZK",
+    "amazon": "B0BRJRSNGX",
+    "youTubeMusic": "MPREb_8Loo1oIUKQG",
+    "deezer": "602764112"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Das Grauen in Pink",
+          "start": 0,
+          "end": 397733
+        },
+        {
+          "titel": "Entführung",
+          "start": 397733,
+          "end": 799173
+        },
+        {
+          "titel": "Warnung",
+          "start": 799173,
+          "end": 1508667
+        },
+        {
+          "titel": "Sacramento",
+          "start": 1508667,
+          "end": 1948347
+        },
+        {
+          "titel": "Stichwort: Wahrheit",
+          "start": 1948347,
+          "end": 2595200
+        },
+        {
+          "titel": "Gleichungen mit drei Unbekannten",
+          "start": 2595200,
+          "end": 3546747
+        },
+        {
+          "titel": "Jede Menge Geld",
+          "start": 3546747,
+          "end": 3909253
+        },
+        {
+          "titel": "Schlangenjagd",
+          "start": 3909253,
+          "end": 4615480
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/222/rip_log.txt"
+    }
+  ]
+}

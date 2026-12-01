@@ -1,0 +1,281 @@
+{
+  "nummer": 146,
+  "titel": "Der Biss der Bestie",
+  "autor": "Kari Erlhoff",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Kann eine tote Bestie beißen? Das Skelett des Säbelzahntigers im Naturkundemuseum von Rocky Beach sieht zwar sehr bedrohlich aus, doch dass es den Leiter Dr. Wadleigh attackiert haben soll, kommt den drei ??? äußerst merkwürdig vor. Aber wer oder was treibt dann nachts sein Unwesen im Museum?\nJustus, Peter und Bob gehen den Spuren nach. Und entdecken das Unfassbare …",
+  "beschreibung": "Kann eine tote Bestie beißen? Das Skelett des Säbelzahntigers im Naturkundemuseum von Rocky Beach sieht zwar sehr bedrohlich aus, doch dass es den Leiter Dr. Wadleigh attackiert haben soll, kommt den drei ??? äußerst merkwürdig vor. Aber wer oder was treibt dann nachts sein Unwesen im Museum?\nJustus, Peter und Bob gehen den Spuren nach. Und entdecken das Unfassbare …",
+  "veröffentlichungsdatum": "2011-05-06",
+  "gesamtdauer": 3430360,
+  "kapitel": [
+    {
+      "titel": "Eine fiebrige Warnung",
+      "start": 0,
+      "end": 505680
+    },
+    {
+      "titel": "Ein neuer Fall",
+      "start": 505680,
+      "end": 616427
+    },
+    {
+      "titel": "Seltsamer Duft",
+      "start": 616427,
+      "end": 917307
+    },
+    {
+      "titel": "Dem Spuk auf der Spur",
+      "start": 917307,
+      "end": 1173240
+    },
+    {
+      "titel": "Gemeingefährlich",
+      "start": 1173240,
+      "end": 1434520
+    },
+    {
+      "titel": "Sinnvolle Aufgabenteilung",
+      "start": 1434520,
+      "end": 1508213
+    },
+    {
+      "titel": "Heimsuchung",
+      "start": 1508213,
+      "end": 1684080
+    },
+    {
+      "titel": "Ziel verfehlt",
+      "start": 1684080,
+      "end": 1803800
+    },
+    {
+      "titel": "Ein mysteriöser Montag",
+      "start": 1803800,
+      "end": 1982533
+    },
+    {
+      "titel": "Angriff aus der Finsternis",
+      "start": 1982533,
+      "end": 2092040
+    },
+    {
+      "titel": "Schicksalhafte Begegnung",
+      "start": 2092040,
+      "end": 2298653
+    },
+    {
+      "titel": "Abschreckende Viecher",
+      "start": 2298653,
+      "end": 2474240
+    },
+    {
+      "titel": "Ein Rätsel wird gelöst",
+      "start": 2474240,
+      "end": 2669080
+    },
+    {
+      "titel": "Zwei Fragezeichen greifen ein",
+      "start": 2669080,
+      "end": 2933307
+    },
+    {
+      "titel": "Alles oder nichts",
+      "start": 2933307,
+      "end": 3114227
+    },
+    {
+      "titel": "Apfelkrise",
+      "start": 3114227,
+      "end": 3430360
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Quentin Wadleigh",
+      "sprecher": "Christian Rudolf"
+    },
+    {
+      "rolle": "Dr. Winston Wadleigh",
+      "sprecher": "Mathias Münster"
+    },
+    {
+      "rolle": "Dr. John Frears",
+      "sprecher": "Wolfgang Draeger"
+    },
+    {
+      "rolle": "Jamie",
+      "sprecher": "Philipp Draeger"
+    },
+    {
+      "rolle": "Sammy",
+      "sprecher": "Jacob Mayerhoff"
+    },
+    {
+      "rolle": "Mrs. Pitkätossu",
+      "sprecher": "Ingeborg Kallweit"
+    },
+    {
+      "rolle": "Jackall Madson",
+      "sprecher": "Ingo Nommsen"
+    },
+    {
+      "rolle": "Tiger Madson",
+      "sprecher": "Dieter Dücker"
+    },
+    {
+      "rolle": "Vivian",
+      "sprecher": "Saskia Mayerhoff"
+    },
+    {
+      "rolle": "Fitzwilliam Waterfield",
+      "sprecher": "Wolfgang Völz"
+    },
+    {
+      "rolle": "Sanitäter",
+      "sprecher": "Robin Brosch"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/146/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/146/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/146/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/146/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/71/a2/12/71a21215-41b6-b076-8853-c5363f7899e8/source",
+    "cover_kosmos": "http://web.archive.org/web/20220114180114if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/66/0b/d5/0886978014627.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_146.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/der-biss-der-bestie",
+    "appleMusic": "https://music.apple.com/de/album/1148999592",
+    "spotify": "https://open.spotify.com/intl-de/album/3D9Jf4mdOBoeyrKpffYBvy",
+    "bookbeat": "https://www.bookbeat.com/de/book/534845",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ4Y760",
+    "amazon": "https://www.amazon.de/gp/product/B004OHXAD4",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_8y9X0rwqlOt",
+    "deezer": "https://www.deezer.com/de/album/14376470"
+  },
+  "ids": {
+    "dreimetadaten": 169,
+    "appleMusic": "1148999592",
+    "spotify": "3D9Jf4mdOBoeyrKpffYBvy",
+    "bookbeat": "534845",
+    "amazonMusic": "B01HQ4Y760",
+    "amazon": "B004OHXAD4",
+    "youTubeMusic": "MPREb_8y9X0rwqlOt",
+    "deezer": "14376470"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Eine fiebrige Warnung",
+          "start": 0,
+          "end": 505680
+        },
+        {
+          "titel": "Ein neuer Fall",
+          "start": 505680,
+          "end": 616427
+        },
+        {
+          "titel": "Seltsamer Duft",
+          "start": 616427,
+          "end": 917307
+        },
+        {
+          "titel": "Dem Spuk auf der Spur",
+          "start": 917307,
+          "end": 1173240
+        },
+        {
+          "titel": "Gemeingefährlich",
+          "start": 1173240,
+          "end": 1434520
+        },
+        {
+          "titel": "Sinnvolle Aufgabenteilung",
+          "start": 1434520,
+          "end": 1508213
+        },
+        {
+          "titel": "Heimsuchung",
+          "start": 1508213,
+          "end": 1684080
+        },
+        {
+          "titel": "Ziel verfehlt",
+          "start": 1684080,
+          "end": 1803800
+        },
+        {
+          "titel": "Ein mysteriöser Montag",
+          "start": 1803800,
+          "end": 1982533
+        },
+        {
+          "titel": "Angriff aus der Finsternis",
+          "start": 1982533,
+          "end": 2092040
+        },
+        {
+          "titel": "Schicksalhafte Begegnung",
+          "start": 2092040,
+          "end": 2298653
+        },
+        {
+          "titel": "Abschreckende Viecher",
+          "start": 2298653,
+          "end": 2474240
+        },
+        {
+          "titel": "Ein Rätsel wird gelöst",
+          "start": 2474240,
+          "end": 2669080
+        },
+        {
+          "titel": "Zwei Fragezeichen greifen ein",
+          "start": 2669080,
+          "end": 2933307
+        },
+        {
+          "titel": "Alles oder nichts",
+          "start": 2933307,
+          "end": 3114227
+        },
+        {
+          "titel": "Apfelkrise",
+          "start": 3114227,
+          "end": 3430360
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/146/rip_log.txt"
+    }
+  ]
+}

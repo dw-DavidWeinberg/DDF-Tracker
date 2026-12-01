@@ -1,0 +1,173 @@
+{
+  "nummer": 49,
+  "titel": "und die Comic-Diebe",
+  "autor": "William McCay",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Auf der InterComiCon werden Comics von unersetzlichem Wert gestohlen, und die drei ??? stehen unmittelbar daneben. Sie versuchen, den Fall aufzuklären, doch es erscheint zunächst unmöglich den Dieb zu finden. Dann aber ergibt sich eine Spur! Sofort reagiert der Dieb, und Peter entgeht nur ganz knapp einem tödlichen Anschlag …",
+  "beschreibung": "Auf der InterComiCon werden Comics von unersetzlichem Wert gestohlen, und die drei ??? stehen unmittelbar daneben. Sie versuchen, den Fall aufzuklären, doch es erscheint zunächst unmöglich den Dieb zu finden. Dann aber ergibt sich eine Spur! Sofort reagiert der Dieb, und Peter entgeht nur ganz knapp einem tödlichen Anschlag …",
+  "veröffentlichungsdatum": "1990-11-26",
+  "gesamtdauer": 2670120,
+  "kapitel": [
+    {
+      "titel": "Großer Qualm – kleines Feuer",
+      "start": 0,
+      "end": 363133
+    },
+    {
+      "titel": "Spannendes aus der Szene",
+      "start": 363133,
+      "end": 667613
+    },
+    {
+      "titel": "Kunst und Kommerz",
+      "start": 667613,
+      "end": 1086667
+    },
+    {
+      "titel": "Das interstellare Interview",
+      "start": 1086667,
+      "end": 1333040
+    },
+    {
+      "titel": "Getäuscht",
+      "start": 1333040,
+      "end": 1619493
+    },
+    {
+      "titel": "Handzeichen",
+      "start": 1619493,
+      "end": 2033547
+    },
+    {
+      "titel": "Schwarze Kunst im Keller",
+      "start": 2033547,
+      "end": 2418440
+    },
+    {
+      "titel": "Hart erkämpfter Sieg",
+      "start": 2418440,
+      "end": 2670120
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Axel Griswold",
+      "sprecher": "Helgo Liebig"
+    },
+    {
+      "rolle": "Purvis",
+      "sprecher": "Michael Quiatkowsky",
+      "pseudonym": "Heiner Kramm"
+    },
+    {
+      "rolle": "Dan DeMento",
+      "sprecher": "Peter Heinrich"
+    },
+    {
+      "rolle": "Leo Rottweiler",
+      "sprecher": "Reiner Brönneke"
+    },
+    {
+      "rolle": "Steve Trash",
+      "sprecher": "Michael Griem"
+    },
+    {
+      "rolle": "Rainey Fields",
+      "sprecher": "Xenia Hey"
+    },
+    {
+      "rolle": "Junge",
+      "sprecher": "Leonhard Mahlich"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/049/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/049/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/049/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/049/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/42/06/a6/4206a643-9994-b4a3-8bb1-05911a76dbed/source",
+    "cover_kosmos": "http://web.archive.org/web/20220114180157if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/44/f2/0f/0743213884929.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_049.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-comic-diebe",
+    "appleMusic": "https://music.apple.com/de/album/1092503380",
+    "spotify": "https://open.spotify.com/intl-de/album/7t2SteAH5OnLLC1ghTAmka",
+    "bookbeat": "https://www.bookbeat.com/de/book/534682",
+    "amazonMusic": "https://music.amazon.de/albums/B01CUS31DW",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4YT",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_QRkSM1HMkmB",
+    "deezer": "https://www.deezer.com/de/album/13211136"
+  },
+  "ids": {
+    "dreimetadaten": 49,
+    "appleMusic": "1092503380",
+    "spotify": "7t2SteAH5OnLLC1ghTAmka",
+    "bookbeat": "534682",
+    "amazonMusic": "B01CUS31DW",
+    "amazon": "B00005Q4YT",
+    "youTubeMusic": "MPREb_QRkSM1HMkmB",
+    "deezer": "13211136"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Großer Qualm – kleines Feuer",
+          "start": 0,
+          "end": 363133
+        },
+        {
+          "titel": "Spannendes aus der Szene",
+          "start": 363133,
+          "end": 667613
+        },
+        {
+          "titel": "Kunst und Kommerz",
+          "start": 667613,
+          "end": 1086667
+        },
+        {
+          "titel": "Das interstellare Interview",
+          "start": 1086667,
+          "end": 1333040
+        },
+        {
+          "titel": "Getäuscht",
+          "start": 1333040,
+          "end": 1619493
+        },
+        {
+          "titel": "Handzeichen",
+          "start": 1619493,
+          "end": 2033547
+        },
+        {
+          "titel": "Schwarze Kunst im Keller",
+          "start": 2033547,
+          "end": 2418440
+        },
+        {
+          "titel": "Hart erkämpfter Sieg",
+          "start": 2418440,
+          "end": 2670120
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/049/rip_log.txt"
+    }
+  ]
+}

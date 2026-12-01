@@ -1,0 +1,176 @@
+{
+  "nummer": 57,
+  "titel": "Tatort Zirkus",
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Panik im Zirkus: Die junge Artistin Mary di Domenico stürzt während der Abendvorstellung vom Drahtseil. Für Justus, Peter und Bob steht fest: Das war kein Unfall! Immerhin gilt Mary als Erbin der wertvollen Sammlung des berühmten Clowns Jacky Knivel. Die drei ??? sind bereit, den Fall zu übernehmen, und schon stehen sie vor einem Rätsel: Ist ihre Auftraggeberin wirklich so unschuldig, wie sie behauptet?",
+  "beschreibung": "Panik im Zirkus: Die junge Artistin Mary di Domenico stürzt während der Abendvorstellung vom Drahtseil. Für Justus, Peter und Bob steht fest: Das war kein Unfall! Immerhin gilt Mary als Erbin der wertvollen Sammlung des berühmten Clowns Jacky Knivel. Die drei ??? sind bereit, den Fall zu übernehmen, und schon stehen sie vor einem Rätsel: Ist ihre Auftraggeberin wirklich so unschuldig, wie sie behauptet?",
+  "veröffentlichungsdatum": "1994-07-18",
+  "gesamtdauer": 2605187,
+  "kapitel": [
+    {
+      "titel": "Absturz",
+      "start": 0,
+      "end": 364453
+    },
+    {
+      "titel": "Eine Fee gibt Auskunft",
+      "start": 364453,
+      "end": 706507
+    },
+    {
+      "titel": "Nächtlicher Einbruch",
+      "start": 706507,
+      "end": 977453
+    },
+    {
+      "titel": "Die Schöne und der Verleger",
+      "start": 977453,
+      "end": 1302987
+    },
+    {
+      "titel": "Planungsphase läuft",
+      "start": 1302987,
+      "end": 1599467
+    },
+    {
+      "titel": "Ausgeräumt",
+      "start": 1599467,
+      "end": 2036267
+    },
+    {
+      "titel": "Justus geht aufs Ganze",
+      "start": 2036267,
+      "end": 2314827
+    },
+    {
+      "titel": "In der Klemme",
+      "start": 2314827,
+      "end": 2605187
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mary, Artistin",
+      "sprecher": "Heidrun von Goessel"
+    },
+    {
+      "rolle": "Winkler, Zirkusdirektor",
+      "sprecher": "Helmut Ahner"
+    },
+    {
+      "rolle": "Pipo, Clown",
+      "sprecher": "Arthur Brauss"
+    },
+    {
+      "rolle": "Morton",
+      "sprecher": "Andreas von der Meden"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Michael Poelchau"
+    },
+    {
+      "rolle": "Alma",
+      "sprecher": "Eva Zlonitzky"
+    },
+    {
+      "rolle": "Schwester",
+      "sprecher": "Gerda-Maria Jürgens"
+    },
+    {
+      "rolle": "Shirley Kubinski",
+      "sprecher": "Thea Frank"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/057/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/057/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/057/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/057/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/22/f4/2e/22f42ec9-5f50-b15c-1e2c-c8614e062e9f/source",
+    "cover_kosmos": "http://web.archive.org/web/20220123153435if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/f3/af/93/0743213885728.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_057.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/tatort-zirkus",
+    "appleMusic": "https://music.apple.com/de/album/1110322732",
+    "spotify": "https://open.spotify.com/intl-de/album/5W6dRiaeSVE7zUBYHbepak",
+    "bookbeat": "https://www.bookbeat.com/de/book/534574",
+    "amazonMusic": "https://music.amazon.de/albums/B01F43ZW5A",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4Z9",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_jXgwLI78HG8",
+    "deezer": "https://www.deezer.com/de/album/13316853"
+  },
+  "ids": {
+    "dreimetadaten": 57,
+    "appleMusic": "1110322732",
+    "spotify": "5W6dRiaeSVE7zUBYHbepak",
+    "bookbeat": "534574",
+    "amazonMusic": "B01F43ZW5A",
+    "amazon": "B00005Q4Z9",
+    "youTubeMusic": "MPREb_jXgwLI78HG8",
+    "deezer": "13316853"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Absturz",
+          "start": 0,
+          "end": 364453
+        },
+        {
+          "titel": "Eine Fee gibt Auskunft",
+          "start": 364453,
+          "end": 706507
+        },
+        {
+          "titel": "Nächtlicher Einbruch",
+          "start": 706507,
+          "end": 977453
+        },
+        {
+          "titel": "Die Schöne und der Verleger",
+          "start": 977453,
+          "end": 1302987
+        },
+        {
+          "titel": "Planungsphase läuft",
+          "start": 1302987,
+          "end": 1599467
+        },
+        {
+          "titel": "Ausgeräumt",
+          "start": 1599467,
+          "end": 2036267
+        },
+        {
+          "titel": "Justus geht aufs Ganze",
+          "start": 2036267,
+          "end": 2314827
+        },
+        {
+          "titel": "In der Klemme",
+          "start": 2314827,
+          "end": 2605187
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/057/rip_log.txt"
+    }
+  ]
+}

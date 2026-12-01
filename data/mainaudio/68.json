@@ -1,0 +1,160 @@
+{
+  "nummer": 68,
+  "titel": "und der Schatz im Bergsee",
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Eine brenzlige Situation für Justus, Peter und Bob: Ihr Rundflug über die Schweizer Alpen endet jäh mit einer Bruchlandung. Der Pilot ist bewusstlos, das Funkgerät zerstört. Plötzlich landet ein Helikopter neben ihnen. Bewaffnete Männer fesseln und knebeln Bob, und die drei ??? müssen hilflos zusehen, wie die Gangster das Flugzeugwrack durchsuchen. Wenig später verschwinden sie wieder. Die drei Junior-Detektive können sich in Sicherheit bringen. Doch dann kommen die Gangster zurück …",
+  "beschreibung": "Eine brenzlige Situation für Justus, Peter und Bob: Ihr Rundflug über die Schweizer Alpen endet jäh mit einer Bruchlandung. Der Pilot ist bewusstlos, das Funkgerät zerstört. Plötzlich landet ein Helikopter neben ihnen. Bewaffnete Männer fesseln und knebeln Bob, und die drei ??? müssen hilflos zusehen, wie die Gangster das Flugzeugwrack durchsuchen. Wenig später verschwinden sie wieder. Die drei Junior-Detektive können sich in Sicherheit bringen. Doch dann kommen die Gangster zurück …",
+  "veröffentlichungsdatum": "1996-04-02",
+  "gesamtdauer": 3581227,
+  "kapitel": [
+    {
+      "titel": "Abgestürzt",
+      "start": 0,
+      "end": 496760
+    },
+    {
+      "titel": "Überfall aus der Luft",
+      "start": 496760,
+      "end": 986600
+    },
+    {
+      "titel": "Verschollen im Wallis",
+      "start": 986600,
+      "end": 1312760
+    },
+    {
+      "titel": "Der letzte Erkundungsflug",
+      "start": 1312760,
+      "end": 1790093
+    },
+    {
+      "titel": "Mitten im Spionage-Thriller",
+      "start": 1790093,
+      "end": 2477760
+    },
+    {
+      "titel": "Jerzys Plan",
+      "start": 2477760,
+      "end": 2916680
+    },
+    {
+      "titel": "Mit dem U-Boot in die Tiefe",
+      "start": 2916680,
+      "end": 3214720
+    },
+    {
+      "titel": "Code 999",
+      "start": 3214720,
+      "end": 3581227
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Jerzy",
+      "sprecher": "Michael Bideller"
+    },
+    {
+      "rolle": "Mariana",
+      "sprecher": "Antje Roosch"
+    },
+    {
+      "rolle": "Mann 1",
+      "sprecher": "Nicolas König"
+    },
+    {
+      "rolle": "Mann 2",
+      "sprecher": "Lutz Schnell"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/068/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/068/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/068/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/068/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/39/d8/5b/39d85baf-b146-6fb2-4c15-e80afaf87525/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111212343if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/80/fc/8e/0743213558424.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_068.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-schatz-im-bergsee",
+    "appleMusic": "https://music.apple.com/de/album/1110779156",
+    "spotify": "https://open.spotify.com/intl-de/album/21pUsEhxssm6fvumGFmi35",
+    "bookbeat": "https://www.bookbeat.com/de/book/534927",
+    "amazonMusic": "https://music.amazon.de/albums/B01F6QN7V6",
+    "amazon": "https://www.amazon.de/gp/product/B000024UQV",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_dJXoBs1frzG",
+    "deezer": "https://www.deezer.com/de/album/13427525"
+  },
+  "ids": {
+    "dreimetadaten": 68,
+    "appleMusic": "1110779156",
+    "spotify": "21pUsEhxssm6fvumGFmi35",
+    "bookbeat": "534927",
+    "amazonMusic": "B01F6QN7V6",
+    "amazon": "B000024UQV",
+    "youTubeMusic": "MPREb_dJXoBs1frzG",
+    "deezer": "13427525"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Abgestürzt",
+          "start": 0,
+          "end": 496760
+        },
+        {
+          "titel": "Überfall aus der Luft",
+          "start": 496760,
+          "end": 986600
+        },
+        {
+          "titel": "Verschollen im Wallis",
+          "start": 986600,
+          "end": 1312760
+        },
+        {
+          "titel": "Der letzte Erkundungsflug",
+          "start": 1312760,
+          "end": 1790093
+        },
+        {
+          "titel": "Mitten im Spionage-Thriller",
+          "start": 1790093,
+          "end": 2477760
+        },
+        {
+          "titel": "Jerzys Plan",
+          "start": 2477760,
+          "end": 2916680
+        },
+        {
+          "titel": "Mit dem U-Boot in die Tiefe",
+          "start": 2916680,
+          "end": 3214720
+        },
+        {
+          "titel": "Code 999",
+          "start": 3214720,
+          "end": 3581227
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/068/rip_log.txt"
+    }
+  ]
+}

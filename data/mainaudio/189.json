@@ -1,0 +1,187 @@
+{
+  "nummer": 189,
+  "titel": "und der unsichtbare Passagier",
+  "autor": "Hendrik Buchna",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Justus, Peter und Bob steht ein tolles Abenteuer bevor: eine Reise mit dem Coast Imperial, dem berühmten Luxuszug! Doch kurz nach Fahrtbeginn verschwindet einer der Mitreisenden spurlos. Handelt es sich um eine Entführung?\nDie drei Fragezeichen nehmen die Ermittlungen auf. Es bleibt ihnen nicht viel Zeit. Der nächste Bahnhof wäre die perfekte Fluchtmöglichkeit …",
+  "beschreibung": "Justus, Peter und Bob steht ein tolles Abenteuer bevor: eine Reise mit dem Coast Imperial, dem berühmten Luxuszug! Doch kurz nach Fahrtbeginn verschwindet einer der Mitreisenden spurlos. Handelt es sich um eine Entführung?\nDie drei Fragezeichen nehmen die Ermittlungen auf. Es bleibt ihnen nicht viel Zeit. Der nächste Bahnhof wäre die perfekte Fluchtmöglichkeit …",
+  "veröffentlichungsdatum": "2017-09-29",
+  "gesamtdauer": 3917560,
+  "kapitel": [
+    {
+      "titel": "Verschwunden!",
+      "start": 0,
+      "end": 627440
+    },
+    {
+      "titel": "Unmöglich, aber wahr",
+      "start": 627440,
+      "end": 1220813
+    },
+    {
+      "titel": "Original oder Fälschung?",
+      "start": 1220813,
+      "end": 1822547
+    },
+    {
+      "titel": "Kontroll-Aktion",
+      "start": 1822547,
+      "end": 2348027
+    },
+    {
+      "titel": "Gigant auf vielen Beinen",
+      "start": 2348027,
+      "end": 2844253
+    },
+    {
+      "titel": "Die Masken fallen",
+      "start": 2844253,
+      "end": 3317000
+    },
+    {
+      "titel": "Stunde der Wahrheit",
+      "start": 3317000,
+      "end": 3622427
+    },
+    {
+      "titel": "Ein fast perfektes Verbrechen",
+      "start": 3622427,
+      "end": 3917560
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mr. Whitty",
+      "sprecher": "Claus Wilcke"
+    },
+    {
+      "rolle": "Hank",
+      "sprecher": "Robert Missler"
+    },
+    {
+      "rolle": "Cowboy Dick",
+      "sprecher": "Wolfgang Kaven"
+    },
+    {
+      "rolle": "Mr. Arbuthnott",
+      "sprecher": "Eckart Dux"
+    },
+    {
+      "rolle": "Mrs. Lockwood",
+      "sprecher": "Ingeborg Kallweit"
+    },
+    {
+      "rolle": "Linda",
+      "sprecher": "Svenja Pages"
+    },
+    {
+      "rolle": "Roger",
+      "sprecher": "Christian Stark"
+    },
+    {
+      "rolle": "Mann",
+      "sprecher": "Gernot Endemann"
+    },
+    {
+      "rolle": "Einsatzleiter",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Alexander Mettin"
+    },
+    {
+      "rolle": "Mechaniker",
+      "sprecher": "Joachim Kretzer"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/189/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/189/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/189/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/189/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music118/v4/af/7a/61/af7a610b-0f7b-d05c-af75-0919b14845ba/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/6875199_cover.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-unsichtbare-passagier",
+    "appleMusic": "https://music.apple.com/de/album/1294740417",
+    "spotify": "https://open.spotify.com/intl-de/album/02MXdFaVMz0qQJjmivjI8g",
+    "bookbeat": "https://www.bookbeat.com/de/book/534894",
+    "amazonMusic": "https://music.amazon.de/albums/B076BWSJ9C",
+    "amazon": "https://www.amazon.de/gp/product/B073XYSFX8",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_PJz5BWMHV4W",
+    "deezer": "https://www.deezer.com/de/album/49668802"
+  },
+  "ids": {
+    "dreimetadaten": 253,
+    "appleMusic": "1294740417",
+    "spotify": "02MXdFaVMz0qQJjmivjI8g",
+    "bookbeat": "534894",
+    "amazonMusic": "B076BWSJ9C",
+    "amazon": "B073XYSFX8",
+    "youTubeMusic": "MPREb_PJz5BWMHV4W",
+    "deezer": "49668802"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Verschwunden!",
+          "start": 0,
+          "end": 627440
+        },
+        {
+          "titel": "Unmöglich, aber wahr",
+          "start": 627440,
+          "end": 1220813
+        },
+        {
+          "titel": "Original oder Fälschung?",
+          "start": 1220813,
+          "end": 1822547
+        },
+        {
+          "titel": "Kontroll-Aktion",
+          "start": 1822547,
+          "end": 2348027
+        },
+        {
+          "titel": "Gigant auf vielen Beinen",
+          "start": 2348027,
+          "end": 2844253
+        },
+        {
+          "titel": "Die Masken fallen",
+          "start": 2844253,
+          "end": 3317000
+        },
+        {
+          "titel": "Stunde der Wahrheit",
+          "start": 3317000,
+          "end": 3622427
+        },
+        {
+          "titel": "Ein fast perfektes Verbrechen",
+          "start": 3622427,
+          "end": 3917560
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/189/rip_log.txt"
+    }
+  ]
+}

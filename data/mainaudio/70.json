@@ -1,0 +1,184 @@
+{
+  "nummer": 70,
+  "titel": "Schüsse aus dem Dunkel",
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "hörspielskriptautor": "André Minninger, Dirk Anton",
+  "gesamtbeschreibung": "Mit einer flotten Bühnenshow präsentiert die erfolgreiche Modedesignerin Sally Samson ihre neue Kollektion. Bei der Westernmode passiert es: Ein Model bricht, von einem Schuss getroffen, zusammen. Ein kaltblütiger Anschlag? Wem war die junge Frau im Weg? Oder war es ein Ablenkungsmanöver? Gibt es eine Verbindung zwischen dem Schuss und den geraubten Entwürfen aus Sally Samsons Tresor? Für Justus, Peter und Bob, die drei erfolgreichen Detektive aus Rocky Beach, gibt es nur eine Möglichkeit, dem Täter auf die Spur zu kommen: Sie müssen sich als Model bewerben.",
+  "beschreibung": "Mit einer flotten Bühnenshow präsentiert die erfolgreiche Modedesignerin Sally Samson ihre neue Kollektion. Bei der Westernmode passiert es: Ein Model bricht, von einem Schuss getroffen, zusammen. Ein kaltblütiger Anschlag? Wem war die junge Frau im Weg? Oder war es ein Ablenkungsmanöver? Gibt es eine Verbindung zwischen dem Schuss und den geraubten Entwürfen aus Sally Samsons Tresor? Für Justus, Peter und Bob, die drei erfolgreichen Detektive aus Rocky Beach, gibt es nur eine Möglichkeit, dem Täter auf die Spur zu kommen: Sie müssen sich als Model bewerben.",
+  "veröffentlichungsdatum": "1996-08-05",
+  "gesamtdauer": 3784293,
+  "kapitel": [
+    {
+      "titel": "Der Schuss!",
+      "start": 0,
+      "end": 729720
+    },
+    {
+      "titel": "Sally Samson tobt",
+      "start": 729720,
+      "end": 1131773
+    },
+    {
+      "titel": "Intrigen überall",
+      "start": 1131773,
+      "end": 1659947
+    },
+    {
+      "titel": "Keine neue Spur",
+      "start": 1659947,
+      "end": 1978547
+    },
+    {
+      "titel": "Justus Jonas jobt",
+      "start": 1978547,
+      "end": 2615013
+    },
+    {
+      "titel": "Falsches Spiel",
+      "start": 2615013,
+      "end": 2926573
+    },
+    {
+      "titel": "Eine böse Überraschung",
+      "start": 2926573,
+      "end": 3295413
+    },
+    {
+      "titel": "Kurssturz",
+      "start": 3295413,
+      "end": 3784293
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Alan",
+      "sprecher": "Oliver Reinhard"
+    },
+    {
+      "rolle": "Sally Samson",
+      "sprecher": "Cornelia Meinhardt"
+    },
+    {
+      "rolle": "Sofie Samson",
+      "sprecher": "Samira Chanfir"
+    },
+    {
+      "rolle": "Dr. Harris",
+      "sprecher": "Hansi Jochmann"
+    },
+    {
+      "rolle": "John Davis",
+      "sprecher": "Tim Wieck"
+    },
+    {
+      "rolle": "Homer Washington",
+      "sprecher": "Hans Sievers"
+    },
+    {
+      "rolle": "Fahrer",
+      "sprecher": "Klaus-Peter Kaehler"
+    },
+    {
+      "rolle": "Brenda",
+      "sprecher": "Micaëla Kreißler"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Junge",
+      "sprecher": "Jona Mues"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/070/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/070/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/070/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/070/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music60/v4/79/ca/7a/79ca7a9a-d60c-0ad2-2ce3-3958e43f83cc/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111212340if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/d5/21/d3/0743213849423.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_070.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/schusse-aus-dem-dunkel",
+    "appleMusic": "https://music.apple.com/de/album/1110781480",
+    "spotify": "https://open.spotify.com/intl-de/album/4mlQEwk6I0XuksZCYTtatz",
+    "bookbeat": "https://www.bookbeat.com/de/book/534625",
+    "amazonMusic": "https://music.amazon.de/albums/B01F6QK63I",
+    "amazon": "https://www.amazon.de/gp/product/B000025QY2",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_oYJxMAAwwaW",
+    "deezer": "https://www.deezer.com/de/album/13427551"
+  },
+  "ids": {
+    "dreimetadaten": 70,
+    "appleMusic": "1110781480",
+    "spotify": "4mlQEwk6I0XuksZCYTtatz",
+    "bookbeat": "534625",
+    "amazonMusic": "B01F6QK63I",
+    "amazon": "B000025QY2",
+    "youTubeMusic": "MPREb_oYJxMAAwwaW",
+    "deezer": "13427551"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der Schuss!",
+          "start": 0,
+          "end": 729720
+        },
+        {
+          "titel": "Sally Samson tobt",
+          "start": 729720,
+          "end": 1131773
+        },
+        {
+          "titel": "Intrigen überall",
+          "start": 1131773,
+          "end": 1659947
+        },
+        {
+          "titel": "Keine neue Spur",
+          "start": 1659947,
+          "end": 1978547
+        },
+        {
+          "titel": "Justus Jonas jobt",
+          "start": 1978547,
+          "end": 2615013
+        },
+        {
+          "titel": "Falsches Spiel",
+          "start": 2615013,
+          "end": 2926573
+        },
+        {
+          "titel": "Eine böse Überraschung",
+          "start": 2926573,
+          "end": 3295413
+        },
+        {
+          "titel": "Kurssturz",
+          "start": 3295413,
+          "end": 3784293
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/070/rip_log.txt"
+    }
+  ]
+}

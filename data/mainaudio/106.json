@@ -1,0 +1,198 @@
+{
+  "nummer": 106,
+  "titel": "Der Mann ohne Kopf",
+  "autor": "André Minninger",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "\"DJ Devil\", von der Presse auch reißerisch \"Satans-DJ\" genannt, scheint wahrlich über teuflische Fähigkeiten zu verfügen. Der geheimnisvolle Discjockey ohne Kopf entlockt am Wochenende seinem Mischpult die unheimlichsten Beats, die die tanzenden Besucher in rasende Euphorie versetzen. Doch plötzlich gerät die Szenerie außer Kontrolle. Die drei ??? sind an diesem Abend zufällige Besucher in der Diskothek \"Planet Evil\" und werden Zeugen eines unheimlichen Phänomens, das Justus an die Grenzen seiner Logik katapultiert …",
+  "beschreibung": "\"DJ Devil\", von der Presse auch reißerisch \"Satans-DJ\" genannt, scheint wahrlich über teuflische Fähigkeiten zu verfügen. Der geheimnisvolle Discjockey ohne Kopf entlockt am Wochenende seinem Mischpult die unheimlichsten Beats, die die tanzenden Besucher in rasende Euphorie versetzen. Doch plötzlich gerät die Szenerie außer Kontrolle. Die drei ??? sind an diesem Abend zufällige Besucher in der Diskothek \"Planet Evil\" und werden Zeugen eines unheimlichen Phänomens, das Justus an die Grenzen seiner Logik katapultiert …",
+  "veröffentlichungsdatum": "2002-09-16",
+  "gesamtdauer": 4255213,
+  "kapitel": [
+    {
+      "titel": "Saturday Night Fever",
+      "start": 0,
+      "end": 568547
+    },
+    {
+      "titel": "Disco-Inferno",
+      "start": 568547,
+      "end": 1206787
+    },
+    {
+      "titel": "Mit dem Teufel im Bunde",
+      "start": 1206787,
+      "end": 1534827
+    },
+    {
+      "titel": "\"Devil-Dancer\"",
+      "start": 1534827,
+      "end": 2129680
+    },
+    {
+      "titel": "Die Kutte des Satans",
+      "start": 2129680,
+      "end": 2486853
+    },
+    {
+      "titel": "Massensuggestion",
+      "start": 2486853,
+      "end": 2950027
+    },
+    {
+      "titel": "Die letzte Ruhestätte",
+      "start": 2950027,
+      "end": 3828987
+    },
+    {
+      "titel": "Tödliches Abgas",
+      "start": 3828987,
+      "end": 4255213
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Amy Scream",
+      "sprecher": "Marianne Kehlau"
+    },
+    {
+      "rolle": "Monique Carrera",
+      "sprecher": "Amanda Lear"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Ellen",
+      "sprecher": "Celine Fontanges"
+    },
+    {
+      "rolle": "Pam",
+      "sprecher": "Enie van de Meiklokjes"
+    },
+    {
+      "rolle": "Jim Cowley",
+      "sprecher": "Marcus Kaiser",
+      "pseudonym": "Cäsar"
+    },
+    {
+      "rolle": "Jeffrey",
+      "sprecher": "Kim Frank"
+    },
+    {
+      "rolle": "Mandy Robin",
+      "sprecher": "Manuela Dahm"
+    },
+    {
+      "rolle": "Sanitäter 1",
+      "sprecher": "Robert Missler"
+    },
+    {
+      "rolle": "Sanitäter 2",
+      "sprecher": "Hartmut Kollakowsky"
+    },
+    {
+      "rolle": "Bardame",
+      "sprecher": "Amanda Lear",
+      "pseudonym": "Monique Carrera"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Diskothekenbesucher",
+      "sprecher": "Echt"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/106/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/106/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/106/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/106/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music20/v4/88/20/9f/88209fb7-3552-bd4f-86b1-502f95110aa5/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115152705if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/80/69/0f/0743219432520.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_106.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/der-mann-ohne-kopf",
+    "appleMusic": "https://music.apple.com/de/album/1115173891",
+    "spotify": "https://open.spotify.com/intl-de/album/4eX1wH67TDcYPZ1ZsjtPb6",
+    "bookbeat": "https://www.bookbeat.com/de/book/534735",
+    "amazonMusic": "https://music.amazon.de/albums/B01FUVGJ26",
+    "amazon": "https://www.amazon.de/gp/product/B00006IGJC",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_nJz7Y7QxK61",
+    "deezer": "https://www.deezer.com/de/album/13836084"
+  },
+  "ids": {
+    "dreimetadaten": 109,
+    "appleMusic": "1115173891",
+    "spotify": "4eX1wH67TDcYPZ1ZsjtPb6",
+    "bookbeat": "534735",
+    "amazonMusic": "B01FUVGJ26",
+    "amazon": "B00006IGJC",
+    "youTubeMusic": "MPREb_nJz7Y7QxK61",
+    "deezer": "13836084"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Saturday Night Fever",
+          "start": 0,
+          "end": 568547
+        },
+        {
+          "titel": "Disco-Inferno",
+          "start": 568547,
+          "end": 1206787
+        },
+        {
+          "titel": "Mit dem Teufel im Bunde",
+          "start": 1206787,
+          "end": 1534827
+        },
+        {
+          "titel": "\"Devil-Dancer\"",
+          "start": 1534827,
+          "end": 2129680
+        },
+        {
+          "titel": "Die Kutte des Satans",
+          "start": 2129680,
+          "end": 2486853
+        },
+        {
+          "titel": "Massensuggestion",
+          "start": 2486853,
+          "end": 2950027
+        },
+        {
+          "titel": "Die letzte Ruhestätte",
+          "start": 2950027,
+          "end": 3828987
+        },
+        {
+          "titel": "Tödliches Abgas",
+          "start": 3828987,
+          "end": 4255213
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/106/rip_log.txt"
+    }
+  ]
+}

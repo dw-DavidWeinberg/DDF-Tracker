@@ -1,0 +1,136 @@
+{
+  "nummer": 90,
+  "titel": "Der Feuerteufel",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Auf der Suche nach einer passenden Maske für eine Halloween-Party trifft Peter auf Aaron Moore. Der Gruselautor wird von einem dämonischen Feuerteufel bedroht und bangt um sein Leben. Bereits drei unheimliche Vorzeichen haben sich erfüllt: Feuer, Luft und Erde haben sich gegen den Schriftsteller erhoben. Erfüllt sich auch das vierte Zeichen, bedeutet dies den Tod Moores. Können Justus, Peter und Bob, die drei erfolgreichen Detektive aus Rocky Beach, den Fluch bannen? Sie kämpfen gegen Geister und Dämonen, gegen die vier Elemente und den Feuerteufel.\nEin auswegloses Unterfangen?",
+  "beschreibung": "Auf der Suche nach einer passenden Maske für eine Halloween-Party trifft Peter auf Aaron Moore. Der Gruselautor wird von einem dämonischen Feuerteufel bedroht und bangt um sein Leben. Bereits drei unheimliche Vorzeichen haben sich erfüllt: Feuer, Luft und Erde haben sich gegen den Schriftsteller erhoben. Erfüllt sich auch das vierte Zeichen, bedeutet dies den Tod Moores. Können Justus, Peter und Bob, die drei erfolgreichen Detektive aus Rocky Beach, den Fluch bannen? Sie kämpfen gegen Geister und Dämonen, gegen die vier Elemente und den Feuerteufel.\nEin auswegloses Unterfangen?",
+  "veröffentlichungsdatum": "2000-05-15",
+  "gesamtdauer": 3532947,
+  "kapitel": [
+    {
+      "titel": "Im Gruselkabinett",
+      "start": 0,
+      "end": 531893
+    },
+    {
+      "titel": "Das verbrannte Grab",
+      "start": 531893,
+      "end": 1033320
+    },
+    {
+      "titel": "Die vier Zeichen",
+      "start": 1033320,
+      "end": 1772520
+    },
+    {
+      "titel": "Die Maske des Feuerteufels",
+      "start": 1772520,
+      "end": 2064853
+    },
+    {
+      "titel": "Blutbad",
+      "start": 2064853,
+      "end": 2929427
+    },
+    {
+      "titel": "Feuriges Finale",
+      "start": 2929427,
+      "end": 3532947
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Matthias Fuchs"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Aaron Moore",
+      "sprecher": "Reent Reins"
+    },
+    {
+      "rolle": "Roxanne",
+      "sprecher": "Regine Lamster"
+    },
+    {
+      "rolle": "Bruce Black",
+      "sprecher": "Till Demtrøder"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/090/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/090/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/090/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/090/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/66/8e/fe/668efe18-4202-a163-dc5a-c11a951bc12e/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111023016if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/ac/60/2d/0743217555528.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_090.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/der-feuerteufel",
+    "appleMusic": "https://music.apple.com/de/album/1112976055",
+    "spotify": "https://open.spotify.com/intl-de/album/2dlgtHB8z7ZhSl1fsSb0Ic",
+    "bookbeat": "https://www.bookbeat.com/de/book/534738",
+    "amazonMusic": "https://music.amazon.de/albums/B01FILXSTA",
+    "amazon": "https://www.amazon.de/gp/product/B00004T0VD",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_LP7ZJQ00oTD",
+    "deezer": "https://www.deezer.com/de/album/13638448"
+  },
+  "ids": {
+    "dreimetadaten": 90,
+    "appleMusic": "1112976055",
+    "spotify": "2dlgtHB8z7ZhSl1fsSb0Ic",
+    "bookbeat": "534738",
+    "amazonMusic": "B01FILXSTA",
+    "amazon": "B00004T0VD",
+    "youTubeMusic": "MPREb_LP7ZJQ00oTD",
+    "deezer": "13638448"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Im Gruselkabinett",
+          "start": 0,
+          "end": 531893
+        },
+        {
+          "titel": "Das verbrannte Grab",
+          "start": 531893,
+          "end": 1033320
+        },
+        {
+          "titel": "Die vier Zeichen",
+          "start": 1033320,
+          "end": 1772520
+        },
+        {
+          "titel": "Die Maske des Feuerteufels",
+          "start": 1772520,
+          "end": 2064853
+        },
+        {
+          "titel": "Blutbad",
+          "start": 2064853,
+          "end": 2929427
+        },
+        {
+          "titel": "Feuriges Finale",
+          "start": 2929427,
+          "end": 3532947
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/090/rip_log.txt"
+    }
+  ]
+}

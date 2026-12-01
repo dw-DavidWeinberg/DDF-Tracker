@@ -1,0 +1,213 @@
+{
+  "nummer": 169,
+  "titel": "Die Spur des Spielers",
+  "autor": "André Marx",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Bei einer Versteigerung auf dem Schrottplatz von Onkel Titus kommt ein scheinbar wertloses Schachspiel für eine ungeheure Summe unter den Hammer. Kurze Zeit später wird das Spiel gestohlen – ein neuer Fall für die drei ???! Welches Geheimnis birgt das Spiel? Wem hat es gehört? Die Zeit drängt, denn Justus, Peter und Bob sind nicht die Einzigen, die das Rätsel lösen wollen. Und nicht jede Figur in diesem Spiel ist das, was sie zu sein scheint …",
+  "beschreibung": "Bei einer Versteigerung auf dem Schrottplatz von Onkel Titus kommt ein scheinbar wertloses Schachspiel für eine ungeheure Summe unter den Hammer. Kurze Zeit später wird das Spiel gestohlen – ein neuer Fall für die drei ???! Welches Geheimnis birgt das Spiel? Wem hat es gehört? Die Zeit drängt, denn Justus, Peter und Bob sind nicht die Einzigen, die das Rätsel lösen wollen. Und nicht jede Figur in diesem Spiel ist das, was sie zu sein scheint …",
+  "veröffentlichungsdatum": "2014-07-04",
+  "gesamtdauer": 4910587,
+  "kapitel": [
+    {
+      "titel": "Unterm Hammer",
+      "start": 0,
+      "end": 527773
+    },
+    {
+      "titel": "Fahrerflucht",
+      "start": 527773,
+      "end": 897787
+    },
+    {
+      "titel": "Krankenbesuch",
+      "start": 897787,
+      "end": 1208453
+    },
+    {
+      "titel": "Zwillinge hinter dem Fliegengitter",
+      "start": 1208453,
+      "end": 1677960
+    },
+    {
+      "titel": "Sam Chiccarelli",
+      "start": 1677960,
+      "end": 1943080
+    },
+    {
+      "titel": "Analysen",
+      "start": 1943080,
+      "end": 2269173
+    },
+    {
+      "titel": "Der verschwundene Großmeister",
+      "start": 2269173,
+      "end": 2756547
+    },
+    {
+      "titel": "Mrs. Hammontrees Geheimnis",
+      "start": 2756547,
+      "end": 3527960
+    },
+    {
+      "titel": "Wer ist wer?",
+      "start": 3527960,
+      "end": 4155387
+    },
+    {
+      "titel": "Die Lansky-Eröffnung",
+      "start": 4155387,
+      "end": 4910587
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Bradley",
+      "sprecher": "Nicolas König"
+    },
+    {
+      "rolle": "Bishop Blake",
+      "sprecher": "Wolf Frass"
+    },
+    {
+      "rolle": "Junge Frau",
+      "sprecher": "Heikedine Körting"
+    },
+    {
+      "rolle": "Derek",
+      "sprecher": "Tim Helssen"
+    },
+    {
+      "rolle": "Mrs. Kretschmer",
+      "sprecher": "Monika Werner"
+    },
+    {
+      "rolle": "Chastity",
+      "sprecher": "Undine Ullmer"
+    },
+    {
+      "rolle": "Charity",
+      "sprecher": "Kassandra Ullmer"
+    },
+    {
+      "rolle": "Sam Chiccarelli",
+      "sprecher": "Astrid Kollex"
+    },
+    {
+      "rolle": "Griffin Silverman",
+      "sprecher": "Stephan Schad"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/169/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/169/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/169/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/169/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music62/v4/42/03/51/420351cc-053e-af53-d65a-35e3fe43e78c/source",
+    "cover_kosmos": "http://web.archive.org/web/20220123153347if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/7a/b3/5c/0887254003922.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/5186443_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-spur-des-spielers",
+    "appleMusic": "https://music.apple.com/de/album/1149337256",
+    "spotify": "https://open.spotify.com/intl-de/album/5PEHeYcUhz1Aq02ZB1pUgJ",
+    "bookbeat": "https://www.bookbeat.com/de/book/534882",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGZO4M",
+    "amazon": "https://www.amazon.de/gp/product/B00JBUIWJQ",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_l2eiIqNa3zZ",
+    "deezer": "https://www.deezer.com/de/album/14530436"
+  },
+  "ids": {
+    "dreimetadaten": 219,
+    "appleMusic": "1149337256",
+    "spotify": "5PEHeYcUhz1Aq02ZB1pUgJ",
+    "bookbeat": "534882",
+    "amazonMusic": "B01HQGZO4M",
+    "amazon": "B00JBUIWJQ",
+    "youTubeMusic": "MPREb_l2eiIqNa3zZ",
+    "deezer": "14530436"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Unterm Hammer",
+          "start": 0,
+          "end": 527773
+        },
+        {
+          "titel": "Fahrerflucht",
+          "start": 527773,
+          "end": 897787
+        },
+        {
+          "titel": "Krankenbesuch",
+          "start": 897787,
+          "end": 1208453
+        },
+        {
+          "titel": "Zwillinge hinter dem Fliegengitter",
+          "start": 1208453,
+          "end": 1677960
+        },
+        {
+          "titel": "Sam Chiccarelli",
+          "start": 1677960,
+          "end": 1943080
+        },
+        {
+          "titel": "Analysen",
+          "start": 1943080,
+          "end": 2269173
+        },
+        {
+          "titel": "Der verschwundene Großmeister",
+          "start": 2269173,
+          "end": 2756547
+        },
+        {
+          "titel": "Mrs. Hammontrees Geheimnis",
+          "start": 2756547,
+          "end": 3527960
+        },
+        {
+          "titel": "Wer ist wer?",
+          "start": 3527960,
+          "end": 4155387
+        },
+        {
+          "titel": "Die Lansky-Eröffnung",
+          "start": 4155387,
+          "end": 4910587
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/169/rip_log.txt"
+    }
+  ]
+}

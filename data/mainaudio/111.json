@@ -1,0 +1,252 @@
+{
+  "nummer": 111,
+  "titel": "Die Höhle des Grauens",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Totenkopfbecher, Übernachten im Sarg, eine geheimnisvolle Höhle … Die drei ??? freuen sich auf eine aufregende Woche in der \"Geisterburg\" – dem einsam gelegenen Erlebnishotel für wohliges Gruseln. Als sich jedoch seltsame Zwischenfälle häufen, wird schnell klar: Was als spannender, aber harmloser Aufenthalt geplant war, gerät zu einem gefährlichen Abenteuer für Justus, Peter und Bob. Liegt der Schlüssel zu allem in der Höhle des Grauens – und in dem Geheimnis, das dort verborgen ist?",
+  "beschreibung": "Totenkopfbecher, Übernachten im Sarg, eine geheimnisvolle Höhle … Die drei ??? freuen sich auf eine aufregende Woche in der \"Geisterburg\" – dem einsam gelegenen Erlebnishotel für wohliges Gruseln. Als sich jedoch seltsame Zwischenfälle häufen, wird schnell klar: Was als spannender, aber harmloser Aufenthalt geplant war, gerät zu einem gefährlichen Abenteuer für Justus, Peter und Bob. Liegt der Schlüssel zu allem in der Höhle des Grauens – und in dem Geheimnis, das dort verborgen ist?",
+  "veröffentlichungsdatum": "2003-08-11",
+  "gesamtdauer": 3906600,
+  "kapitel": [
+    {
+      "titel": "Die Geisterburg",
+      "start": 0,
+      "end": 259413
+    },
+    {
+      "titel": "Überraschung im Zug",
+      "start": 259413,
+      "end": 414053
+    },
+    {
+      "titel": "Starke Nerven",
+      "start": 414053,
+      "end": 589720
+    },
+    {
+      "titel": "Der Wilderer",
+      "start": 589720,
+      "end": 729853
+    },
+    {
+      "titel": "Der schwarze Vogel",
+      "start": 729853,
+      "end": 1133507
+    },
+    {
+      "titel": "Teufelsbraten mit Soße",
+      "start": 1133507,
+      "end": 1395400
+    },
+    {
+      "titel": "Das pure Entsetzen",
+      "start": 1395400,
+      "end": 2091120
+    },
+    {
+      "titel": "Bis ins kleinste Detail",
+      "start": 2091120,
+      "end": 2180373
+    },
+    {
+      "titel": "Wo ist Blackeye?",
+      "start": 2180373,
+      "end": 2422107
+    },
+    {
+      "titel": "Gespensterjäger",
+      "start": 2422107,
+      "end": 2669653
+    },
+    {
+      "titel": "Von der Außenwelt abgeschnitten",
+      "start": 2669653,
+      "end": 2878160
+    },
+    {
+      "titel": "Der schwarze Henker",
+      "start": 2878160,
+      "end": 3128000
+    },
+    {
+      "titel": "Sprung über den Abgrund",
+      "start": 3128000,
+      "end": 3614813
+    },
+    {
+      "titel": "Gut gemacht, Justus Jonas!",
+      "start": 3614813,
+      "end": 3906600
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Maggie Jones",
+      "sprecher": "Ulrike Johannson"
+    },
+    {
+      "rolle": "Lythia Waterstone",
+      "sprecher": "Barbara Focke"
+    },
+    {
+      "rolle": "Elisabeth Waterstone",
+      "sprecher": "Linde Fulda"
+    },
+    {
+      "rolle": "John Stanley",
+      "sprecher": "Kai Böger"
+    },
+    {
+      "rolle": "Jack Donelly",
+      "sprecher": "Andreas Mattau"
+    },
+    {
+      "rolle": "Althena",
+      "sprecher": "Michaela Boland"
+    },
+    {
+      "rolle": "Corona",
+      "sprecher": "Stephanie Damare"
+    },
+    {
+      "rolle": "Fahrer Ken",
+      "sprecher": "Wolf Frass"
+    },
+    {
+      "rolle": "John Fairbanks",
+      "sprecher": "Christian Rudolf"
+    },
+    {
+      "rolle": "Hal Fairbanks",
+      "sprecher": "Heidi Schaffrath"
+    },
+    {
+      "rolle": "Walt",
+      "sprecher": "Wolfgang Kaven"
+    },
+    {
+      "rolle": "Blackeye",
+      "sprecher": "Georg Marquard"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/111/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/111/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/111/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/111/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music30/v4/68/f8/bf/68f8bf4d-440e-082f-765c-6126b54cc158/source",
+    "cover_kosmos": "http://web.archive.org/web/20220124230855if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/13/cb/05/0743219911124.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_111.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/die-hohle-des-grauens",
+    "appleMusic": "https://music.apple.com/de/album/1115200110",
+    "spotify": "https://open.spotify.com/intl-de/album/7b9OiVsktCZyldiAnjkVDx",
+    "bookbeat": "https://www.bookbeat.com/de/book/534737",
+    "amazonMusic": "https://music.amazon.de/albums/B01FV2XFK8",
+    "amazon": "https://www.amazon.de/gp/product/B0000AGDWP",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_ppZ5ZwFDtna",
+    "deezer": "https://www.deezer.com/de/album/13895582"
+  },
+  "ids": {
+    "dreimetadaten": 114,
+    "appleMusic": "1115200110",
+    "spotify": "7b9OiVsktCZyldiAnjkVDx",
+    "bookbeat": "534737",
+    "amazonMusic": "B01FV2XFK8",
+    "amazon": "B0000AGDWP",
+    "youTubeMusic": "MPREb_ppZ5ZwFDtna",
+    "deezer": "13895582"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Die Geisterburg",
+          "start": 0,
+          "end": 259413
+        },
+        {
+          "titel": "Überraschung im Zug",
+          "start": 259413,
+          "end": 414053
+        },
+        {
+          "titel": "Starke Nerven",
+          "start": 414053,
+          "end": 589720
+        },
+        {
+          "titel": "Der Wilderer",
+          "start": 589720,
+          "end": 729853
+        },
+        {
+          "titel": "Der schwarze Vogel",
+          "start": 729853,
+          "end": 1133507
+        },
+        {
+          "titel": "Teufelsbraten mit Soße",
+          "start": 1133507,
+          "end": 1395400
+        },
+        {
+          "titel": "Das pure Entsetzen",
+          "start": 1395400,
+          "end": 2091120
+        },
+        {
+          "titel": "Bis ins kleinste Detail",
+          "start": 2091120,
+          "end": 2180373
+        },
+        {
+          "titel": "Wo ist Blackeye?",
+          "start": 2180373,
+          "end": 2422107
+        },
+        {
+          "titel": "Gespensterjäger",
+          "start": 2422107,
+          "end": 2669653
+        },
+        {
+          "titel": "Von der Außenwelt abgeschnitten",
+          "start": 2669653,
+          "end": 2878160
+        },
+        {
+          "titel": "Der schwarze Henker",
+          "start": 2878160,
+          "end": 3128000
+        },
+        {
+          "titel": "Sprung über den Abgrund",
+          "start": 3128000,
+          "end": 3614813
+        },
+        {
+          "titel": "Gut gemacht, Justus Jonas!",
+          "start": 3614813,
+          "end": 3906600
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/111/rip_log.txt"
+    }
+  ]
+}

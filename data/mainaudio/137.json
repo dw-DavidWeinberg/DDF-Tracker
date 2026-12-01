@@ -1,0 +1,218 @@
+{
+  "nummer": 137,
+  "titel": "Pfad der Angst",
+  "autor": "Astrid Vollenbruch",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Ein neuer Fall bahnt sich an, ganz nach dem Geschmack der drei erfolgreichen Detektive aus Rocky Beach: Ein verschrobener Wissenschaftler bittet die drei ??? um Hilfe bei der Wiederbeschaffung einer Erfindung, die ihm gestohlen wurde. Doch dann häufen sich merkwürdige Geschehnisse und behindern die Recherchen. Natürlich lassen sich Justus, Peter und Bob zunächst nicht beeindrucken – bis sie um ihr Leben bangen müssen …",
+  "beschreibung": "Ein neuer Fall bahnt sich an, ganz nach dem Geschmack der drei erfolgreichen Detektive aus Rocky Beach: Ein verschrobener Wissenschaftler bittet die drei ??? um Hilfe bei der Wiederbeschaffung einer Erfindung, die ihm gestohlen wurde. Doch dann häufen sich merkwürdige Geschehnisse und behindern die Recherchen. Natürlich lassen sich Justus, Peter und Bob zunächst nicht beeindrucken – bis sie um ihr Leben bangen müssen …",
+  "veröffentlichungsdatum": "2010-03-12",
+  "gesamtdauer": 4653507,
+  "kapitel": [
+    {
+      "titel": "Buchstabensalat",
+      "start": 0,
+      "end": 451600
+    },
+    {
+      "titel": "Scharlatan",
+      "start": 451600,
+      "end": 1026613
+    },
+    {
+      "titel": "Ein seltsamer Fund",
+      "start": 1026613,
+      "end": 1512173
+    },
+    {
+      "titel": "Klartext",
+      "start": 1512173,
+      "end": 1614960
+    },
+    {
+      "titel": "Ein einfacher Auftrag",
+      "start": 1614960,
+      "end": 1858267
+    },
+    {
+      "titel": "Absturz",
+      "start": 1858267,
+      "end": 2032200
+    },
+    {
+      "titel": "Ein hübscher kleiner Einbruch",
+      "start": 2032200,
+      "end": 2394587
+    },
+    {
+      "titel": "Aufklärung",
+      "start": 2394587,
+      "end": 2774720
+    },
+    {
+      "titel": "Ausgeflogen",
+      "start": 2774720,
+      "end": 3268733
+    },
+    {
+      "titel": "Gold?",
+      "start": 3268733,
+      "end": 3569160
+    },
+    {
+      "titel": "Die Erde bebt",
+      "start": 3569160,
+      "end": 3953160
+    },
+    {
+      "titel": "In der Todesfalle",
+      "start": 3953160,
+      "end": 4466947
+    },
+    {
+      "titel": "Falsche Prognose",
+      "start": 4466947,
+      "end": 4653507
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Winston Granville",
+      "sprecher": "Christian Rode"
+    },
+    {
+      "rolle": "Matthew Granville",
+      "sprecher": "Uwe Friedrichsen"
+    },
+    {
+      "rolle": "Smithy",
+      "sprecher": "Konstantin Graudus"
+    },
+    {
+      "rolle": "Mr. Jackmore",
+      "sprecher": "Michael Brennicke"
+    },
+    {
+      "rolle": "Professor Frazier",
+      "sprecher": "Wilhelm Wieben"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Tetje Mierendorf"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/137/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/137/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/137/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/137/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music/v4/13/51/b2/1351b219-fd82-4245-14cd-2687bb8d380c/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115152704if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/43/0a/0f/0886974413721.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_137.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/pfad-der-angst",
+    "appleMusic": "https://music.apple.com/de/album/1148657349",
+    "spotify": "https://open.spotify.com/intl-de/album/3m7fR2wOkytZHq9m4QeBkB",
+    "bookbeat": "https://www.bookbeat.com/de/book/534745",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGXCTG",
+    "amazon": "https://www.amazon.de/gp/product/B003273MKS",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_zSXBcp2ErWv",
+    "deezer": "https://www.deezer.com/de/album/14175470"
+  },
+  "ids": {
+    "dreimetadaten": 155,
+    "appleMusic": "1148657349",
+    "spotify": "3m7fR2wOkytZHq9m4QeBkB",
+    "bookbeat": "534745",
+    "amazonMusic": "B01HQGXCTG",
+    "amazon": "B003273MKS",
+    "youTubeMusic": "MPREb_zSXBcp2ErWv",
+    "deezer": "14175470"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Buchstabensalat",
+          "start": 0,
+          "end": 451600
+        },
+        {
+          "titel": "Scharlatan",
+          "start": 451600,
+          "end": 1026613
+        },
+        {
+          "titel": "Ein seltsamer Fund",
+          "start": 1026613,
+          "end": 1512173
+        },
+        {
+          "titel": "Klartext",
+          "start": 1512173,
+          "end": 1614960
+        },
+        {
+          "titel": "Ein einfacher Auftrag",
+          "start": 1614960,
+          "end": 1858267
+        },
+        {
+          "titel": "Absturz",
+          "start": 1858267,
+          "end": 2032200
+        },
+        {
+          "titel": "Ein hübscher kleiner Einbruch",
+          "start": 2032200,
+          "end": 2394587
+        },
+        {
+          "titel": "Aufklärung",
+          "start": 2394587,
+          "end": 2774720
+        },
+        {
+          "titel": "Ausgeflogen",
+          "start": 2774720,
+          "end": 3268733
+        },
+        {
+          "titel": "Gold?",
+          "start": 3268733,
+          "end": 3569160
+        },
+        {
+          "titel": "Die Erde bebt",
+          "start": 3569160,
+          "end": 3953160
+        },
+        {
+          "titel": "In der Todesfalle",
+          "start": 3953160,
+          "end": 4466947
+        },
+        {
+          "titel": "Falsche Prognose",
+          "start": 4466947,
+          "end": 4653507
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/137/rip_log.txt"
+    }
+  ]
+}

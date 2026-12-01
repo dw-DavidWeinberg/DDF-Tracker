@@ -1,0 +1,169 @@
+{
+  "nummer": 212,
+  "titel": "und der weiße Leopard",
+  "autor": "Hendrik Buchna",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Der \"weiße Leopard\" wird streng bewacht! Kein Einbrecher dieser Welt kann die wertvolle japanische Prunkschale stehlen. Ein unüberwindbares Sicherheitssystem schützt den Schatz. Doch plötzlich ist die edle Schale aus dem 17. Jahrhundert verschwunden. Ein brisanter Fall für die drei ???, denn auf der Schale liegt ein Fluch der Samurai …",
+  "beschreibung": "Der \"weiße Leopard\" wird streng bewacht! Kein Einbrecher dieser Welt kann die wertvolle japanische Prunkschale stehlen. Ein unüberwindbares Sicherheitssystem schützt den Schatz. Doch plötzlich ist die edle Schale aus dem 17. Jahrhundert verschwunden. Ein brisanter Fall für die drei ???, denn auf der Schale liegt ein Fluch der Samurai …",
+  "veröffentlichungsdatum": "2021-09-17",
+  "gesamtdauer": 4395213,
+  "kapitel": [
+    {
+      "titel": "Alarm in Bel Air",
+      "start": 0,
+      "end": 434947
+    },
+    {
+      "titel": "Ein seltsames Haus",
+      "start": 434947,
+      "end": 1244267
+    },
+    {
+      "titel": "Ein Phantom schlägt zu",
+      "start": 1244267,
+      "end": 2065120
+    },
+    {
+      "titel": "Klient in Not",
+      "start": 2065120,
+      "end": 2457933
+    },
+    {
+      "titel": "In der Höhle des Shoguns",
+      "start": 2457933,
+      "end": 3091853
+    },
+    {
+      "titel": "Wendepunkt",
+      "start": 3091853,
+      "end": 3778587
+    },
+    {
+      "titel": "Die Villa der Lügen",
+      "start": 3778587,
+      "end": 4395213
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Larry Conklin",
+      "sprecher": "Helmut Zierl"
+    },
+    {
+      "rolle": "Fairfax",
+      "sprecher": "Wolfgang Pampel"
+    },
+    {
+      "rolle": "Zachary",
+      "sprecher": "Nicolas König"
+    },
+    {
+      "rolle": "Butler Francis",
+      "sprecher": "Bruno F. Apitz"
+    },
+    {
+      "rolle": "Mrs. Dutton",
+      "sprecher": "Monika Werner"
+    },
+    {
+      "rolle": "Noreen",
+      "sprecher": "Simona Pahl"
+    },
+    {
+      "rolle": "Mrs. Mobray",
+      "sprecher": "Eva Weissmann"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Holger Wemhoff"
+    },
+    {
+      "rolle": "Miyazawa",
+      "sprecher": "Achim Schülke"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/212/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/212/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/212/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/212/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music125/v4/92/05/66/92056605-b0d2-8a87-f9e9-50b15cb8d847/source",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_212.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/der-weisse-leopard",
+    "appleMusic": "https://music.apple.com/de/album/1575573696",
+    "spotify": "https://open.spotify.com/intl-de/album/2zHMeFNQQxKOmUgmppOjIM",
+    "bookbeat": "https://www.bookbeat.com/de/book/571004",
+    "amazonMusic": "https://music.amazon.de/albums/B098PDRJP6",
+    "amazon": "https://www.amazon.de/gp/product/B095GJ5P26",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_qAIR8oYBPRT",
+    "deezer": "https://www.deezer.com/de/album/256823572"
+  },
+  "ids": {
+    "dreimetadaten": 288,
+    "appleMusic": "1575573696",
+    "spotify": "2zHMeFNQQxKOmUgmppOjIM",
+    "bookbeat": "571004",
+    "amazonMusic": "B098PDRJP6",
+    "amazon": "B095GJ5P26",
+    "youTubeMusic": "MPREb_qAIR8oYBPRT",
+    "deezer": "256823572"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Alarm in Bel Air",
+          "start": 0,
+          "end": 434947
+        },
+        {
+          "titel": "Ein seltsames Haus",
+          "start": 434947,
+          "end": 1244267
+        },
+        {
+          "titel": "Ein Phantom schlägt zu",
+          "start": 1244267,
+          "end": 2065120
+        },
+        {
+          "titel": "Klient in Not",
+          "start": 2065120,
+          "end": 2457933
+        },
+        {
+          "titel": "In der Höhle des Shoguns",
+          "start": 2457933,
+          "end": 3091853
+        },
+        {
+          "titel": "Wendepunkt",
+          "start": 3091853,
+          "end": 3778587
+        },
+        {
+          "titel": "Die Villa der Lügen",
+          "start": 3778587,
+          "end": 4395213
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/212/rip_log.txt"
+    }
+  ]
+}

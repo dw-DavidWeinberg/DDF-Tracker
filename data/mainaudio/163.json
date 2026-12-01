@@ -1,0 +1,182 @@
+{
+  "nummer": 163,
+  "titel": "und der verschollene Pilot",
+  "autor": "Ben Nevis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Eigentlich sollen die drei ??? für Onkel Titus nur ein Auto überführen. Doch der dichte Nebel in den Bergen zwingt sie, sich dort eine Unterkunft zu suchen. Ein seltsamer Pick-up-Fahrer führt sie zum \"King of the Mountain\", einem heruntergekommenen Hotel ohne einen einzigen Gast. Bald geschehen seltsame Dinge, die nur eins bedeuten können: Das Hotel birgt ein Geheimnis! Hat das Wrack eines vor Jahren in den Bergen abgestürzten Flugzeugs etwas damit zu tun?",
+  "beschreibung": "Eigentlich sollen die drei ??? für Onkel Titus nur ein Auto überführen. Doch der dichte Nebel in den Bergen zwingt sie, sich dort eine Unterkunft zu suchen. Ein seltsamer Pick-up-Fahrer führt sie zum \"King of the Mountain\", einem heruntergekommenen Hotel ohne einen einzigen Gast. Bald geschehen seltsame Dinge, die nur eins bedeuten können: Das Hotel birgt ein Geheimnis! Hat das Wrack eines vor Jahren in den Bergen abgestürzten Flugzeugs etwas damit zu tun?",
+  "veröffentlichungsdatum": "2013-08-30",
+  "gesamtdauer": 4468413,
+  "kapitel": [
+    {
+      "titel": "Begegnung im Nebel",
+      "start": 0,
+      "end": 519093
+    },
+    {
+      "titel": "Hässliche Fratze",
+      "start": 519093,
+      "end": 1034760
+    },
+    {
+      "titel": "Ein üblicher Klassiker",
+      "start": 1034760,
+      "end": 1225760
+    },
+    {
+      "titel": "Steinschlag",
+      "start": 1225760,
+      "end": 1582640
+    },
+    {
+      "titel": "Harte Rätselnuss",
+      "start": 1582640,
+      "end": 1885467
+    },
+    {
+      "titel": "Katzenmaske",
+      "start": 1885467,
+      "end": 2052000
+    },
+    {
+      "titel": "Glatt gelogen",
+      "start": 2052000,
+      "end": 2626187
+    },
+    {
+      "titel": "Die Gleichung geht auf",
+      "start": 2626187,
+      "end": 3009160
+    },
+    {
+      "titel": "Platt",
+      "start": 3009160,
+      "end": 3373267
+    },
+    {
+      "titel": "Auf der Flucht",
+      "start": 3373267,
+      "end": 4264013
+    },
+    {
+      "titel": "Ein Rätsel aus der Kindheit",
+      "start": 4264013,
+      "end": 4468413
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Fynch",
+      "sprecher": "Stephan Benson"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/163/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/163/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/163/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/163/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/64/c5/5b/64c55bab-6657-1761-b0e0-775082869537/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115152701if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/bd/16/24/0887254003328.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_163.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-verschollene-pilot",
+    "appleMusic": "https://music.apple.com/de/album/1149332439",
+    "spotify": "https://open.spotify.com/intl-de/album/4fv0pPN7ZjbUiejSTxTPZh",
+    "bookbeat": "https://www.bookbeat.com/de/book/534809",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQGX97G",
+    "amazon": "https://www.amazon.de/gp/product/B00D4FB71O",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_j8OddX7XGia",
+    "deezer": "https://www.deezer.com/de/album/14466698"
+  },
+  "ids": {
+    "dreimetadaten": 204,
+    "appleMusic": "1149332439",
+    "spotify": "4fv0pPN7ZjbUiejSTxTPZh",
+    "bookbeat": "534809",
+    "amazonMusic": "B01HQGX97G",
+    "amazon": "B00D4FB71O",
+    "youTubeMusic": "MPREb_j8OddX7XGia",
+    "deezer": "14466698"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Begegnung im Nebel",
+          "start": 0,
+          "end": 519093
+        },
+        {
+          "titel": "Hässliche Fratze",
+          "start": 519093,
+          "end": 1034760
+        },
+        {
+          "titel": "Ein üblicher Klassiker",
+          "start": 1034760,
+          "end": 1225760
+        },
+        {
+          "titel": "Steinschlag",
+          "start": 1225760,
+          "end": 1582640
+        },
+        {
+          "titel": "Harte Rätselnuss",
+          "start": 1582640,
+          "end": 1885467
+        },
+        {
+          "titel": "Katzenmaske",
+          "start": 1885467,
+          "end": 2052000
+        },
+        {
+          "titel": "Glatt gelogen",
+          "start": 2052000,
+          "end": 2626187
+        },
+        {
+          "titel": "Die Gleichung geht auf",
+          "start": 2626187,
+          "end": 3009160
+        },
+        {
+          "titel": "Platt",
+          "start": 3009160,
+          "end": 3373267
+        },
+        {
+          "titel": "Auf der Flucht",
+          "start": 3373267,
+          "end": 4264013
+        },
+        {
+          "titel": "Ein Rätsel aus der Kindheit",
+          "start": 4264013,
+          "end": 4468413
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/163/rip_log.txt"
+    }
+  ]
+}

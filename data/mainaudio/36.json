@@ -1,0 +1,167 @@
+{
+  "nummer": 36,
+  "titel": "und der Super-Wal",
+  "autor": "Marc Brandel",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Ein gestrandeter Wal ist im privaten Schwimmbecken eines gewissen Mr. Slater untergebracht und wird dort von Constance abgerichtet, um mit seiner Hilfe das gesunkene Boot ihres Vaters aufzuspüren. Warum will ein Fremder Slaters und Constances Vorhaben vereiteln? Weiß er eventuell von der wichtigen Aufgabe des klugen Wals – des Super-Wals? Dieser Fall entwickelt sich für die drei ??? zu einem turbulenten und \"nassen\" Abenteuer!",
+  "beschreibung": "Ein gestrandeter Wal ist im privaten Schwimmbecken eines gewissen Mr. Slater untergebracht und wird dort von Constance abgerichtet, um mit seiner Hilfe das gesunkene Boot ihres Vaters aufzuspüren. Warum will ein Fremder Slaters und Constances Vorhaben vereiteln? Weiß er eventuell von der wichtigen Aufgabe des klugen Wals – des Super-Wals? Dieser Fall entwickelt sich für die drei ??? zu einem turbulenten und \"nassen\" Abenteuer!",
+  "veröffentlichungsdatum": "1985-05-29",
+  "gesamtdauer": 2896187,
+  "kapitel": [
+    {
+      "titel": "Die Lebensretter",
+      "start": 0,
+      "end": 374880
+    },
+    {
+      "titel": "\"Ocean World\" – Die Welt des Ozeans",
+      "start": 374880,
+      "end": 720507
+    },
+    {
+      "titel": "Jetzt aber los",
+      "start": 720507,
+      "end": 1043360
+    },
+    {
+      "titel": "Der Mann mit dem eigenartigen rechten Auge",
+      "start": 1043360,
+      "end": 1445853
+    },
+    {
+      "titel": "Die beiden langen Stangen",
+      "start": 1445853,
+      "end": 1826053
+    },
+    {
+      "titel": "Die verlorene Fracht",
+      "start": 1826053,
+      "end": 2189133
+    },
+    {
+      "titel": "Flukeys Lied",
+      "start": 2189133,
+      "end": 2524133
+    },
+    {
+      "titel": "Was in der Kassette war",
+      "start": 2524133,
+      "end": 2896187
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Constance",
+      "sprecher": "Heidi Schaffrath"
+    },
+    {
+      "rolle": "Slater",
+      "sprecher": "Helmut Ahner"
+    },
+    {
+      "rolle": "Donner",
+      "sprecher": "Jürgen Thormann"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Horst Frank"
+    },
+    {
+      "rolle": "Fischer",
+      "sprecher": "Franz-Josef Steffens"
+    },
+    {
+      "rolle": "Ocean-World-Mitarbeiter",
+      "sprecher": "Peter Lakenmacher, Christian Rode"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/036/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/036/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/036/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/036/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music18/v4/3c/cd/bd/3ccdbd8b-6b79-5dd4-bf11-2ca8e42779cb/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111212322if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/e5/a8/e4/0743213883625.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_036.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-super-wal",
+    "appleMusic": "https://music.apple.com/de/album/1092537257",
+    "spotify": "https://open.spotify.com/intl-de/album/4R24oyyqxGkczNpqWGCXBZ",
+    "bookbeat": "https://www.bookbeat.com/de/book/534658",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1CIPA",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4Y4",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_Ifi25IQmfTn",
+    "deezer": "https://www.deezer.com/de/album/13086796"
+  },
+  "ids": {
+    "dreimetadaten": 36,
+    "appleMusic": "1092537257",
+    "spotify": "4R24oyyqxGkczNpqWGCXBZ",
+    "bookbeat": "534658",
+    "amazonMusic": "B01CV1CIPA",
+    "amazon": "B00005Q4Y4",
+    "youTubeMusic": "MPREb_Ifi25IQmfTn",
+    "deezer": "13086796"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Die Lebensretter",
+          "start": 0,
+          "end": 374880
+        },
+        {
+          "titel": "\"Ocean World\" – Die Welt des Ozeans",
+          "start": 374880,
+          "end": 720507
+        },
+        {
+          "titel": "Jetzt aber los",
+          "start": 720507,
+          "end": 1043360
+        },
+        {
+          "titel": "Der Mann mit dem eigenartigen rechten Auge",
+          "start": 1043360,
+          "end": 1445853
+        },
+        {
+          "titel": "Die beiden langen Stangen",
+          "start": 1445853,
+          "end": 1826053
+        },
+        {
+          "titel": "Die verlorene Fracht",
+          "start": 1826053,
+          "end": 2189133
+        },
+        {
+          "titel": "Flukeys Lied",
+          "start": 2189133,
+          "end": 2524133
+        },
+        {
+          "titel": "Was in der Kassette war",
+          "start": 2524133,
+          "end": 2896187
+        }
+      ]
+    }
+  ]
+}

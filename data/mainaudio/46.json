@@ -1,0 +1,183 @@
+{
+  "nummer": 46,
+  "titel": "und der schrullige Millionär",
+  "autor": "M. V. Carey",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Als bei der Verlobung seiner Tochter ein Teller zu Boden fällt, erleidet der geizige Millionär Pilcher einen Herzanfall. Er scheint dem Tode nahe, doch dann ist er plötzlich verschwunden. Wurde er entführt? Die drei Detektive versuchen, das Rätsel zu lösen, und Justus fordert seine \"Kollegen\" zum logischen Denken auf …",
+  "beschreibung": "Als bei der Verlobung seiner Tochter ein Teller zu Boden fällt, erleidet der geizige Millionär Pilcher einen Herzanfall. Er scheint dem Tode nahe, doch dann ist er plötzlich verschwunden. Wurde er entführt? Die drei Detektive versuchen, das Rätsel zu lösen, und Justus fordert seine \"Kollegen\" zum logischen Denken auf …",
+  "veröffentlichungsdatum": "1989-04-08",
+  "gesamtdauer": 2853253,
+  "kapitel": [
+    {
+      "titel": "Ein Millionär verschwindet",
+      "start": 0,
+      "end": 407480
+    },
+    {
+      "titel": "Ende der Party",
+      "start": 407480,
+      "end": 694200
+    },
+    {
+      "titel": "Gespeicherte Geheimdaten",
+      "start": 694200,
+      "end": 1110333
+    },
+    {
+      "titel": "Die rätselhafte Botschaft",
+      "start": 1110333,
+      "end": 1443720
+    },
+    {
+      "titel": "Das Buch des Bischofs",
+      "start": 1443720,
+      "end": 1736933
+    },
+    {
+      "titel": "Justus hat eine Erleuchtung",
+      "start": 1736933,
+      "end": 2067707
+    },
+    {
+      "titel": "Nicht umzubringen",
+      "start": 2067707,
+      "end": 2662787
+    },
+    {
+      "titel": "Ein Geheimnis aus alter Zeit",
+      "start": 2662787,
+      "end": 2853253
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Harry Burnside",
+      "sprecher": "Thomas Naumann"
+    },
+    {
+      "rolle": "Millionär Pilcher",
+      "sprecher": "Michael von Rospatt"
+    },
+    {
+      "rolle": "Marilyn Pilcher",
+      "sprecher": "Gabriele Libbach"
+    },
+    {
+      "rolle": "Sekretär Sanchez",
+      "sprecher": "Walter Eltz"
+    },
+    {
+      "rolle": "Harald Durham",
+      "sprecher": "Ernst A. Frantz"
+    },
+    {
+      "rolle": "Frau Durham",
+      "sprecher": "Micaëla Kreißler"
+    },
+    {
+      "rolle": "Jim Westerbrook",
+      "sprecher": "Michael Quiatkowsky"
+    },
+    {
+      "rolle": "Mrs. Westerbrook",
+      "sprecher": "Gerlinde Dillge"
+    },
+    {
+      "rolle": "Dr. Gonzaga",
+      "sprecher": "Manfred Liptow"
+    },
+    {
+      "rolle": "Ramon Navarro",
+      "sprecher": "Norbert Langer"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/046/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/046/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/046/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/046/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music18/v4/a3/0b/dc/a30bdc77-aec6-64c3-8c3a-690b915f0797/source",
+    "cover_kosmos": "http://web.archive.org/web/20220111212333if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/c4/fd/5c/0743213884622.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_046.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-schrullige-millionar",
+    "appleMusic": "https://music.apple.com/de/album/1092503388",
+    "spotify": "https://open.spotify.com/intl-de/album/6YX4i7aMCYmn20zvAFM3lG",
+    "bookbeat": "https://www.bookbeat.com/de/book/534649",
+    "amazonMusic": "https://music.amazon.de/albums/B01CULE55C",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4YN",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_mP6uKu9UuTK",
+    "deezer": "https://www.deezer.com/de/album/13211146"
+  },
+  "ids": {
+    "dreimetadaten": 46,
+    "appleMusic": "1092503388",
+    "spotify": "6YX4i7aMCYmn20zvAFM3lG",
+    "bookbeat": "534649",
+    "amazonMusic": "B01CULE55C",
+    "amazon": "B00005Q4YN",
+    "youTubeMusic": "MPREb_mP6uKu9UuTK",
+    "deezer": "13211146"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein Millionär verschwindet",
+          "start": 0,
+          "end": 407480
+        },
+        {
+          "titel": "Ende der Party",
+          "start": 407480,
+          "end": 694200
+        },
+        {
+          "titel": "Gespeicherte Geheimdaten",
+          "start": 694200,
+          "end": 1110333
+        },
+        {
+          "titel": "Die rätselhafte Botschaft",
+          "start": 1110333,
+          "end": 1443720
+        },
+        {
+          "titel": "Das Buch des Bischofs",
+          "start": 1443720,
+          "end": 1736933
+        },
+        {
+          "titel": "Justus hat eine Erleuchtung",
+          "start": 1736933,
+          "end": 2067707
+        },
+        {
+          "titel": "Nicht umzubringen",
+          "start": 2067707,
+          "end": 2662787
+        },
+        {
+          "titel": "Ein Geheimnis aus alter Zeit",
+          "start": 2662787,
+          "end": 2853253
+        }
+      ]
+    }
+  ]
+}

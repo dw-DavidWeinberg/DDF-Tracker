@@ -1,0 +1,183 @@
+{
+  "nummer": 14,
+  "titel": "und das Bergmonster",
+  "autor": "M. V. Carey",
+  "hörspielskriptautor": "H. G. Francis",
+  "gesamtbeschreibung": "Das neue Abenteuer, das Justus, Peter und Bob zu bestehen haben, fängt ganz harmlos an: mit der Suche nach einem Schlüssel. Doch bald schon häufen sich verdächtige Vorgänge. Warum hat Kathleen Hammond, die angeblich so geschäftstüchtig ist, solche Hemmungen, wenn sie eine Unterschrift leisten soll? Wozu baut ihr Mann hinter dem kleinen Gasthof für die wenigen Gäste ein so großes Schwimmbecken? Auf dem Berg hinter dem Haus entdecken die drei ??? geheimnisvolle Spuren von einem übergroßen Fußabdruck. Dann kommen sie dahinter, dass ein Gast des Hauses es anscheinend auf Kathleens Geld abgesehen hat. Aber trotz vieler Anhaltspunkte wollen die Ermittlungen diesmal nicht recht vorangehen …",
+  "beschreibung": "Das neue Abenteuer, das Justus, Peter und Bob zu bestehen haben, fängt ganz harmlos an: mit der Suche nach einem Schlüssel. Doch bald schon häufen sich verdächtige Vorgänge. Warum hat Kathleen Hammond, die angeblich so geschäftstüchtig ist, solche Hemmungen, wenn sie eine Unterschrift leisten soll? Wozu baut ihr Mann hinter dem kleinen Gasthof für die wenigen Gäste ein so großes Schwimmbecken? Auf dem Berg hinter dem Haus entdecken die drei ??? geheimnisvolle Spuren von einem übergroßen Fußabdruck. Dann kommen sie dahinter, dass ein Gast des Hauses es anscheinend auf Kathleens Geld abgesehen hat. Aber trotz vieler Anhaltspunkte wollen die Ermittlungen diesmal nicht recht vorangehen …",
+  "veröffentlichungsdatum": "1980-04-01",
+  "gesamtdauer": 2550187,
+  "kapitel": [
+    {
+      "titel": "Ein seltsamer Empfang",
+      "start": 0,
+      "end": 349613
+    },
+    {
+      "titel": "Wer schleicht durch die Nacht?",
+      "start": 349613,
+      "end": 716013
+    },
+    {
+      "titel": "Der Monsterberg",
+      "start": 716013,
+      "end": 1155747
+    },
+    {
+      "titel": "Das wilde Tier aus dem Wald",
+      "start": 1155747,
+      "end": 1335227
+    },
+    {
+      "titel": "Spur von nackten Sohlen",
+      "start": 1335227,
+      "end": 1741573
+    },
+    {
+      "titel": "Justus blickt nicht mehr durch",
+      "start": 1741573,
+      "end": 1990573
+    },
+    {
+      "titel": "Der Berg brennt!",
+      "start": 1990573,
+      "end": 2305467
+    },
+    {
+      "titel": "Die Doppelgängerin",
+      "start": 2305467,
+      "end": 2550187
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Hitchcock, Erzähler",
+      "sprecher": "Peter Pasetti"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mr. Smathers",
+      "sprecher": "Josef Dahmen"
+    },
+    {
+      "rolle": "Mr. Jensen",
+      "sprecher": "Wolf Rahtjen"
+    },
+    {
+      "rolle": "Patrick",
+      "sprecher": "Wolfgang Kubach"
+    },
+    {
+      "rolle": "Kenneth",
+      "sprecher": "Lutz Mackensy"
+    },
+    {
+      "rolle": "Kathleen",
+      "sprecher": "Brigitte Alexis"
+    },
+    {
+      "rolle": "Mr. Joe Hammond",
+      "sprecher": "Volker Brandt"
+    },
+    {
+      "rolle": "Mrs. Hammond",
+      "sprecher": "Hanni Vanhaiden"
+    },
+    {
+      "rolle": "Richardsen",
+      "sprecher": "Joachim Wolff"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Horst Stark"
+    },
+    {
+      "rolle": "Lieferant",
+      "sprecher": "Franz-Josef Steffens"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/014/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/014/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/014/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/014/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music41/v4/05/0b/e1/050be1b1-f45d-df0a-eadd-3209014ed635/source",
+    "cover_kosmos": "http://web.archive.org/web/20220124230921if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/74/55/98/0743213881423.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_014.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-das-bergmonster",
+    "appleMusic": "https://music.apple.com/de/album/1092538533",
+    "spotify": "https://open.spotify.com/intl-de/album/3O5STjjugoL5cNKfeRuBiU",
+    "bookbeat": "https://www.bookbeat.com/de/book/534714",
+    "amazonMusic": "https://music.amazon.de/albums/B01CV1D17Y",
+    "amazon": "https://www.amazon.de/gp/product/B00005Q4XF",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_RRfllbJ6zyP",
+    "deezer": "https://www.deezer.com/de/album/12818232"
+  },
+  "ids": {
+    "dreimetadaten": 14,
+    "appleMusic": "1092538533",
+    "spotify": "3O5STjjugoL5cNKfeRuBiU",
+    "bookbeat": "534714",
+    "amazonMusic": "B01CV1D17Y",
+    "amazon": "B00005Q4XF",
+    "youTubeMusic": "MPREb_RRfllbJ6zyP",
+    "deezer": "12818232"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein seltsamer Empfang",
+          "start": 0,
+          "end": 349613
+        },
+        {
+          "titel": "Wer schleicht durch die Nacht?",
+          "start": 349613,
+          "end": 716013
+        },
+        {
+          "titel": "Der Monsterberg",
+          "start": 716013,
+          "end": 1155747
+        },
+        {
+          "titel": "Das wilde Tier aus dem Wald",
+          "start": 1155747,
+          "end": 1335227
+        },
+        {
+          "titel": "Spur von nackten Sohlen",
+          "start": 1335227,
+          "end": 1741573
+        },
+        {
+          "titel": "Justus blickt nicht mehr durch",
+          "start": 1741573,
+          "end": 1990573
+        },
+        {
+          "titel": "Der Berg brennt!",
+          "start": 1990573,
+          "end": 2305467
+        },
+        {
+          "titel": "Die Doppelgängerin",
+          "start": 2305467,
+          "end": 2550187
+        }
+      ]
+    }
+  ]
+}

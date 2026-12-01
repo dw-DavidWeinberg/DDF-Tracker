@@ -1,0 +1,210 @@
+{
+  "nummer": 182,
+  "titel": "Im Haus des Henkers",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Eine Serie von Überfällen beschäftigt die Polizei von Rocky Beach. Als ein harmlos wirkender Mann unerwartet den letzten Raub gesteht und ein alter Bekannter in die Sache hineingezogen wird, ist klar: Hier geht etwas nicht mit rechten Dingen zu! Justus, Peter und Bob ermitteln an düsteren Orten und geraten in die Gesellschaft zwielichtiger Gestalten …",
+  "beschreibung": "Eine Serie von Überfällen beschäftigt die Polizei von Rocky Beach. Als ein harmlos wirkender Mann unerwartet den letzten Raub gesteht und ein alter Bekannter in die Sache hineingezogen wird, ist klar: Hier geht etwas nicht mit rechten Dingen zu! Justus, Peter und Bob ermitteln an düsteren Orten und geraten in die Gesellschaft zwielichtiger Gestalten …",
+  "veröffentlichungsdatum": "2016-07-22",
+  "gesamtdauer": 4546493,
+  "kapitel": [
+    {
+      "titel": "Notruf",
+      "start": 0,
+      "end": 426840
+    },
+    {
+      "titel": "Eine erste Spur",
+      "start": 426840,
+      "end": 913093
+    },
+    {
+      "titel": "Fahrt in die Hölle",
+      "start": 913093,
+      "end": 1609107
+    },
+    {
+      "titel": "Schreckensbilder",
+      "start": 1609107,
+      "end": 2690160
+    },
+    {
+      "titel": "Schuldig",
+      "start": 2690160,
+      "end": 3062493
+    },
+    {
+      "titel": "Jagd auf Geister",
+      "start": 3062493,
+      "end": 4192173
+    },
+    {
+      "titel": "Aber logo!",
+      "start": 4192173,
+      "end": 4546493
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Mrs. Shaw",
+      "sprecher": "Heikedine Körting"
+    },
+    {
+      "rolle": "Randy Carlisle",
+      "sprecher": "Johannes Semm"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Goodween",
+      "sprecher": "André Minninger"
+    },
+    {
+      "rolle": "Busfahrer",
+      "sprecher": "Rüdiger Schulzki"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Christoph Meyer"
+    },
+    {
+      "rolle": "Mia",
+      "sprecher": "Elea Richert"
+    },
+    {
+      "rolle": "Mrs. Crouch",
+      "sprecher": "Pia Werfel"
+    },
+    {
+      "rolle": "Edna Shinefield",
+      "sprecher": "Rosemarie Wohlbauer"
+    },
+    {
+      "rolle": "George",
+      "sprecher": "Gordon Piedesack"
+    },
+    {
+      "rolle": "Ronny",
+      "sprecher": "Anton Pleva"
+    },
+    {
+      "rolle": "Loreen",
+      "sprecher": "Barbara Schipper"
+    },
+    {
+      "rolle": "TV-Moderatorin",
+      "sprecher": "Dagmar Berghoff"
+    },
+    {
+      "rolle": "Daphne",
+      "sprecher": "Enie van de Meiklokjes"
+    },
+    {
+      "rolle": "Kiera",
+      "sprecher": "Isabella Grothe"
+    },
+    {
+      "rolle": "Luther Litti",
+      "sprecher": "Wolf Frass"
+    },
+    {
+      "rolle": "Kyle Caldwell",
+      "sprecher": "Joachim Kretzer"
+    },
+    {
+      "rolle": "Hay",
+      "sprecher": "Tobias Diakow"
+    },
+    {
+      "rolle": "Junge",
+      "sprecher": "Hugo Richert"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/182/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/182/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/182/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/182/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music49/v4/66/11/5f/66115f6e-4d08-c01e-50e8-4bfbe714afbe/source",
+    "cover_kosmos": "http://web.archive.org/web/20220115135340if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/91/f6/c2/0888751319721.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/6314038_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/im-haus-des-henkers",
+    "appleMusic": "https://music.apple.com/de/album/1149351939",
+    "spotify": "https://open.spotify.com/intl-de/album/4zCPToY7AoTqvOKf4HRqAN",
+    "bookbeat": "https://www.bookbeat.com/de/book/534909",
+    "amazonMusic": "https://music.amazon.de/albums/B01MXEWVI5",
+    "amazon": "https://www.amazon.de/gp/product/B01F9PMZZI",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_pX9aM01TL8L",
+    "deezer": "https://www.deezer.com/de/album/14720702"
+  },
+  "ids": {
+    "dreimetadaten": 242,
+    "appleMusic": "1149351939",
+    "spotify": "4zCPToY7AoTqvOKf4HRqAN",
+    "bookbeat": "534909",
+    "amazonMusic": "B01MXEWVI5",
+    "amazon": "B01F9PMZZI",
+    "youTubeMusic": "MPREb_pX9aM01TL8L",
+    "deezer": "14720702"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Notruf",
+          "start": 0,
+          "end": 426840
+        },
+        {
+          "titel": "Eine erste Spur",
+          "start": 426840,
+          "end": 913093
+        },
+        {
+          "titel": "Fahrt in die Hölle",
+          "start": 913093,
+          "end": 1609107
+        },
+        {
+          "titel": "Schreckensbilder",
+          "start": 1609107,
+          "end": 2690160
+        },
+        {
+          "titel": "Schuldig",
+          "start": 2690160,
+          "end": 3062493
+        },
+        {
+          "titel": "Jagd auf Geister",
+          "start": 3062493,
+          "end": 4192173
+        },
+        {
+          "titel": "Aber logo!",
+          "start": 4192173,
+          "end": 4546493
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/182/rip_log.txt"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "nummer": 221,
+  "titel": "Manuskript des Satans",
+  "autor": "Hendrik Buchna",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Ein Manuskript des leibhaftigen Satans und teuflische Lärmattacken – dieser Fall hat es in sich! Begeben die drei ??? sich in höllische Gefahr?\nWer steckt hinter dem entsetzlichen Lärmangriff auf das Haus von Professor Bancroft? Während der Wissenschaftler versucht, eine geheimnisvolle alte Handschrift zu übersetzen, machen sich Justus, Peter und Bob auf die Suche nach der Lärmquelle. Haben die Attacken etwas mit dem Manuskript des Satans zu tun, an dem der Professor gerade arbeitet? Die drei Detektive werden es herausfinden.",
+  "kurzbeschreibung": "Ein Manuskript des leibhaftigen Satans und teuflische Lärmattacken – dieser Fall hat es in sich! Begeben die drei ??? sich in höllische Gefahr?",
+  "beschreibung": "Wer steckt hinter dem entsetzlichen Lärmangriff auf das Haus von Professor Bancroft? Während der Wissenschaftler versucht, eine geheimnisvolle alte Handschrift zu übersetzen, machen sich Justus, Peter und Bob auf die Suche nach der Lärmquelle. Haben die Attacken etwas mit dem Manuskript des Satans zu tun, an dem der Professor gerade arbeitet? Die drei Detektive werden es herausfinden.",
+  "veröffentlichungsdatum": "2023-03-03",
+  "gesamtdauer": 3932520,
+  "kapitel": [
+    {
+      "titel": "Satanische Attacken",
+      "start": 0,
+      "end": 466173
+    },
+    {
+      "titel": "Bowling-Bedrohung",
+      "start": 466173,
+      "end": 965973
+    },
+    {
+      "titel": "Die drei Söhne",
+      "start": 965973,
+      "end": 1436000
+    },
+    {
+      "titel": "Offenes Fenster in der Nacht",
+      "start": 1436000,
+      "end": 1861853
+    },
+    {
+      "titel": "Bancroft und Bancroft",
+      "start": 1861853,
+      "end": 2209573
+    },
+    {
+      "titel": "Seltsames Klebeband",
+      "start": 2209573,
+      "end": 2728627
+    },
+    {
+      "titel": "Verstorbene Ehefrau",
+      "start": 2728627,
+      "end": 3019400
+    },
+    {
+      "titel": "Eine Wand mit Geschichte",
+      "start": 3019400,
+      "end": 3533053
+    },
+    {
+      "titel": "Endstation Keller",
+      "start": 3533053,
+      "end": 3932520
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Axel Milberg"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Professor Douglas Bancroft",
+      "sprecher": "Jürgen Thormann"
+    },
+    {
+      "rolle": "Butler Vernom",
+      "sprecher": "Jürgen Holdorf"
+    },
+    {
+      "rolle": "Miss Mortimer",
+      "sprecher": "Heidi Schaffrath"
+    },
+    {
+      "rolle": "Elwood Shoreland",
+      "sprecher": "Martin May"
+    },
+    {
+      "rolle": "Darian",
+      "sprecher": "Marc Zabinski"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/221/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/221/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/221/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/221/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music122/v4/ee/d9/25/eed925e9-91ae-071f-51ac-8f95f4a20cf6/196589194671.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/01_ab_213/01_ddf_221_cover.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/manuskript-des-satans-1",
+    "appleMusic": "https://music.apple.com/de/album/1695104461",
+    "spotify": "https://open.spotify.com/intl-de/album/1KpVSqapKAUAtAepWWxPWs",
+    "bookbeat": "https://www.bookbeat.com/de/book/1014454",
+    "amazonMusic": "https://music.amazon.de/albums/B0C9TTW5JH",
+    "amazon": "https://www.amazon.de/gp/product/B0BKCB2TQH",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_J2ygWS3lObQ",
+    "deezer": "https://www.deezer.com/de/album/459465105"
+  },
+  "ids": {
+    "dreimetadaten": 298,
+    "appleMusic": "1695104461",
+    "spotify": "1KpVSqapKAUAtAepWWxPWs",
+    "bookbeat": "1014454",
+    "amazonMusic": "B0C9TTW5JH",
+    "amazon": "B0BKCB2TQH",
+    "youTubeMusic": "MPREb_J2ygWS3lObQ",
+    "deezer": "459465105"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Satanische Attacken",
+          "start": 0,
+          "end": 466173
+        },
+        {
+          "titel": "Bowling-Bedrohung",
+          "start": 466173,
+          "end": 965973
+        },
+        {
+          "titel": "Die drei Söhne",
+          "start": 965973,
+          "end": 1436000
+        },
+        {
+          "titel": "Offenes Fenster in der Nacht",
+          "start": 1436000,
+          "end": 1861853
+        },
+        {
+          "titel": "Bancroft und Bancroft",
+          "start": 1861853,
+          "end": 2209573
+        },
+        {
+          "titel": "Seltsames Klebeband",
+          "start": 2209573,
+          "end": 2728627
+        },
+        {
+          "titel": "Verstorbene Ehefrau",
+          "start": 2728627,
+          "end": 3019400
+        },
+        {
+          "titel": "Eine Wand mit Geschichte",
+          "start": 3019400,
+          "end": 3533053
+        },
+        {
+          "titel": "Endstation Keller",
+          "start": 3533053,
+          "end": 3932520
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/221/rip_log.txt"
+    }
+  ]
+}

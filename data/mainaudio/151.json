@@ -1,0 +1,288 @@
+{
+  "nummer": 151,
+  "titel": "Schwarze Sonne",
+  "autor": "Marco Sonnleitner",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Bei einem Malkurs lernt Bob den sympathischen und begabten Denzel Hopkins kennen. Der Mann wird plötzlich beschuldigt, ein wertvolles Gemälde gestohlen zu haben. Denzel beteuert, das Bild noch nie gesehen zu haben und unschuldig zu sein.\nWie konnte er dann bereits in der Vergangenheit immer wieder ein zentrales Motiv aus diesem Bild malen – die schwarze Sonne?\nDie drei ??? müssen ihren gesamten detektivischen Spürsinn aufbieten, um diesen Fall zu lösen.",
+  "beschreibung": "Bei einem Malkurs lernt Bob den sympathischen und begabten Denzel Hopkins kennen. Der Mann wird plötzlich beschuldigt, ein wertvolles Gemälde gestohlen zu haben. Denzel beteuert, das Bild noch nie gesehen zu haben und unschuldig zu sein.\nWie konnte er dann bereits in der Vergangenheit immer wieder ein zentrales Motiv aus diesem Bild malen – die schwarze Sonne?\nDie drei ??? müssen ihren gesamten detektivischen Spürsinn aufbieten, um diesen Fall zu lösen.",
+  "veröffentlichungsdatum": "2012-01-20",
+  "gesamtdauer": 3943307,
+  "kapitel": [
+    {
+      "titel": "Der schwarze Riese",
+      "start": 0,
+      "end": 326280
+    },
+    {
+      "titel": "Goldie",
+      "start": 326280,
+      "end": 477053
+    },
+    {
+      "titel": "Wertvolles Gemälde",
+      "start": 477053,
+      "end": 571573
+    },
+    {
+      "titel": "Schmetterlingsflügel",
+      "start": 571573,
+      "end": 908893
+    },
+    {
+      "titel": "Menschenkenntnis",
+      "start": 908893,
+      "end": 1006413
+    },
+    {
+      "titel": "Schwarze Sonne",
+      "start": 1006413,
+      "end": 1227120
+    },
+    {
+      "titel": "Pappnasen",
+      "start": 1227120,
+      "end": 1383027
+    },
+    {
+      "titel": "Wer fürchtet sich vorm schwarzen Mann?",
+      "start": 1383027,
+      "end": 1570893
+    },
+    {
+      "titel": "Weißer Spuk",
+      "start": 1570893,
+      "end": 2184987
+    },
+    {
+      "titel": "Sommerblut",
+      "start": 2184987,
+      "end": 2434747
+    },
+    {
+      "titel": "Blauer Baum",
+      "start": 2434747,
+      "end": 2567747
+    },
+    {
+      "titel": "Grünes Huhn",
+      "start": 2567747,
+      "end": 2840067
+    },
+    {
+      "titel": "Gelber Engel",
+      "start": 2840067,
+      "end": 3055893
+    },
+    {
+      "titel": "Schwarz und weiß",
+      "start": 3055893,
+      "end": 3402080
+    },
+    {
+      "titel": "Schuss ins Blaue",
+      "start": 3402080,
+      "end": 3717280
+    },
+    {
+      "titel": "Rot ist die Liebe",
+      "start": 3717280,
+      "end": 3943307
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Laurence Seinfeld",
+      "sprecher": "Wolf Frass"
+    },
+    {
+      "rolle": "Denzel Hopkins",
+      "sprecher": "Tilo Schmitz"
+    },
+    {
+      "rolle": "Goldie Hopkins",
+      "sprecher": "Madeleine Weingart"
+    },
+    {
+      "rolle": "Neil Rockwell",
+      "sprecher": "Wanja Mues"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Mrs. Summer Hopkins",
+      "sprecher": "Regina Lemnitz"
+    },
+    {
+      "rolle": "Brooks, Galerist",
+      "sprecher": "Martin May"
+    },
+    {
+      "rolle": "Mr. Elroy Follister",
+      "sprecher": "Stephan Schwartz"
+    },
+    {
+      "rolle": "Martha",
+      "sprecher": "Hanna Reisch"
+    },
+    {
+      "rolle": "Dillon",
+      "sprecher": "Gregor Reisch"
+    },
+    {
+      "rolle": "Wayne",
+      "sprecher": "Woody Mues"
+    },
+    {
+      "rolle": "Gefängniswärter",
+      "sprecher": "Gosta Liptow"
+    },
+    {
+      "rolle": "Wirt",
+      "sprecher": "Klaus Dittmann"
+    },
+    {
+      "rolle": "Greis",
+      "sprecher": "Jürgen Thormann"
+    },
+    {
+      "rolle": "Beamter",
+      "sprecher": "Monty Arnold"
+    },
+    {
+      "rolle": "Taxifahrer",
+      "sprecher": "Harald Dietl"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Serie/151/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Serie/151/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Serie/151/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Serie/151/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/us/r30/Music71/v4/7d/96/5d/7d965d85-08b0-7661-0a15-826d455e6923/source",
+    "cover_kosmos": "http://web.archive.org/web/20211231145710if_/https://s3.eu-central-1.amazonaws.com/kosmos.de/media/image/be/cd/5a/0886979232129.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_cd_151.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/schwarze-sonne",
+    "appleMusic": "https://music.apple.com/de/album/1149005753",
+    "spotify": "https://open.spotify.com/intl-de/album/3u0OSCwiOblOhm4dKjwLN5",
+    "bookbeat": "https://www.bookbeat.com/de/book/534797",
+    "amazonMusic": "https://music.amazon.de/albums/B01HQ51YQU",
+    "amazon": "https://www.amazon.de/gp/product/B0063N9V4E",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_OUMhf1Wb8if",
+    "deezer": "https://www.deezer.com/de/album/14350085"
+  },
+  "ids": {
+    "dreimetadaten": 179,
+    "appleMusic": "1149005753",
+    "spotify": "3u0OSCwiOblOhm4dKjwLN5",
+    "bookbeat": "534797",
+    "amazonMusic": "B01HQ51YQU",
+    "amazon": "B0063N9V4E",
+    "youTubeMusic": "MPREb_OUMhf1Wb8if",
+    "deezer": "14350085"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Der schwarze Riese",
+          "start": 0,
+          "end": 326280
+        },
+        {
+          "titel": "Goldie",
+          "start": 326280,
+          "end": 477053
+        },
+        {
+          "titel": "Wertvolles Gemälde",
+          "start": 477053,
+          "end": 571573
+        },
+        {
+          "titel": "Schmetterlingsflügel",
+          "start": 571573,
+          "end": 908893
+        },
+        {
+          "titel": "Menschenkenntnis",
+          "start": 908893,
+          "end": 1006413
+        },
+        {
+          "titel": "Schwarze Sonne",
+          "start": 1006413,
+          "end": 1227120
+        },
+        {
+          "titel": "Pappnasen",
+          "start": 1227120,
+          "end": 1383027
+        },
+        {
+          "titel": "Wer fürchtet sich vorm schwarzen Mann?",
+          "start": 1383027,
+          "end": 1570893
+        },
+        {
+          "titel": "Weißer Spuk",
+          "start": 1570893,
+          "end": 2184987
+        },
+        {
+          "titel": "Sommerblut",
+          "start": 2184987,
+          "end": 2434747
+        },
+        {
+          "titel": "Blauer Baum",
+          "start": 2434747,
+          "end": 2567747
+        },
+        {
+          "titel": "Grünes Huhn",
+          "start": 2567747,
+          "end": 2840067
+        },
+        {
+          "titel": "Gelber Engel",
+          "start": 2840067,
+          "end": 3055893
+        },
+        {
+          "titel": "Schwarz und weiß",
+          "start": 3055893,
+          "end": 3402080
+        },
+        {
+          "titel": "Schuss ins Blaue",
+          "start": 3402080,
+          "end": 3717280
+        },
+        {
+          "titel": "Rot ist die Liebe",
+          "start": 3717280,
+          "end": 3943307
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Serie/151/rip_log.txt"
+    }
+  ]
+}
