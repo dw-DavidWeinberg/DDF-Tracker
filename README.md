@@ -6,7 +6,7 @@ Geplante Feature:
 - 📚 **Alle Fälle** sortiert in ihre eigenen Rubriken
 - 📋 Mehrere Listen zum Abhaken: "besitze ich", "gehört", "gelesen", "als nächstes"
 - 🖼️ Echte Cover vom Fandom-Wiki und Kosmos für die Bücher
-- 🖼️ CD Cover vom Fandom-Wiki und Kosmos für die Hörspiele
+- 🖼️ CD Cover vom Fandom-Wiki, Kosmos und dreimetadaten.de für die Hörspiele
 - 🛒 Amazon oder Thalia Kaufen-Links zu den Büchern
 - 🎧 Spotify Links zu den Hörspielen
 - 💾 Fortschritt lokal gespeichert
@@ -35,6 +35,6 @@ Die Hörspiele folgen der Sortierung von Europa
 | Graphic Novel - Klassiker| 3 |  |
 | Rocky Beach - Eine Interpretation| 3 |  |
 
-*© Kosmos Verlag / Cover via Die drei ??? Fandom Wiki*
-*Titelliste: Wikipedia (Liste der Die-drei-???-Folgen)*
+*© Kosmos Verlag / Cover via Die drei ??? Fandom Wiki, dreimetadaten.de*
+*Titelliste: Wikipedia (Liste der Die-drei-???-Folgen), dreimetadaten.de*
 *Vielen Dank an mycollecto für das Projekt*
