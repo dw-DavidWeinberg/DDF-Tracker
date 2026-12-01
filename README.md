@@ -35,10 +35,6 @@ Die Hörspiele folgen der Sortierung von Europa
 | Graphic Novel - Klassiker| 3 |  |
 | Rocky Beach - Eine Interpretation| 3 |  |
 
-## Setup
-1. GitHub Pages: Settings → Pages → Branch: main
-2. Cover: Actions → „Cover-Bilder herunterladen" → Run workflow
-
 *© Kosmos Verlag / Cover via Die drei ??? Fandom Wiki*
 *Titelliste: Wikipedia (Liste der Die-drei-???-Folgen)*
 *Vielen Dank an mycollecto für das Projekt*
