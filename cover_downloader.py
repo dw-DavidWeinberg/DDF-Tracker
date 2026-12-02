@@ -2,6 +2,8 @@
 import argparse
 import json
 import re
+import sys
+import time
 import mimetypes
 import urllib.request
 import urllib.error
@@ -228,7 +230,7 @@ def main():
     except Exception as error:
 
         print(f"Fehler beim Laden der Folgenübersicht: {error}")
-        return
+        return 1
 
     print(
         f"{len(episodes)} Folgen in der Übersicht gefunden."
@@ -274,6 +276,7 @@ def main():
             if download_cover(number, cover_url):
 
                 downloaded += 1
+                time.sleep(0.2)
 
             else:
 
@@ -294,7 +297,8 @@ def main():
     print()
     print(f"Speicherort: {TARGET_DIR}")
     print()
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

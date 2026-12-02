@@ -200,7 +200,7 @@ def main():
 
         print("Fehler beim Abruf der Serienübersicht:")
         print(error)
-        return
+        return 1
 
     if args.to_number is not None:
         episodes = {
@@ -297,7 +297,7 @@ def main():
         successful += 1
 
         # Server nicht unnötig belasten
-        time.sleep(0.15)
+        time.sleep(0.2)
 
     # Gesamtindex aktualisieren
     index = {
@@ -321,7 +321,8 @@ def main():
     print(f"Ziel: {TARGET_DIR}")
     print("Gesamtdatei: index.json")
     print()
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
