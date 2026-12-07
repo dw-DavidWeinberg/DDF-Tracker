@@ -4,6 +4,14 @@ Tracker für Bücher, Hörspiele, Graphic Novels, Videospiele und Filme aus der 
 
 Der Tracker speichert Besitz und Fortschritt lokal im Browser. Über **Einstellungen → Backup** kannst du deine Sammlung sichern und wiederherstellen. Der Fortschrittsstatus passt zur Medienart und heißt „Gelesen“, „Gehört“, „Gespielt“ oder „Gesehen“.
 
+##PWA (Progressive Web Application) 
+
+Die Webapp kann ganz einfach im Browser verwendet oder auf dem Homescreen installiert werden. 
+
+iOS: DDF-Tracker.KwerBeat.com in Safari aufrufen --> teilen --> zum Home-Bildschirm --> Als Web-App öffnen --> hinzufügen 
+Android: DDF-Tracker.KwerBeat.com in Chrome öffnen --> Dreipunkt-Menü --> Installieren und Verknüpfung erstellen --> installieren 
+
+
 ## Reihenfolge
 ## Bücher
 Die App folgt der **offiziellen Kosmos-Reihenfolge** – bestätigt durch den Kosmos-Verlag und dokumentiert auf Wikipedia.
