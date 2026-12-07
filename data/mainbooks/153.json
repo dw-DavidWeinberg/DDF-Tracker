@@ -1,0 +1,20 @@
+{
+  "nummer": 153,
+  "titel": "Botschaft aus der Unterwelt",
+  "cover_archiv": {
+    "153a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de154-de-fk-sc.jpg"
+    },
+    "153b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de154-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de154-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Botschaft_aus_der_Unterwelt"
+  },
+  "autor": "Kari Erlhoff",
+  "veröffentlichungsdatum": "2010-08-09"
+}

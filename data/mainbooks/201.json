@@ -1,0 +1,24 @@
+{
+  "nummer": 201,
+  "titel": "Das weiße Grab",
+  "cover_archiv": {
+    "201a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de202-de-fk-sc.jpg"
+    },
+    "201b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de202-de-fk-sc-2.jpg"
+    },
+    "201c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de077+de202.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de202-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_wei%C3%9Fe_Grab"
+  },
+  "autor": "Ben Nevis",
+  "veröffentlichungsdatum": "2018-09-13"
+}

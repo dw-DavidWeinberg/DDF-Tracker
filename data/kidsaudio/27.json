@@ -1,0 +1,177 @@
+{
+  "nummer": 27,
+  "titel": "Die Schokofalle",
+  "autor": "Boris Pfeiffer",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Das Rezept der köstlichsten Schokolade der Welt ist gestohlen worden. Klar, dass den drei ??? Kids besonders viel daran liegt, diesen Fall zu lösen. Doch wer steckt hinter der Industriespionage? Justus, Peter und Bob müssen der Sache auf den Grund gehen und die Spur führt sie direkt in eine Schokoladenfabrik.",
+  "beschreibung": "Das Rezept der köstlichsten Schokolade der Welt ist gestohlen worden. Klar, dass den drei ??? Kids besonders viel daran liegt, diesen Fall zu lösen. Doch wer steckt hinter der Industriespionage? Justus, Peter und Bob müssen der Sache auf den Grund gehen und die Spur führt sie direkt in eine Schokoladenfabrik.",
+  "veröffentlichungsdatum": "2012-04-13",
+  "gesamtdauer": 4012480,
+  "kapitel": [
+    {
+      "titel": "Salmonellen-Alarm",
+      "start": 0,
+      "end": 565853
+    },
+    {
+      "titel": "Bill & Mickey",
+      "start": 565853,
+      "end": 1189480
+    },
+    {
+      "titel": "Götterspeise der Azteken",
+      "start": 1189480,
+      "end": 1765813
+    },
+    {
+      "titel": "Eintritt verboten!",
+      "start": 1765813,
+      "end": 2315773
+    },
+    {
+      "titel": "Onkel Titus in Gefahr",
+      "start": 2315773,
+      "end": 2716320
+    },
+    {
+      "titel": "Kühltransport",
+      "start": 2716320,
+      "end": 3117253
+    },
+    {
+      "titel": "Flucht auf dem Fließband",
+      "start": 3117253,
+      "end": 3543040
+    },
+    {
+      "titel": "Rache ist süß",
+      "start": 3543040,
+      "end": 4012480
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Harry",
+      "sprecher": "Stephan Rau"
+    },
+    {
+      "rolle": "Mickey",
+      "sprecher": "Dirk Hardegen"
+    },
+    {
+      "rolle": "Bill",
+      "sprecher": "Peter Brück"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Klaus Dittmann"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Tommi Piper"
+    },
+    {
+      "rolle": "Mr. Trader",
+      "sprecher": "Malcolm Andreasson"
+    },
+    {
+      "rolle": "Scheich von Bessanien",
+      "sprecher": "Jens Wendland"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/027/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/027/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music124/v4/b2/5b/b5/b25bb5c1-5565-5c97-6193-b657a6417914/886445749991.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_027.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/die-schokofalle-1",
+    "appleMusic": "https://music.apple.com/de/album/1110089219",
+    "spotify": "https://open.spotify.com/intl-de/album/0BiK4U6FaICuYqpUQ553Qo",
+    "bookbeat": "https://www.bookbeat.com/de/book/534763",
+    "amazonMusic": "https://music.amazon.de/albums/B01FDMQFWG",
+    "amazon": "https://www.amazon.de/gp/product/B006ZJJ7BI",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_kA0OFnKY89n",
+    "deezer": "https://www.deezer.com/de/album/13211112"
+  },
+  "ids": {
+    "dreimetadaten": 335,
+    "appleMusic": "1110089219",
+    "spotify": "0BiK4U6FaICuYqpUQ553Qo",
+    "bookbeat": "534763",
+    "amazonMusic": "B01FDMQFWG",
+    "amazon": "B006ZJJ7BI",
+    "youTubeMusic": "MPREb_kA0OFnKY89n",
+    "deezer": "13211112"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Salmonellen-Alarm",
+          "start": 0,
+          "end": 565853
+        },
+        {
+          "titel": "Bill & Mickey",
+          "start": 565853,
+          "end": 1189480
+        },
+        {
+          "titel": "Götterspeise der Azteken",
+          "start": 1189480,
+          "end": 1765813
+        },
+        {
+          "titel": "Eintritt verboten!",
+          "start": 1765813,
+          "end": 2315773
+        },
+        {
+          "titel": "Onkel Titus in Gefahr",
+          "start": 2315773,
+          "end": 2716320
+        },
+        {
+          "titel": "Kühltransport",
+          "start": 2716320,
+          "end": 3117253
+        },
+        {
+          "titel": "Flucht auf dem Fließband",
+          "start": 3117253,
+          "end": 3543040
+        },
+        {
+          "titel": "Rache ist süß",
+          "start": 3543040,
+          "end": 4012480
+        }
+      ],
+      "musicBrainzID": "RayKbRT0iMk1U4pFSqReuLllD8w-"
+    }
+  ]
+}

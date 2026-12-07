@@ -1,0 +1,28 @@
+{
+  "nummer": 92,
+  "titel": "Der rote Rächer",
+  "cover_archiv": {
+    "92a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de096-de-fk-sc.jpg"
+    },
+    "92b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de096-de-fk-eb-1.jpg"
+    },
+    "92c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de096-de-dt-1.jpg"
+    },
+    "92d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de079+de090+de096.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de096-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_rote_R%C3%A4cher"
+  },
+  "autor": "Katharina Fischer",
+  "erscheinungsjahr": 2000
+}

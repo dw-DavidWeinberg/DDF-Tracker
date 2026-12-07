@@ -1,0 +1,83 @@
+{
+  "nummer": 9,
+  "titel": "Der unheimliche Drache",
+  "cover_archiv": {
+    "9a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/14-de-fk-ar-1.jpg"
+    },
+    "9b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/14-de-fk-ar-2.jpg"
+    },
+    "9c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/14-de-en-fk-ar-1.jpg"
+    },
+    "9d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/14-de-ul.jpg"
+    },
+    "9e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/14-de-om.jpg"
+    },
+    "9f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/14-de-om-2.jpg"
+    },
+    "9g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/14-de-db.jpg"
+    },
+    "9h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-02+14+35.jpg"
+    },
+    "9i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ul-20+14+07.jpg"
+    },
+    "9j.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ul-32+14+07.jpg"
+    },
+    "9k.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-be-02+14+35.jpg"
+    },
+    "9l.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-14+30.jpg"
+    },
+    "9m.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-db-14+05.jpg"
+    },
+    "9n.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-14+04+18.jpg"
+    },
+    "9o.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/14-us-rh.jpg"
+    },
+    "9p.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/14-us-cp.jpg"
+    },
+    "9q.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/14-us-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/014-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_unheimliche_Drache"
+  },
+  "autor": "Nick West",
+  "originaltitel": "The Mystery of the Coughing Dragon",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1972",
+  "veröffentlichungsdatum": "1970-08-12"
+}

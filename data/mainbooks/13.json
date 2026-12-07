@@ -1,0 +1,71 @@
+{
+  "nummer": 13,
+  "titel": "Der Teufelsberg",
+  "cover_archiv": {
+    "13a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/10-de-fk-ar-1.jpg"
+    },
+    "13b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/10-de-fk-ar-2.jpg"
+    },
+    "13c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/10-de-fk-ar-3.jpg"
+    },
+    "13d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/10-de-ul-1.jpg"
+    },
+    "13e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/10-de-ul-2.jpg"
+    },
+    "13f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/10-de-om.jpg"
+    },
+    "13g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-04+10+06.jpg"
+    },
+    "13h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-10+08.jpg"
+    },
+    "13i.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/10-us-rh.jpg"
+    },
+    "13j.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/10-us-ap.jpg"
+    },
+    "13k.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/10-us-cp.jpg"
+    },
+    "13l.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/10-us-sc.jpg"
+    },
+    "13m.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/10-us-be.jpg"
+    },
+    "13n.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/10-us-bd.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/010-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Teufelsberg"
+  },
+  "autor": "William Arden",
+  "originaltitel": "The Mystery of the Moaning Cave",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1974",
+  "veröffentlichungsdatum": "1968-07-12"
+}

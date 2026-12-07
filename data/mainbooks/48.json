@@ -1,0 +1,46 @@
+{
+  "nummer": 48,
+  "titel": "Der giftige Gockel",
+  "cover_archiv": {
+    "48a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb02-de-fk-ar.jpg"
+    },
+    "48b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb02-de-dt-1.jpg"
+    },
+    "48c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb02-de-dt-2.jpg"
+    },
+    "48d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb02-de-dt-3.jpg"
+    },
+    "48e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb02-de-om-4.jpg"
+    },
+    "48f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-cb04+cb02+cb03.jpg"
+    },
+    "48g.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb02-us-ak.jpg"
+    },
+    "48h.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb02-us-be.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/cb02-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_giftige_Gockel"
+  },
+  "autor": "Megan und H. William Stine",
+  "originaltitel": "Murder to Go",
+  "deutsche_ersterscheinung": "1990",
+  "erscheinungsjahr": 1989
+}

@@ -1,0 +1,191 @@
+{
+  "nummer": 66,
+  "titel": "Geheimnis im Meer",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Wer macht der Hauptdarstellerin des Unterwasser-Musicals am Strand von Rocky Beach nur das Leben schwer? Die kleine Meerjungfrau gerät von einer Gefahr in die nächste. Natürlich sind die drei ??? Kids zur Stelle, um den Fall zu lösen.",
+  "beschreibung": "Wer macht der Hauptdarstellerin des Unterwasser-Musicals am Strand von Rocky Beach nur das Leben schwer? Die kleine Meerjungfrau gerät von einer Gefahr in die nächste. Natürlich sind die drei ??? Kids zur Stelle, um den Fall zu lösen.",
+  "veröffentlichungsdatum": "2018-09-28",
+  "gesamtdauer": 4551533,
+  "kapitel": [
+    {
+      "titel": "Angelausflug",
+      "start": 0,
+      "end": 520040
+    },
+    {
+      "titel": "Geheimnis im Meer",
+      "start": 520040,
+      "end": 1052400
+    },
+    {
+      "titel": "Technikpanne",
+      "start": 1052400,
+      "end": 1484253
+    },
+    {
+      "titel": "Spezialeffekte",
+      "start": 1484253,
+      "end": 1968973
+    },
+    {
+      "titel": "Sabotage",
+      "start": 1968973,
+      "end": 2466840
+    },
+    {
+      "titel": "Familiengeheimnis",
+      "start": 2466840,
+      "end": 3040360
+    },
+    {
+      "titel": "Sonderkommando",
+      "start": 3040360,
+      "end": 3484987
+    },
+    {
+      "titel": "Operation Sandwurm",
+      "start": 3484987,
+      "end": 4047427
+    },
+    {
+      "titel": "Flutwelle",
+      "start": 4047427,
+      "end": 4551533
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Helen",
+      "sprecher": "Eva Thärichen"
+    },
+    {
+      "rolle": "Marvin Lord",
+      "sprecher": "Martin Gleitze"
+    },
+    {
+      "rolle": "Eric",
+      "sprecher": "Jörn Linnenbröker"
+    },
+    {
+      "rolle": "Camilla",
+      "sprecher": "Anke Reitzenstein"
+    },
+    {
+      "rolle": "Kira",
+      "sprecher": "Shalin Rogall"
+    },
+    {
+      "rolle": "Hancock",
+      "sprecher": "Jochen Drechsler"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    },
+    {
+      "rolle": "Miller",
+      "sprecher": "Felix Würgler"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/066/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/066/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music124/v4/51/0c/86/510c86e8-6e69-1b70-39ef-b11ef457826c/886446602691.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/7538117_cover.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/geheimnis-im-meer",
+    "appleMusic": "https://music.apple.com/de/album/1406277822",
+    "spotify": "https://open.spotify.com/intl-de/album/6xSlKWjaEpc6SMJ69uVKYT",
+    "bookbeat": "https://www.bookbeat.com/de/book/534860",
+    "amazonMusic": "https://music.amazon.de/albums/B07F6B4258",
+    "amazon": "https://www.amazon.de/gp/product/3803260485",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_4m0FNgRD8US",
+    "deezer": "https://www.deezer.com/de/album/71638912"
+  },
+  "ids": {
+    "dreimetadaten": 374,
+    "appleMusic": "1406277822",
+    "spotify": "6xSlKWjaEpc6SMJ69uVKYT",
+    "bookbeat": "534860",
+    "amazonMusic": "B07F6B4258",
+    "amazon": "3803260485",
+    "youTubeMusic": "MPREb_4m0FNgRD8US",
+    "deezer": "71638912"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Angelausflug",
+          "start": 0,
+          "end": 520040
+        },
+        {
+          "titel": "Geheimnis im Meer",
+          "start": 520040,
+          "end": 1052400
+        },
+        {
+          "titel": "Technikpanne",
+          "start": 1052400,
+          "end": 1484253
+        },
+        {
+          "titel": "Spezialeffekte",
+          "start": 1484253,
+          "end": 1968973
+        },
+        {
+          "titel": "Sabotage",
+          "start": 1968973,
+          "end": 2466840
+        },
+        {
+          "titel": "Familiengeheimnis",
+          "start": 2466840,
+          "end": 3040360
+        },
+        {
+          "titel": "Sonderkommando",
+          "start": 3040360,
+          "end": 3484987
+        },
+        {
+          "titel": "Operation Sandwurm",
+          "start": 3484987,
+          "end": 4047427
+        },
+        {
+          "titel": "Flutwelle",
+          "start": 4047427,
+          "end": 4551533
+        }
+      ],
+      "musicBrainzID": "fajgIy87_sOlTkohSXpx5cW15_s-"
+    }
+  ]
+}

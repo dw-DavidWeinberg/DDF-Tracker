@@ -1,0 +1,28 @@
+{
+  "nummer": 132,
+  "titel": "Fluch des Piraten",
+  "cover_archiv": {
+    "132a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de135-de-fk-sc.jpg"
+    },
+    "132b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de135-de-fk-sc-3.jpg"
+    },
+    "132c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de135-de-en-fk-sc.jpg"
+    },
+    "132d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de135+de136-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de135-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fluch_des_Piraten"
+  },
+  "autor": "Ben Nevis",
+  "erscheinungsjahr": 2007
+}

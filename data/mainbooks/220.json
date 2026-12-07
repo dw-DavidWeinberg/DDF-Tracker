@@ -1,0 +1,16 @@
+{
+  "nummer": 220,
+  "titel": "Im Wald der Gefahren",
+  "cover_archiv": {
+    "220a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de220-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de220-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Wald_der_Gefahren"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "2022-02-21"
+}

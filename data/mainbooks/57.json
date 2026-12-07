@@ -1,0 +1,32 @@
+{
+  "nummer": 57,
+  "titel": "Der verrückte Maler",
+  "cover_archiv": {
+    "57a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de058-de-fk-ar.jpg"
+    },
+    "57b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de058-de-om-1.jpg"
+    },
+    "57c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de058-de-om-2.jpg"
+    },
+    "57d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de058-de-om-3.jpg"
+    },
+    "57e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-om-de058+37.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de058-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_verr%C3%BCckte_Maler"
+  },
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "erscheinungsjahr": 1993
+}

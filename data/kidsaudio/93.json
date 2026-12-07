@@ -1,0 +1,156 @@
+{
+  "nummer": 93,
+  "titel": "Die Geistermühle",
+  "autor": "Boris Pfeiffer",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Die Flügel der alten Windmühle in Rocky Beach drehen sich plötzlich bei absoluter Windstille.\nWie kann das sein? Bei genauer Untersuchung stoßen die drei Freunde auf eine sagenhafte Legende.",
+  "kurzbeschreibung": "Die Flügel der alten Windmühle in Rocky Beach drehen sich plötzlich bei absoluter Windstille.",
+  "beschreibung": "Wie kann das sein? Bei genauer Untersuchung stoßen die drei Freunde auf eine sagenhafte Legende.",
+  "veröffentlichungsdatum": "2023-08-04",
+  "gesamtdauer": 3967213,
+  "kapitel": [
+    {
+      "titel": "Unheimliche Stimmen",
+      "start": 0,
+      "end": 393347
+    },
+    {
+      "titel": "Geisterjäger",
+      "start": 393347,
+      "end": 1080213
+    },
+    {
+      "titel": "Im Untergrund",
+      "start": 1080213,
+      "end": 1462147
+    },
+    {
+      "titel": "Alte Legenden",
+      "start": 1462147,
+      "end": 2071600
+    },
+    {
+      "titel": "Mysteriöse Mühle",
+      "start": 2071600,
+      "end": 2936347
+    },
+    {
+      "titel": "Geheimkammer",
+      "start": 2936347,
+      "end": 3487667
+    },
+    {
+      "titel": "Eiskalt erwischt",
+      "start": 3487667,
+      "end": 3967213
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Tommi Piper"
+    },
+    {
+      "rolle": "Schatzsucher",
+      "sprecher": "Sven Philipp"
+    },
+    {
+      "rolle": "Giovanni",
+      "sprecher": "Roland Geiger"
+    },
+    {
+      "rolle": "Miss Bennett",
+      "sprecher": "Jana Kozewa"
+    },
+    {
+      "rolle": "Ms. Miller",
+      "sprecher": "Cornelia Waibel"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/093/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/093/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music116/v4/b2/fa/c4/b2fac461-7ad1-e636-0436-f4314f765043/196589971944.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk-93.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/die-geistermuhle-1",
+    "appleMusic": "https://music.apple.com/de/album/1752883023",
+    "spotify": "https://open.spotify.com/intl-de/album/6FLO3ExDCl0GwkzjCQGq0x",
+    "bookbeat": "https://www.bookbeat.com/de/book/1129024",
+    "amazonMusic": "https://music.amazon.de/albums/B0CBKGYN17",
+    "amazon": "https://www.amazon.de/gp/product/3803260760",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_hm8CRqa8D1z",
+    "deezer": "https://www.deezer.com/de/album/603877642"
+  },
+  "ids": {
+    "dreimetadaten": 401,
+    "appleMusic": "1752883023",
+    "spotify": "6FLO3ExDCl0GwkzjCQGq0x",
+    "bookbeat": "1129024",
+    "amazonMusic": "B0CBKGYN17",
+    "amazon": "3803260760",
+    "youTubeMusic": "MPREb_hm8CRqa8D1z",
+    "deezer": "603877642"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Unheimliche Stimmen",
+          "start": 0,
+          "end": 393347
+        },
+        {
+          "titel": "Geisterjäger",
+          "start": 393347,
+          "end": 1080213
+        },
+        {
+          "titel": "Im Untergrund",
+          "start": 1080213,
+          "end": 1462147
+        },
+        {
+          "titel": "Alte Legenden",
+          "start": 1462147,
+          "end": 2071600
+        },
+        {
+          "titel": "Mysteriöse Mühle",
+          "start": 2071600,
+          "end": 2936347
+        },
+        {
+          "titel": "Geheimkammer",
+          "start": 2936347,
+          "end": 3487667
+        },
+        {
+          "titel": "Eiskalt erwischt",
+          "start": 3487667,
+          "end": 3967213
+        }
+      ],
+      "musicBrainzID": "1ktPm2YTCymmFSRrDhvD5Trn1Rw-"
+    }
+  ]
+}

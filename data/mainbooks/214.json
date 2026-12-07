@@ -1,0 +1,16 @@
+{
+  "nummer": 214,
+  "titel": "Die verlorene Zeit",
+  "cover_archiv": {
+    "214a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de215-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de215-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_verlorene_Zeit"
+  },
+  "autor": "Christoph Dittert",
+  "veröffentlichungsdatum": "2021-04-12"
+}

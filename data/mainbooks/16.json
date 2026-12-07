@@ -1,0 +1,67 @@
+{
+  "nummer": 16,
+  "titel": "Die rätselhaften Bilder",
+  "cover_archiv": {
+    "16a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/18-de-fk-ar.jpg"
+    },
+    "16b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/18-de-fk-ar-2.jpg"
+    },
+    "16c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/18-de-ul.jpg"
+    },
+    "16d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/18-de-om-4.jpg"
+    },
+    "16e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/18-de-ca-1.jpg"
+    },
+    "16f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-03+07+18.jpg"
+    },
+    "16g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-08+18+20.jpg"
+    },
+    "16h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-bg-17+18.jpg"
+    },
+    "16i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-14+04+18.jpg"
+    },
+    "16j.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/18-us-rh.jpg"
+    },
+    "16k.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/18-us-ap.jpg"
+    },
+    "16l.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/18-us-cp.jpg"
+    },
+    "16m.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/18-us-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/018-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_r%C3%A4tselhaften_Bilder"
+  },
+  "autor": "William Arden",
+  "originaltitel": "The Mystery of the Shrinking House",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1976",
+  "veröffentlichungsdatum": "1972-08-12"
+}

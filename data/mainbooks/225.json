@@ -1,0 +1,16 @@
+{
+  "nummer": 225,
+  "titel": "Der Puppenmacher",
+  "cover_archiv": {
+    "225a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de225-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de225-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Puppenmacher"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "2023-02-17"
+}

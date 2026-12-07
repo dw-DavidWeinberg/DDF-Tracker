@@ -1,0 +1,16 @@
+{
+  "nummer": 242,
+  "titel": "Das Lied der Knochenflöte",
+  "cover_archiv": {
+    "242a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de243-de-fk-aru.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de243-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Lied_der_Knochenfl%C3%B6te"
+  },
+  "autor": "Kari Erlhoff",
+  "veröffentlichungsdatum": "2026-02-16"
+}

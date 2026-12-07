@@ -1,0 +1,181 @@
+{
+  "nummer": 90,
+  "titel": "Flug ins Nichts",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Justus, Peter und Bob freuen sich über eine spektakuläre Attraktion: Mitten auf dem Marktplatz steht ein Windkanal für Bodyflying. Aber schon beim ersten Testflug geht einiges schief. Ein neuer Fall für die drei Detektive.",
+  "beschreibung": "Justus, Peter und Bob freuen sich über eine spektakuläre Attraktion: Mitten auf dem Marktplatz steht ein Windkanal für Bodyflying. Aber schon beim ersten Testflug geht einiges schief. Ein neuer Fall für die drei Detektive.",
+  "veröffentlichungsdatum": "2022-11-25",
+  "gesamtdauer": 4601013,
+  "kapitel": [
+    {
+      "titel": "Himmelsstürmer",
+      "start": 0,
+      "end": 486760
+    },
+    {
+      "titel": "Testflug",
+      "start": 486760,
+      "end": 1107787
+    },
+    {
+      "titel": "Eisige Besprechung",
+      "start": 1107787,
+      "end": 1501347
+    },
+    {
+      "titel": "Flugstunde",
+      "start": 1501347,
+      "end": 1954280
+    },
+    {
+      "titel": "Observierung",
+      "start": 1954280,
+      "end": 2707533
+    },
+    {
+      "titel": "Gut versichert",
+      "start": 2707533,
+      "end": 3173347
+    },
+    {
+      "titel": "Geldübergabe",
+      "start": 3173347,
+      "end": 3833160
+    },
+    {
+      "titel": "Sprung ins Nichts",
+      "start": 3833160,
+      "end": 4601013
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Cora Borelli",
+      "sprecher": "Ulrike Stürzbecher"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    },
+    {
+      "rolle": "Mike",
+      "sprecher": "Andreas Hofer"
+    },
+    {
+      "rolle": "Giovanni",
+      "sprecher": "Roland Geiger"
+    },
+    {
+      "rolle": "Jasmin",
+      "sprecher": "Arlett Drexler"
+    },
+    {
+      "rolle": "Randolf Katzinger",
+      "sprecher": "Sven Philipp"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Tim Kreuer"
+    },
+    {
+      "rolle": "Bud Norris",
+      "sprecher": "Tobias Brecklinghaus"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/090/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/090/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music126/v4/0d/a5/fe/0da5feca-11b4-4f98-2ff4-236246a1e7ab/886449975419.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/01_ddfk_090_cover_digital.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/flug-ins-nichts-1",
+    "appleMusic": "https://music.apple.com/de/album/1683339484",
+    "spotify": "https://open.spotify.com/intl-de/album/41Wrbk3iySSFbBnbixychu",
+    "bookbeat": "https://www.bookbeat.com/de/book/907516",
+    "amazonMusic": "https://music.amazon.de/albums/B0C2ZPNS7K",
+    "amazon": "https://www.amazon.de/gp/product/3803260736",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_SQKUBRxL24l",
+    "deezer": "https://www.deezer.com/de/album/431879957"
+  },
+  "ids": {
+    "dreimetadaten": 398,
+    "appleMusic": "1683339484",
+    "spotify": "41Wrbk3iySSFbBnbixychu",
+    "bookbeat": "907516",
+    "amazonMusic": "B0C2ZPNS7K",
+    "amazon": "3803260736",
+    "youTubeMusic": "MPREb_SQKUBRxL24l",
+    "deezer": "431879957"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Himmelsstürmer",
+          "start": 0,
+          "end": 486760
+        },
+        {
+          "titel": "Testflug",
+          "start": 486760,
+          "end": 1107787
+        },
+        {
+          "titel": "Eisige Besprechung",
+          "start": 1107787,
+          "end": 1501347
+        },
+        {
+          "titel": "Flugstunde",
+          "start": 1501347,
+          "end": 1954280
+        },
+        {
+          "titel": "Observierung",
+          "start": 1954280,
+          "end": 2707533
+        },
+        {
+          "titel": "Gut versichert",
+          "start": 2707533,
+          "end": 3173347
+        },
+        {
+          "titel": "Geldübergabe",
+          "start": 3173347,
+          "end": 3833160
+        },
+        {
+          "titel": "Sprung ins Nichts",
+          "start": 3833160,
+          "end": 4601013
+        }
+      ],
+      "musicBrainzID": "7Aifr1oYMQZB.lL_.bMHl7k8D3o-"
+    }
+  ]
+}

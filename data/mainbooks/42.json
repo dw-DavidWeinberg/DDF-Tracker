@@ -1,0 +1,39 @@
+{
+  "nummer": 42,
+  "titel": "Der höllische Werwolf",
+  "cover_archiv": {
+    "42a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/41-de-fk-ar.jpg"
+    },
+    "42b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/41-de-ul.jpg"
+    },
+    "42c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/41-de-om.jpg"
+    },
+    "42d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-om-de080+41.jpg"
+    },
+    "42e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-13+27+41.jpg"
+    },
+    "42f.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/41-us-cp.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/041-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_h%C3%B6llische_Werwolf"
+  },
+  "autor": "M. V. Carey",
+  "originaltitel": "The Mystery of the Creep-Show Crooks",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1988",
+  "veröffentlichungsdatum": "1985-09-12"
+}

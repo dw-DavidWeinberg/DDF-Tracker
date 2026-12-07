@@ -1,0 +1,265 @@
+{
+  "titel": "Das Grab der Inka-Mumie",
+  "autor": "Christoph Dittert",
+  "hörspielskriptautor": "Yona Franke",
+  "gesamtbeschreibung": "Aus dem unterirdischen Schrein der Familie Paredes wurde eine Mumie gestohlen! Sofort machen sich Justus, Peter und Bob daran, das Rätsel hinter diesem Diebstahl aufzuklären.\nWer steckt dahinter – und vor allem: Was hat der Täter mit seiner Beute vor? Bei ihren Ermittlungen treffen die drei ??? auf geheimnisvolle Gestalten, die anscheinend nichts Gutes im Schilde führen.\nOder will jemand sie nur auf eine falsche Fährte locken?",
+  "beschreibung": "Aus dem unterirdischen Schrein der Familie Paredes wurde eine Mumie gestohlen! Sofort machen sich Justus, Peter und Bob daran, das Rätsel hinter diesem Diebstahl aufzuklären.\nWer steckt dahinter – und vor allem: Was hat der Täter mit seiner Beute vor? Bei ihren Ermittlungen treffen die drei ??? auf geheimnisvolle Gestalten, die anscheinend nichts Gutes im Schilde führen.\nOder will jemand sie nur auf eine falsche Fährte locken?",
+  "metabeschreibung": "Ursprünglich als immersives Hörspiel für Vorführungen in Planetarien produziert, wird mit \"Das Grab der Inka-Mumie\" die erste Produktion der Reihe der Planetariums-Specials als Stereofassung veröffentlicht. Fortgesetzt wird die Reihe mit den beiden weiteren Folgen der ersten Planetariumsstaffel \"Der Tornadojäger\" und \"Das kalte Auge\".",
+  "veröffentlichungsdatum": "2017-03-24",
+  "gesamtdauer": 5382547,
+  "kapitel": [
+    {
+      "titel": "Ein Mumienschrein in Rocky Beach",
+      "start": 0,
+      "end": 517133
+    },
+    {
+      "titel": "Doch ein Auftrag",
+      "start": 517133,
+      "end": 766627
+    },
+    {
+      "titel": "Ein halber Inka",
+      "start": 766627,
+      "end": 1054493
+    },
+    {
+      "titel": "Frauengeschichten",
+      "start": 1054493,
+      "end": 1278067
+    },
+    {
+      "titel": "Kein Entkommen",
+      "start": 1278067,
+      "end": 1533707
+    },
+    {
+      "titel": "Einbruch ins Dunkel",
+      "start": 1533707,
+      "end": 2322920
+    },
+    {
+      "titel": "Eine Mumie im Luxusbad",
+      "start": 2322920,
+      "end": 3024867
+    },
+    {
+      "titel": "Willkommen daheim",
+      "start": 3024867,
+      "end": 3194067
+    },
+    {
+      "titel": "Der Einzige Inka",
+      "start": 3194067,
+      "end": 3724947
+    },
+    {
+      "titel": "Stadt, Land, Fluss",
+      "start": 3724947,
+      "end": 4224107
+    },
+    {
+      "titel": "Sommersonnenwendabenteuer",
+      "start": 4224107,
+      "end": 4560080
+    },
+    {
+      "titel": "Tränen des Mondes",
+      "start": 4560080,
+      "end": 5382547
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Nayra Paredes",
+      "sprecher": "Sonja Stein"
+    },
+    {
+      "rolle": "Andrés Paredes",
+      "sprecher": "Tim Kreuer"
+    },
+    {
+      "rolle": "Mr. Gabriel Paredes",
+      "sprecher": "Urs Affolter"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Quentin Montgrove",
+      "sprecher": "Eberhard Haar"
+    },
+    {
+      "rolle": "Emma Miller",
+      "sprecher": "Kerstin Draeger"
+    },
+    {
+      "rolle": "Der Einzige Inka",
+      "sprecher": "Eckart Dux"
+    },
+    {
+      "rolle": "Kassiererin im Museum",
+      "sprecher": "Merete Brettschneider"
+    },
+    {
+      "rolle": "Ansagerin im Museum",
+      "sprecher": "Merete Brettschneider"
+    },
+    {
+      "rolle": "Eisdielen-Besitzer",
+      "sprecher": "Robert Missler"
+    },
+    {
+      "rolle": "Alte Frau",
+      "sprecher": "Katja Brügger"
+    },
+    {
+      "rolle": "Mann",
+      "sprecher": "André Gatzke"
+    },
+    {
+      "rolle": "Frau 1",
+      "sprecher": "Heikedine Körting"
+    },
+    {
+      "rolle": "Frau 2",
+      "sprecher": "Susan Jarling"
+    },
+    {
+      "rolle": "Frau 3",
+      "sprecher": "Hella von der Osten-Sacken"
+    },
+    {
+      "rolle": "Frau 4",
+      "sprecher": "Saskia Weckler"
+    },
+    {
+      "rolle": "Mädchen",
+      "sprecher": "Theresa Underberg"
+    },
+    {
+      "rolle": "Kind 1",
+      "sprecher": "Malon Stahlhuth"
+    },
+    {
+      "rolle": "Kind 2",
+      "sprecher": "Julia Fölster"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Spezial/Das-Grab-der-Inka-Mumie/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Spezial/Das-Grab-der-Inka-Mumie/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Spezial/Das-Grab-der-Inka-Mumie/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Spezial/Das-Grab-der-Inka-Mumie/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music124/v4/ee/4e/3e/ee4e3e55-9e99-6e6c-b30b-a3c08f0d04e9/886444438483.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/6769771_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/das-grab-der-inka-mumie",
+    "appleMusic": "https://music.apple.com/de/album/1219257238",
+    "spotify": "https://open.spotify.com/intl-de/album/7osWCNCcvGfqP31G7281iL",
+    "bookbeat": "https://www.bookbeat.com/de/book/535114",
+    "amazonMusic": "https://music.amazon.de/albums/B06XTBWSKK",
+    "amazon": "https://www.amazon.de/gp/product/B071S3RLL5",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_MtjxLSOwIBC",
+    "deezer": "https://www.deezer.com/de/album/38907271"
+  },
+  "ids": {
+    "dreimetadaten": 248,
+    "appleMusic": "1219257238",
+    "spotify": "7osWCNCcvGfqP31G7281iL",
+    "bookbeat": "535114",
+    "amazonMusic": "B06XTBWSKK",
+    "amazon": "B071S3RLL5",
+    "youTubeMusic": "MPREb_MtjxLSOwIBC",
+    "deezer": "38907271"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Ein Mumienschrein in Rocky Beach",
+          "start": 0,
+          "end": 517133
+        },
+        {
+          "titel": "Doch ein Auftrag",
+          "start": 517133,
+          "end": 766627
+        },
+        {
+          "titel": "Ein halber Inka",
+          "start": 766627,
+          "end": 1054493
+        },
+        {
+          "titel": "Frauengeschichten",
+          "start": 1054493,
+          "end": 1278067
+        },
+        {
+          "titel": "Kein Entkommen",
+          "start": 1278067,
+          "end": 1533707
+        },
+        {
+          "titel": "Einbruch ins Dunkel",
+          "start": 1533707,
+          "end": 2322920
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Spezial/Das-Grab-der-Inka-Mumie/rip_log1.txt"
+    },
+    {
+      "tracks": [
+        {
+          "titel": "Eine Mumie im Luxusbad",
+          "start": 0,
+          "end": 701947
+        },
+        {
+          "titel": "Willkommen daheim",
+          "start": 701947,
+          "end": 871147
+        },
+        {
+          "titel": "Der Einzige Inka",
+          "start": 871147,
+          "end": 1402027
+        },
+        {
+          "titel": "Stadt, Land, Fluss",
+          "start": 1402027,
+          "end": 1901187
+        },
+        {
+          "titel": "Sommersonnenwendabenteuer",
+          "start": 1901187,
+          "end": 2237160
+        },
+        {
+          "titel": "Tränen des Mondes",
+          "start": 2237160,
+          "end": 3059627
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Spezial/Das-Grab-der-Inka-Mumie/rip_log2.txt"
+    }
+  ]
+}

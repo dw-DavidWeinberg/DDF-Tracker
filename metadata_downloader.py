@@ -3,20 +3,59 @@ import json
 import re
 import time
 import argparse
-from pathlib import Path
+from dataclasses import dataclass
+from pathlib import PurePosixPath
 from datetime import datetime, timezone
-from html.parser import HTMLParser
 from urllib.request import Request, urlopen
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urlsplit
+
+from catalog_index import write_catalog_index
+from project_files import DATA_DIR, save_json, write_lock
 
 # -----------------------------------------
 # EINSTELLUNGEN
 # -----------------------------------------
 
-INDEX_URL = "https://dreimetadaten.de/"
+@dataclass(frozen=True)
+class Series:
+    title: str
+    directory: str
+    catalog_url: str
+    catalog_key: str
+    specials: tuple[tuple[str, str], ...] = ()
+    include_unnumbered: bool = False
 
-BASE_DIR = Path(__file__).resolve().parent
-TARGET_DIR = BASE_DIR / "data" / "mainaudio"
+
+SERIES = {
+    "mainaudio": Series(
+        "Die drei ???", "mainaudio", "https://dreimetadaten.de/data/Serie.json", "serie"
+    ),
+    "diedr3i": Series(
+        "Die Dr3i", "diedr3i", "https://dreimetadaten.de/data/DiE_DR3i.json",
+        "die_dr3i", (("hotel-luxury-end", "Hotel Luxury End"),)
+    ),
+    "kidsaudio": Series(
+        "Die Drei ??? Kids",
+        "kidsaudio",
+        "https://dreimetadaten.de/data/Kids.json",
+        "kids",
+        (
+            ("adventskalender", "Adventskalender"),
+            ("adventskalender-ein-raetsel-in-24-tagen", "Adventskalender: Ein Rätsel in 24 Tagen"),
+            ("adventskalender-24-tage-im-weihnachtsland", "Adventskalender: 24 Tage im Weihnachtsland"),
+            ("adventskalender-24-tage-im-weihnachtszirkus", "Adventskalender: 24 Tage im Weihnachtszirkus"),
+            ("adventskalender-24-tage-chaos-im-zoo", "Adventskalender: 24 Tage Chaos im Zoo"),
+            ("adventskalender-24-tage-eingeschneit", "Adventskalender: 24 Tage eingeschneit"),
+            ("adventskalender-24-tage-weihnachtsspuk", "Adventskalender: 24 Tage Weihnachtsspuk"),
+            ("adventskalender-24-tage-elfen-alarm", "Adventskalender: 24 Tage Elfen-Alarm"),
+            ("adventskalender-24-tage-weihnachtsparade", "Adventskalender: 24 Tage Weihnachtsparade"),
+        ),
+    ),
+    "specials": Series(
+        "Specials", "specials", "https://dreimetadaten.de/data/Spezial.json",
+        "spezial", include_unnumbered=True
+    ),
+}
 
 USER_AGENT = "DDF-Tracker-Metadata-Downloader/1.0"
 TIMEOUT = 30
@@ -39,15 +78,44 @@ def fetch(url):
 
 
 # -----------------------------------------
-# SERIENÜBERSICHT AUS SERIE.JSON LADEN
+# SERIENÜBERSICHT LADEN
 # -----------------------------------------
 
-SERIES_URL = "https://dreimetadaten.de/data/Serie.json"
+def get_metadata_url(entry):
+    links = entry.get("links")
+    url = links.get("json") if isinstance(links, dict) else None
+    if not isinstance(url, str) or not url:
+        return None
+    return "https://" + url[len("http://"):] if url.startswith("http://") else url
 
 
-def get_episodes():
+def get_episode_key(entry, series):
+    number = entry.get("nummer")
+    if type(number) is int and number > 0:
+        return number
+    title = entry.get("titel")
+    if number is not None or not isinstance(title, str) or not title.strip():
+        return None
 
-    raw = fetch(SERIES_URL)
+    for key, special_title in series.specials:
+        if title == special_title:
+            return key
+
+    if series.include_unnumbered:
+        url = get_metadata_url(entry)
+        if not url:
+            return None
+        path = PurePosixPath(urlsplit(url).path)
+        slug = re.sub(r"-+", "-", path.parent.name.lower())
+        if (path.name == "metadata.json" and not slug.isdecimal()
+                and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug)):
+            return slug
+    return None
+
+
+def get_episodes(series):
+
+    raw = fetch(series.catalog_url)
 
     data = json.loads(
         raw.decode("utf-8-sig")
@@ -56,42 +124,28 @@ def get_episodes():
     if not isinstance(data, dict):
         raise ValueError("Ungültiges Format der Serienübersicht")
 
-    series = data.get("serie")
+    entries = data.get(series.catalog_key)
 
-    if not isinstance(series, list):
+    if not isinstance(entries, list):
         raise ValueError(
-            "In Serie.json wurde kein gültiges 'serie'-Array gefunden"
+            f"Kein gültiges Array '{series.catalog_key}' in der Serienübersicht"
         )
 
     episodes = {}
 
-    for entry in series:
+    for entry in entries:
 
         if not isinstance(entry, dict):
             continue
 
-        number = entry.get("nummer")
-        links = entry.get("links", {})
-
-        if not isinstance(number, int):
+        key = get_episode_key(entry, series)
+        metadata_url = get_metadata_url(entry)
+        if key is None or metadata_url is None:
             continue
 
-        if not isinstance(links, dict):
-            continue
-
-        metadata_url = links.get("json")
-
-        if not metadata_url:
-            continue
-
-        # HTTP-Links auf HTTPS umstellen
-        metadata_url = metadata_url.replace(
-            "http://",
-            "https://",
-            1
-        )
-
-        episodes[number] = metadata_url
+        if series.include_unnumbered and key in episodes and episodes[key] != metadata_url:
+            raise ValueError(f"Mehrere Folgen verwenden denselben Schlüssel: {key}")
+        episodes[key] = metadata_url
 
     if not episodes:
         raise ValueError(
@@ -107,7 +161,14 @@ def get_episodes():
 # METADATEN HERUNTERLADEN
 # -----------------------------------------
 
-def download_metadata(number, url):
+def validate_metadata(metadata, key, series):
+    if not isinstance(metadata, dict):
+        raise ValueError("Ungültiges JSON-Format")
+    if get_episode_key(metadata, series) != key:
+        raise ValueError("Folgenkennung stimmt nicht überein")
+
+
+def download_metadata(key, url, series):
 
     try:
 
@@ -117,11 +178,7 @@ def download_metadata(number, url):
             raw.decode("utf-8-sig")
         )
 
-        if not isinstance(metadata, dict):
-            raise ValueError("Ungültiges JSON-Format")
-
-        if metadata.get("nummer") != number:
-            raise ValueError("Folgenummer stimmt nicht überein")
+        validate_metadata(metadata, key, series)
 
         return metadata
 
@@ -132,39 +189,20 @@ def download_metadata(number, url):
 
 
 # -----------------------------------------
-# DATEIEN SICHER SPEICHERN
-# -----------------------------------------
-
-def save_json(path, data):
-
-    temporary = path.with_suffix(".tmp")
-
-    temporary.write_text(
-        json.dumps(
-            data,
-            ensure_ascii=False,
-            indent=2
-        ),
-        encoding="utf-8"
-    )
-
-    temporary.replace(path)
-
-
-# -----------------------------------------
 # HAUPTPROGRAMM
 # -----------------------------------------
 
-def main():
-
-    parser = argparse.ArgumentParser(
-        description="Lädt lokale Hörspiel-Metadaten."
+def add_series_arguments(parser):
+    parser.add_argument(
+        "--series",
+        choices=SERIES,
+        help="Serie direkt wählen und die interaktive Auswahl überspringen."
     )
 
     parser.add_argument(
         "--from-number",
         type=int,
-        default=1
+        help="Erste Folgenummer. Nummernfilter beschränken den Abruf auf nummerierte Folgen."
     )
 
     parser.add_argument(
@@ -173,28 +211,76 @@ def main():
         default=None
     )
 
+
+def select_series(key):
+    if key is not None:
+        return SERIES[key]
+
+    options = {str(number): series for number, series in enumerate(SERIES.values(), 1)}
+    for choice, series in options.items():
+        print(f"{choice}. {series.title}")
+    while True:
+        try:
+            choice = input("Welche Serie soll geladen werden? ").strip()
+        except (EOFError, KeyboardInterrupt):
+            print("\nKeine Serie ausgewählt. Für Aufrufe ohne Eingabe --series verwenden.")
+            return None
+        if choice in options:
+            return options[choice]
+        print("Bitte eine der angezeigten Nummern eingeben.")
+
+
+def select_episodes(episodes, from_number, to_number):
+    if from_number is not None or to_number is not None:
+        episodes = {
+            n: url for n, url in episodes.items()
+            if isinstance(n, int)
+            and (from_number is None or n >= from_number)
+            and (to_number is None or n <= to_number)
+        }
+    return dict(sorted(episodes.items(), key=lambda item: (isinstance(item[0], str), item[0])))
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Lädt lokale Hörspiel-Metadaten.")
+    add_series_arguments(parser)
     parser.add_argument(
         "--all",
         action="store_true",
         help="Alle Folgen neu herunterladen (überschreibt den Standardmodus)."
     )
-
     args = parser.parse_args()
+    series = select_series(args.series)
+    if series is None:
+        return 1
 
-    TARGET_DIR.mkdir(
+    target_dir = DATA_DIR / series.directory
+    try:
+        with write_lock(target_dir):
+            result = update_series(series, args, target_dir)
+        write_catalog_index(DATA_DIR)
+        return result
+    except (OSError, ValueError, RuntimeError) as error:
+        print(f"Fehler beim Aktualisieren: {error}")
+        return 1
+
+
+def update_series(series, args, target_dir):
+    special_titles = dict(series.specials)
+    target_dir.mkdir(
         parents=True,
         exist_ok=True
     )
 
     print()
     print("====================================")
-    print(" DIE DREI ??? METADATA DOWNLOADER")
+    print(f" METADATEN-DOWNLOADER – {series.title}")
     print("====================================")
     print()
 
     try:
 
-        episodes = get_episodes()
+        episodes = get_episodes(series)
 
     except Exception as error:
 
@@ -202,16 +288,7 @@ def main():
         print(error)
         return 1
 
-    if args.to_number is not None:
-        episodes = {
-            n: url for n, url in episodes.items()
-            if n <= args.to_number
-        }
-
-    episodes = {
-        n: url for n, url in episodes.items()
-        if n >= args.from_number
-    }
+    episodes = select_episodes(episodes, args.from_number, args.to_number)
 
     print(f"{len(episodes)} Folgen gefunden.")
     print()
@@ -219,60 +296,71 @@ def main():
     # Bestehenden Index laden, damit bei einem
     # vorübergehenden Fehler alte Daten erhalten bleiben.
 
-    index_path = TARGET_DIR / "index.json"
+    index_path = target_dir / "index.json"
 
     index = {}
 
     if index_path.exists():
 
         try:
-            index = json.loads(
+            saved_index = json.loads(
                 index_path.read_text(encoding="utf-8")
             )
-
-        except Exception:
-            index = {}
+            if not isinstance(saved_index, dict) or not isinstance(
+                saved_index.get("episodes"), dict
+            ):
+                raise ValueError("Ungültiges Format des Gesamtindex")
+            index = saved_index
+        except (OSError, ValueError) as error:
+            print(f"Gesamtindex wird aus lokalen Dateien wiederhergestellt: {error}")
 
     all_metadata = index.get("episodes", {})
+    # Einzeldateien können nach einem abgebrochenen Lauf neuer als der Index sein.
+    local_keys = set()
+    for episode_path in target_dir.glob("*.json"):
+        stem = episode_path.stem
+        if stem.isascii() and stem.isdecimal() and not stem.startswith("0"):
+            key = int(stem)
+        elif stem in special_titles or (series.include_unnumbered and episode_path != index_path):
+            key = stem
+        else:
+            continue
+        try:
+            local_metadata = json.loads(episode_path.read_text(encoding="utf-8"))
+            validate_metadata(local_metadata, key, series)
+        except (OSError, ValueError) as error:
+            print(f"Folge {key}: lokale Datei nicht lesbar: {error}")
+            continue
+        all_metadata[stem] = local_metadata
+        local_keys.add(key)
 
     successful = 0
     failed = 0
     skipped = 0
 
     # Die sieben höchsten Folgenummern werden bei jedem Lauf aktualisiert.
-    # Alle anderen Folgen werden nur geladen, wenn ihre Datei noch fehlt.
-    latest_numbers = set(sorted(episodes)[-7:])
+    # Ältere Folgen und Sonderfolgen werden bei Bedarf oder mit --all geladen.
+    numbers = [key for key in episodes if isinstance(key, int)]
+    latest_numbers = set(numbers[-7:])
 
-    for number in sorted(episodes):
+    for key in episodes:
 
-        filename = f"{number}.json"
-        episode_path = TARGET_DIR / filename
-        should_update = args.all or number in latest_numbers
+        filename = f"{key}.json"
+        episode_path = target_dir / filename
+        label = special_titles.get(key, f"Folge {key}" if isinstance(key, int) else key)
+        should_update = args.all or key in latest_numbers
 
-        if episode_path.exists() and not should_update:
-            # Bestehende Datei nicht erneut herunterladen. Falls der
-            # Gesamtindex den Eintrag noch nicht enthält, lokal einlesen.
-            if str(number) not in all_metadata:
-                try:
-                    local_metadata = json.loads(
-                        episode_path.read_text(encoding="utf-8")
-                    )
-                    if isinstance(local_metadata, dict):
-                        all_metadata[str(number)] = local_metadata
-                except Exception as error:
-                    print(f"Folge {number}: lokale Datei nicht lesbar: {error}")
-                    failed += 1
-                    continue
-
+        if key in local_keys and not should_update:
             skipped += 1
-            print(f"Folge {number}: übersprungen (Datei existiert bereits).")
+            print(f"{label}: übersprungen (Datei existiert bereits).")
             continue
 
-        print(f"Folge {number}:")
+        print(f"{label}:")
 
         metadata = download_metadata(
-            number,
-            episodes[number]
+            key,
+            episodes[key],
+            series
         )
 
         if metadata is None:
@@ -287,7 +375,7 @@ def main():
         )
 
         # Gleichzeitig im Gesamtindex aktualisieren
-        all_metadata[str(number)] = metadata
+        all_metadata[str(key)] = metadata
 
         print(f"  OK: {filename}")
 
@@ -318,7 +406,7 @@ def main():
     print(f"Fehler:       {failed}")
     print(f"Gespeichert:  {len(all_metadata)}")
     print()
-    print(f"Ziel: {TARGET_DIR}")
+    print(f"Ziel: {target_dir}")
     print("Gesamtdatei: index.json")
     print()
     return 1 if failed else 0

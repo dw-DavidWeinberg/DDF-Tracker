@@ -1,0 +1,16 @@
+{
+  "nummer": 223,
+  "titel": "Die Yacht des Verrats",
+  "cover_archiv": {
+    "223a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de224-de-fk-aru.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de224-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Yacht_des_Verrats"
+  },
+  "autor": "Ben Nevis",
+  "veröffentlichungsdatum": "2022-07-18"
+}

@@ -1,0 +1,20 @@
+{
+  "nummer": 170,
+  "titel": "Die Spur des Spielers",
+  "cover_archiv": {
+    "170a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de169-de-fk-sc.jpg"
+    },
+    "170b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de169-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de169-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Spur_des_Spielers"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "2013-02-07"
+}

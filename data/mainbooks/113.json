@@ -1,0 +1,40 @@
+{
+  "nummer": 113,
+  "titel": "Der Feuerteufel",
+  "cover_archiv": {
+    "113a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de090-de-fk-sc-1.jpg"
+    },
+    "113b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de090-de-fk-sc-2.jpg"
+    },
+    "113c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de090-de-fk-sc-3.jpg"
+    },
+    "113d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de090-de-dt-1.jpg"
+    },
+    "113e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de079+de090+de096.jpg"
+    },
+    "113f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de090+de158.jpg"
+    },
+    "113g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de090-de-eu.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de090-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Feuerteufel"
+  },
+  "autor": "André Marx",
+  "erscheinungsjahr": 1999
+}

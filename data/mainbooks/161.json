@@ -1,0 +1,20 @@
+{
+  "nummer": 161,
+  "titel": "Die blutenden Bilder",
+  "cover_archiv": {
+    "161a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de161-de-fk-sc.jpg"
+    },
+    "161b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de161-de-dt-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de161-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_blutenden_Bilder"
+  },
+  "autor": "Kari Erlhoff",
+  "veröffentlichungsdatum": "2011-08"
+}

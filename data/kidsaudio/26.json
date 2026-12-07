@@ -1,0 +1,173 @@
+{
+  "nummer": 26,
+  "titel": "Fußball-Alarm",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Fußballmeisterschaft in Rocky Beach! Doch es geht nicht nur um den Pokal – Onkel Titus' Schrottplatz steht auf dem Spiel. Die Mannschaft von Justus, Peter und Bob muss also in jedem Fall gewinnen! Aber die Meisterschaft entwickelt sich zu einem richtigen Krimi, denn ihre Gegner kämpfen mit allen Mitteln.",
+  "beschreibung": "Fußballmeisterschaft in Rocky Beach! Doch es geht nicht nur um den Pokal – Onkel Titus' Schrottplatz steht auf dem Spiel. Die Mannschaft von Justus, Peter und Bob muss also in jedem Fall gewinnen! Aber die Meisterschaft entwickelt sich zu einem richtigen Krimi, denn ihre Gegner kämpfen mit allen Mitteln.",
+  "veröffentlichungsdatum": "2012-03-02",
+  "gesamtdauer": 4368613,
+  "kapitel": [
+    {
+      "titel": "EFC Rocky Beach",
+      "start": 0,
+      "end": 713347
+    },
+    {
+      "titel": "Der dicke Otto",
+      "start": 713347,
+      "end": 1192227
+    },
+    {
+      "titel": "Erzfeinde",
+      "start": 1192227,
+      "end": 1829920
+    },
+    {
+      "titel": "Mannschaftsaufstellung",
+      "start": 1829920,
+      "end": 2493107
+    },
+    {
+      "titel": "Zaungäste",
+      "start": 2493107,
+      "end": 2973627
+    },
+    {
+      "titel": "Gefährliche Gegner",
+      "start": 2973627,
+      "end": 3467480
+    },
+    {
+      "titel": "Anpfiff",
+      "start": 3467480,
+      "end": 3856147
+    },
+    {
+      "titel": "Endspiel",
+      "start": 3856147,
+      "end": 4368613
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Notar Chandler",
+      "sprecher": "Christian Melchert"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Tommi Piper"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Tim Kreuer"
+    },
+    {
+      "rolle": "Bud Norris",
+      "sprecher": "Tobias Brecklinghaus"
+    },
+    {
+      "rolle": "Ernesto Porto",
+      "sprecher": "Holger Löwenberg"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Klaus Dittmann"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/026/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/026/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music69/v4/c3/b7/f6/c3b7f693-42df-1ea4-ec19-1f5162962b5d/886445749304.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_026.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/fussball-alarm-3",
+    "appleMusic": "https://music.apple.com/de/album/1092521933",
+    "spotify": "https://open.spotify.com/intl-de/album/7zlnjYjJotwmyxPWee0s9W",
+    "bookbeat": "https://www.bookbeat.com/de/book/534760",
+    "amazonMusic": "https://music.amazon.de/albums/B01CUS2DHM",
+    "amazon": "https://www.amazon.de/gp/product/B006N2Q79W",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_CK6Qkn15Xus",
+    "deezer": "https://www.deezer.com/de/album/13150584"
+  },
+  "ids": {
+    "dreimetadaten": 334,
+    "appleMusic": "1092521933",
+    "spotify": "7zlnjYjJotwmyxPWee0s9W",
+    "bookbeat": "534760",
+    "amazonMusic": "B01CUS2DHM",
+    "amazon": "B006N2Q79W",
+    "youTubeMusic": "MPREb_CK6Qkn15Xus",
+    "deezer": "13150584"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "EFC Rocky Beach",
+          "start": 0,
+          "end": 713347
+        },
+        {
+          "titel": "Der dicke Otto",
+          "start": 713347,
+          "end": 1192227
+        },
+        {
+          "titel": "Erzfeinde",
+          "start": 1192227,
+          "end": 1829920
+        },
+        {
+          "titel": "Mannschaftsaufstellung",
+          "start": 1829920,
+          "end": 2493107
+        },
+        {
+          "titel": "Zaungäste",
+          "start": 2493107,
+          "end": 2973627
+        },
+        {
+          "titel": "Gefährliche Gegner",
+          "start": 2973627,
+          "end": 3467480
+        },
+        {
+          "titel": "Anpfiff",
+          "start": 3467480,
+          "end": 3856147
+        },
+        {
+          "titel": "Endspiel",
+          "start": 3856147,
+          "end": 4368613
+        }
+      ],
+      "musicBrainzID": "r2tHK1sk4IRQ8Ugk4KAGqcChv3Y-"
+    }
+  ]
+}

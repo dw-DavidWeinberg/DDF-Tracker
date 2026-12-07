@@ -1,0 +1,75 @@
+{
+  "nummer": 6,
+  "titel": "Der lachende Schatten",
+  "cover_archiv": {
+    "6a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/12-de-fk-ar-1.jpg"
+    },
+    "6b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/12-de-fk-ar-2.jpg"
+    },
+    "6c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/12-de-fk-ar-3.jpg"
+    },
+    "6d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/12-de-en-fk-ar-1.jpg"
+    },
+    "6e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/12-de-ul.jpg"
+    },
+    "6f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/12-de-om.jpg"
+    },
+    "6g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-om-12+24.jpg"
+    },
+    "6h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/12-de-ca-1.jpg"
+    },
+    "6i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-12+23+20.jpg"
+    },
+    "6j.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-db-12+05.jpg"
+    },
+    "6k.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-12+20+16.jpg"
+    },
+    "6l.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/12-us-rh.jpg"
+    },
+    "6m.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/12-us-ap.jpg"
+    },
+    "6n.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/12-us-cp.jpg"
+    },
+    "6o.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/12-us-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/012-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_lachende_Schatten"
+  },
+  "autor": "William Arden",
+  "originaltitel": "The Mystery of the Laughing Shadow",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1971",
+  "veröffentlichungsdatum": "1969-06-28"
+}

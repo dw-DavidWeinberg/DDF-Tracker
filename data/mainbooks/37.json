@@ -1,0 +1,35 @@
+{
+  "nummer": 37,
+  "titel": "Der unsichtbare Gegner",
+  "cover_archiv": {
+    "37a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/39-de-fk-ar.jpg"
+    },
+    "37b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/39-de-om.jpg"
+    },
+    "37c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-29+33+39.jpg"
+    },
+    "37d.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/39-us-rh.jpg"
+    },
+    "37e.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/39-us-be.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/039-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_unsichtbare_Gegner"
+  },
+  "autor": "M. V. Carey",
+  "originaltitel": "The Mystery of the Trail of Terror",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1986",
+  "veröffentlichungsdatum": "1984-09-12"
+}

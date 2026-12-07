@@ -1,0 +1,28 @@
+{
+  "nummer": 66,
+  "titel": "Geheimnis der Särge",
+  "cover_archiv": {
+    "66a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de067-de-fk-ar.jpg"
+    },
+    "66b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de067-de-om.jpg"
+    },
+    "66c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de067-de-om-3.jpg"
+    },
+    "66d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de067+de073+de087.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de067-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geheimnis_der_S%C3%A4rge"
+  },
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "erscheinungsjahr": 1996
+}

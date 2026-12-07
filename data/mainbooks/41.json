@@ -1,0 +1,39 @@
+{
+  "nummer": 41,
+  "titel": "Der weinende Sarg",
+  "cover_archiv": {
+    "41a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/ff01-de-fk-ar.jpg"
+    },
+    "41b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/ff01-de-om-1.jpg"
+    },
+    "41c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/ff01-de-om-2.jpg"
+    },
+    "41d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/ff01-de-om-3.jpg"
+    },
+    "41e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-ff01+36+ff02.jpg"
+    },
+    "41f.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/ff01-us-rh.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/ff01-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_weinende_Sarg"
+  },
+  "autor": "Megan Stine",
+  "originaltitel": "The Case of the Weeping Coffin",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1988",
+  "veröffentlichungsdatum": "1985-01-01"
+}

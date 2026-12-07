@@ -1,0 +1,173 @@
+{
+  "nummer": 13,
+  "titel": "Im Reich der Rätsel",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Das Testament eines Spielerfinders führt die drei ??? Kids zu einem geheimnisvollen Schloss. Doch leicht wird es nicht, an das Erbe des reichen Mannes heranzukommen. Viele sonderbare Rätsel müssen gelöst werden und es geht in dunkle Gänge und schaurige Verliese. Ist alles etwa nur ein Spiel?",
+  "beschreibung": "Das Testament eines Spielerfinders führt die drei ??? Kids zu einem geheimnisvollen Schloss. Doch leicht wird es nicht, an das Erbe des reichen Mannes heranzukommen. Viele sonderbare Rätsel müssen gelöst werden und es geht in dunkle Gänge und schaurige Verliese. Ist alles etwa nur ein Spiel?",
+  "veröffentlichungsdatum": "2010-03-12",
+  "gesamtdauer": 4595320,
+  "kapitel": [
+    {
+      "titel": "Rätselraten",
+      "start": 0,
+      "end": 384680
+    },
+    {
+      "titel": "Ferrari fahren",
+      "start": 384680,
+      "end": 837400
+    },
+    {
+      "titel": "Schwieriges Erbe",
+      "start": 837400,
+      "end": 1437893
+    },
+    {
+      "titel": "Schlossgespenster",
+      "start": 1437893,
+      "end": 2022067
+    },
+    {
+      "titel": "Kellergeister",
+      "start": 2022067,
+      "end": 2672640
+    },
+    {
+      "titel": "Bergtour",
+      "start": 2672640,
+      "end": 3285840
+    },
+    {
+      "titel": "Schach matt!",
+      "start": 3285840,
+      "end": 3846867
+    },
+    {
+      "titel": "Sonnenrätsel",
+      "start": 3846867,
+      "end": 4595320
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Michael Habeck"
+    },
+    {
+      "rolle": "Stanley",
+      "sprecher": "Marek Erhardt"
+    },
+    {
+      "rolle": "Edmont",
+      "sprecher": "Monty Arnold"
+    },
+    {
+      "rolle": "Dunken",
+      "sprecher": "Günter Lüdke"
+    },
+    {
+      "rolle": "Isabell",
+      "sprecher": "Christine Pappert"
+    },
+    {
+      "rolle": "Edward",
+      "sprecher": "Gerd Baltus"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/013/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/013/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music49/v4/46/ca/85/46ca85bd-cf28-a400-b7d4-bcd5932975c4/886445747751.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_013.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/im-reich-der-ratsel-3",
+    "appleMusic": "https://music.apple.com/de/album/1092525617",
+    "spotify": "https://open.spotify.com/intl-de/album/7xFfmSVyP8y9gcXRPG7xmT",
+    "bookbeat": "https://www.bookbeat.com/de/book/534761",
+    "amazonMusic": "https://music.amazon.de/albums/B01CUS0ZTK",
+    "amazon": "https://www.amazon.de/gp/product/B003273MLW",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_ihpiDpbBDQ5",
+    "deezer": "https://www.deezer.com/de/album/12761790"
+  },
+  "ids": {
+    "dreimetadaten": 321,
+    "appleMusic": "1092525617",
+    "spotify": "7xFfmSVyP8y9gcXRPG7xmT",
+    "bookbeat": "534761",
+    "amazonMusic": "B01CUS0ZTK",
+    "amazon": "B003273MLW",
+    "youTubeMusic": "MPREb_ihpiDpbBDQ5",
+    "deezer": "12761790"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Rätselraten",
+          "start": 0,
+          "end": 384680
+        },
+        {
+          "titel": "Ferrari fahren",
+          "start": 384680,
+          "end": 837400
+        },
+        {
+          "titel": "Schwieriges Erbe",
+          "start": 837400,
+          "end": 1437893
+        },
+        {
+          "titel": "Schlossgespenster",
+          "start": 1437893,
+          "end": 2022067
+        },
+        {
+          "titel": "Kellergeister",
+          "start": 2022067,
+          "end": 2672640
+        },
+        {
+          "titel": "Bergtour",
+          "start": 2672640,
+          "end": 3285840
+        },
+        {
+          "titel": "Schach matt!",
+          "start": 3285840,
+          "end": 3846867
+        },
+        {
+          "titel": "Sonnenrätsel",
+          "start": 3846867,
+          "end": 4595320
+        }
+      ],
+      "musicBrainzID": "gZIekHRG_Y2O4HJ9yfv9I6jVYjc-"
+    }
+  ]
+}

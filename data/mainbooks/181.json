@@ -1,0 +1,20 @@
+{
+  "nummer": 181,
+  "titel": "Das Kabinett des Zauberers",
+  "cover_archiv": {
+    "181a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de181-de-fk-sc.jpg"
+    },
+    "181b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de181-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de181-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Kabinett_des_Zauberers"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "2015-02-07"
+}

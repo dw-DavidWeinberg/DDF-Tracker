@@ -1,0 +1,28 @@
+{
+  "nummer": 175,
+  "titel": "Schattenwelt",
+  "cover_archiv": {
+    "175a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de175a-de-fk-sc.jpg"
+    },
+    "175b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de175b-de-fk-sc.jpg"
+    },
+    "175c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de175c-de-fk-sc.jpg"
+    },
+    "175d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ca-de175a+de175b+de175c-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de175-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schattenwelt"
+  },
+  "autor": "Christoph Dittert, Kari Erlhoff und Hendrik Buchna",
+  "veröffentlichungsdatum": "2014-03-08"
+}

@@ -1,0 +1,55 @@
+{
+  "nummer": 15,
+  "titel": "Die singende Schlange",
+  "cover_archiv": {
+    "15a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/17-de-fk-ar-1.jpg"
+    },
+    "15b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/17-de-fk-ar-2.jpg"
+    },
+    "15c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/17-de-ul.jpg"
+    },
+    "15d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/17-de-om.jpg"
+    },
+    "15e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/17-de-om-4.jpg"
+    },
+    "15f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-17+09+25.jpg"
+    },
+    "15g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-17+28.jpg"
+    },
+    "15h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-bg-17+18.jpg"
+    },
+    "15i.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/17-us-rh.jpg"
+    },
+    "15j.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/17-us-cp.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/017-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_singende_Schlange"
+  },
+  "autor": "M. V. Carey",
+  "originaltitel": "The Mystery of the Singing Serpent",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1975",
+  "veröffentlichungsdatum": "1972-08-28"
+}

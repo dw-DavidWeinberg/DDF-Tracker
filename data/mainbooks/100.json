@@ -1,0 +1,40 @@
+{
+  "nummer": 100,
+  "titel": "Toteninsel",
+  "cover_archiv": {
+    "100a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de100a-de-fk-sc.jpg"
+    },
+    "100b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de100b-de-fk-sc.jpg"
+    },
+    "100c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de100c-de-fk-sc.jpg"
+    },
+    "100d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de100a+de100b+de100c.jpg"
+    },
+    "100e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de100a+de100b+de100c-2.jpg"
+    },
+    "100f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-dt-de100a+de100b+de100c-1.jpg"
+    },
+    "100g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de100-de-be.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de100-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Toteninsel"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "2001-09"
+}

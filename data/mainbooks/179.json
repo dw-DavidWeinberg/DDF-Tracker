@@ -1,0 +1,20 @@
+{
+  "nummer": 179,
+  "titel": "Die flüsternden Puppen",
+  "cover_archiv": {
+    "179a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de180-de-fk-sc.jpg"
+    },
+    "179b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ca-de182+de114+de180.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de180-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_fl%C3%BCsternden_Puppen"
+  },
+  "autor": "André Minninger",
+  "veröffentlichungsdatum": "2015-02-05"
+}

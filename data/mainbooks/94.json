@@ -1,0 +1,28 @@
+{
+  "nummer": 94,
+  "titel": "Botschaft von Geisterhand",
+  "cover_archiv": {
+    "94a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de095-de-fk-sc.jpg"
+    },
+    "94b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de095-de-fk-sc-2.jpg"
+    },
+    "94c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de095-de-fk-eb-1.jpg"
+    },
+    "94d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de095+de097-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de095-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Botschaft_von_Geisterhand"
+  },
+  "autor": "André Marx",
+  "erscheinungsjahr": 2000
+}

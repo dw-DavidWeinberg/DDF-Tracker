@@ -1,0 +1,32 @@
+{
+  "nummer": 142,
+  "titel": "Tödliches Eis",
+  "cover_archiv": {
+    "142a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de142-de-fk-sc.jpg"
+    },
+    "142b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de142-de-dt-1.jpg"
+    },
+    "142c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de142-de-en-po-sc-1.jpg"
+    },
+    "142d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de142-de-en-po-sc-2.jpg"
+    },
+    "142e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de142-de-en-po-sc-3.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de142-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/T%C3%B6dliches_Eis"
+  },
+  "autor": "Kari Erlhoff",
+  "veröffentlichungsdatum": "2008-09"
+}

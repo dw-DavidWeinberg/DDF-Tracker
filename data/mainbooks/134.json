@@ -1,0 +1,24 @@
+{
+  "nummer": 134,
+  "titel": "Der tote Mönch",
+  "cover_archiv": {
+    "134a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de134-de-fk-sc.jpg"
+    },
+    "134b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de134-de-fk-sc-3.jpg"
+    },
+    "134c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de134-de-dt-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de134-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_tote_M%C3%B6nch"
+  },
+  "autor": "Marco Sonnleitner",
+  "erscheinungsjahr": 2007
+}

@@ -1,0 +1,1085 @@
+{
+  "updatedAt": "2026-12-07T12:36:40.138343+00:00",
+  "episodes": {
+    "1": {
+      "nummer": 1,
+      "titel": "Panik im Paradies",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 1999,
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Panik_im_Paradies"
+      }
+    },
+    "2": {
+      "nummer": 2,
+      "titel": "Radio Rocky Beach",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 1999,
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Radio_Rocky_Beach"
+      }
+    },
+    "3": {
+      "nummer": 3,
+      "titel": "Invasion der Fliegen",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 1999,
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Invasion_der_Fliegen"
+      }
+    },
+    "4": {
+      "nummer": 4,
+      "titel": "Chaos vor der Kamera",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2000,
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Chaos_vor_der_Kamera"
+      }
+    },
+    "5": {
+      "nummer": 5,
+      "titel": "Flucht in die Zukunft",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2000,
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Flucht_in_die_Zukunft"
+      }
+    },
+    "6": {
+      "nummer": 6,
+      "titel": "Gefahr im Gruselgarten",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2000,
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gefahr_im_Gruselgarten"
+      }
+    },
+    "7": {
+      "nummer": 7,
+      "titel": "Gruft der Piraten",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2000,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gruft_der_Piraten"
+      }
+    },
+    "8": {
+      "nummer": 8,
+      "titel": "Nacht unter Wölfen",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2001,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Nacht_unter_W%C3%B6lfen"
+      }
+    },
+    "9": {
+      "nummer": 9,
+      "titel": "SOS über den Wolken",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2001,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/SOS_%C3%BCber_den_Wolken"
+      }
+    },
+    "10": {
+      "nummer": 10,
+      "titel": "Spuk in Rocky Beach",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2001,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spuk_in_Rocky_Beach"
+      }
+    },
+    "11": {
+      "nummer": 11,
+      "titel": "Fluch des Goldes",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2001,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fluch_des_Goldes"
+      }
+    },
+    "12": {
+      "nummer": 12,
+      "titel": "Internetpiraten",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2002,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Internetpiraten"
+      }
+    },
+    "13": {
+      "nummer": 13,
+      "titel": "Im Reich der Rätsel",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2002,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Reich_der_R%C3%A4tsel"
+      }
+    },
+    "14": {
+      "nummer": 14,
+      "titel": "Gefahr aus dem All",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2002,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gefahr_aus_dem_All"
+      }
+    },
+    "15": {
+      "nummer": 15,
+      "titel": "In der Geisterstadt",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2003,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/In_der_Geisterstadt"
+      }
+    },
+    "16": {
+      "nummer": 16,
+      "titel": "Der magische Brunnen",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2003,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_magische_Brunnen"
+      }
+    },
+    "17": {
+      "nummer": 17,
+      "titel": "Rettet Atlantis",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2003,
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids"
+      }
+    },
+    "18": {
+      "nummer": 18,
+      "titel": "Mission Maulwurf",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2004,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Mission_Maulwurf"
+      }
+    },
+    "19": {
+      "nummer": 19,
+      "titel": "Spur in die Wildnis",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2004,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spur_in_die_Wildnis"
+      }
+    },
+    "20": {
+      "nummer": 20,
+      "titel": "Die Schmugglerinsel",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2004,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Schmugglerinsel"
+      }
+    },
+    "21": {
+      "nummer": 21,
+      "titel": "Die Geisterjäger",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2004,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Geisterj%C3%A4ger"
+      }
+    },
+    "22": {
+      "nummer": 22,
+      "titel": "Einarmige Banditen",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2005,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Einarmige_Banditen"
+      }
+    },
+    "23": {
+      "nummer": 23,
+      "titel": "Feuer in Rocky Beach",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2005,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Feuer_in_Rocky_Beach"
+      }
+    },
+    "24": {
+      "nummer": 24,
+      "titel": "Im Bann des Zauberers",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2005,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Bann_des_Zauberers"
+      }
+    },
+    "25": {
+      "nummer": 25,
+      "titel": "In letzter Sekunde",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2005,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/In_letzter_Sekunde"
+      }
+    },
+    "26": {
+      "nummer": 26,
+      "titel": "Fußball-Alarm",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2006,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fball-Alarm"
+      }
+    },
+    "27": {
+      "nummer": 27,
+      "titel": "Die Schokofalle",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2006,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Schokofalle"
+      }
+    },
+    "28": {
+      "nummer": 28,
+      "titel": "Diamantenjagd",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2006,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Diamantenjagd"
+      }
+    },
+    "29": {
+      "nummer": 29,
+      "titel": "Monsterpilze",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2006,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Monsterpilze"
+      }
+    },
+    "30": {
+      "nummer": 30,
+      "titel": "Im Geisterschiff",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2007,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Geisterschiff"
+      }
+    },
+    "31": {
+      "nummer": 31,
+      "titel": "Rückkehr der Saurier",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2007,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/R%C3%BCckkehr_der_Saurier"
+      }
+    },
+    "32": {
+      "nummer": 32,
+      "titel": "Die Gruselfalle",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2007,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Gruselfalle"
+      }
+    },
+    "33": {
+      "nummer": 33,
+      "titel": "Nacht im Kerker",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2007,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Nacht_im_Kerker"
+      }
+    },
+    "34": {
+      "nummer": 34,
+      "titel": "Falsches Gold",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2008,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Falsches_Gold"
+      }
+    },
+    "35": {
+      "nummer": 35,
+      "titel": "Im wilden Westen",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2008,
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids"
+      }
+    },
+    "36": {
+      "nummer": 36,
+      "titel": "Mission Mars",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2008,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Mission_Mars"
+      }
+    },
+    "37": {
+      "nummer": 37,
+      "titel": "Der Fluch der Indianer",
+      "autor": "Ben Nevis",
+      "erscheinungsjahr": 2008,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Fluch_der_Indianer"
+      }
+    },
+    "38": {
+      "nummer": 38,
+      "titel": "Stunde der Wahrheit",
+      "autor": "Boris Pfeiffer",
+      "veröffentlichungsdatum": "2009-02",
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Stunde_der_Wahrheit"
+      }
+    },
+    "39": {
+      "nummer": 39,
+      "titel": "Der verrückte Erfinder",
+      "autor": "Ulf Blanck",
+      "veröffentlichungsdatum": "2009-02",
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_verr%C3%BCckte_Erfinder"
+      }
+    },
+    "40": {
+      "nummer": 40,
+      "titel": "Brennendes Eis",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2009,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Brennendes_Eis"
+      }
+    },
+    "41": {
+      "nummer": 41,
+      "titel": "Insel der Haie",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2009,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Insel_der_Haie"
+      }
+    },
+    "42": {
+      "nummer": 42,
+      "titel": "Fußballgötter",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2010,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fballg%C3%B6tter"
+      }
+    },
+    "43": {
+      "nummer": 43,
+      "titel": "Duell der Ritter",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2010,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Duell_der_Ritter"
+      }
+    },
+    "44": {
+      "nummer": 44,
+      "titel": "Monster in Rocky Beach",
+      "autor": "Ben Nevis",
+      "erscheinungsjahr": 2010,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Monster_in_Rocky_Beach"
+      }
+    },
+    "45": {
+      "nummer": 45,
+      "titel": "Ein Fall für Superhelden",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2010,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Ein_Fall_f%C3%BCr_Superhelden"
+      }
+    },
+    "46": {
+      "nummer": 46,
+      "titel": "Jagd auf das Dino-Ei",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2011,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Jagd_auf_das_Dino-Ei"
+      }
+    },
+    "47": {
+      "nummer": 47,
+      "titel": "Falsche Fußballfreunde",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2011,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Falsche_Fu%C3%9Fballfreunde"
+      }
+    },
+    "48": {
+      "nummer": 48,
+      "titel": "Tanz der Skelette",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2011,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tanz_der_Skelette"
+      }
+    },
+    "49": {
+      "nummer": 49,
+      "titel": "Der singende Geist",
+      "autor": "Ulf Blanck & Boris Pfeiffer",
+      "erscheinungsjahr": 2011,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_singende_Geist"
+      }
+    },
+    "50": {
+      "nummer": 50,
+      "titel": "Schatz der Piraten",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2012,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schatz_der_Piraten"
+      }
+    },
+    "51": {
+      "nummer": 51,
+      "titel": "Tatort Kletterpark",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2012,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tatort_Kletterpark"
+      }
+    },
+    "52": {
+      "nummer": 52,
+      "titel": "Mächtige Magier",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2012,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/M%C3%A4chtige_Magier"
+      }
+    },
+    "53": {
+      "nummer": 53,
+      "titel": "Geheimnis der Tiere",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2012,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geheimnis_der_Tiere"
+      }
+    },
+    "54": {
+      "nummer": 54,
+      "titel": "Zombie-Alarm",
+      "autor": "Ben Nevis",
+      "erscheinungsjahr": 2013,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Zombie-Alarm"
+      }
+    },
+    "55": {
+      "nummer": 55,
+      "titel": "Der schwarze Joker",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2013,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_schwarze_Joker"
+      }
+    },
+    "56": {
+      "nummer": 56,
+      "titel": "Das Rätsel der Könige",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2013,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_R%C3%A4tsel_der_K%C3%B6nige"
+      }
+    },
+    "57": {
+      "nummer": 57,
+      "titel": "Der Weihnachtsdieb",
+      "autor": "Ulf Blanck & Boris Pfeiffer",
+      "erscheinungsjahr": 2013,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Weihnachtsdieb"
+      }
+    },
+    "58": {
+      "nummer": 58,
+      "titel": "Spur des Drachen",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2014,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spur_des_Drachen"
+      }
+    },
+    "59": {
+      "nummer": 59,
+      "titel": "Fußballhelden",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2014,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fballhelden"
+      }
+    },
+    "60": {
+      "nummer": 60,
+      "titel": "Gespensterjagd",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2014,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gespensterjagd"
+      }
+    },
+    "61": {
+      "nummer": 61,
+      "titel": "Alarm im Dino-Park",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2014,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Alarm_im_Dino-Park"
+      }
+    },
+    "62": {
+      "nummer": 62,
+      "titel": "Gefahr im Dschungel",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2015,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gefahr_im_Dschungel"
+      }
+    },
+    "63": {
+      "nummer": 63,
+      "titel": "Monster-Wolken",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2015,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Monster-Wolken"
+      }
+    },
+    "64": {
+      "nummer": 64,
+      "titel": "In der Schatzhöhle",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2015,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/In_der_Schatzh%C3%B6hle"
+      }
+    },
+    "65": {
+      "nummer": 65,
+      "titel": "Mission Goldhund",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2015,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Mission_Goldhund"
+      }
+    },
+    "66": {
+      "nummer": 66,
+      "titel": "Geheimnis im Meer",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2016,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geheimnis_im_Meer"
+      }
+    },
+    "67": {
+      "nummer": 67,
+      "titel": "Der goldene Drache",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2016,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_goldene_Drache"
+      }
+    },
+    "68": {
+      "nummer": 68,
+      "titel": "Chaos im Dunkeln",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2016,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Chaos_im_Dunkeln"
+      }
+    },
+    "69": {
+      "nummer": 69,
+      "titel": "Die Rätselfalle",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2016,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_R%C3%A4tselfalle"
+      }
+    },
+    "70": {
+      "nummer": 70,
+      "titel": "Aufbruch ins All",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2017,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Aufbruch_ins_All"
+      }
+    },
+    "71": {
+      "nummer": 71,
+      "titel": "Tatort Trampolin",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2017,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tatort_Trampolin"
+      }
+    },
+    "72": {
+      "nummer": 72,
+      "titel": "Die Laser-Falle",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2017,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Laser-Falle"
+      }
+    },
+    "73": {
+      "nummer": 73,
+      "titel": "Surfstrand in Gefahr",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2017,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Surfstrand_in_Gefahr"
+      }
+    },
+    "74": {
+      "nummer": 74,
+      "titel": "Das Schienen-Monster",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2018,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Schienen-Monster"
+      }
+    },
+    "75": {
+      "nummer": 75,
+      "titel": "Der Fußball-Roboter",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2018,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Fu%C3%9Fball-Roboter"
+      }
+    },
+    "76": {
+      "nummer": 76,
+      "titel": "Blinde Passagiere",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2018,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Blinde_Passagiere"
+      }
+    },
+    "77": {
+      "nummer": 77,
+      "titel": "Die Musikdiebe",
+      "autor": "Boris Pfeiffer",
+      "veröffentlichungsdatum": "2018-07-05",
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Musikdiebe"
+      }
+    },
+    "78": {
+      "nummer": 78,
+      "titel": "Schrottplatz in Gefahr",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2019,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schrottplatz_in_Gefahr"
+      }
+    },
+    "79": {
+      "nummer": 79,
+      "titel": "Achtung, Abenteuer!",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2019,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Achtung%2C_Abenteuer%21"
+      }
+    },
+    "80": {
+      "nummer": 80,
+      "titel": "Gefährlicher Nebel",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2019,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gef%C3%A4hrlicher_Nebel"
+      }
+    },
+    "81": {
+      "nummer": 81,
+      "titel": "Turbo-Rennen",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2019,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Turbo-Rennen"
+      }
+    },
+    "82": {
+      "nummer": 82,
+      "titel": "Die Delfin-Piraten",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2020,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Delfin-Piraten"
+      }
+    },
+    "83": {
+      "nummer": 83,
+      "titel": "Fußball-Diebe",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2020,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fball-Diebe"
+      }
+    },
+    "84": {
+      "nummer": 84,
+      "titel": "Tatort Skater-Park",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2020,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tatort_Skater-Park"
+      }
+    },
+    "85": {
+      "nummer": 85,
+      "titel": "Falscher Alarm",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2020,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Falscher_Alarm"
+      }
+    },
+    "86": {
+      "nummer": 86,
+      "titel": "Riesen in Rocky Beach",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2021,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Riesen_in_Rocky_Beach"
+      }
+    },
+    "87": {
+      "nummer": 87,
+      "titel": "Das Geisterspiel",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2021,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Geisterspiel"
+      }
+    },
+    "88": {
+      "nummer": 88,
+      "titel": "Schatz aus dem All",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2021,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schatz_aus_dem_All"
+      }
+    },
+    "89": {
+      "nummer": 89,
+      "titel": "Im Geistergarten",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2021,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Geistergarten"
+      }
+    },
+    "90": {
+      "nummer": 90,
+      "titel": "Flug ins Nichts",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2022,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Flug_ins_Nichts"
+      }
+    },
+    "91": {
+      "nummer": 91,
+      "titel": "Gefahr im Spiegelkabinett",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2022,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gefahr_im_Spiegelkabinett"
+      }
+    },
+    "92": {
+      "nummer": 92,
+      "titel": "Spuk im Leuchtturm",
+      "autor": "Ulf Banck",
+      "erscheinungsjahr": 2022,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spuk_im_Leuchtturm"
+      }
+    },
+    "93": {
+      "nummer": 93,
+      "titel": "Die Geistermühle",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2022,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Geisterm%C3%BChle"
+      }
+    },
+    "94": {
+      "nummer": 94,
+      "titel": "Falsche Vampire",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2023,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Falsche_Vampire"
+      }
+    },
+    "95": {
+      "nummer": 95,
+      "titel": "Geheime Zeichen",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2023,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geheime_Zeichen"
+      }
+    },
+    "96": {
+      "nummer": 96,
+      "titel": "Der Schrottkönig",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2023,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Schrottk%C3%B6nig"
+      }
+    },
+    "97": {
+      "nummer": 97,
+      "titel": "Die Fragezeichen-Falle",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2023,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Fragezeichen-Falle"
+      }
+    },
+    "98": {
+      "nummer": 98,
+      "titel": "Die Geisterpferde",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2024,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Geisterpferde"
+      }
+    },
+    "99": {
+      "nummer": 99,
+      "titel": "Football-Falle",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2024,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Football-Falle"
+      }
+    },
+    "100": {
+      "nummer": 100,
+      "titel": "100 Stunden",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2024,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/100_Stunden"
+      }
+    },
+    "101": {
+      "nummer": 101,
+      "titel": "Geistermusik",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2024,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geistermusik"
+      }
+    },
+    "102": {
+      "nummer": 102,
+      "titel": "Spur der Tresorknacker",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2025,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spur_der_Tresorknacker"
+      }
+    },
+    "103": {
+      "nummer": 103,
+      "titel": "SOS im Biker-Park",
+      "autor": "Boris Pfeiffer",
+      "erscheinungsjahr": 2025,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/SOS_im_Bike-Park"
+      }
+    },
+    "104": {
+      "nummer": 104,
+      "titel": "Teuflische Küche",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2025,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Teuflische_K%C3%BCche"
+      }
+    },
+    "105": {
+      "nummer": 105,
+      "titel": "Fiese Fälscherbande",
+      "autor": "Helene Blanck",
+      "erscheinungsjahr": 2025,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fiese_F%C3%A4lscherbande"
+      }
+    },
+    "106": {
+      "nummer": 106,
+      "titel": "Miese Doppelgänger",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2026,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Miese_Doppelg%C3%A4nger"
+      }
+    },
+    "107": {
+      "nummer": 107,
+      "titel": "Fußball-Spione",
+      "autor": "Helene Blanck",
+      "erscheinungsjahr": 2026,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fball-Spione"
+      }
+    },
+    "108": {
+      "nummer": 108,
+      "titel": "Piraten in Rocky Beach",
+      "autor": "Ulf Blanck",
+      "erscheinungsjahr": 2026,
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids"
+      }
+    },
+    "109": {
+      "nummer": 109,
+      "titel": "Fluch der Mumie",
+      "autor": "Helene Blanck",
+      "erscheinungsjahr": 2026,
+      "links": {
+        "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fluch_der_Mumie"
+      }
+    }
+  }
+}

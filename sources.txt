@@ -1,2 +1,41 @@
-neue Cover:
-rbi 2 - https://www.kosmos.de/products/justus-jonas 26.11.2026
+Datenquellen für den GitHub-Release
+
+Bücher
+Werkdaten für Die drei ???, Die drei ??? Kids und Rocky Beach Crimes stammen
+aus dem Drei-Fragezeichen-Wiki. Die Wiki-Seiten sind je Buch unter links.wiki
+hinterlegt. Die Nummerierung der Hauptreihe folgt der Kosmos-Reihenfolge.
+https://diedreifragezeichen.fandom.com/
+https://de.wikipedia.org/wiki/Liste_der_Die-drei-%3F%3F%3F-Folgen
+
+Buch- und Comiccover
+Vorhandene Cover stammen unter anderem aus dem Drei-Fragezeichen-Wiki und
+von Kosmos. Weitere deutsche und US-Cover der Buch-Hauptreihe stammen aus
+dem Rocky-Beach-Coverarchiv. Die jeweiligen URLs stehen unter cover_archiv,
+soweit der Import sie erfasst hat.
+https://www.kosmos.de/
+https://www.rocky-beach.com/cover/coverueber.html
+Rocky Beach – Eine Interpretation, Eintrag 2 (Justus Jonas), erfasst am 26.11.2026
+https://www.kosmos.de/products/justus-jonas
+Details zum Buchimport stehen in book_sources.txt.
+
+Hörspiele
+Metadaten, Kapitel, Sprecherrollen und veröffentlichte Links stammen aus
+dreimetadaten.de. Die Cover stammen aus den jeweiligen Metadatensätzen,
+einschließlich der dort verlinkten Alternativen von dreifragezeichen.de und iTunes.
+https://dreimetadaten.de/
+https://dreimetadaten.de/die_dr3i.html
+https://dreimetadaten.de/kids.html
+https://dreimetadaten.de/spezial.html
+
+Filme
+Erscheinungstermine, Beschreibungen, Besetzungen und Poster stammen von
+The Movie Database (TMDB). Die Filmseiten sind je Eintrag unter links.tmdb
+hinterlegt. Der TMDB-Hinweis und der Nachweis zum Logo stehen auch in der App.
+https://www.themoviedb.org/
+https://commons.wikimedia.org/wiki/File:Tmdb.new.logo.svg
+
+Videospiele
+Die Titellisten der Exozet-Handyspiele und alten PC-Spiele werden in
+data/series.json gepflegt. Die vorhandenen Spielcover liegen in
+covers/exozetgames und covers/classicgames. Einzelne Bildquellen sind
+im Projekt bisher nicht hinterlegt.

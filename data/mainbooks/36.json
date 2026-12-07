@@ -1,0 +1,39 @@
+{
+  "nummer": 36,
+  "titel": "Der heimliche Hehler",
+  "cover_archiv": {
+    "36a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/36-de-fk-ar.jpg"
+    },
+    "36b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/36-de-fk-ar-2.jpg"
+    },
+    "36c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/36-de-om-4.jpg"
+    },
+    "36d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-ff01+36+ff02.jpg"
+    },
+    "36e.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/36-us-rh.jpg"
+    },
+    "36f.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/36-us-be.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/036-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_heimliche_Hehler"
+  },
+  "autor": "M. V. Carey",
+  "originaltitel": "The Mystery of the Missing Mermaid",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1985",
+  "veröffentlichungsdatum": "1983-08-12"
+}

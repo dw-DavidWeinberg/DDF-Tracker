@@ -1,0 +1,20 @@
+{
+  "nummer": 180,
+  "titel": "Im Haus des Henkers",
+  "cover_archiv": {
+    "180a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de182-de-fk-sc.jpg"
+    },
+    "180b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ca-de182+de114+de180.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de182-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Haus_des_Henkers"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2015-02-05"
+}

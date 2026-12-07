@@ -1,0 +1,59 @@
+{
+  "nummer": 25,
+  "titel": "Das Aztekenschwert",
+  "cover_archiv": {
+    "25a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/26-de-fk-ar.jpg"
+    },
+    "25b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/26-de-fk-ar-2.jpg"
+    },
+    "25c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/26-de-dt-1.jpg"
+    },
+    "25d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/26-de-dt-2.jpg"
+    },
+    "25e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/26-de-dt-3.jpg"
+    },
+    "25f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/26-de-ca-1.jpg"
+    },
+    "25g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/26-de-we-ar.jpg"
+    },
+    "25h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-42+26+05.jpg"
+    },
+    "25i.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/26-us-rh.jpg"
+    },
+    "25j.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/26-us-cp.jpg"
+    },
+    "25k.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/26-us-be.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/026-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Aztekenschwert"
+  },
+  "autor": "William Arden",
+  "originaltitel": "The Mystery of the Headless Horse",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1980",
+  "veröffentlichungsdatum": "1977-09-12"
+}

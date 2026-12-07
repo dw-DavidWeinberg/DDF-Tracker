@@ -1,0 +1,16 @@
+{
+  "nummer": 196,
+  "titel": "Der grüne Kobold",
+  "cover_archiv": {
+    "196a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de199-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de199-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_gr%C3%BCne_Kobold"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2018-03-08"
+}

@@ -1,0 +1,165 @@
+{
+  "nummer": 79,
+  "titel": "Achtung, Abenteuer!",
+  "autor": "Boris Pfeiffer",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Diebstahl im Kunstmuseum von Rocky Beach. Justus glaubt, eine heiße Spur gefunden zu haben. Die drei ??? Kids ermitteln und geraten in eine gefährliche Lage.",
+  "beschreibung": "Diebstahl im Kunstmuseum von Rocky Beach. Justus glaubt, eine heiße Spur gefunden zu haben. Die drei ??? Kids ermitteln und geraten in eine gefährliche Lage.",
+  "veröffentlichungsdatum": "2020-11-27",
+  "gesamtdauer": 3528520,
+  "kapitel": [
+    {
+      "titel": "Hilferuf",
+      "start": 0,
+      "end": 524560
+    },
+    {
+      "titel": "Spurlos verschwunden",
+      "start": 524560,
+      "end": 824507
+    },
+    {
+      "titel": "Räuberleiter",
+      "start": 824507,
+      "end": 1209333
+    },
+    {
+      "titel": "Verhörtricks",
+      "start": 1209333,
+      "end": 1587360
+    },
+    {
+      "titel": "Kletterwald",
+      "start": 1587360,
+      "end": 1996587
+    },
+    {
+      "titel": "Am Marterpfahl",
+      "start": 1996587,
+      "end": 2539547
+    },
+    {
+      "titel": "Der goldene Falke",
+      "start": 2539547,
+      "end": 3040707
+    },
+    {
+      "titel": "Fallensteller",
+      "start": 3040707,
+      "end": 3528520
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Polizist",
+      "sprecher": "Stéphane Bittoun"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    },
+    {
+      "rolle": "Platzwart",
+      "sprecher": "Urs Rechn"
+    },
+    {
+      "rolle": "James",
+      "sprecher": "Tobias Lelle"
+    },
+    {
+      "rolle": "Mr. Lane",
+      "sprecher": "Jochen Drechsler"
+    },
+    {
+      "rolle": "Mr. Kent",
+      "sprecher": "Marius Clarén"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/079/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/079/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music114/v4/f9/fa/67/f9fa6748-7bde-800e-9677-00b3b3005806/886447878569.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_079.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/achtung-abenteuer-1",
+    "appleMusic": "https://music.apple.com/de/album/1530167507",
+    "spotify": "https://open.spotify.com/intl-de/album/5GOZBi4hHD6rvJI1zp7ryf",
+    "bookbeat": "https://www.bookbeat.com/de/book/534868",
+    "amazonMusic": "https://music.amazon.de/albums/B08H8S68KG",
+    "amazon": "https://www.amazon.de/gp/product/3803260620",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_7TnBFEIKVdh",
+    "deezer": "https://www.deezer.com/de/album/181497492"
+  },
+  "ids": {
+    "dreimetadaten": 387,
+    "appleMusic": "1530167507",
+    "spotify": "5GOZBi4hHD6rvJI1zp7ryf",
+    "bookbeat": "534868",
+    "amazonMusic": "B08H8S68KG",
+    "amazon": "3803260620",
+    "youTubeMusic": "MPREb_7TnBFEIKVdh",
+    "deezer": "181497492"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Hilferuf",
+          "start": 0,
+          "end": 524560
+        },
+        {
+          "titel": "Spurlos verschwunden",
+          "start": 524560,
+          "end": 824507
+        },
+        {
+          "titel": "Räuberleiter",
+          "start": 824507,
+          "end": 1209333
+        },
+        {
+          "titel": "Verhörtricks",
+          "start": 1209333,
+          "end": 1587360
+        },
+        {
+          "titel": "Kletterwald",
+          "start": 1587360,
+          "end": 1996587
+        },
+        {
+          "titel": "Am Marterpfahl",
+          "start": 1996587,
+          "end": 2539547
+        },
+        {
+          "titel": "Der goldene Falke",
+          "start": 2539547,
+          "end": 3040707
+        },
+        {
+          "titel": "Fallensteller",
+          "start": 3040707,
+          "end": 3528520
+        }
+      ],
+      "musicBrainzID": "q0nFrsuSwe5Gs5SVDaKljpBqyZQ-"
+    }
+  ]
+}

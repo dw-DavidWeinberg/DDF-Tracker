@@ -1,0 +1,32 @@
+{
+  "nummer": 126,
+  "titel": "SMS aus dem Grab",
+  "cover_archiv": {
+    "126a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de129-de-fk-sc.jpg"
+    },
+    "126b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de129-de-fk-sc-3.jpg"
+    },
+    "126c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de129-de-en-fk-sc.jpg"
+    },
+    "126d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-03+de129.jpg"
+    },
+    "126e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de131+de129-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de129-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/SMS_aus_dem_Grab"
+  },
+  "autor": "Ben Nevis",
+  "erscheinungsjahr": 2006
+}

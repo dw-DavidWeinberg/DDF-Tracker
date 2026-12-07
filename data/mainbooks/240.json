@@ -1,0 +1,16 @@
+{
+  "nummer": 240,
+  "titel": "Die schwarze Rose",
+  "cover_archiv": {
+    "240a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de241-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de241-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_schwarze_Rose"
+  },
+  "autor": "Ben Nevis",
+  "veröffentlichungsdatum": "2025-07-21"
+}

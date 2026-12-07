@@ -1,0 +1,35 @@
+{
+  "nummer": 31,
+  "titel": "Der Ameisenmensch",
+  "cover_archiv": {
+    "31a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/29-de-fk-ar.jpg"
+    },
+    "31b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/29-de-ul.jpg"
+    },
+    "31c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/29-de-om.jpg"
+    },
+    "31d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-29+33+39.jpg"
+    },
+    "31e.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/29-us-cp.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/029-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Ameisenmensch"
+  },
+  "autor": "M. V. Carey",
+  "originaltitel": "The Mystery of the Sinister Scarecrow",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1979",
+  "veröffentlichungsdatum": "1979-09-12"
+}

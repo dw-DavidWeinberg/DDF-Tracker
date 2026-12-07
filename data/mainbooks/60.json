@@ -1,0 +1,20 @@
+{
+  "nummer": 60,
+  "titel": "Die Rache des Tigers",
+  "cover_archiv": {
+    "60a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de061-de-fk-ar.jpg"
+    },
+    "60b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de061-de-dt-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de061-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Rache_des_Tigers"
+  },
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "erscheinungsjahr": 1994
+}

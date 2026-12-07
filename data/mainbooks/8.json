@@ -1,0 +1,99 @@
+{
+  "nummer": 8,
+  "titel": "Der Super-Papagei",
+  "cover_archiv": {
+    "8a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-de-fk-ar-1.jpg"
+    },
+    "8b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-de-fk-ar-2.jpg"
+    },
+    "8c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-de-fk-ar-3.jpg"
+    },
+    "8d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-de-en-fk-ar-1.jpg"
+    },
+    "8e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-de-dt-1.jpg"
+    },
+    "8f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-de-dt-2.jpg"
+    },
+    "8g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-de-dt-3.jpg"
+    },
+    "8h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-02+14+35.jpg"
+    },
+    "8i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-be-02+14+35.jpg"
+    },
+    "8j.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-db-02+13.jpg"
+    },
+    "8k.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-bg-06+02.jpg"
+    },
+    "8l.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-dt-02+03+04-1.jpg"
+    },
+    "8m.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-02+19+23-1.jpg"
+    },
+    "8n.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-02+19+23-2.jpg"
+    },
+    "8o.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-us-rh.jpg"
+    },
+    "8p.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-us-ww.jpg"
+    },
+    "8q.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-us-ap.jpg"
+    },
+    "8r.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-us-cp.jpg"
+    },
+    "8s.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-us-be.jpg"
+    },
+    "8t.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-us-bd.jpg"
+    },
+    "8u.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/02-us-ht-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/002-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Super-Papagei"
+  },
+  "autor": "Robert Arthur",
+  "originaltitel": "The Mystery of the Stuttering Parrot",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1972",
+  "veröffentlichungsdatum": "1964-09-12"
+}

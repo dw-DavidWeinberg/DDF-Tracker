@@ -1,0 +1,281 @@
+{
+  "titel": "und die schwarze Katze",
+  "autor": "William Arden",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "In einem kleinen Wanderzirkus wittern die drei Detektive Justus, Peter und Bob ihren neuesten Fall. Justus ist sich sicher: Wenn ein finster aussehender Mann mit Gewalt eine hässliche Stoffkatze an sich bringen will, sie dann stiehlt und am nächsten Tag per Zeitungsanzeige weitere Katzen sucht, muss etwas dahinterstecken!",
+  "beschreibung": "In einem kleinen Wanderzirkus wittern die drei Detektive Justus, Peter und Bob ihren neuesten Fall. Justus ist sich sicher: Wenn ein finster aussehender Mann mit Gewalt eine hässliche Stoffkatze an sich bringen will, sie dann stiehlt und am nächsten Tag per Zeitungsanzeige weitere Katzen sucht, muss etwas dahinterstecken!",
+  "metabeschreibung": "Ursprünglich als immersives Hörspiel für Vorführungen in Planetarien produziert, wird mit der Neufassung von \"Die drei ??? und die schwarze Katze\" die erste Produktion der zweiten Planetariumsstaffel als Stereofassung veröffentlicht.",
+  "veröffentlichungsdatum": "2019-02-15",
+  "gesamtdauer": 5317587,
+  "kapitel": [
+    {
+      "titel": "Prolog",
+      "start": 0,
+      "end": 112213
+    },
+    {
+      "titel": "Auf zum Zirkus",
+      "start": 112213,
+      "end": 307867
+    },
+    {
+      "titel": "Haltet den Dieb",
+      "start": 307867,
+      "end": 828760
+    },
+    {
+      "titel": "Fünf Schuss — fünf Treffer",
+      "start": 828760,
+      "end": 1086160
+    },
+    {
+      "titel": "Der Löwe ist los",
+      "start": 1086160,
+      "end": 1351960
+    },
+    {
+      "titel": "Eine Pechsträhne",
+      "start": 1351960,
+      "end": 1659760
+    },
+    {
+      "titel": "Andy wundert sich",
+      "start": 1659760,
+      "end": 2349640
+    },
+    {
+      "titel": "Der Mann mit der Tätowierung",
+      "start": 2349640,
+      "end": 2641800
+    },
+    {
+      "titel": "In der Falle",
+      "start": 2641800,
+      "end": 3198893
+    },
+    {
+      "titel": "Justus kombiniert",
+      "start": 3198893,
+      "end": 3834507
+    },
+    {
+      "titel": "Nächtliche Jagd",
+      "start": 3834507,
+      "end": 4200200
+    },
+    {
+      "titel": "Bart ab!",
+      "start": 4200200,
+      "end": 4415800
+    },
+    {
+      "titel": "Ein seltsamer Anblick",
+      "start": 4415800,
+      "end": 4855640
+    },
+    {
+      "titel": "Der Räuber wird entlarvt",
+      "start": 4855640,
+      "end": 5317587
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Andy Carson",
+      "sprecher": "Stefan Schwade"
+    },
+    {
+      "rolle": "Carson, Andys Vater",
+      "sprecher": "Hans Kahlert"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Andreas E. Beurmann",
+      "pseudonym": "Hans Meinhardt"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Gabbo",
+      "sprecher": "Manfred Reddemann"
+    },
+    {
+      "rolle": "Wachmann",
+      "sprecher": "Till Huster"
+    },
+    {
+      "rolle": "Iwan",
+      "sprecher": "Urs Affolter"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Christian Redl"
+    },
+    {
+      "rolle": "Khan",
+      "sprecher": "Klaus Dittmann"
+    },
+    {
+      "rolle": "Schaustellerin",
+      "sprecher": "Ursula Sieg"
+    },
+    {
+      "rolle": "Vermieter",
+      "sprecher": "Stephan Benson"
+    },
+    {
+      "rolle": "Polizist 1",
+      "sprecher": "Jürgen Holdorf"
+    },
+    {
+      "rolle": "Polizist 2 (Prolog)",
+      "sprecher": "Daniel Welbat"
+    },
+    {
+      "rolle": "Polizist 3 (Prolog)",
+      "sprecher": "Matthias Krauße"
+    },
+    {
+      "rolle": "Losverkäufer",
+      "sprecher": "Joachim Kretzer"
+    },
+    {
+      "rolle": "Kassiererin",
+      "sprecher": "Birte Kretschmer"
+    },
+    {
+      "rolle": "Feuerschlucker",
+      "sprecher": "Robert Missler"
+    },
+    {
+      "rolle": "Jack",
+      "sprecher": "Timo Alexander Wenzel"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Spezial/und-die-schwarze-Katze/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Spezial/und-die-schwarze-Katze/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Spezial/und-die-schwarze-Katze/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Spezial/und-die-schwarze-Katze/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music124/v4/0a/a9/1c/0aa91c6a-4119-4d0a-b039-7019411de671/886447191804.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/7767398_cover.jpeg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-die-schwarze-katze-neufassung",
+    "appleMusic": "https://music.apple.com/de/album/1456265306",
+    "spotify": "https://open.spotify.com/intl-de/album/39K0Sczt1mIbW33lB5RNer",
+    "bookbeat": "https://www.bookbeat.com/de/book/535011",
+    "amazonMusic": "https://music.amazon.de/albums/B07PNJXW2H",
+    "amazon": "https://www.amazon.de/gp/product/B07KLS2X5K",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_nICq2qyf9tu",
+    "deezer": "https://www.deezer.com/de/album/90356932"
+  },
+  "ids": {
+    "dreimetadaten": 269,
+    "appleMusic": "1456265306",
+    "spotify": "39K0Sczt1mIbW33lB5RNer",
+    "bookbeat": "535011",
+    "amazonMusic": "B07PNJXW2H",
+    "amazon": "B07KLS2X5K",
+    "youTubeMusic": "MPREb_nICq2qyf9tu",
+    "deezer": "90356932"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Prolog",
+          "start": 0,
+          "end": 112213
+        },
+        {
+          "titel": "Auf zum Zirkus",
+          "start": 112213,
+          "end": 307867
+        },
+        {
+          "titel": "Haltet den Dieb",
+          "start": 307867,
+          "end": 828760
+        },
+        {
+          "titel": "Fünf Schuss — fünf Treffer",
+          "start": 828760,
+          "end": 1086160
+        },
+        {
+          "titel": "Der Löwe ist los",
+          "start": 1086160,
+          "end": 1351960
+        },
+        {
+          "titel": "Eine Pechsträhne",
+          "start": 1351960,
+          "end": 1659760
+        },
+        {
+          "titel": "Andy wundert sich",
+          "start": 1659760,
+          "end": 2349640
+        },
+        {
+          "titel": "Der Mann mit der Tätowierung",
+          "start": 2349640,
+          "end": 2641800
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Spezial/und-die-schwarze-Katze/rip_log1.txt"
+    },
+    {
+      "tracks": [
+        {
+          "titel": "In der Falle",
+          "start": 0,
+          "end": 557093
+        },
+        {
+          "titel": "Justus kombiniert",
+          "start": 557093,
+          "end": 1192707
+        },
+        {
+          "titel": "Nächtliche Jagd",
+          "start": 1192707,
+          "end": 1558400
+        },
+        {
+          "titel": "Bart ab!",
+          "start": 1558400,
+          "end": 1774000
+        },
+        {
+          "titel": "Ein seltsamer Anblick",
+          "start": 1774000,
+          "end": 2213840
+        },
+        {
+          "titel": "Der Räuber wird entlarvt",
+          "start": 2213840,
+          "end": 2675787
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Spezial/und-die-schwarze-Katze/rip_log2.txt"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "nummer": 96,
+  "titel": "Der Schrottkönig",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Onkel Titus ist verzweifelt, denn kaum ein Kunde verirrt sich mehr auf den Schrottplatz.\nUnd beim neuen Konkurrenten sind gebrauchte Ersatzteile viel günstiger. Wie kann das sein? Justus, Peter und Bob nehmen die Ermittlungen auf und landen in der Höhle des Löwen.",
+  "kurzbeschreibung": "Onkel Titus ist verzweifelt, denn kaum ein Kunde verirrt sich mehr auf den Schrottplatz.",
+  "beschreibung": "Und beim neuen Konkurrenten sind gebrauchte Ersatzteile viel günstiger. Wie kann das sein? Justus, Peter und Bob nehmen die Ermittlungen auf und landen in der Höhle des Löwen.",
+  "veröffentlichungsdatum": "2024-05-17",
+  "gesamtdauer": 4769640,
+  "kapitel": [
+    {
+      "titel": "Haufenprinzip",
+      "start": 0,
+      "end": 617827
+    },
+    {
+      "titel": "Schrottroboter",
+      "start": 617827,
+      "end": 1251040
+    },
+    {
+      "titel": "Verdeckte Ermittler",
+      "start": 1251040,
+      "end": 1845080
+    },
+    {
+      "titel": "Komplett verschluckt",
+      "start": 1845080,
+      "end": 2349507
+    },
+    {
+      "titel": "Dunkle Geschäfte",
+      "start": 2349507,
+      "end": 2809240
+    },
+    {
+      "titel": "Meddox' Kartbahn",
+      "start": 2809240,
+      "end": 3346480
+    },
+    {
+      "titel": "Das große Rennen",
+      "start": 3346480,
+      "end": 3871840
+    },
+    {
+      "titel": "Angriff des Schrottroboters",
+      "start": 3871840,
+      "end": 4303293
+    },
+    {
+      "titel": "Überraschungsbesuch",
+      "start": 4303293,
+      "end": 4769640
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Tommi Piper"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Franky Carpenter",
+      "sprecher": "Jacob Weigert"
+    },
+    {
+      "rolle": "Brenda Carpenter",
+      "sprecher": "Bineta Hansen"
+    },
+    {
+      "rolle": "Alvin",
+      "sprecher": "Thomas Dehler"
+    },
+    {
+      "rolle": "Jeff Maddox",
+      "sprecher": "Dustin Semmelrogge"
+    },
+    {
+      "rolle": "Stryker",
+      "sprecher": "Pascal Krell"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/096/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/096/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music221/v4/dd/0f/d0/dd0fd0c4-49eb-6306-d805-24b26d40aeb7/196872226546.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk-96.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/der-schrottkonig",
+    "appleMusic": "https://music.apple.com/de/album/1752883723",
+    "spotify": "https://open.spotify.com/intl-de/album/4MvsJSPLzWm6irgVI2PXfo",
+    "amazonMusic": "https://music.amazon.de/albums/B0CYDMQ5YF",
+    "amazon": "https://www.amazon.de/gp/product/3803260795",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_SG88zG4JQkl"
+  },
+  "ids": {
+    "dreimetadaten": 404,
+    "appleMusic": "1752883723",
+    "spotify": "4MvsJSPLzWm6irgVI2PXfo",
+    "amazonMusic": "B0CYDMQ5YF",
+    "amazon": "3803260795",
+    "youTubeMusic": "MPREb_SG88zG4JQkl"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Haufenprinzip",
+          "start": 0,
+          "end": 617827
+        },
+        {
+          "titel": "Schrottroboter",
+          "start": 617827,
+          "end": 1251040
+        },
+        {
+          "titel": "Verdeckte Ermittler",
+          "start": 1251040,
+          "end": 1845080
+        },
+        {
+          "titel": "Komplett verschluckt",
+          "start": 1845080,
+          "end": 2349507
+        },
+        {
+          "titel": "Dunkle Geschäfte",
+          "start": 2349507,
+          "end": 2809240
+        },
+        {
+          "titel": "Meddox' Kartbahn",
+          "start": 2809240,
+          "end": 3346480
+        },
+        {
+          "titel": "Das große Rennen",
+          "start": 3346480,
+          "end": 3871840
+        },
+        {
+          "titel": "Angriff des Schrottroboters",
+          "start": 3871840,
+          "end": 4303293
+        },
+        {
+          "titel": "Überraschungsbesuch",
+          "start": 4303293,
+          "end": 4769640
+        }
+      ],
+      "musicBrainzID": "9ePcMV1hXvMQrY5OCBIyfcjsloQ-"
+    }
+  ]
+}

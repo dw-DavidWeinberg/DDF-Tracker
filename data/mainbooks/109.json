@@ -1,0 +1,28 @@
+{
+  "nummer": 109,
+  "titel": "Die Höhle des Grauens",
+  "cover_archiv": {
+    "109a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de111-de-fk-sc.jpg"
+    },
+    "109b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de111-de-fk-sc-2.jpg"
+    },
+    "109c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de111-de-ca-1.jpg"
+    },
+    "109d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de093+de094+de111.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de111-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_H%C3%B6hle_des_Grauens"
+  },
+  "autor": "Ben Nevis",
+  "erscheinungsjahr": 2003
+}

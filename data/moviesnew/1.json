@@ -1,0 +1,73 @@
+{
+  "erscheinungsjahr": 2023,
+  "besetzung": [
+    {
+      "name": "Julius Weckauf",
+      "rolle": "Justus Jonas"
+    },
+    {
+      "name": "Nevio Wendt",
+      "rolle": "Peter Shaw"
+    },
+    {
+      "name": "Levi Brandl",
+      "rolle": "Bob Andrews"
+    },
+    {
+      "name": "Mark Waschke",
+      "rolle": "Henry Shaw"
+    },
+    {
+      "name": "Gudrun Landgrebe",
+      "rolle": "Countess Codrina"
+    },
+    {
+      "name": "Gedeon Burkhard",
+      "rolle": "Steven Yates"
+    },
+    {
+      "name": "Jördis Triebel",
+      "rolle": "Aunt Mathilda"
+    },
+    {
+      "name": "Florian Lukas",
+      "rolle": "Uncle Titus"
+    },
+    {
+      "name": "Farba Dieng",
+      "rolle": "Hank"
+    },
+    {
+      "name": "Flavia Hojda",
+      "rolle": "Betty"
+    },
+    {
+      "name": "Andreea Coff",
+      "rolle": "Librarian"
+    },
+    {
+      "name": "Calin Stanciu Jr.",
+      "rolle": "Timeo"
+    }
+  ],
+  "nummer": 1,
+  "titel": "Erbe des Drachen",
+  "ids": {
+    "tmdb": 941488
+  },
+  "links": {
+    "cover": "https://image.tmdb.org/t/p/w500/6LgOh25OtKckq5reV4Nx9jUGT59.jpg",
+    "tmdb": "https://www.themoviedb.org/movie/941488"
+  },
+  "originaltitel": "Die drei ??? – Erbe des Drachen",
+  "beschreibung": "Während der Sommerferien steht eine gemeinsame Reise nach Rumänien bevor, wo die drei Freunde ein Praktikum am Filmset von „Dracula Rises“ absolvieren dürfen, das ihnen Peters Vater vermittelt hat, der bei den Dreharbeiten für die Spezialeffekte verantwortlich ist. Kaum in Transsilvanien angekommen, häufen sich rätselhafte Ereignisse auf dem alten Schloss von Gräfin Codrina, das dem Film als Originalkulisse dient. Die drei Detektive wollen herausfinden, was all dies mit einem seit über 50 Jahren verschwundenen Jungen, einer mysteriösen Bruderschaft und einem rätselhaften Untoten zu tun haben kann. Bald stehen nicht nur die Dreharbeiten und Peters Verhältnis zu seinem Vater, sondern auch die Freundschaft der drei ??? auf dem Spiel.",
+  "genres": [
+    "Abenteuer",
+    "Familie",
+    "Mystery"
+  ],
+  "regie": "Tim Dünschede",
+  "drehbuch": "Anıl Kizilbuga, Tim Dünschede",
+  "veröffentlichungsdatum": "2023-01-26",
+  "gesamtdauer": 6000000
+}

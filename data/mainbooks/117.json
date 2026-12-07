@@ -1,0 +1,40 @@
+{
+  "nummer": 117,
+  "titel": "Der schwarze Skorpion",
+  "cover_archiv": {
+    "117a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de120-de-fk-sc.jpg"
+    },
+    "117b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de120-de-fk-sc-2.jpg"
+    },
+    "117c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de120-de-fk-sc-3.jpg"
+    },
+    "117d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de120-de-om-4.jpg"
+    },
+    "117e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de120-de-tc-sc.jpg"
+    },
+    "117f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de120+de104+de140.jpg"
+    },
+    "117g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ca-de120+de104+de140.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de120-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_schwarze_Skorpion"
+  },
+  "autor": "Marco Sonnleitner",
+  "erscheinungsjahr": 2004
+}

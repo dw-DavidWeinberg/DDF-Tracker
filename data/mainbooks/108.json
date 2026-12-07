@@ -1,0 +1,28 @@
+{
+  "nummer": 108,
+  "titel": "Panik im Park",
+  "cover_archiv": {
+    "108a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de110-de-fk-sc.jpg"
+    },
+    "108b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de110-de-fk-sc-2.jpg"
+    },
+    "108c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de110-de-om-4.jpg"
+    },
+    "108d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de103+de110+de119.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de110-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Panik_im_Park"
+  },
+  "autor": "Marco Sonnleitner",
+  "erscheinungsjahr": 2003
+}

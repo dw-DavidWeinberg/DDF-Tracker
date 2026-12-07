@@ -1,0 +1,71 @@
+{
+  "nummer": 26,
+  "titel": "Die silberne Spinne",
+  "cover_archiv": {
+    "26a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/08-de-fk-ar.jpg"
+    },
+    "26b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/08-de-fk-ar-3.jpg"
+    },
+    "26c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/08-de-ul-1.jpg"
+    },
+    "26d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/08-de-ul-2.jpg"
+    },
+    "26e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/08-de-ca-1.jpg"
+    },
+    "26f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-43+08+34.jpg"
+    },
+    "26g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-08+18+20.jpg"
+    },
+    "26h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-10+08.jpg"
+    },
+    "26i.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/08-us-rh.jpg"
+    },
+    "26j.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/08-us-ap.jpg"
+    },
+    "26k.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/08-us-ke.jpg"
+    },
+    "26l.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/08-us-sc.jpg"
+    },
+    "26m.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/08-us-bd.jpg"
+    },
+    "26n.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/08-us-ht-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/008-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_silberne_Spinne"
+  },
+  "autor": "Robert Arthur",
+  "originaltitel": "The Mystery of the Silver Spider",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1981",
+  "veröffentlichungsdatum": "1967-08-12"
+}

@@ -1,0 +1,20 @@
+{
+  "nummer": 164,
+  "titel": "Im Schatten des Giganten",
+  "cover_archiv": {
+    "164a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de165-de-fk-sc.jpg"
+    },
+    "164b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de165-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de165-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Schatten_des_Giganten"
+  },
+  "autor": "Kari Erlhoff",
+  "veröffentlichungsdatum": "2012-02-06"
+}

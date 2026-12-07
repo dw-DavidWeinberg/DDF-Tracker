@@ -1,0 +1,16 @@
+{
+  "nummer": 183,
+  "titel": "Der Hexengarten",
+  "cover_archiv": {
+    "183a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de184-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de184-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Hexengarten"
+  },
+  "autor": "Kari Erlhoff",
+  "veröffentlichungsdatum": "2015-07-10"
+}

@@ -1,0 +1,16 @@
+{
+  "nummer": 241,
+  "titel": "Das weiße Auge",
+  "cover_archiv": {
+    "241a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de242-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de242-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_wei%C3%9Fe_Auge"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2025-07-21"
+}

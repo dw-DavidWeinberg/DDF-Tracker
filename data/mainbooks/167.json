@@ -1,0 +1,20 @@
+{
+  "nummer": 167,
+  "titel": "Die brennende Stadt",
+  "cover_archiv": {
+    "167a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de166-de-fk-sc.jpg"
+    },
+    "167b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-ca-11+de166.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de166-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_brennende_Stadt"
+  },
+  "autor": "Christoph Dittert",
+  "veröffentlichungsdatum": "2012-08-07"
+}

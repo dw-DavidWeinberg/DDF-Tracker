@@ -1,0 +1,232 @@
+{
+  "titel": "und der dreiäugige Totenkopf",
+  "autor": "Ivar Leon Menger, John Beckmann",
+  "hörspielskriptautor": "Ivar Leon Menger, John Beckmann",
+  "gesamtbeschreibung": "Horrorfilm-Regisseur James Kushing erwacht eines Morgens mit einer mysteriösen Tätowierung auf dem Arm: ein dreiäugiger Totenkopf! Was hat das Tattoo mit dem Film zu tun, den Kushing niemals fertiggestellt hat? Und welches Geheimnis steckt hinter dem gestohlenen Smaragd, der vor Jahren spurlos vom Filmset verschwand? Justus, Peter und Bob stürzen sich in den Fall und entdecken nach und nach die Wahrheit hinter dem Rätsel …",
+  "beschreibung": "Horrorfilm-Regisseur James Kushing erwacht eines Morgens mit einer mysteriösen Tätowierung auf dem Arm: ein dreiäugiger Totenkopf! Was hat das Tattoo mit dem Film zu tun, den Kushing niemals fertiggestellt hat? Und welches Geheimnis steckt hinter dem gestohlenen Smaragd, der vor Jahren spurlos vom Filmset verschwand? Justus, Peter und Bob stürzen sich in den Fall und entdecken nach und nach die Wahrheit hinter dem Rätsel …",
+  "metabeschreibung": "Ursprünglich als immersives Hörspiel für Vorführungen in Planetarien produziert, wird mit \"Die drei ??? und der dreiäugige Totenkopf\" die letzte Produktion der zweiten Planetariumsstaffel als Stereofassung veröffentlicht. Bereits erschienen sind \"Die drei ??? und die schwarze Katze\" und \"Die drei ??? und das versunkene Schiff\".",
+  "veröffentlichungsdatum": "2020-02-07",
+  "gesamtdauer": 5753347,
+  "kapitel": [
+    {
+      "titel": "Prolog",
+      "start": 0,
+      "end": 70560
+    },
+    {
+      "titel": "Anruf aus Hollywood",
+      "start": 70560,
+      "end": 342933
+    },
+    {
+      "titel": "Ein echter Smaragd?",
+      "start": 342933,
+      "end": 1343907
+    },
+    {
+      "titel": "Wiedersehen am Set",
+      "start": 1343907,
+      "end": 1959800
+    },
+    {
+      "titel": "Monsterpuppen",
+      "start": 1959800,
+      "end": 2444173
+    },
+    {
+      "titel": "Gerald liebt Besuch",
+      "start": 2444173,
+      "end": 3019707
+    },
+    {
+      "titel": "Ein wunder Punkt",
+      "start": 3019707,
+      "end": 3584853
+    },
+    {
+      "titel": "Das Strandhaus",
+      "start": 3584853,
+      "end": 4344067
+    },
+    {
+      "titel": "Im Horrormuseum",
+      "start": 4344067,
+      "end": 4868653
+    },
+    {
+      "titel": "Neuigkeiten für Mr. Kushing",
+      "start": 4868653,
+      "end": 5753347
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Thomas Fritsch"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Rüdiger Schulzki"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Karin Lieneweg"
+    },
+    {
+      "rolle": "Roger Kind",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Inspektor Cotta",
+      "sprecher": "Holger Mahlich"
+    },
+    {
+      "rolle": "Regisseur Kushing",
+      "sprecher": "Tim Grobe"
+    },
+    {
+      "rolle": "Melanie Shepard",
+      "sprecher": "Christiane Leuchtmann"
+    },
+    {
+      "rolle": "Laura",
+      "sprecher": "Henrike Fehrs"
+    },
+    {
+      "rolle": "Lara Bix",
+      "sprecher": "Ursula Sieg"
+    },
+    {
+      "rolle": "Jason Frost",
+      "sprecher": "Robert Missler"
+    },
+    {
+      "rolle": "Kellnerin",
+      "sprecher": "Simona Pahl"
+    },
+    {
+      "rolle": "Museumsdame",
+      "sprecher": "Rhea Harder-Vennewald"
+    },
+    {
+      "rolle": "Monsterpuppe",
+      "sprecher": "Kerstin Draeger"
+    },
+    {
+      "rolle": "Betty Frost",
+      "sprecher": "Rosemarie Wohlbauer"
+    },
+    {
+      "rolle": "Wachmann",
+      "sprecher": "Markus Schäfer"
+    },
+    {
+      "rolle": "Kameramann",
+      "sprecher": "Helge Halvé"
+    },
+    {
+      "rolle": "Tonmann",
+      "sprecher": "Timo Alexander Wenzel"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Spezial/und-der-dreiaeugige-Totenkopf/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Spezial/und-der-dreiaeugige-Totenkopf/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Spezial/und-der-dreiaeugige-Totenkopf/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Spezial/und-der-dreiaeugige-Totenkopf/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music123/v4/26/93/df/2693df4e-9555-a979-a62e-80a70c845c84/886447878415.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_und-der-dreiaeugige-totenkopf_special.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/und-der-dreiaugige-totenkopf",
+    "appleMusic": "https://music.apple.com/de/album/1492053303",
+    "spotify": "https://open.spotify.com/intl-de/album/76M62o1rdKEqTN1JIbGdGV",
+    "bookbeat": "https://www.bookbeat.com/de/book/534811",
+    "amazonMusic": "https://music.amazon.de/albums/B082WNJM6Z",
+    "amazon": "https://www.amazon.de/gp/product/B07ZLKTMCG",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_wSTyZjRbMQb",
+    "deezer": "https://www.deezer.com/de/album/125947742"
+  },
+  "ids": {
+    "dreimetadaten": 277,
+    "appleMusic": "1492053303",
+    "spotify": "76M62o1rdKEqTN1JIbGdGV",
+    "bookbeat": "534811",
+    "amazonMusic": "B082WNJM6Z",
+    "amazon": "B07ZLKTMCG",
+    "youTubeMusic": "MPREb_wSTyZjRbMQb",
+    "deezer": "125947742"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Prolog",
+          "start": 0,
+          "end": 70560
+        },
+        {
+          "titel": "Anruf aus Hollywood",
+          "start": 70560,
+          "end": 342933
+        },
+        {
+          "titel": "Ein echter Smaragd?",
+          "start": 342933,
+          "end": 1343907
+        },
+        {
+          "titel": "Wiedersehen am Set",
+          "start": 1343907,
+          "end": 1959800
+        },
+        {
+          "titel": "Monsterpuppen",
+          "start": 1959800,
+          "end": 2444173
+        },
+        {
+          "titel": "Gerald liebt Besuch",
+          "start": 2444173,
+          "end": 3019707
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Spezial/und-der-dreiaeugige-Totenkopf/rip_log1.txt"
+    },
+    {
+      "tracks": [
+        {
+          "titel": "Ein wunder Punkt",
+          "start": 0,
+          "end": 565146
+        },
+        {
+          "titel": "Das Strandhaus",
+          "start": 565146,
+          "end": 1324360
+        },
+        {
+          "titel": "Im Horrormuseum",
+          "start": 1324360,
+          "end": 1848946
+        },
+        {
+          "titel": "Neuigkeiten für Mr. Kushing",
+          "start": 1848946,
+          "end": 2733640
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Spezial/und-der-dreiaeugige-Totenkopf/rip_log2.txt"
+    }
+  ]
+}

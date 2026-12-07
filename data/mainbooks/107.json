@@ -1,0 +1,44 @@
+{
+  "nummer": 107,
+  "titel": "Gefährliches Quiz",
+  "cover_archiv": {
+    "107a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de109-de-fk-sc.jpg"
+    },
+    "107b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de109-de-fk-sc-2.jpg"
+    },
+    "107c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de109-de-dt-1.jpg"
+    },
+    "107d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de109-de-en-po-sc-1.jpg"
+    },
+    "107e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de109-de-en-po-sc-2.jpg"
+    },
+    "107f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de109-de-en-po-sc-3.jpg"
+    },
+    "107g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de092+de109+de102.jpg"
+    },
+    "107h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-ddf109+tkkg136+ff51.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de109-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gef%C3%A4hrliches_Quiz"
+  },
+  "autor": "Marco Sonnleitner",
+  "erscheinungsjahr": 2003
+}

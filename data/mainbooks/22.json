@@ -1,0 +1,63 @@
+{
+  "nummer": 22,
+  "titel": "Die flammende Spur",
+  "cover_archiv": {
+    "22a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/15-de-fk-ar-1.jpg"
+    },
+    "22b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/15-de-fk-ar-2.jpg"
+    },
+    "22c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/15-de-ul.jpg"
+    },
+    "22d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/15-de-dt-1.jpg"
+    },
+    "22e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/15-de-om-4.jpg"
+    },
+    "22f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-16+15+19.jpg"
+    },
+    "22g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-15+04.jpg"
+    },
+    "22h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/15-de-me.jpg"
+    },
+    "22i.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/15-us-rh.jpg"
+    },
+    "22j.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/15-us-ap.jpg"
+    },
+    "22k.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/15-us-cp.jpg"
+    },
+    "22l.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/15-us-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/015-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_flammende_Spur"
+  },
+  "autor": "M. V. Carey",
+  "originaltitel": "The Mystery of the Flaming Footprints",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1979",
+  "veröffentlichungsdatum": "1971-08-12"
+}

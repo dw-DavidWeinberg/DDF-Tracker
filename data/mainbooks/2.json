@@ -1,0 +1,103 @@
+{
+  "nummer": 2,
+  "titel": "Die flüsternde Mumie",
+  "cover_archiv": {
+    "2a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-de-fk-jb.jpg"
+    },
+    "2b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-de-fk-ar-1.jpg"
+    },
+    "2c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-de-fk-ar-2.jpg"
+    },
+    "2d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-de-fk-ar-3.jpg"
+    },
+    "2e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-de-fk-sc-1.jpg"
+    },
+    "2f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-de-en-fk-ar-1.jpg"
+    },
+    "2g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-de-dt-1.jpg"
+    },
+    "2h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-de-dt-2.jpg"
+    },
+    "2i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-de-dt-3.jpg"
+    },
+    "2j.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-de-pe.jpg"
+    },
+    "2k.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-03+07+18.jpg"
+    },
+    "2l.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-03+de129.jpg"
+    },
+    "2m.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-db-11+03.jpg"
+    },
+    "2n.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-ze-01+02.jpg"
+    },
+    "2o.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-dt-02+03+04-1.jpg"
+    },
+    "2p.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-03+01+09.jpg"
+    },
+    "2q.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-us-rh.jpg"
+    },
+    "2r.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-us-ap.jpg"
+    },
+    "2s.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-us-cp.jpg"
+    },
+    "2t.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-us-wr.jpg"
+    },
+    "2u.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-us-bd.jpg"
+    },
+    "2v.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-us-ht-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/003-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_fl%C3%BCsternde_Mumie"
+  },
+  "autor": "Robert Arthur",
+  "originaltitel": "The Mystery of the Whispering Mummy",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1969",
+  "veröffentlichungsdatum": "1965-10-12"
+}

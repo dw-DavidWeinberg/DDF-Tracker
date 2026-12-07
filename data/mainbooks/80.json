@@ -1,0 +1,32 @@
+{
+  "nummer": 80,
+  "titel": "Geheimsache UFO",
+  "cover_archiv": {
+    "80a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de080-de-fk-ar.jpg"
+    },
+    "80b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de080-de-om.jpg"
+    },
+    "80c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-om-de080+41.jpg"
+    },
+    "80d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de080+de122+de098.jpg"
+    },
+    "80e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de080-de-eu.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de080-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geheimsache_UFO"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "1998-02"
+}

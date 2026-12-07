@@ -1,0 +1,47 @@
+{
+  "nummer": 27,
+  "titel": "Der magische Kreis",
+  "cover_archiv": {
+    "27a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/27-de-fk-ar.jpg"
+    },
+    "27b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/27-de-om-1.jpg"
+    },
+    "27c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/27-de-om-2.jpg"
+    },
+    "27d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/27-de-om-3.jpg"
+    },
+    "27e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-13+27+41.jpg"
+    },
+    "27f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-27+31.jpg"
+    },
+    "27g.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/27-us-rh.jpg"
+    },
+    "27h.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/27-us-cp.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/027-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_magische_Kreis"
+  },
+  "autor": "M. V. Carey",
+  "originaltitel": "The Mystery of the Magic Circle",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1981",
+  "veröffentlichungsdatum": "1978-10-12"
+}

@@ -1,0 +1,20 @@
+{
+  "nummer": 202,
+  "titel": "Tauchgang ins Ungewisse",
+  "cover_archiv": {
+    "202a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de203-de-fk-sc.jpg"
+    },
+    "202b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de203-de-fk-sc-2.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de203-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tauchgang_ins_Ungewisse"
+  },
+  "autor": "Kari Erlhoff",
+  "veröffentlichungsdatum": "2019-03-14"
+}

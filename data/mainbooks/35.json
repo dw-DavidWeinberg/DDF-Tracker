@@ -1,0 +1,43 @@
+{
+  "nummer": 35,
+  "titel": "Der Super-Wal",
+  "cover_archiv": {
+    "35a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/35-de-fk-ar.jpg"
+    },
+    "35b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-02+14+35.jpg"
+    },
+    "35c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-35+13.jpg"
+    },
+    "35d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ul-35+42+19.jpg"
+    },
+    "35e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-be-02+14+35.jpg"
+    },
+    "35f.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/35-us-rh.jpg"
+    },
+    "35g.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/35-us-be.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/035-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Super-Wal"
+  },
+  "autor": "Marc Brandel",
+  "originaltitel": "The Mystery of the Kidnapped Whale",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1985",
+  "veröffentlichungsdatum": "1983-08-12"
+}

@@ -1,0 +1,163 @@
+{
+  "nummer": 28,
+  "titel": "Diamantenjagd",
+  "autor": "Boris Pfeiffer",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Unglaublich: Liegen unter der Erde von Rocky Beach tatsächlich wertvolle Edelsteine? So zumindest erzählt es eine rätselhafte Legende vom alten Fred Fireman. Die drei ??? Kids müssen tief hinabsteigen, um das Geheimnis zu lösen. Doch sie sind nicht allein auf der spannenden Jagd nach den Diamanten.",
+  "beschreibung": "Unglaublich: Liegen unter der Erde von Rocky Beach tatsächlich wertvolle Edelsteine? So zumindest erzählt es eine rätselhafte Legende vom alten Fred Fireman. Die drei ??? Kids müssen tief hinabsteigen, um das Geheimnis zu lösen. Doch sie sind nicht allein auf der spannenden Jagd nach den Diamanten.",
+  "veröffentlichungsdatum": "2012-07-13",
+  "gesamtdauer": 3813720,
+  "kapitel": [
+    {
+      "titel": "Backwettbewerb",
+      "start": 0,
+      "end": 375440
+    },
+    {
+      "titel": "Edelsteinkunde",
+      "start": 375440,
+      "end": 897333
+    },
+    {
+      "titel": "Kirchenschatz",
+      "start": 897333,
+      "end": 1459533
+    },
+    {
+      "titel": "Privatvorstellung",
+      "start": 1459533,
+      "end": 2168120
+    },
+    {
+      "titel": "Sesam, öffne dich!",
+      "start": 2168120,
+      "end": 2699733
+    },
+    {
+      "titel": "Geisterstadt",
+      "start": 2699733,
+      "end": 3234987
+    },
+    {
+      "titel": "Loch Rocky Beach",
+      "start": 3234987,
+      "end": 3813720
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Klaus Dittmann"
+    },
+    {
+      "rolle": "Joanna",
+      "sprecher": "Djuwita Müller"
+    },
+    {
+      "rolle": "Ken",
+      "sprecher": "Dirk Herold"
+    },
+    {
+      "rolle": "Pastor Heyde",
+      "sprecher": "Mathias Bauer"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Tommi Piper"
+    },
+    {
+      "rolle": "Mr. Shaw",
+      "sprecher": "Oliver Schmitz"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/028/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/028/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music18/v4/ca/e7/c2/cae7c21b-4105-1c7d-e187-ca002b384436/886445750034.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_028.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/diamantenjagd-1",
+    "appleMusic": "https://music.apple.com/de/album/1110089816",
+    "spotify": "https://open.spotify.com/intl-de/album/4BTfGkg67lPD7pnV9YABGC",
+    "bookbeat": "https://www.bookbeat.com/de/book/534798",
+    "amazonMusic": "https://music.amazon.de/albums/B01F2KUV92",
+    "amazon": "https://www.amazon.de/gp/product/B0071J7INA",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_xj7Fu6zF47G",
+    "deezer": "https://www.deezer.com/de/album/13264029"
+  },
+  "ids": {
+    "dreimetadaten": 336,
+    "appleMusic": "1110089816",
+    "spotify": "4BTfGkg67lPD7pnV9YABGC",
+    "bookbeat": "534798",
+    "amazonMusic": "B01F2KUV92",
+    "amazon": "B0071J7INA",
+    "youTubeMusic": "MPREb_xj7Fu6zF47G",
+    "deezer": "13264029"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Backwettbewerb",
+          "start": 0,
+          "end": 375440
+        },
+        {
+          "titel": "Edelsteinkunde",
+          "start": 375440,
+          "end": 897333
+        },
+        {
+          "titel": "Kirchenschatz",
+          "start": 897333,
+          "end": 1459533
+        },
+        {
+          "titel": "Privatvorstellung",
+          "start": 1459533,
+          "end": 2168120
+        },
+        {
+          "titel": "Sesam, öffne dich!",
+          "start": 2168120,
+          "end": 2699733
+        },
+        {
+          "titel": "Geisterstadt",
+          "start": 2699733,
+          "end": 3234987
+        },
+        {
+          "titel": "Loch Rocky Beach",
+          "start": 3234987,
+          "end": 3813720
+        }
+      ],
+      "musicBrainzID": "RmaezTILzbcukZN4imCRiGvCy8Y-"
+    }
+  ]
+}

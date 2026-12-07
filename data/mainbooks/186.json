@@ -1,0 +1,16 @@
+{
+  "nummer": 186,
+  "titel": "Der Mann ohne Augen",
+  "cover_archiv": {
+    "186a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de185-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de185-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Mann_ohne_Augen"
+  },
+  "autor": "Christoph Dittert",
+  "veröffentlichungsdatum": "2016-02-11"
+}

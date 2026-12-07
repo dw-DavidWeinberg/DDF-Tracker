@@ -1,0 +1,16 @@
+{
+  "nummer": 205,
+  "titel": "Der Mottenmann",
+  "cover_archiv": {
+    "205a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de206-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de206-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Mottenmann"
+  },
+  "autor": "Christoph Dittert",
+  "veröffentlichungsdatum": "2019-09-19"
+}

@@ -1,0 +1,83 @@
+{
+  "nummer": 14,
+  "titel": "Der grüne Geist",
+  "cover_archiv": {
+    "14a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/04-de-fk-ar.jpg"
+    },
+    "14b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/04-de-fk-ar-3.jpg"
+    },
+    "14c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/04-de-fk-ar-4.jpg"
+    },
+    "14d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/04-de-ul.jpg"
+    },
+    "14e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/04-de-ul-2.jpg"
+    },
+    "14f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/04-de-ca-1.jpg"
+    },
+    "14g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/04-de-db.jpg"
+    },
+    "14h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-04+10+06.jpg"
+    },
+    "14i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-15+04.jpg"
+    },
+    "14j.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-dt-02+03+04-1.jpg"
+    },
+    "14k.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/04-de-me.jpg"
+    },
+    "14l.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-14+04+18.jpg"
+    },
+    "14m.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/04-us-rh.jpg"
+    },
+    "14n.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/04-us-cp.jpg"
+    },
+    "14o.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/04-us-sc.jpg"
+    },
+    "14p.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/04-us-bd.jpg"
+    },
+    "14q.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/04-us-ht-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/004-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_gr%C3%BCne_Geist"
+  },
+  "autor": "Robert Arthur",
+  "originaltitel": "The Mystery of the Green Ghost",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1975",
+  "veröffentlichungsdatum": "1965-10-12"
+}

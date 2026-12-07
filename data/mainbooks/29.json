@@ -1,0 +1,55 @@
+{
+  "nummer": 29,
+  "titel": "Das Riff der Haie",
+  "cover_archiv": {
+    "29a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/30-de-fk-ar.jpg"
+    },
+    "29b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/30-de-fk-ar-2.jpg"
+    },
+    "29c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/30-de-dt-1.jpg"
+    },
+    "29d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/30-de-dt-2.jpg"
+    },
+    "29e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/30-de-ca-1.jpg"
+    },
+    "29f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-22+11+30.jpg"
+    },
+    "29g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-14+30.jpg"
+    },
+    "29h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-ca-30+de192.jpg"
+    },
+    "29i.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/30-us-cp.jpg"
+    },
+    "29j.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/30-us-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/030-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Riff_der_Haie"
+  },
+  "autor": "William Arden",
+  "originaltitel": "The Secret of Shark Reef",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1982",
+  "veröffentlichungsdatum": "1979-09-12"
+}

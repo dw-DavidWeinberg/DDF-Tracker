@@ -1,0 +1,165 @@
+{
+  "nummer": 62,
+  "titel": "Gefahr im Dschungel",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Hilfe! Justus, Peter und Bob sind in einem gigantischen Dschungel-Haus gefangen! Und das nur, weil sie einem entführten Professor helfen wollten. Können die drei ??? Kids diesen Fall lösen?",
+  "beschreibung": "Hilfe! Justus, Peter und Bob sind in einem gigantischen Dschungel-Haus gefangen! Und das nur, weil sie einem entführten Professor helfen wollten. Können die drei ??? Kids diesen Fall lösen?",
+  "veröffentlichungsdatum": "2018-01-19",
+  "gesamtdauer": 4277133,
+  "kapitel": [
+    {
+      "titel": "Schmetterlingsjagd",
+      "start": 0,
+      "end": 593573
+    },
+    {
+      "titel": "Die Arche",
+      "start": 593573,
+      "end": 1110573
+    },
+    {
+      "titel": "King Kong",
+      "start": 1110573,
+      "end": 1590227
+    },
+    {
+      "titel": "Im Baumhaus",
+      "start": 1590227,
+      "end": 2238840
+    },
+    {
+      "titel": "Tarzan",
+      "start": 2238840,
+      "end": 2682560
+    },
+    {
+      "titel": "Geheimlabor",
+      "start": 2682560,
+      "end": 3156173
+    },
+    {
+      "titel": "Falsches Spiel",
+      "start": 3156173,
+      "end": 3730040
+    },
+    {
+      "titel": "Matschkopf",
+      "start": 3730040,
+      "end": 4277133
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Giovanni",
+      "sprecher": "Roland Geiger"
+    },
+    {
+      "rolle": "Professor Hamilton",
+      "sprecher": "Hans-Georg Körbel"
+    },
+    {
+      "rolle": "Jenny Fields",
+      "sprecher": "Charlotte Puder"
+    },
+    {
+      "rolle": "Maschkow",
+      "sprecher": "Milton Welsh"
+    },
+    {
+      "rolle": "Jurij",
+      "sprecher": "Michael Baral"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/062/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/062/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music114/v4/36/63/fd/3663fd74-b7f3-618f-6a4f-9df22f9f8b53/886446602646.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_062.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/die-drei-fragezeichen-kids-62-gefahr-im-dschungel-3",
+    "appleMusic": "https://music.apple.com/de/album/1321933872",
+    "spotify": "https://open.spotify.com/intl-de/album/3KD5QNC2k1328SsuYFIjiq",
+    "bookbeat": "https://www.bookbeat.com/de/book/534890",
+    "amazonMusic": "https://music.amazon.de/albums/B077Z55ZKX",
+    "amazon": "https://www.amazon.de/gp/product/B0775CT31J",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_QauJA3chtpC",
+    "deezer": "https://www.deezer.com/de/album/56920482"
+  },
+  "ids": {
+    "dreimetadaten": 370,
+    "appleMusic": "1321933872",
+    "spotify": "3KD5QNC2k1328SsuYFIjiq",
+    "bookbeat": "534890",
+    "amazonMusic": "B077Z55ZKX",
+    "amazon": "B0775CT31J",
+    "youTubeMusic": "MPREb_QauJA3chtpC",
+    "deezer": "56920482"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Schmetterlingsjagd",
+          "start": 0,
+          "end": 593573
+        },
+        {
+          "titel": "Die Arche",
+          "start": 593573,
+          "end": 1110573
+        },
+        {
+          "titel": "King Kong",
+          "start": 1110573,
+          "end": 1590227
+        },
+        {
+          "titel": "Im Baumhaus",
+          "start": 1590227,
+          "end": 2238840
+        },
+        {
+          "titel": "Tarzan",
+          "start": 2238840,
+          "end": 2682560
+        },
+        {
+          "titel": "Geheimlabor",
+          "start": 2682560,
+          "end": 3156173
+        },
+        {
+          "titel": "Falsches Spiel",
+          "start": 3156173,
+          "end": 3730040
+        },
+        {
+          "titel": "Matschkopf",
+          "start": 3730040,
+          "end": 4277133
+        }
+      ],
+      "musicBrainzID": "OJiVG7f5t5rsnYEW5qrvmdn6wkM-"
+    }
+  ]
+}

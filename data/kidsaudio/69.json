@@ -1,0 +1,187 @@
+{
+  "nummer": 69,
+  "titel": "Die Rätselfalle",
+  "autor": "Boris Pfeiffer",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Ein Hilferuf versteckt in einem Kreuzworträtsel! Das haben die drei ??? Kids noch nie erlebt. Wer braucht ihre Hilfe? Die Spur führt in ein geheimnisvolles Seniorenheim. Dort geht die spannende Rätseljagd weiter …",
+  "beschreibung": "Ein Hilferuf versteckt in einem Kreuzworträtsel! Das haben die drei ??? Kids noch nie erlebt. Wer braucht ihre Hilfe? Die Spur führt in ein geheimnisvolles Seniorenheim. Dort geht die spannende Rätseljagd weiter …",
+  "veröffentlichungsdatum": "2019-03-15",
+  "gesamtdauer": 4349173,
+  "kapitel": [
+    {
+      "titel": "Klapperkasten",
+      "start": 0,
+      "end": 454253
+    },
+    {
+      "titel": "Geisterkralle",
+      "start": 454253,
+      "end": 976747
+    },
+    {
+      "titel": "Sonnige Tage",
+      "start": 976747,
+      "end": 1450027
+    },
+    {
+      "titel": "Glastiere",
+      "start": 1450027,
+      "end": 1884840
+    },
+    {
+      "titel": "Kellergeist",
+      "start": 1884840,
+      "end": 2340107
+    },
+    {
+      "titel": "Rüstige Rentner",
+      "start": 2340107,
+      "end": 2926253
+    },
+    {
+      "titel": "Mission X",
+      "start": 2926253,
+      "end": 3483347
+    },
+    {
+      "titel": "Blitzpulver",
+      "start": 3483347,
+      "end": 3915733
+    },
+    {
+      "titel": "Des Rätsels Lösung",
+      "start": 3915733,
+      "end": 4349173
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Mr. Moses",
+      "sprecher": "Detlef Bruns"
+    },
+    {
+      "rolle": "Mrs. Winter",
+      "sprecher": "Daniela Thuar"
+    },
+    {
+      "rolle": "Mrs. Edvin",
+      "sprecher": "Eva-Maria Kurz"
+    },
+    {
+      "rolle": "Mr. Stone",
+      "sprecher": "Roman Rossa"
+    },
+    {
+      "rolle": "Mrs. Fischer",
+      "sprecher": "Luise Lunow"
+    },
+    {
+      "rolle": "Tiffman",
+      "sprecher": "Stephan Baumecker"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/069/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/069/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music114/v4/2d/5d/60/2d5d6046-1e41-a8a5-cd04-cf6b81e4a869/886447191736.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/7845832_cover.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/die-ratsel-falle",
+    "appleMusic": "https://music.apple.com/de/album/1449570341",
+    "spotify": "https://open.spotify.com/intl-de/album/6QpCsN1do9sWdzxMzP6vAm",
+    "bookbeat": "https://www.bookbeat.com/de/book/534926",
+    "amazonMusic": "https://music.amazon.de/albums/B07MTFTBZS",
+    "amazon": "https://www.amazon.de/gp/product/B07KZ4MP9F",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_s9yOmltsASh",
+    "deezer": "https://www.deezer.com/de/album/86071372"
+  },
+  "ids": {
+    "dreimetadaten": 377,
+    "appleMusic": "1449570341",
+    "spotify": "6QpCsN1do9sWdzxMzP6vAm",
+    "bookbeat": "534926",
+    "amazonMusic": "B07MTFTBZS",
+    "amazon": "B07KZ4MP9F",
+    "youTubeMusic": "MPREb_s9yOmltsASh",
+    "deezer": "86071372"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Klapperkasten",
+          "start": 0,
+          "end": 454253
+        },
+        {
+          "titel": "Geisterkralle",
+          "start": 454253,
+          "end": 976747
+        },
+        {
+          "titel": "Sonnige Tage",
+          "start": 976747,
+          "end": 1450027
+        },
+        {
+          "titel": "Glastiere",
+          "start": 1450027,
+          "end": 1884840
+        },
+        {
+          "titel": "Kellergeist",
+          "start": 1884840,
+          "end": 2340107
+        },
+        {
+          "titel": "Rüstige Rentner",
+          "start": 2340107,
+          "end": 2926253
+        },
+        {
+          "titel": "Mission X",
+          "start": 2926253,
+          "end": 3483347
+        },
+        {
+          "titel": "Blitzpulver",
+          "start": 3483347,
+          "end": 3915733
+        },
+        {
+          "titel": "Des Rätsels Lösung",
+          "start": 3915733,
+          "end": 4349173
+        }
+      ],
+      "musicBrainzID": "CVEFCVakq0HGChgZODHScKJhw4w-"
+    }
+  ]
+}

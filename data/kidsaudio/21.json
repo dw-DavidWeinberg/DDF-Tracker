@@ -1,0 +1,181 @@
+{
+  "nummer": 21,
+  "titel": "Die Geisterjäger",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Sonderbare Dinge geschehen in der Villa von Mrs. Almond. Spukt es etwa in den alten Gemäuern? Diesmal versuchen sich die drei ??? Kids als Geisterjäger. Vom Keller bis zum Dachboden wird alles unter die Lupe genommen. Doch mit wem haben sie sich hier bloß angelegt? Gänsehaut ist angesagt.",
+  "beschreibung": "Sonderbare Dinge geschehen in der Villa von Mrs. Almond. Spukt es etwa in den alten Gemäuern? Diesmal versuchen sich die drei ??? Kids als Geisterjäger. Vom Keller bis zum Dachboden wird alles unter die Lupe genommen. Doch mit wem haben sie sich hier bloß angelegt? Gänsehaut ist angesagt.",
+  "veröffentlichungsdatum": "2011-06-24",
+  "gesamtdauer": 4316307,
+  "kapitel": [
+    {
+      "titel": "Kellergeister",
+      "start": 0,
+      "end": 642080
+    },
+    {
+      "titel": "Erfinderpech",
+      "start": 642080,
+      "end": 1172613
+    },
+    {
+      "titel": "Totenkopfkiste",
+      "start": 1172613,
+      "end": 1862120
+    },
+    {
+      "titel": "Geisterjagd",
+      "start": 1862120,
+      "end": 2558747
+    },
+    {
+      "titel": "Piratenburg",
+      "start": 2558747,
+      "end": 3066307
+    },
+    {
+      "titel": "Gummigeister",
+      "start": 3066307,
+      "end": 3433867
+    },
+    {
+      "titel": "Der Graf ohne Kopf",
+      "start": 3433867,
+      "end": 3901600
+    },
+    {
+      "titel": "Otto, das Schlossgespenst",
+      "start": 3901600,
+      "end": 4316307
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Michael Habeck"
+    },
+    {
+      "rolle": "Mr. Laslokow",
+      "sprecher": "Joscha Fischer-Antze"
+    },
+    {
+      "rolle": "Mrs. Almond",
+      "sprecher": "Karin Eckhold"
+    },
+    {
+      "rolle": "Mr. Doyle",
+      "sprecher": "Frank Jordan"
+    },
+    {
+      "rolle": "Mrs. Doyle",
+      "sprecher": "Tina Eschmann"
+    },
+    {
+      "rolle": "Alan McEdwin",
+      "sprecher": "Andreas Torwesten"
+    },
+    {
+      "rolle": "Sophie Higgins",
+      "sprecher": "Christina Puciata"
+    },
+    {
+      "rolle": "Paul Higgins",
+      "sprecher": "Konrad Halver"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/021/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/021/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music69/v4/52/d6/93/52d693aa-92bc-1ff5-e248-a8db7a631dfc/886445749236.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_021.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/die-geisterjager-1",
+    "appleMusic": "https://music.apple.com/de/album/1092520364",
+    "spotify": "https://open.spotify.com/intl-de/album/3sMdBpUspSRJxhr2oze3le",
+    "bookbeat": "https://www.bookbeat.com/de/book/534779",
+    "amazonMusic": "https://music.amazon.de/albums/B01CUS3MUE",
+    "amazon": "https://www.amazon.de/gp/product/B004VU04GK",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_pmuUCPCtGn8",
+    "deezer": "https://www.deezer.com/de/album/12870402"
+  },
+  "ids": {
+    "dreimetadaten": 329,
+    "appleMusic": "1092520364",
+    "spotify": "3sMdBpUspSRJxhr2oze3le",
+    "bookbeat": "534779",
+    "amazonMusic": "B01CUS3MUE",
+    "amazon": "B004VU04GK",
+    "youTubeMusic": "MPREb_pmuUCPCtGn8",
+    "deezer": "12870402"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Kellergeister",
+          "start": 0,
+          "end": 642080
+        },
+        {
+          "titel": "Erfinderpech",
+          "start": 642080,
+          "end": 1172613
+        },
+        {
+          "titel": "Totenkopfkiste",
+          "start": 1172613,
+          "end": 1862120
+        },
+        {
+          "titel": "Geisterjagd",
+          "start": 1862120,
+          "end": 2558747
+        },
+        {
+          "titel": "Piratenburg",
+          "start": 2558747,
+          "end": 3066307
+        },
+        {
+          "titel": "Gummigeister",
+          "start": 3066307,
+          "end": 3433867
+        },
+        {
+          "titel": "Der Graf ohne Kopf",
+          "start": 3433867,
+          "end": 3901600
+        },
+        {
+          "titel": "Otto, das Schlossgespenst",
+          "start": 3901600,
+          "end": 4316307
+        }
+      ],
+      "musicBrainzID": "qQSb7uEQYA5YQizL0hYYboN.hRY-"
+    }
+  ]
+}

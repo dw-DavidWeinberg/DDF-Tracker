@@ -1,0 +1,20 @@
+{
+  "nummer": 165,
+  "titel": "GPS-Gangster",
+  "cover_archiv": {
+    "165a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de168-de-fk-sc.jpg"
+    },
+    "165b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de168-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de168-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/GPS-Gangster"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2012-08-07"
+}

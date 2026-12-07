@@ -1,0 +1,20 @@
+{
+  "nummer": 157,
+  "titel": "Nacht der Tiger",
+  "cover_archiv": {
+    "157a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de159-de-fk-sc.jpg"
+    },
+    "157b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de159-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de159-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Nacht_der_Tiger"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2011-02-06"
+}

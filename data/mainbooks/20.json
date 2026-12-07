@@ -1,0 +1,55 @@
+{
+  "nummer": 20,
+  "titel": "Die gefährliche Erbschaft",
+  "cover_archiv": {
+    "20a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/22-de-fk-ar.jpg"
+    },
+    "20b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/22-de-fk-ar-2.jpg"
+    },
+    "20c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/22-de-dt-1.jpg"
+    },
+    "20d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/22-de-dt-2.jpg"
+    },
+    "20e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/22-de-dt-3.jpg"
+    },
+    "20f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/22-de-ca-1.jpg"
+    },
+    "20g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/22-de-we-ar.jpg"
+    },
+    "20h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-22+11+30.jpg"
+    },
+    "20i.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/22-us-rh.jpg"
+    },
+    "20j.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/22-us-cp.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/022-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_gef%C3%A4hrliche_Erbschaft"
+  },
+  "autor": "William Arden",
+  "originaltitel": "The Mystery of the Dead Man’s Riddle",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1978",
+  "veröffentlichungsdatum": "1974-08-12"
+}

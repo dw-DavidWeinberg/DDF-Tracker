@@ -1,0 +1,167 @@
+{
+  "nummer": 88,
+  "titel": "Schatz aus dem All",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Alle in Rocky Beach wollen den fantastischen Schatz aus dem All finden. Auch Justus, Peter und Bob sind mit von der Partie. Doch schon bald ahnen die drei Freunde, dass an der ganzen Sache etwas faul ist …",
+  "beschreibung": "Alle in Rocky Beach wollen den fantastischen Schatz aus dem All finden. Auch Justus, Peter und Bob sind mit von der Partie. Doch schon bald ahnen die drei Freunde, dass an der ganzen Sache etwas faul ist …",
+  "veröffentlichungsdatum": "2022-06-03",
+  "gesamtdauer": 4600653,
+  "kapitel": [
+    {
+      "titel": "Eine Million",
+      "start": 0,
+      "end": 511853
+    },
+    {
+      "titel": "Rätselhafte Schatzsuche",
+      "start": 511853,
+      "end": 1258120
+    },
+    {
+      "titel": "Am Gipfelkreuz",
+      "start": 1258120,
+      "end": 1919093
+    },
+    {
+      "titel": "Schnitzeljagd",
+      "start": 1919093,
+      "end": 2720360
+    },
+    {
+      "titel": "Kletterpark",
+      "start": 2720360,
+      "end": 3413947
+    },
+    {
+      "titel": "Höhlenforscher",
+      "start": 3413947,
+      "end": 4077840
+    },
+    {
+      "titel": "Doppeltes Spiel",
+      "start": 4077840,
+      "end": 4600653
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Tommi Piper"
+    },
+    {
+      "rolle": "Giovanni",
+      "sprecher": "Roland Geiger"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Janet Maxwell",
+      "sprecher": "Lea Kalbhenn"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Tim Kreuer"
+    },
+    {
+      "rolle": "Forrest Fender",
+      "sprecher": "Christian Jungwirth"
+    },
+    {
+      "rolle": "Bruno",
+      "sprecher": "Karim Khawatmi"
+    },
+    {
+      "rolle": "Violetta",
+      "sprecher": "Yesim Meisheit"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/088/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/088/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music126/v4/8c/24/6e/8c246ec4-f067-a153-9023-c8c02c98e46c/886449639533.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_088_cover.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/schatz-aus-dem-all-1",
+    "appleMusic": "https://music.apple.com/de/album/1613788881",
+    "spotify": "https://open.spotify.com/intl-de/album/1wzirotAAliqPA1p0GPl08",
+    "bookbeat": "https://www.bookbeat.com/de/book/762055",
+    "amazonMusic": "https://music.amazon.de/albums/B09VBX3LRY",
+    "amazon": "https://www.amazon.de/gp/product/380326071X",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_vijWYBEtc34",
+    "deezer": "https://www.deezer.com/de/album/318982857"
+  },
+  "ids": {
+    "dreimetadaten": 396,
+    "appleMusic": "1613788881",
+    "spotify": "1wzirotAAliqPA1p0GPl08",
+    "bookbeat": "762055",
+    "amazonMusic": "B09VBX3LRY",
+    "amazon": "380326071X",
+    "youTubeMusic": "MPREb_vijWYBEtc34",
+    "deezer": "318982857"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Eine Million",
+          "start": 0,
+          "end": 511853
+        },
+        {
+          "titel": "Rätselhafte Schatzsuche",
+          "start": 511853,
+          "end": 1258120
+        },
+        {
+          "titel": "Am Gipfelkreuz",
+          "start": 1258120,
+          "end": 1919093
+        },
+        {
+          "titel": "Schnitzeljagd",
+          "start": 1919093,
+          "end": 2720360
+        },
+        {
+          "titel": "Kletterpark",
+          "start": 2720360,
+          "end": 3413947
+        },
+        {
+          "titel": "Höhlenforscher",
+          "start": 3413947,
+          "end": 4077840
+        },
+        {
+          "titel": "Doppeltes Spiel",
+          "start": 4077840,
+          "end": 4600653
+        }
+      ],
+      "musicBrainzID": "MNBj6ufmSOcDdyLFLJkHU9uB4Uw-"
+    }
+  ]
+}

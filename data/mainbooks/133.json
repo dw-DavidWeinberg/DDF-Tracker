@@ -1,0 +1,24 @@
+{
+  "nummer": 133,
+  "titel": "Fels der Dämonen",
+  "cover_archiv": {
+    "133a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de133-de-fk-sc.jpg"
+    },
+    "133b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de133-de-fk-sc-3.jpg"
+    },
+    "133c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de133-de-dt-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de133-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fels_der_D%C3%A4monen"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2008-09-10"
+}

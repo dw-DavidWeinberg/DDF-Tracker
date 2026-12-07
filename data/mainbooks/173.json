@@ -1,0 +1,20 @@
+{
+  "nummer": 173,
+  "titel": "Dämon der Rache",
+  "cover_archiv": {
+    "173a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de173-de-fk-sc.jpg"
+    },
+    "173b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de173-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de173-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/D%C3%A4mon_der_Rache"
+  },
+  "autor": "Hendrik Buchna",
+  "veröffentlichungsdatum": "2013-08-02"
+}

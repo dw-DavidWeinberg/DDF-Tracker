@@ -1,0 +1,20 @@
+{
+  "nummer": 149,
+  "titel": "Der namenlose Gegner",
+  "cover_archiv": {
+    "149a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de149-de-fk-sc.jpg"
+    },
+    "149b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de149-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de149-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_namenlose_Gegner"
+  },
+  "autor": "Kari Erlhoff",
+  "veröffentlichungsdatum": "2009-08-07"
+}

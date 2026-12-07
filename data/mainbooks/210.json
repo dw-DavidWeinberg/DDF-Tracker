@@ -1,0 +1,16 @@
+{
+  "nummer": 210,
+  "titel": "Der Jadekönig",
+  "cover_archiv": {
+    "210a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de211-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de211-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Jadek%C3%B6nig"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "2020-09-17"
+}

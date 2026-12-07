@@ -1,0 +1,32 @@
+{
+  "nummer": 146,
+  "titel": "Der Biss der Bestie",
+  "cover_archiv": {
+    "146a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de146-de-fk-sc.jpg"
+    },
+    "146b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de146-de-en-po-sc-1.jpg"
+    },
+    "146c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de146-de-en-po-sc-2.jpg"
+    },
+    "146d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de146-de-en-po-sc-3.jpg"
+    },
+    "146e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de146+de127-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de146-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Biss_der_Bestie"
+  },
+  "autor": "Kari Erlhoff",
+  "erscheinungsjahr": 2009
+}

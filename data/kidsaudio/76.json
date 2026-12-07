@@ -1,0 +1,181 @@
+{
+  "nummer": 76,
+  "titel": "Blinde Passagiere",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Vor der Küste von Rocky Beach liegt ein großes Kreuzfahrtschiff vor Anker. Doch an Bord geschehen seltsame Dinge und anscheinend macht sich eine Diebesbande ans Werk. Justus, Peter und Bob gehen der Sache auf den Grund – und mischen sich unter die Passagiere.",
+  "beschreibung": "Vor der Küste von Rocky Beach liegt ein großes Kreuzfahrtschiff vor Anker. Doch an Bord geschehen seltsame Dinge und anscheinend macht sich eine Diebesbande ans Werk. Justus, Peter und Bob gehen der Sache auf den Grund – und mischen sich unter die Passagiere.",
+  "veröffentlichungsdatum": "2020-05-29",
+  "gesamtdauer": 4015987,
+  "kapitel": [
+    {
+      "titel": "Pacific Star",
+      "start": 0,
+      "end": 646627
+    },
+    {
+      "titel": "Landausflug",
+      "start": 646627,
+      "end": 1074933
+    },
+    {
+      "titel": "Diebesfalle",
+      "start": 1074933,
+      "end": 1565627
+    },
+    {
+      "titel": "Verfolgungsjagd",
+      "start": 1565627,
+      "end": 1950640
+    },
+    {
+      "titel": "Auf frischer Tat",
+      "start": 1950640,
+      "end": 2298387
+    },
+    {
+      "titel": "Strandparty",
+      "start": 2298387,
+      "end": 2934840
+    },
+    {
+      "titel": "Reingefallen",
+      "start": 2934840,
+      "end": 3548093
+    },
+    {
+      "titel": "Lichtzeichen",
+      "start": 3548093,
+      "end": 4015987
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Ernesto Porto",
+      "sprecher": "Holger Löwenberg"
+    },
+    {
+      "rolle": "Stuart Cameron",
+      "sprecher": "Ingo Abel"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Tommi Piper"
+    },
+    {
+      "rolle": "Giovanni",
+      "sprecher": "Roland Geiger"
+    },
+    {
+      "rolle": "Kapitän Parker",
+      "sprecher": "Bodo Henkel"
+    },
+    {
+      "rolle": "Vivian Baxter",
+      "sprecher": "Tanja Lipinski"
+    },
+    {
+      "rolle": "Jacobs",
+      "sprecher": "Dennis Herrmann"
+    },
+    {
+      "rolle": "Chester Baxter",
+      "sprecher": "Hendrik Martz"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Küstenwache",
+      "sprecher": "Ansgar Döbertin"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/076/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/076/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music113/v4/1c/33/6c/1c336c9e-22fe-678a-ae2d-181b56a078c4/886447878521.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/risc-import/19075987572-de_cover.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/blinde-passagiere",
+    "appleMusic": "https://music.apple.com/de/album/1501322284",
+    "spotify": "https://open.spotify.com/intl-de/album/6nSehzQCvelIRQu84k5N7E",
+    "bookbeat": "https://www.bookbeat.com/de/book/534916",
+    "amazonMusic": "https://music.amazon.de/albums/B085DW8M19",
+    "amazon": "https://www.amazon.de/gp/product/3803260590",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_5dzynL9gO98",
+    "deezer": "https://www.deezer.com/de/album/144199452"
+  },
+  "ids": {
+    "dreimetadaten": 384,
+    "appleMusic": "1501322284",
+    "spotify": "6nSehzQCvelIRQu84k5N7E",
+    "bookbeat": "534916",
+    "amazonMusic": "B085DW8M19",
+    "amazon": "3803260590",
+    "youTubeMusic": "MPREb_5dzynL9gO98",
+    "deezer": "144199452"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Pacific Star",
+          "start": 0,
+          "end": 646627
+        },
+        {
+          "titel": "Landausflug",
+          "start": 646627,
+          "end": 1074933
+        },
+        {
+          "titel": "Diebesfalle",
+          "start": 1074933,
+          "end": 1565627
+        },
+        {
+          "titel": "Verfolgungsjagd",
+          "start": 1565627,
+          "end": 1950640
+        },
+        {
+          "titel": "Auf frischer Tat",
+          "start": 1950640,
+          "end": 2298387
+        },
+        {
+          "titel": "Strandparty",
+          "start": 2298387,
+          "end": 2934840
+        },
+        {
+          "titel": "Reingefallen",
+          "start": 2934840,
+          "end": 3548093
+        },
+        {
+          "titel": "Lichtzeichen",
+          "start": 3548093,
+          "end": 4015987
+        }
+      ],
+      "musicBrainzID": "WtzsuMbxsTK.wUBxUJ2ASpL8ijU-"
+    }
+  ]
+}

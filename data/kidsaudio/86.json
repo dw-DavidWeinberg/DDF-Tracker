@@ -1,0 +1,181 @@
+{
+  "nummer": 86,
+  "titel": "Riesen in Rocky Beach",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Ein Miniaturmodell von Rocky Beach sorgt für Aufregung! Die Stadt ist geschrumpft und alles, was im Modell geschieht, passiert auch in Wirklichkeit. Wer versucht der Stadt zu schaden? Die drei ??? beginnen mit ihren Ermittlungen.",
+  "beschreibung": "Ein Miniaturmodell von Rocky Beach sorgt für Aufregung! Die Stadt ist geschrumpft und alles, was im Modell geschieht, passiert auch in Wirklichkeit. Wer versucht der Stadt zu schaden? Die drei ??? beginnen mit ihren Ermittlungen.",
+  "veröffentlichungsdatum": "2022-01-28",
+  "gesamtdauer": 4745813,
+  "kapitel": [
+    {
+      "titel": "Alles einsteigen!",
+      "start": 0,
+      "end": 404880
+    },
+    {
+      "titel": "Enthüllung",
+      "start": 404880,
+      "end": 1064453
+    },
+    {
+      "titel": "Schuldgefühle",
+      "start": 1064453,
+      "end": 1707800
+    },
+    {
+      "titel": "Spur ins Nichts",
+      "start": 1707800,
+      "end": 2401907
+    },
+    {
+      "titel": "Künstliche Intelligenz",
+      "start": 2401907,
+      "end": 3086200
+    },
+    {
+      "titel": "Im Untergrund",
+      "start": 3086200,
+      "end": 3631813
+    },
+    {
+      "titel": "Sesam, öffne dich!",
+      "start": 3631813,
+      "end": 4080347
+    },
+    {
+      "titel": "Auf der Flucht",
+      "start": 4080347,
+      "end": 4745813
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    },
+    {
+      "rolle": "Hector Hancock",
+      "sprecher": "Robert Glatzeder"
+    },
+    {
+      "rolle": "Lindana",
+      "sprecher": "Rubina Nath"
+    },
+    {
+      "rolle": "Giovanni",
+      "sprecher": "Roland Geiger"
+    },
+    {
+      "rolle": "Einsatzleiter",
+      "sprecher": "Andreas Ersson"
+    },
+    {
+      "rolle": "Feuerwehrmann",
+      "sprecher": "Ansgar Döbertin"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Tommi Piper"
+    },
+    {
+      "rolle": "Hector Senior",
+      "sprecher": "Mathias Kunze"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/086/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/086/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music116/v4/7e/f4/bb/7ef4bb86-ee6c-3777-a48b-0b05225d7397/886449639496.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_086.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/riesen-in-rocky-beach-1",
+    "appleMusic": "https://music.apple.com/de/album/1596439738",
+    "spotify": "https://open.spotify.com/intl-de/album/3CVr8yD3EmmbTAD3mgdkst",
+    "bookbeat": "https://www.bookbeat.com/de/book/630970",
+    "amazonMusic": "https://music.amazon.de/albums/B09M8WC32Y",
+    "amazon": "https://www.amazon.de/gp/product/B09HL3TTC5",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_0Js5cmNfBYc",
+    "deezer": "https://www.deezer.com/de/album/280641671"
+  },
+  "ids": {
+    "dreimetadaten": 394,
+    "appleMusic": "1596439738",
+    "spotify": "3CVr8yD3EmmbTAD3mgdkst",
+    "bookbeat": "630970",
+    "amazonMusic": "B09M8WC32Y",
+    "amazon": "B09HL3TTC5",
+    "youTubeMusic": "MPREb_0Js5cmNfBYc",
+    "deezer": "280641671"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Alles einsteigen!",
+          "start": 0,
+          "end": 404880
+        },
+        {
+          "titel": "Enthüllung",
+          "start": 404880,
+          "end": 1064453
+        },
+        {
+          "titel": "Schuldgefühle",
+          "start": 1064453,
+          "end": 1707800
+        },
+        {
+          "titel": "Spur ins Nichts",
+          "start": 1707800,
+          "end": 2401907
+        },
+        {
+          "titel": "Künstliche Intelligenz",
+          "start": 2401907,
+          "end": 3086200
+        },
+        {
+          "titel": "Im Untergrund",
+          "start": 3086200,
+          "end": 3631813
+        },
+        {
+          "titel": "Sesam, öffne dich!",
+          "start": 3631813,
+          "end": 4080347
+        },
+        {
+          "titel": "Auf der Flucht",
+          "start": 4080347,
+          "end": 4745813
+        }
+      ],
+      "musicBrainzID": "4nDc.qdtoCchoUCCVezLUtm9Z4E-"
+    }
+  ]
+}

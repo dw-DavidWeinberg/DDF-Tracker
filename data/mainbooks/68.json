@@ -1,0 +1,32 @@
+{
+  "nummer": 68,
+  "titel": "Späte Rache",
+  "cover_archiv": {
+    "68a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de069-de-fk-ar.jpg"
+    },
+    "68b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de069-de-om.jpg"
+    },
+    "68c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de069-de-om-2.jpg"
+    },
+    "68d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de069-de-om-3.jpg"
+    },
+    "68e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de069-de-om-4.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de069-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Sp%C3%A4te_Rache"
+  },
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "erscheinungsjahr": 1996
+}

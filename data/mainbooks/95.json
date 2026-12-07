@@ -1,0 +1,32 @@
+{
+  "nummer": 95,
+  "titel": "Insektenstachel",
+  "cover_archiv": {
+    "95a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de097-de-fk-sc.jpg"
+    },
+    "95b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de097-de-fk-sc-2.jpg"
+    },
+    "95c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de097-de-fk-sc-3.jpg"
+    },
+    "95d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de065+de075+de097.jpg"
+    },
+    "95e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de095+de097-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de097-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Insektenstachel"
+  },
+  "autor": "André Minninger",
+  "erscheinungsjahr": 2001
+}

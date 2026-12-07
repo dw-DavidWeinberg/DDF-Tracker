@@ -1,0 +1,32 @@
+{
+  "nummer": 93,
+  "titel": "Das schwarze Monster",
+  "cover_archiv": {
+    "93a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de094-de-fk-sc.jpg"
+    },
+    "93b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de093+de094+de111.jpg"
+    },
+    "93c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de094+de167.jpg"
+    },
+    "93d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de078+de094-1.jpg"
+    },
+    "93e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de094-de-eu.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de094-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_schwarze_Monster"
+  },
+  "autor": "André Marx",
+  "erscheinungsjahr": 2000
+}

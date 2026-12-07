@@ -1,0 +1,24 @@
+{
+  "nummer": 115,
+  "titel": "Codename: Cobra",
+  "cover_archiv": {
+    "115a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de116-de-fk-sc.jpg"
+    },
+    "115b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de116-de-fk-sc-2.jpg"
+    },
+    "115c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de116-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de116-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Codename%3A_Cobra"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2004-02"
+}

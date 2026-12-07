@@ -1,0 +1,32 @@
+{
+  "nummer": 114,
+  "titel": "Der finstere Rivale",
+  "cover_archiv": {
+    "114a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de117-de-fk-sc.jpg"
+    },
+    "114b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de117-de-fk-sc-2.jpg"
+    },
+    "114c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de117-de-fk-sc-3.jpg"
+    },
+    "114d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de117+de123-1.jpg"
+    },
+    "114e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-de117+de118.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de117-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_finstere_Rivale"
+  },
+  "autor": "André Marx",
+  "erscheinungsjahr": 2004
+}

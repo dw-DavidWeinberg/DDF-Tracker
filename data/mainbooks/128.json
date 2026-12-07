@@ -1,0 +1,28 @@
+{
+  "nummer": 128,
+  "titel": "Schatten über Hollywood",
+  "cover_archiv": {
+    "128a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de128-de-fk-sc.jpg"
+    },
+    "128b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de128-de-fk-sc-3.jpg"
+    },
+    "128c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de128-de-en-fk-sc.jpg"
+    },
+    "128d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de124+de128-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de128-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schatten_%C3%BCber_Hollywood"
+  },
+  "autor": "Astrid Vollenbruch und Dorte Schünecke",
+  "erscheinungsjahr": 2006
+}

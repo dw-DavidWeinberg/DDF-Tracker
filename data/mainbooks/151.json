@@ -1,0 +1,32 @@
+{
+  "nummer": 151,
+  "titel": "Das Fußballphantom",
+  "cover_archiv": {
+    "151a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de153-de-fk-sc.jpg"
+    },
+    "151b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de153-de-dt-1.jpg"
+    },
+    "151c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de063+de141+de153.jpg"
+    },
+    "151d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de063+de153.jpg"
+    },
+    "151e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ca-de063+de123+de153.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de153-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Fu%C3%9Fballphantom"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2010-02-06"
+}

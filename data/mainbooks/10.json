@@ -1,0 +1,71 @@
+{
+  "nummer": 10,
+  "titel": "Der verschwundene Schatz",
+  "cover_archiv": {
+    "10a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/05-de-fk-ar-1.jpg"
+    },
+    "10b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/05-de-fk-ar-2.jpg"
+    },
+    "10c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/05-de-fk-ar-3.jpg"
+    },
+    "10d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/05-de-en-fk-ar-1.jpg"
+    },
+    "10e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/05-de-ul-1.jpg"
+    },
+    "10f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/05-de-ul-2.jpg"
+    },
+    "10g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-42+26+05.jpg"
+    },
+    "10h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-db-12+05.jpg"
+    },
+    "10i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-db-14+05.jpg"
+    },
+    "10j.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-ca-05+de179.jpg"
+    },
+    "10k.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/05-us-rh.jpg"
+    },
+    "10l.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/05-us-cp.jpg"
+    },
+    "10m.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/05-us-bd.jpg"
+    },
+    "10n.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/05-us-ht-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/005-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_verschwundene_Schatz"
+  },
+  "autor": "Robert Arthur",
+  "originaltitel": "The Mystery of the Vanishing Treasure",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1973",
+  "veröffentlichungsdatum": "1966-08-12"
+}

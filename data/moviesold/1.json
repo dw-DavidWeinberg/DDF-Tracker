@@ -1,0 +1,73 @@
+{
+  "erscheinungsjahr": 2007,
+  "besetzung": [
+    {
+      "name": "Chancellor Miller",
+      "rolle": "Jupiter Jones"
+    },
+    {
+      "name": "Nick Price",
+      "rolle": "Pete Crenshaw"
+    },
+    {
+      "name": "Cameron Monaghan",
+      "rolle": "Bob Andrews"
+    },
+    {
+      "name": "Nigel Whitmey",
+      "rolle": "Al Crenshaw"
+    },
+    {
+      "name": "Akin Omotoso",
+      "rolle": "Gamba"
+    },
+    {
+      "name": "Naima Sebe",
+      "rolle": "Chris"
+    },
+    {
+      "name": "Langley Kirkwood",
+      "rolle": "Tom Farraday"
+    },
+    {
+      "name": "James Faulkner",
+      "rolle": "Bill/Victor Hugenay"
+    },
+    {
+      "name": "Andreas Fröhlich",
+      "rolle": "Man at Junkyard"
+    },
+    {
+      "name": "Oliver Rohrbeck",
+      "rolle": "Man in Hotel"
+    },
+    {
+      "name": "Nicola Barbour",
+      "rolle": "Auction Assistant"
+    },
+    {
+      "name": "Fiona Ramsay",
+      "rolle": "Miss Wilbur"
+    }
+  ],
+  "nummer": 1,
+  "titel": "Das Geheimnis der Geisterinsel",
+  "ids": {
+    "tmdb": 4407
+  },
+  "links": {
+    "cover": "https://image.tmdb.org/t/p/w500/ssbDHH9mGKpYCgiW6Jq4tudh2xT.jpg",
+    "tmdb": "https://www.themoviedb.org/movie/4407"
+  },
+  "originaltitel": "Die drei ??? – Das Geheimnis der Geisterinsel",
+  "beschreibung": "Eigentlich wollen sie die Hobby-Detektive \"die drei Fragezeichen\" eine kleine Pause gönnen. Also nutzen sie das Angebot von Peters Vater, der einen Job in Südafrika angenommen hat und die Detektive dorthin mitnehmen will. Doch Justus, Peter und Bob wären nicht die von der Verbrecherwelt gefürchteten drei Fragezeichen, wenn sie in ihren Ferien einfach nur faul in der Sonne herumliegen würden. Demnach ist es kein Wunder, dass die cleveren Jungs bald ihren nächsten Fall zu lösen haben...",
+  "genres": [
+    "Mystery",
+    "Abenteuer",
+    "Familie"
+  ],
+  "regie": "Florian Baxmeyer, Jan Sebastian Ballhaus",
+  "drehbuch": "Thomas Oliver Walendy, Ronald Kruschak, Philip LaZebnik, David Howard",
+  "veröffentlichungsdatum": "2007-11-07",
+  "gesamtdauer": 5460000
+}

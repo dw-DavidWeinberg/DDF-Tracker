@@ -1,0 +1,32 @@
+{
+  "nummer": 121,
+  "titel": "Der Geisterzug",
+  "cover_archiv": {
+    "121a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de122-de-fk-sc.jpg"
+    },
+    "121b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de122-de-fk-sc-3.jpg"
+    },
+    "121c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de122-de-en-fk-sc.jpg"
+    },
+    "121d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de117+de123-1.jpg"
+    },
+    "121e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de080+de122+de098.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de122-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Geisterzug"
+  },
+  "autor": "Astrid Vollenbruch",
+  "erscheinungsjahr": 2005
+}

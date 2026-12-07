@@ -1,0 +1,32 @@
+{
+  "nummer": 111,
+  "titel": "Schlucht der Dämonen",
+  "cover_archiv": {
+    "111a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de112-de-fk-sc.jpg"
+    },
+    "111b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de112-de-fk-sc-2.jpg"
+    },
+    "111c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de112-de-fk-eb-1.jpg"
+    },
+    "111d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de112-de-en-po-sc.jpg"
+    },
+    "111e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de112-de-om.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de112-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schlucht_der_D%C3%A4monen"
+  },
+  "autor": "Marco Sonnleitner",
+  "erscheinungsjahr": 2003
+}

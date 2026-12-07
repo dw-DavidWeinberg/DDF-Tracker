@@ -1,0 +1,39 @@
+{
+  "nummer": 38,
+  "titel": "Die Perlenvögel",
+  "cover_archiv": {
+    "38a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/37-de-fk-ar.jpg"
+    },
+    "38b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/37-de-om.jpg"
+    },
+    "38c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/37-de-om-3.jpg"
+    },
+    "38d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-om-de058+37.jpg"
+    },
+    "38e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-37+cb10+cb09.jpg"
+    },
+    "38f.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/37-us-rh.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/037-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Perlenv%C3%B6gel"
+  },
+  "autor": "Marc Brandel",
+  "originaltitel": "The Mystery of the Two-Toed Pigeon",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1986",
+  "veröffentlichungsdatum": "1984-02-12"
+}

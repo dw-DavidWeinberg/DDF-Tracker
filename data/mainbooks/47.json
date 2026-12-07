@@ -1,0 +1,47 @@
+{
+  "nummer": 47,
+  "titel": "Die gefährlichen Fässer",
+  "cover_archiv": {
+    "47a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb03-de-fk-ar.jpg"
+    },
+    "47b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb03-de-fk-ar-2.jpg"
+    },
+    "47c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb03-de-dt-1.jpg"
+    },
+    "47d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb03-de-dt-2.jpg"
+    },
+    "47e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb03-de-dt-3.jpg"
+    },
+    "47f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb03-de-ca-1.jpg"
+    },
+    "47g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-cb04+cb02+cb03.jpg"
+    },
+    "47h.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb03-us-ak.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/cb03-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_gef%C3%A4hrlichen_F%C3%A4sser"
+  },
+  "autor": "G. H. Stone",
+  "originaltitel": "Rough Stuff",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1990",
+  "erscheinungsjahr": 1989
+}

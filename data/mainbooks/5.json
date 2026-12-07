@@ -1,0 +1,91 @@
+{
+  "nummer": 5,
+  "titel": "Der sprechende Totenkopf",
+  "cover_archiv": {
+    "5a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/11-de-fk-ar-1.jpg"
+    },
+    "5b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/11-de-fk-ar-2.jpg"
+    },
+    "5c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/11-de-fk-ar-3.jpg"
+    },
+    "5d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/11-de-en-fk-ar-1.jpg"
+    },
+    "5e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/11-de-ul.jpg"
+    },
+    "5f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/11-de-ul-2.jpg"
+    },
+    "5g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/11-de-fk-sc-1.jpg"
+    },
+    "5h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-22+11+30.jpg"
+    },
+    "5i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-db-11+03.jpg"
+    },
+    "5j.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-bg-09+11.jpg"
+    },
+    "5k.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-ca-11+de166.jpg"
+    },
+    "5l.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-13+07+11-1.jpg"
+    },
+    "5m.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-13+07+11-2.jpg"
+    },
+    "5n.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/11-us-rh.jpg"
+    },
+    "5o.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/11-us-ap.jpg"
+    },
+    "5p.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/11-us-cp.jpg"
+    },
+    "5q.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/11-us-be.jpg"
+    },
+    "5r.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/11-us-bd.jpg"
+    },
+    "5s.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/03-us-ht-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/011-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_sprechende_Totenkopf"
+  },
+  "autor": "Robert Arthur",
+  "originaltitel": "The Mystery of the Talking Skull",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1971",
+  "veröffentlichungsdatum": "1969-08-12"
+}

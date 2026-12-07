@@ -1,0 +1,177 @@
+{
+  "nummer": 74,
+  "titel": "Das Schienen-Monster",
+  "autor": "Boris Pfeiffer",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Justus, Peter und Bob dürfen in einem supermodernen Zug mitreisen. Während sie die coole Technik testen, fällt plötzlich im gesamten Zug der Strom aus. Wer steckt dahinter? Die drei Detektive ermitteln in einem neuen Fall!",
+  "beschreibung": "Justus, Peter und Bob dürfen in einem supermodernen Zug mitreisen. Während sie die coole Technik testen, fällt plötzlich im gesamten Zug der Strom aus. Wer steckt dahinter? Die drei Detektive ermitteln in einem neuen Fall!",
+  "veröffentlichungsdatum": "2020-02-14",
+  "gesamtdauer": 4047480,
+  "kapitel": [
+    {
+      "titel": "Verschnupft",
+      "start": 0,
+      "end": 624293
+    },
+    {
+      "titel": "Lindwurm",
+      "start": 624293,
+      "end": 1321627
+    },
+    {
+      "titel": "Dienobot",
+      "start": 1321627,
+      "end": 1718920
+    },
+    {
+      "titel": "Moderne Zeiten",
+      "start": 1718920,
+      "end": 2243187
+    },
+    {
+      "titel": "Sesam, öffne dich!",
+      "start": 2243187,
+      "end": 2702667
+    },
+    {
+      "titel": "Cobra-Alarm",
+      "start": 2702667,
+      "end": 3155453
+    },
+    {
+      "titel": "Volltreffer",
+      "start": 3155453,
+      "end": 3640360
+    },
+    {
+      "titel": "Mausefalle",
+      "start": 3640360,
+      "end": 4047480
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    },
+    {
+      "rolle": "Mac Stew",
+      "sprecher": "Roland Geiger"
+    },
+    {
+      "rolle": "Mr. Borgs",
+      "sprecher": "Gregor Höppner"
+    },
+    {
+      "rolle": "Dienobot",
+      "sprecher": "Sebastian Walch"
+    },
+    {
+      "rolle": "Operator",
+      "sprecher": "Lisa Maria Mino"
+    },
+    {
+      "rolle": "Cobra 1",
+      "sprecher": "Andreas Ersson"
+    },
+    {
+      "rolle": "Cobra 2",
+      "sprecher": "Thomas Güthaus"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/074/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/074/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music124/v4/b9/4a/62/b94a620b-0994-cbd3-3f91-dca7e8c52ce9/886447878507.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_074.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/das-schienen-monster",
+    "appleMusic": "https://music.apple.com/de/album/1488586881",
+    "spotify": "https://open.spotify.com/intl-de/album/7KEMmRYdYTyOkHaoocjwp7",
+    "bookbeat": "https://www.bookbeat.com/de/book/534826",
+    "amazonMusic": "https://music.amazon.de/albums/B081VMC5LF",
+    "amazon": "https://www.amazon.de/gp/product/B07ZWBQK5K",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_2RRMBUt3pQe",
+    "deezer": "https://www.deezer.com/de/album/128803542"
+  },
+  "ids": {
+    "dreimetadaten": 382,
+    "appleMusic": "1488586881",
+    "spotify": "7KEMmRYdYTyOkHaoocjwp7",
+    "bookbeat": "534826",
+    "amazonMusic": "B081VMC5LF",
+    "amazon": "B07ZWBQK5K",
+    "youTubeMusic": "MPREb_2RRMBUt3pQe",
+    "deezer": "128803542"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Verschnupft",
+          "start": 0,
+          "end": 624293
+        },
+        {
+          "titel": "Lindwurm",
+          "start": 624293,
+          "end": 1321627
+        },
+        {
+          "titel": "Dienobot",
+          "start": 1321627,
+          "end": 1718920
+        },
+        {
+          "titel": "Moderne Zeiten",
+          "start": 1718920,
+          "end": 2243187
+        },
+        {
+          "titel": "Sesam, öffne dich!",
+          "start": 2243187,
+          "end": 2702667
+        },
+        {
+          "titel": "Cobra-Alarm",
+          "start": 2702667,
+          "end": 3155453
+        },
+        {
+          "titel": "Volltreffer",
+          "start": 3155453,
+          "end": 3640360
+        },
+        {
+          "titel": "Mausefalle",
+          "start": 3640360,
+          "end": 4047480
+        }
+      ],
+      "musicBrainzID": "yVe0CgNe7stVsu2yO4cFTkMrlxQ-"
+    }
+  ]
+}

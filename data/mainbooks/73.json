@@ -1,0 +1,32 @@
+{
+  "nummer": 73,
+  "titel": "Poltergeist",
+  "cover_archiv": {
+    "73a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de073-de-fk-ar.jpg"
+    },
+    "73b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de073-de-dt-1.jpg"
+    },
+    "73c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de073-de-ca-1.jpg"
+    },
+    "73d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de067+de073+de087.jpg"
+    },
+    "73e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de073+de103.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de073-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Poltergeist"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "1997-02"
+}

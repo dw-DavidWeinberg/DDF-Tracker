@@ -1,0 +1,59 @@
+{
+  "nummer": 18,
+  "titel": "Der Phantomsee",
+  "cover_archiv": {
+    "18a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/19-de-fk-ar.jpg"
+    },
+    "18b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/19-de-fk-ar-2.jpg"
+    },
+    "18c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/19-de-fk-ar-3.jpg"
+    },
+    "18d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/19-de-we-ar.jpg"
+    },
+    "18e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-16+15+19.jpg"
+    },
+    "18f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ul-35+42+19.jpg"
+    },
+    "18g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-ca-19+de148.jpg"
+    },
+    "18h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-02+19+23-1.jpg"
+    },
+    "18i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-02+19+23-2.jpg"
+    },
+    "18j.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/19-us-rh.jpg"
+    },
+    "18k.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/19-us-cp.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/019-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Phantomsee"
+  },
+  "autor": "William Arden",
+  "originaltitel": "The Secret of Phantom Lake",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1977",
+  "veröffentlichungsdatum": "1973-07-12"
+}

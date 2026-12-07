@@ -1,0 +1,18 @@
+Quellen des Buch-Downloaders
+
+Drei-Fragezeichen-Wiki (Fandom)
+https://diedreifragezeichen.fandom.com/
+https://diedreifragezeichen.fandom.com/api.php
+Die MediaWiki-API liefert die Buch-Infobox für Titel, Originaltitel, Autor,
+Ersterscheinung, Übersetzung und deutsche Ersterscheinung, soweit gepflegt.
+Der Artikellink steht in links.wiki. Bei fehlenden Infobox-Angaben kann die
+Reihentabelle oder der Einleitungstext des Wiki als Quelle dienen. Datumsangaben
+behalten die Genauigkeit der Quelle.
+
+Rocky-Beach.com
+https://www.rocky-beach.com/cover/coverueber.html
+https://www.rocky-beach.com/cover/001-cover.html
+https://www.rocky-beach.com/cover/003-cover.html
+Archivquelle für zusätzliche deutsche und US-Cover. Die Archivseite und die
+konkreten Bild-URLs werden je Band in der JSON-Datei dokumentiert.
+Bereits vorhandene Cover und ihre Dateinamen werden beibehalten.

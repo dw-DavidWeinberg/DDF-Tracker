@@ -1,0 +1,24 @@
+{
+  "nummer": 74,
+  "titel": "Das brennende Schwert",
+  "cover_archiv": {
+    "74a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de074-de-fk-ar.jpg"
+    },
+    "74b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de074-de-dt-1.jpg"
+    },
+    "74c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de062+de074+de076.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de074-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_brennende_Schwert"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "1997-02"
+}

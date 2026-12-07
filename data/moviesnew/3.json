@@ -1,0 +1,81 @@
+{
+  "erscheinungsjahr": 2026,
+  "besetzung": [
+    {
+      "name": "Julius Weckauf",
+      "rolle": "Justus Jonas"
+    },
+    {
+      "name": "Nevio Wendt",
+      "rolle": "Peter Shaw"
+    },
+    {
+      "name": "Levi Brandl",
+      "rolle": "Bob Andrews"
+    },
+    {
+      "name": "Momo Beier",
+      "rolle": "Jelena Charkova"
+    },
+    {
+      "name": "Filip Schnack",
+      "rolle": "Skinny Norris"
+    },
+    {
+      "name": "Katja Lechthaler",
+      "rolle": "Maria Svenson"
+    },
+    {
+      "name": "Andreas Pietschmann",
+      "rolle": "Professor Phoenix"
+    },
+    {
+      "name": "Jördis Triebel",
+      "rolle": "Aunt Mathilda"
+    },
+    {
+      "name": "Florian Lukas",
+      "rolle": "Uncle Titus"
+    },
+    {
+      "name": "Pascal Buchsbaum",
+      "rolle": "Juan"
+    },
+    {
+      "name": "Simon Kluth",
+      "rolle": "Joseph Saito Hadden"
+    },
+    {
+      "name": "Jannik Schümann",
+      "rolle": "Olin"
+    },
+    {
+      "name": "Amal Keller",
+      "rolle": "Anne"
+    },
+    {
+      "name": "Florentine Behrend",
+      "rolle": "Barbara Jefferson"
+    }
+  ],
+  "nummer": 3,
+  "titel": "Toteninsel",
+  "ids": {
+    "tmdb": 1219542
+  },
+  "links": {
+    "cover": "https://image.tmdb.org/t/p/w500/cQy8PqmhwRKuSmyb9eFdUe55B9V.jpg",
+    "tmdb": "https://www.themoviedb.org/movie/1219542"
+  },
+  "originaltitel": "Die drei ??? – Toteninsel",
+  "beschreibung": "Die Sommerferien haben begonnen und Die drei ??? wollen einen Roadtrip unternehmen. Doch gerade als Justus Jonas, Peter Shaw und Bob Andrews aufbrechen wollen, klingelt in der Zentrale das Telefon und ein unbekannter Anrufer übergibt dem Detektiv-Trio ihren neuesten Fall. Da sind die Urlaubspläne natürlich schnell vergessen. Die drei Jungs verfolgen die Spuren und stoßen auf den Geheimbund Sphinx rund um den mysteriösen Professor Phoenix. Dessen Gruppe von Archäologen führt illegale Ausgrabungen durch und verkauft die so gestohlenen Kunstschätze. Sphinx startet bald eine Expedition zu der aktiven Vulkaninsel Makatao, die auch als die Toteninsel bekannt ist. Denn die dort gelegene Ruhestätte eines uralten Volkes soll mit einem Fluch belegt sein: Niemand, der Makatao betritt, kommt lebend zurück. Warum begibt sich Sphinx auf eine so waghalsige Reise? Und was hat der erfolgreiche Unternehmer Joseph Saito Hadden mit der Expedition zu tun?",
+  "genres": [
+    "Abenteuer",
+    "Familie",
+    "Krimi"
+  ],
+  "regie": "Tim Dünschede",
+  "drehbuch": "Anıl Kizilbuga, Tim Dünschede",
+  "veröffentlichungsdatum": "2026-01-22",
+  "gesamtdauer": 6240000
+}

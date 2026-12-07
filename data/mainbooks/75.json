@@ -1,0 +1,36 @@
+{
+  "nummer": 75,
+  "titel": "Pistenteufel",
+  "cover_archiv": {
+    "75a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de077-de-fk-ar.jpg"
+    },
+    "75b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de077-de-fk-eb-1.jpg"
+    },
+    "75c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de077-de-dt-1.jpg"
+    },
+    "75d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de077-de-ca-1.jpg"
+    },
+    "75e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de064+de077+de106.jpg"
+    },
+    "75f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de077+de202.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de077-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Pistenteufel"
+  },
+  "autor": "Ben Nevis",
+  "veröffentlichungsdatum": "1997-08"
+}

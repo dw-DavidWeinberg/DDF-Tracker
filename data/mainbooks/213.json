@@ -1,0 +1,20 @@
+{
+  "nummer": 213,
+  "titel": "Der Geisterbunker",
+  "cover_archiv": {
+    "213a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de214-de-fk-sc.jpg"
+    },
+    "213b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de214-de-fk-sc-2.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de214-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Geisterbunker"
+  },
+  "autor": "Ben Nevis",
+  "veröffentlichungsdatum": "2021-03-12"
+}

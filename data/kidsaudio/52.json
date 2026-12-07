@@ -1,0 +1,157 @@
+{
+  "nummer": 52,
+  "titel": "Mächtige Magier",
+  "autor": "Boris Pfeiffer",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "In Rocky Beach findet ein großer Zauberwettbewerb statt. Doch irgendjemand will dem mächtigen Magier Harris schaden. Aber wer steckt dahinter? Um den Fall zu lösen, müssen die drei ??? Kids selbst ein paar Zaubertricks anwenden. Hokuspokus Fidibus!",
+  "beschreibung": "In Rocky Beach findet ein großer Zauberwettbewerb statt. Doch irgendjemand will dem mächtigen Magier Harris schaden. Aber wer steckt dahinter? Um den Fall zu lösen, müssen die drei ??? Kids selbst ein paar Zaubertricks anwenden. Hokuspokus Fidibus!",
+  "veröffentlichungsdatum": "2016-07-22",
+  "gesamtdauer": 4181973,
+  "kapitel": [
+    {
+      "titel": "Abrakadabra",
+      "start": 0,
+      "end": 640360
+    },
+    {
+      "titel": "Zaubertheater",
+      "start": 640360,
+      "end": 1072067
+    },
+    {
+      "titel": "Der große Harris",
+      "start": 1072067,
+      "end": 1721107
+    },
+    {
+      "titel": "Spezialeinheit",
+      "start": 1721107,
+      "end": 2201960
+    },
+    {
+      "titel": "Trickkiste",
+      "start": 2201960,
+      "end": 2677427
+    },
+    {
+      "titel": "Schlossknacker",
+      "start": 2677427,
+      "end": 3109280
+    },
+    {
+      "titel": "Doktor Lauschari",
+      "start": 3109280,
+      "end": 3535227
+    },
+    {
+      "titel": "Die drei Mumien",
+      "start": 3535227,
+      "end": 4181973
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Adam",
+      "sprecher": "Jeffrey Wipprecht"
+    },
+    {
+      "rolle": "Harris",
+      "sprecher": "Ernst Walter Siemon"
+    },
+    {
+      "rolle": "Matthias",
+      "sprecher": "Sven Philipp"
+    },
+    {
+      "rolle": "Bühnenansager",
+      "sprecher": "BJ"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/052/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/052/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music60/v4/84/5b/cb/845bcbe6-aa3f-39a2-0f52-d5bb236be1dd/886445362626.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_052.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/machtige-magier1",
+    "appleMusic": "https://music.apple.com/de/album/1108467631",
+    "spotify": "https://open.spotify.com/intl-de/album/6g5MSdVTrKY3f1ZzsqUhXw",
+    "bookbeat": "https://www.bookbeat.com/de/book/534886",
+    "amazonMusic": "https://music.amazon.de/albums/B01EY4QTRU",
+    "amazon": "https://www.amazon.de/gp/product/3803260345",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_eRxyoMVvYd1",
+    "deezer": "https://www.deezer.com/de/album/14587728"
+  },
+  "ids": {
+    "dreimetadaten": 360,
+    "appleMusic": "1108467631",
+    "spotify": "6g5MSdVTrKY3f1ZzsqUhXw",
+    "bookbeat": "534886",
+    "amazonMusic": "B01EY4QTRU",
+    "amazon": "3803260345",
+    "youTubeMusic": "MPREb_eRxyoMVvYd1",
+    "deezer": "14587728"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Abrakadabra",
+          "start": 0,
+          "end": 640360
+        },
+        {
+          "titel": "Zaubertheater",
+          "start": 640360,
+          "end": 1072067
+        },
+        {
+          "titel": "Der große Harris",
+          "start": 1072067,
+          "end": 1721107
+        },
+        {
+          "titel": "Spezialeinheit",
+          "start": 1721107,
+          "end": 2201960
+        },
+        {
+          "titel": "Trickkiste",
+          "start": 2201960,
+          "end": 2677427
+        },
+        {
+          "titel": "Schlossknacker",
+          "start": 2677427,
+          "end": 3109280
+        },
+        {
+          "titel": "Doktor Lauschari",
+          "start": 3109280,
+          "end": 3535227
+        },
+        {
+          "titel": "Die drei Mumien",
+          "start": 3535227,
+          "end": 4181973
+        }
+      ],
+      "musicBrainzID": "h6OkkvHp.5A8c9VcmdQ00aNmr1k-"
+    }
+  ]
+}

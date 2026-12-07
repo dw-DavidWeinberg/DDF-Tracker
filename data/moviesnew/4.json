@@ -1,0 +1,65 @@
+{
+  "besetzung": [
+    {
+      "name": "Julius Weckauf",
+      "rolle": "Justus Jonas"
+    },
+    {
+      "name": "Nevio Wendt",
+      "rolle": "Peter Shaw"
+    },
+    {
+      "name": "Levi Brandl",
+      "rolle": "Bob Andrews"
+    },
+    {
+      "name": "Haley Louise Jones",
+      "rolle": "Peacock"
+    },
+    {
+      "name": "Franz Hartwig",
+      "rolle": "Alpha (Gang Chief)"
+    },
+    {
+      "name": "Florentine Behrend",
+      "rolle": "Bonnie"
+    },
+    {
+      "name": "Filip Schnack",
+      "rolle": "Skinny Norris"
+    },
+    {
+      "name": "Philipp Christopher",
+      "rolle": "Inspector Cotta"
+    },
+    {
+      "name": "Ben Hartmann",
+      "rolle": "Dog (Gang)"
+    },
+    {
+      "name": "Lorna Ishema",
+      "rolle": "Ceewee (Gang)"
+    },
+    {
+      "name": "Paula Kober",
+      "rolle": "Ghost (Gang"
+    }
+  ],
+  "nummer": 4,
+  "titel": "Nacht in Angst",
+  "ids": {
+    "tmdb": 1632329
+  },
+  "links": {
+    "tmdb": "https://www.themoviedb.org/movie/1632329"
+  },
+  "originaltitel": "Die drei ??? – Nacht in Angst",
+  "beschreibung": "Justus, Peter und Bob werden von Museumsdirektor Peacock zu einer exklusiven Vorführung eines legendären Diamanten eingeladen",
+  "genres": [
+    "Krimi"
+  ],
+  "regie": "Tim Dünschede",
+  "drehbuch": "Anıl Kizilbuga",
+  "veröffentlichungsdatum": "2027-08-19",
+  "erscheinungsjahr": 2027
+}

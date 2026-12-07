@@ -1,0 +1,20 @@
+{
+  "nummer": 152,
+  "titel": "Skateboardfieber",
+  "cover_archiv": {
+    "152a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de152-de-fk-sc.jpg"
+    },
+    "152b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de152-de-dt-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de152-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Skateboardfieber"
+  },
+  "autor": "Ben Nevis",
+  "veröffentlichungsdatum": "2010-02-06"
+}

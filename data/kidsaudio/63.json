@@ -1,0 +1,171 @@
+{
+  "nummer": 63,
+  "titel": "Monster-Wolken",
+  "autor": "Boris Pfeiffer",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Monster-Wolken über Rocky Beach! Hässliche Nebelfratzen lenken die Autofahrer ab und Flugzeuge geraten in Gefahr. Doch wer ist für das Chaos am Himmel verantwortlich? Justus, Peter und Bob müssen eingreifen …",
+  "beschreibung": "Monster-Wolken über Rocky Beach! Hässliche Nebelfratzen lenken die Autofahrer ab und Flugzeuge geraten in Gefahr. Doch wer ist für das Chaos am Himmel verantwortlich? Justus, Peter und Bob müssen eingreifen …",
+  "veröffentlichungsdatum": "2018-03-02",
+  "gesamtdauer": 3862547,
+  "kapitel": [
+    {
+      "titel": "Himmelsstürmer",
+      "start": 0,
+      "end": 436573
+    },
+    {
+      "titel": "Sabotage",
+      "start": 436573,
+      "end": 736333
+    },
+    {
+      "titel": "Rätselhafte Spuren",
+      "start": 736333,
+      "end": 1157400
+    },
+    {
+      "titel": "Helfer in der Not",
+      "start": 1157400,
+      "end": 1679720
+    },
+    {
+      "titel": "Telefonwerbung",
+      "start": 1679720,
+      "end": 2325547
+    },
+    {
+      "titel": "Stolperdraht",
+      "start": 2325547,
+      "end": 2619467
+    },
+    {
+      "titel": "Himmelsradierer",
+      "start": 2619467,
+      "end": 3053453
+    },
+    {
+      "titel": "Wolkenmonster",
+      "start": 3053453,
+      "end": 3469720
+    },
+    {
+      "titel": "Funkfalle",
+      "start": 3469720,
+      "end": 3862547
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Colonel Edwards",
+      "sprecher": "Hans-Eckart Eckhardt"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    },
+    {
+      "rolle": "David Miller",
+      "sprecher": "Andreas Ersson"
+    },
+    {
+      "rolle": "Telefondame",
+      "sprecher": "Silke Haupt"
+    },
+    {
+      "rolle": "Rocks",
+      "sprecher": "Tim Moeseritz"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/063/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/063/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music118/v4/85/43/0b/85430b44-4a4e-a925-f81b-be91b1ec9e69/886446959962.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_063.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/monster-wolken",
+    "appleMusic": "https://music.apple.com/de/album/1339183101",
+    "spotify": "https://open.spotify.com/intl-de/album/39QjW5XIE81HsWRjjyaVH0",
+    "bookbeat": "https://www.bookbeat.com/de/book/534906",
+    "amazonMusic": "https://music.amazon.de/albums/B07981KFZZ",
+    "amazon": "https://www.amazon.de/gp/product/3803260450",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_dO8bUdWSjeB",
+    "deezer": "https://www.deezer.com/de/album/57554372"
+  },
+  "ids": {
+    "dreimetadaten": 371,
+    "appleMusic": "1339183101",
+    "spotify": "39QjW5XIE81HsWRjjyaVH0",
+    "bookbeat": "534906",
+    "amazonMusic": "B07981KFZZ",
+    "amazon": "3803260450",
+    "youTubeMusic": "MPREb_dO8bUdWSjeB",
+    "deezer": "57554372"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Himmelsstürmer",
+          "start": 0,
+          "end": 436573
+        },
+        {
+          "titel": "Sabotage",
+          "start": 436573,
+          "end": 736333
+        },
+        {
+          "titel": "Rätselhafte Spuren",
+          "start": 736333,
+          "end": 1157400
+        },
+        {
+          "titel": "Helfer in der Not",
+          "start": 1157400,
+          "end": 1679720
+        },
+        {
+          "titel": "Telefonwerbung",
+          "start": 1679720,
+          "end": 2325547
+        },
+        {
+          "titel": "Stolperdraht",
+          "start": 2325547,
+          "end": 2619467
+        },
+        {
+          "titel": "Himmelsradierer",
+          "start": 2619467,
+          "end": 3053453
+        },
+        {
+          "titel": "Wolkenmonster",
+          "start": 3053453,
+          "end": 3469720
+        },
+        {
+          "titel": "Funkfalle",
+          "start": 3469720,
+          "end": 3862547
+        }
+      ],
+      "musicBrainzID": "iRr_VYDud5geC.66n_Xn2IDW_Sg-"
+    }
+  ]
+}

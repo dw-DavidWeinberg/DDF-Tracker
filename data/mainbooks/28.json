@@ -1,0 +1,51 @@
+{
+  "nummer": 28,
+  "titel": "Der Doppelgänger",
+  "cover_archiv": {
+    "28a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/28-de-fk-ar.jpg"
+    },
+    "28b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/28-de-ul-1.jpg"
+    },
+    "28c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/28-de-ul-2.jpg"
+    },
+    "28d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/28-de-om.jpg"
+    },
+    "28e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/28-de-om-4.jpg"
+    },
+    "28f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-28+40+cb05.jpg"
+    },
+    "28g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-17+28.jpg"
+    },
+    "28h.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/28-us-rh.jpg"
+    },
+    "28i.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/28-us-cp.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/028-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Doppelg%C3%A4nger"
+  },
+  "autor": "William Arden",
+  "originaltitel": "The Mystery of the Deadly Double",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1982",
+  "veröffentlichungsdatum": "1978-10-12"
+}

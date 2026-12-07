@@ -1,0 +1,261 @@
+{
+  "titel": "Brainwash: Gefangene Gedanken",
+  "autor": "Peter Lerangis",
+  "hörspielskriptautor": "André Minninger",
+  "gesamtbeschreibung": "Als in einer Woche gleich zwei Bekannte der drei ??? verschwinden, vermuten die Jungen, dass die Sekte SynRea dahinter stecken könnte. Um die Vermissten zurückzuholen, fliegen die drei Detektive nach New York und treten in einer Undercover-Aktion der Sekte bei. Schon bald stellt sich heraus, dass die vermissten Jugendlichen tatsächlich dort sind.\nWas jedoch als einfache Rückholaktion geplant war, entpuppt sich zunehmend als unlösbare Mission – denn die Mächte der SynRea-Gruppe scheinen auch von Justus, Peter und Bob Besitz zu ergreifen.",
+  "beschreibung": "Als in einer Woche gleich zwei Bekannte der drei ??? verschwinden, vermuten die Jungen, dass die Sekte SynRea dahinter stecken könnte. Um die Vermissten zurückzuholen, fliegen die drei Detektive nach New York und treten in einer Undercover-Aktion der Sekte bei. Schon bald stellt sich heraus, dass die vermissten Jugendlichen tatsächlich dort sind.\nWas jedoch als einfache Rückholaktion geplant war, entpuppt sich zunehmend als unlösbare Mission – denn die Mächte der SynRea-Gruppe scheinen auch von Justus, Peter und Bob Besitz zu ergreifen.",
+  "metabeschreibung": "Verschollen, gefunden, endlich veröffentlicht: Eine Geschichte aus dem Jahr 1989 von dem amerikanischen Die drei ???-Autor Peter Lerangis.",
+  "veröffentlichungsdatum": "2011-04-08",
+  "gesamtdauer": 3675453,
+  "kapitel": [
+    {
+      "titel": "Band-Probe",
+      "start": 0,
+      "end": 240240
+    },
+    {
+      "titel": "Verschwunden",
+      "start": 240240,
+      "end": 764587
+    },
+    {
+      "titel": "Zwischen den Stühlen",
+      "start": 764587,
+      "end": 911680
+    },
+    {
+      "titel": "Depressionen?",
+      "start": 911680,
+      "end": 1175453
+    },
+    {
+      "titel": "Ausreißer",
+      "start": 1175453,
+      "end": 1661507
+    },
+    {
+      "titel": "SynRea",
+      "start": 1661507,
+      "end": 1812533
+    },
+    {
+      "titel": "Neue Energie",
+      "start": 1812533,
+      "end": 2010333
+    },
+    {
+      "titel": "Elite-Einheiten",
+      "start": 2010333,
+      "end": 2307147
+    },
+    {
+      "titel": "Ertappt",
+      "start": 2307147,
+      "end": 2921373
+    },
+    {
+      "titel": "Der Meister",
+      "start": 2921373,
+      "end": 3390173
+    },
+    {
+      "titel": "Am Ende des Weges",
+      "start": 3390173,
+      "end": 3565613
+    },
+    {
+      "titel": "Alles vergessen",
+      "start": 3565613,
+      "end": 3675453
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Oliver Rohrbeck"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Jens Wawrczeck"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "Andreas Fröhlich"
+    },
+    {
+      "rolle": "Ben",
+      "sprecher": "Fabian Harloff"
+    },
+    {
+      "rolle": "Silvia",
+      "sprecher": "Marion von Stengel"
+    },
+    {
+      "rolle": "Ralph",
+      "sprecher": "Wolfgang Kaven"
+    },
+    {
+      "rolle": "Spud",
+      "sprecher": "Rasmus Borowski"
+    },
+    {
+      "rolle": "O-Ian",
+      "sprecher": "Celine Fontanges"
+    },
+    {
+      "rolle": "Setch",
+      "sprecher": "Stefan Brönneke"
+    },
+    {
+      "rolle": "Hi-Top",
+      "sprecher": "Robin Brosch"
+    },
+    {
+      "rolle": "Car",
+      "sprecher": "Volker Hanisch"
+    },
+    {
+      "rolle": "Chip-Shape",
+      "sprecher": "Jens Wendland"
+    },
+    {
+      "rolle": "Carol",
+      "sprecher": "Alexandra Garcia"
+    },
+    {
+      "rolle": "Slide Terranova",
+      "sprecher": "Nicolas König"
+    },
+    {
+      "rolle": "P. \"Pejo\" Joseph McGaskill",
+      "sprecher": "Peter Kirchberger"
+    },
+    {
+      "rolle": "Sax Sandler",
+      "sprecher": "Christian Concilio"
+    },
+    {
+      "rolle": "Hausmeister",
+      "sprecher": "Edgar Bessen"
+    },
+    {
+      "rolle": "Bau-Kollege",
+      "sprecher": "Holger Umbreit"
+    },
+    {
+      "rolle": "Junge",
+      "sprecher": "André Minninger",
+      "pseudonym": "Michael Lampe"
+    },
+    {
+      "rolle": "Mädchen",
+      "sprecher": "Heikedine Körting",
+      "pseudonym": "Pamela Punti"
+    },
+    {
+      "rolle": "Weibl. Offstimme",
+      "sprecher": "Susanne Wulkow"
+    },
+    {
+      "rolle": "Werbestimme",
+      "sprecher": "Enie van de Meiklokjes"
+    },
+    {
+      "rolle": "Menge",
+      "sprecher": "Lauscherlounge-Zuschauer (www.dreifragezeichen.de/www/menge-brainwash)"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Spezial/Brainwash-Gefangene-Gedanken/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Spezial/Brainwash-Gefangene-Gedanken/ffmetadata.txt",
+    "artwork": "http://dreimetadaten.de/data/Spezial/Brainwash-Gefangene-Gedanken/artwork.webp",
+    "cover": "http://dreimetadaten.de/data/Spezial/Brainwash-Gefangene-Gedanken/cover.png",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music49/v4/b9/f2/a8/b9f2a801-34a1-4d5d-c745-5ef921fba6cb/886445749403.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/ddf_sp_cd_topsecret_01.jpg",
+    "dreifragezeichen": "https://dreifragezeichen.de/produktwelt/details/brainwash",
+    "appleMusic": "https://music.apple.com/de/album/1092529878",
+    "spotify": "https://open.spotify.com/intl-de/album/5RBu5WK95Q6BtWfA4o3Vgs",
+    "bookbeat": "https://www.bookbeat.com/de/book/534759",
+    "amazonMusic": "https://music.amazon.de/albums/B01CURYW5E",
+    "amazon": "https://www.amazon.de/gp/product/B004IOMF16",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_FGzyAEOzqQq",
+    "deezer": "https://www.deezer.com/de/album/12761808"
+  },
+  "ids": {
+    "dreimetadaten": 168,
+    "appleMusic": "1092529878",
+    "spotify": "5RBu5WK95Q6BtWfA4o3Vgs",
+    "bookbeat": "534759",
+    "amazonMusic": "B01CURYW5E",
+    "amazon": "B004IOMF16",
+    "youTubeMusic": "MPREb_FGzyAEOzqQq",
+    "deezer": "12761808"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Band-Probe",
+          "start": 0,
+          "end": 240240
+        },
+        {
+          "titel": "Verschwunden",
+          "start": 240240,
+          "end": 764587
+        },
+        {
+          "titel": "Zwischen den Stühlen",
+          "start": 764587,
+          "end": 911680
+        },
+        {
+          "titel": "Depressionen?",
+          "start": 911680,
+          "end": 1175453
+        },
+        {
+          "titel": "Ausreißer",
+          "start": 1175453,
+          "end": 1661507
+        },
+        {
+          "titel": "SynRea",
+          "start": 1661507,
+          "end": 1812533
+        },
+        {
+          "titel": "Neue Energie",
+          "start": 1812533,
+          "end": 2010333
+        },
+        {
+          "titel": "Elite-Einheiten",
+          "start": 2010333,
+          "end": 2307147
+        },
+        {
+          "titel": "Ertappt",
+          "start": 2307147,
+          "end": 2921373
+        },
+        {
+          "titel": "Der Meister",
+          "start": 2921373,
+          "end": 3390173
+        },
+        {
+          "titel": "Am Ende des Weges",
+          "start": 3390173,
+          "end": 3565613
+        },
+        {
+          "titel": "Alles vergessen",
+          "start": 3565613,
+          "end": 3675453
+        }
+      ],
+      "ripLog": "http://dreimetadaten.de/data/Spezial/Brainwash-Gefangene-Gedanken/rip_log.txt"
+    }
+  ]
+}

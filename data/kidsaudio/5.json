@@ -1,0 +1,197 @@
+{
+  "nummer": 5,
+  "titel": "Flucht in die Zukunft",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Was ist mit John Smith geschehen? Der schrullige Tüftler hat behauptet, eine Zeitmaschine entwickelt zu haben, nun ist er spurlos verschwunden. Wurde er in eine andere Dimension versetzt? Die drei Jungdetektive haben nur eine Möglichkeit, ihm zu helfen: Sie müssen die Zeitmaschine zum Laufen bringen.",
+  "beschreibung": "Was ist mit John Smith geschehen? Der schrullige Tüftler hat behauptet, eine Zeitmaschine entwickelt zu haben, nun ist er spurlos verschwunden. Wurde er in eine andere Dimension versetzt? Die drei Jungdetektive haben nur eine Möglichkeit, ihm zu helfen: Sie müssen die Zeitmaschine zum Laufen bringen.",
+  "veröffentlichungsdatum": "2009-07-13",
+  "gesamtdauer": 4762680,
+  "kapitel": [
+    {
+      "titel": "Räumungsbefehl",
+      "start": 0,
+      "end": 372813
+    },
+    {
+      "titel": "Unter Deck",
+      "start": 372813,
+      "end": 917453
+    },
+    {
+      "titel": "Zahltag",
+      "start": 917453,
+      "end": 1525627
+    },
+    {
+      "titel": "Zurück an Bord",
+      "start": 1525627,
+      "end": 2138627
+    },
+    {
+      "titel": "Eispause",
+      "start": 2138627,
+      "end": 2650947
+    },
+    {
+      "titel": "Absteigerduell",
+      "start": 2650947,
+      "end": 3184627
+    },
+    {
+      "titel": "Das Tastenrätsel",
+      "start": 3184627,
+      "end": 3564307
+    },
+    {
+      "titel": "Zeitsprünge",
+      "start": 3564307,
+      "end": 3839787
+    },
+    {
+      "titel": "Zurück in die Vergangenheit",
+      "start": 3839787,
+      "end": 4250867
+    },
+    {
+      "titel": "Flucht in die Zukunft",
+      "start": 4250867,
+      "end": 4762680
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Klaus Dittmann"
+    },
+    {
+      "rolle": "John Smith",
+      "sprecher": "Smudo"
+    },
+    {
+      "rolle": "Porto",
+      "sprecher": "Holger Löwenberg"
+    },
+    {
+      "rolle": "Zarkow",
+      "sprecher": "Wolf Frass"
+    },
+    {
+      "rolle": "Miguel Venetti",
+      "sprecher": "Mario Grete"
+    },
+    {
+      "rolle": "Ramon Venetti",
+      "sprecher": "Robert Missler"
+    },
+    {
+      "rolle": "Giovanni",
+      "sprecher": "Robert Missler"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/005/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/005/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music69/v4/91/31/dc/9131dc0b-4d89-6225-5ddb-11559e558d84/886445747607.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_005.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/flucht-in-die-zukunft-1",
+    "appleMusic": "https://music.apple.com/de/album/1092521899",
+    "spotify": "https://open.spotify.com/intl-de/album/1wNy1x9hCcnmU1vhT7S2Tc",
+    "bookbeat": "https://www.bookbeat.com/de/book/534769",
+    "amazonMusic": "https://music.amazon.de/albums/B01CUS2LGK",
+    "amazon": "https://www.amazon.de/gp/product/B002L1FEY8",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_wI7vHrqM4By",
+    "deezer": "https://www.deezer.com/de/album/12761796"
+  },
+  "ids": {
+    "dreimetadaten": 313,
+    "appleMusic": "1092521899",
+    "spotify": "1wNy1x9hCcnmU1vhT7S2Tc",
+    "bookbeat": "534769",
+    "amazonMusic": "B01CUS2LGK",
+    "amazon": "B002L1FEY8",
+    "youTubeMusic": "MPREb_wI7vHrqM4By",
+    "deezer": "12761796"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Räumungsbefehl",
+          "start": 0,
+          "end": 372813
+        },
+        {
+          "titel": "Unter Deck",
+          "start": 372813,
+          "end": 917453
+        },
+        {
+          "titel": "Zahltag",
+          "start": 917453,
+          "end": 1525627
+        },
+        {
+          "titel": "Zurück an Bord",
+          "start": 1525627,
+          "end": 2138627
+        },
+        {
+          "titel": "Eispause",
+          "start": 2138627,
+          "end": 2650947
+        },
+        {
+          "titel": "Absteigerduell",
+          "start": 2650947,
+          "end": 3184627
+        },
+        {
+          "titel": "Das Tastenrätsel",
+          "start": 3184627,
+          "end": 3564307
+        },
+        {
+          "titel": "Zeitsprünge",
+          "start": 3564307,
+          "end": 3839787
+        },
+        {
+          "titel": "Zurück in die Vergangenheit",
+          "start": 3839787,
+          "end": 4250867
+        },
+        {
+          "titel": "Flucht in die Zukunft",
+          "start": 4250867,
+          "end": 4762680
+        }
+      ],
+      "musicBrainzID": "JgBkMpxWHNAs08NUmWexBjZZJhI-"
+    }
+  ]
+}

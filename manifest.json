@@ -1,8 +1,8 @@
 {
   "name": "Die drei ??? Sammlung",
   "short_name": "Die drei ???",
-  "description": "Tracke alle Die drei ??? Bücher und Hörspiele",
-  "start_url": "/DDF-Tracker/",
+  "description": "Tracke deine Die drei ??? Sammlung aus Büchern, Hörspielen, Graphic Novels, Videospielen und Filmen",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#F0F4FF",
   "theme_color": "#1A237E",

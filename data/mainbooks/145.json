@@ -1,0 +1,20 @@
+{
+  "nummer": 145,
+  "titel": "Die Rache der Samurai",
+  "cover_archiv": {
+    "145a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de145-de-fk-sc.jpg"
+    },
+    "145b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de145-de-dt-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de145-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Rache_der_Samurai"
+  },
+  "autor": "Ben Nevis",
+  "erscheinungsjahr": 2009
+}

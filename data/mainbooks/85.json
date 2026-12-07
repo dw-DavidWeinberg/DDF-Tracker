@@ -1,0 +1,32 @@
+{
+  "nummer": 85,
+  "titel": "Nacht in Angst",
+  "cover_archiv": {
+    "85a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de086-de-fk-ar.jpg"
+    },
+    "85b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de059+de089+de086.jpg"
+    },
+    "85c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de083+de086.jpg"
+    },
+    "85d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de083+de086-2.jpg"
+    },
+    "85e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-ca-de158+de086.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de086-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Nacht_in_Angst"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "1999-02"
+}

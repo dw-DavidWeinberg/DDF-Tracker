@@ -1,0 +1,16 @@
+{
+  "nummer": 221,
+  "titel": "Der Knochenmann",
+  "cover_archiv": {
+    "221a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de223-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de223-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Knochenmann"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2022-07-18"
+}

@@ -1,0 +1,87 @@
+{
+  "nummer": 4,
+  "titel": "Der seltsame Wecker",
+  "cover_archiv": {
+    "4a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-de-fk-ar-1.jpg"
+    },
+    "4b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-de-fk-ar-2.jpg"
+    },
+    "4c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-de-fk-ar-3.jpg"
+    },
+    "4d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-de-en-fk-ar-1.jpg"
+    },
+    "4e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-de-dt-1.jpg"
+    },
+    "4f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-de-dt-1b.jpg"
+    },
+    "4g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-de-dt-2.jpg"
+    },
+    "4h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-de-pe.jpg"
+    },
+    "4i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-17+09+25.jpg"
+    },
+    "4j.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-bg-09+11.jpg"
+    },
+    "4k.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-03+01+09.jpg"
+    },
+    "4l.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-us-rh.jpg"
+    },
+    "4m.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-us-ap.jpg"
+    },
+    "4n.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-us-cp.jpg"
+    },
+    "4o.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-us-sc.jpg"
+    },
+    "4p.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-us-be.jpg"
+    },
+    "4q.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-us-bd.jpg"
+    },
+    "4r.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/09-us-ht-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/009-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_seltsame_Wecker"
+  },
+  "autor": "Robert Arthur",
+  "originaltitel": "The Mystery of the Screaming Clock",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1970",
+  "veröffentlichungsdatum": "1968-07-12"
+}

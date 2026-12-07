@@ -1,0 +1,32 @@
+{
+  "nummer": 72,
+  "titel": "Die Spur des Raben",
+  "cover_archiv": {
+    "72a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de075-de-fk-ar.jpg"
+    },
+    "72b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de075-de-dt-1.jpg"
+    },
+    "72c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de075-de-dt-2.jpg"
+    },
+    "72d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de075-de-tc-ar.jpg"
+    },
+    "72e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de065+de075+de097.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de075-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Spur_des_Raben"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "1997-02"
+}

@@ -1,0 +1,51 @@
+{
+  "nummer": 33,
+  "titel": "Der rote Pirat",
+  "cover_archiv": {
+    "33a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/33-de-fk-ar.jpg"
+    },
+    "33b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/33-de-fk-ar-2.jpg"
+    },
+    "33c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/33-de-dt-1.jpg"
+    },
+    "33d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/33-de-dt-2.jpg"
+    },
+    "33e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/33-de-dt-3.jpg"
+    },
+    "33f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/33-de-we-ar.jpg"
+    },
+    "33g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-29+33+39.jpg"
+    },
+    "33h.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/33-us-rh.jpg"
+    },
+    "33i.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/33-us-be.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/033-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_rote_Pirat"
+  },
+  "autor": "William Arden",
+  "originaltitel": "The Mystery of the Purple Pirat",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1984",
+  "veröffentlichungsdatum": "1982-01-01"
+}

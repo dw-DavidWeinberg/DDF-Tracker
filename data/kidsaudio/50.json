@@ -1,0 +1,161 @@
+{
+  "nummer": 50,
+  "titel": "Schatz der Piraten",
+  "autor": "Boris Pfeiffer",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Ein uralter Brief erzählt von der Zeit des Goldrausches in Kalifornien und bringt Die drei ??? Kids zum Schiffswrack der Santa Anna. Auf dem verlassenen Schiff finden Justus, Peter und Bob eine Schatzkarte. Diese führt sie zu einer Pirateninsel. Doch nicht nur die drei Detektive sind hinter dem Piratenschatz her. Eine spannende Jagd beginnt …",
+  "beschreibung": "Ein uralter Brief erzählt von der Zeit des Goldrausches in Kalifornien und bringt Die drei ??? Kids zum Schiffswrack der Santa Anna. Auf dem verlassenen Schiff finden Justus, Peter und Bob eine Schatzkarte. Diese führt sie zu einer Pirateninsel. Doch nicht nur die drei Detektive sind hinter dem Piratenschatz her. Eine spannende Jagd beginnt …",
+  "veröffentlichungsdatum": "2016-04-04",
+  "gesamtdauer": 3806053,
+  "kapitel": [
+    {
+      "titel": "Filmstars",
+      "start": 0,
+      "end": 518027
+    },
+    {
+      "titel": "Recherche",
+      "start": 518027,
+      "end": 1017920
+    },
+    {
+      "titel": "Piratengold",
+      "start": 1017920,
+      "end": 1441080
+    },
+    {
+      "titel": "Kopflose Madonna",
+      "start": 1441080,
+      "end": 1811773
+    },
+    {
+      "titel": "Auf hoher See",
+      "start": 1811773,
+      "end": 2297053
+    },
+    {
+      "titel": "Schatzinsel",
+      "start": 2297053,
+      "end": 2712653
+    },
+    {
+      "titel": "Indianer",
+      "start": 2712653,
+      "end": 3185093
+    },
+    {
+      "titel": "Durchgespühlt",
+      "start": 3185093,
+      "end": 3806053
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Mr. Shaw",
+      "sprecher": "Oliver Schmitz"
+    },
+    {
+      "rolle": "Arthur Plitschking",
+      "sprecher": "Felix Würgler"
+    },
+    {
+      "rolle": "Marvin",
+      "sprecher": "Florian Seigerschmidt"
+    },
+    {
+      "rolle": "Museumswärter",
+      "sprecher": "Richard Heinrich"
+    },
+    {
+      "rolle": "John Horse",
+      "sprecher": "Hubert Burczek"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/050/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/050/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music71/v4/4c/26/22/4c26224f-f442-0bea-3426-aa209a2e24b3/886445758092.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_050.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/schatz-der-piraten1",
+    "appleMusic": "https://music.apple.com/de/album/1147641684",
+    "spotify": "https://open.spotify.com/intl-de/album/7zUg7xSxAAkwntDiX1yhGJ",
+    "bookbeat": "https://www.bookbeat.com/de/book/534913",
+    "amazonMusic": "https://music.amazon.de/albums/B01L9Q3DSE",
+    "amazon": "https://www.amazon.de/gp/product/3803232996",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_SNgWqzWfIOe",
+    "deezer": "https://www.deezer.com/de/album/14466666"
+  },
+  "ids": {
+    "dreimetadaten": 358,
+    "appleMusic": "1147641684",
+    "spotify": "7zUg7xSxAAkwntDiX1yhGJ",
+    "bookbeat": "534913",
+    "amazonMusic": "B01L9Q3DSE",
+    "amazon": "3803232996",
+    "youTubeMusic": "MPREb_SNgWqzWfIOe",
+    "deezer": "14466666"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Filmstars",
+          "start": 0,
+          "end": 518027
+        },
+        {
+          "titel": "Recherche",
+          "start": 518027,
+          "end": 1017920
+        },
+        {
+          "titel": "Piratengold",
+          "start": 1017920,
+          "end": 1441080
+        },
+        {
+          "titel": "Kopflose Madonna",
+          "start": 1441080,
+          "end": 1811773
+        },
+        {
+          "titel": "Auf hoher See",
+          "start": 1811773,
+          "end": 2297053
+        },
+        {
+          "titel": "Schatzinsel",
+          "start": 2297053,
+          "end": 2712653
+        },
+        {
+          "titel": "Indianer",
+          "start": 2712653,
+          "end": 3185093
+        },
+        {
+          "titel": "Durchgespühlt",
+          "start": 3185093,
+          "end": 3806053
+        }
+      ],
+      "musicBrainzID": "RnZ.1dtPEDpmsZwv7QAV50keKz4-"
+    }
+  ]
+}

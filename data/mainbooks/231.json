@@ -1,0 +1,16 @@
+{
+  "nummer": 231,
+  "titel": "Die Stadt aus Gold",
+  "cover_archiv": {
+    "231a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de232-de-fk-ar.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de232-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Stadt_aus_Gold"
+  },
+  "autor": "Christoph Dittert",
+  "veröffentlichungsdatum": "2024-02-19"
+}

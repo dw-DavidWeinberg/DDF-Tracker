@@ -1,0 +1,16 @@
+{
+  "nummer": 236,
+  "titel": "Der rote Büffel",
+  "cover_archiv": {
+    "236a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de237-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de237-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_rote_B%C3%BCffel"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "2025-02-17"
+}

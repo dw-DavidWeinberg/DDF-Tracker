@@ -1,0 +1,51 @@
+{
+  "nummer": 23,
+  "titel": "Der tanzende Teufel",
+  "cover_archiv": {
+    "23a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/25-de-fk-ar.jpg"
+    },
+    "23b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/25-de-fk-ar-2.jpg"
+    },
+    "23c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/25-de-ul.jpg"
+    },
+    "23d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/25-de-ca-1.jpg"
+    },
+    "23e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/25-de-we-ar.jpg"
+    },
+    "23f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-17+09+25.jpg"
+    },
+    "23g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-db-13+25.jpg"
+    },
+    "23h.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/25-us-rh.jpg"
+    },
+    "23i.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/25-us-cp.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/025-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_tanzende_Teufel"
+  },
+  "autor": "William Arden",
+  "originaltitel": "The Mystery of the Dancing Devil",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1979",
+  "veröffentlichungsdatum": "1976-09-12"
+}

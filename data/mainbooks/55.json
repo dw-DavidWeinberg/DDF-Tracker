@@ -1,0 +1,51 @@
+{
+  "nummer": 55,
+  "titel": "Angriff der Computer-Viren",
+  "cover_archiv": {
+    "55a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb11-de-fk-ar.jpg"
+    },
+    "55b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb11-de-fk-ar-2.jpg"
+    },
+    "55c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb11-de-fk-ar-3.jpg"
+    },
+    "55d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb11-de-om.jpg"
+    },
+    "55e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb11-de-om-2.jpg"
+    },
+    "55f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb11-de-om-4.jpg"
+    },
+    "55g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-cb01+cb11.jpg"
+    },
+    "55h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb11-de-eu-cd.jpg"
+    },
+    "55i.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb11-us-ak.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/cb11-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Angriff_der_Computer-Viren"
+  },
+  "autor": "G. H. Stone",
+  "originaltitel": "Fatal Error",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1992",
+  "erscheinungsjahr": 1990
+}

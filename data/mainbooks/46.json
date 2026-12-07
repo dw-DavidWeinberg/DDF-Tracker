@@ -1,0 +1,39 @@
+{
+  "nummer": 46,
+  "titel": "Die Comic-Diebe",
+  "cover_archiv": {
+    "46a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb04-de-fk-ar.jpg"
+    },
+    "46b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb04-de-ul-1.jpg"
+    },
+    "46c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb04-de-ul-2.jpg"
+    },
+    "46d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb04-de-dt-1.jpg"
+    },
+    "46e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-cb04+cb02+cb03.jpg"
+    },
+    "46f.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb04-us-ak.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/cb04-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Comic-Diebe"
+  },
+  "autor": "William McCay",
+  "originaltitel": "Funny Business",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1990",
+  "erscheinungsjahr": 1989
+}

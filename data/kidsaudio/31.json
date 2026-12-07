@@ -1,0 +1,173 @@
+{
+  "nummer": 31,
+  "titel": "Rückkehr der Saurier",
+  "autor": "Boris Pfeiffer",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Die Nachricht von der Entdeckung eines Saurier-Friedhofs versetzt ganz Rocky Beach in Aufregung. Kann es wirklich sein, dass tief unter der Erde einige der Urzeitwesen überlebt haben? Doch schon bald zweifelt niemand mehr an der unglaublichen Geschichte. Nur die drei ??? Kids behalten einen kühlen Kopf.",
+  "beschreibung": "Die Nachricht von der Entdeckung eines Saurier-Friedhofs versetzt ganz Rocky Beach in Aufregung. Kann es wirklich sein, dass tief unter der Erde einige der Urzeitwesen überlebt haben? Doch schon bald zweifelt niemand mehr an der unglaublichen Geschichte. Nur die drei ??? Kids behalten einen kühlen Kopf.",
+  "veröffentlichungsdatum": "2013-01-25",
+  "gesamtdauer": 3587000,
+  "kapitel": [
+    {
+      "titel": "Saurier in Rocky Beach",
+      "start": 0,
+      "end": 325120
+    },
+    {
+      "titel": "Knochenkunde",
+      "start": 325120,
+      "end": 683520
+    },
+    {
+      "titel": "Urzeithöhle",
+      "start": 683520,
+      "end": 1132320
+    },
+    {
+      "titel": "Dino-Museum",
+      "start": 1132320,
+      "end": 1842533
+    },
+    {
+      "titel": "Angriff bei Nacht",
+      "start": 1842533,
+      "end": 2415187
+    },
+    {
+      "titel": "Gefährliche Spur",
+      "start": 2415187,
+      "end": 2716147
+    },
+    {
+      "titel": "Farbenrausch",
+      "start": 2716147,
+      "end": 3161173
+    },
+    {
+      "titel": "Überlistet",
+      "start": 3161173,
+      "end": 3587000
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Professor Herbert",
+      "sprecher": "Holger Fuchs"
+    },
+    {
+      "rolle": "John Cheat",
+      "sprecher": "Martin Schäfer"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Klaus Dittmann"
+    },
+    {
+      "rolle": "Mr. Andrews",
+      "sprecher": "Ole Jacobsen"
+    },
+    {
+      "rolle": "Reporter",
+      "sprecher": "Michael Krüger"
+    },
+    {
+      "rolle": "Paul Stock",
+      "sprecher": "Bodo Henkel"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/031/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/031/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music124/v4/7d/b4/b1/7db4b116-f4da-4222-1c35-b9e44c84bd08/886445750126.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_031.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/ruckkehr-der-saurier-1",
+    "appleMusic": "https://music.apple.com/de/album/1110094649",
+    "spotify": "https://open.spotify.com/intl-de/album/49GuQzqAa08WMB8fjtEBj4",
+    "bookbeat": "https://www.bookbeat.com/de/book/534842",
+    "amazonMusic": "https://music.amazon.de/albums/B01F2KTZ8U",
+    "amazon": "https://www.amazon.de/gp/product/B009TBIKA8",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_zwoaZSTMxLv",
+    "deezer": "https://www.deezer.com/de/album/13427497"
+  },
+  "ids": {
+    "dreimetadaten": 339,
+    "appleMusic": "1110094649",
+    "spotify": "49GuQzqAa08WMB8fjtEBj4",
+    "bookbeat": "534842",
+    "amazonMusic": "B01F2KTZ8U",
+    "amazon": "B009TBIKA8",
+    "youTubeMusic": "MPREb_zwoaZSTMxLv",
+    "deezer": "13427497"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Saurier in Rocky Beach",
+          "start": 0,
+          "end": 325120
+        },
+        {
+          "titel": "Knochenkunde",
+          "start": 325120,
+          "end": 683520
+        },
+        {
+          "titel": "Urzeithöhle",
+          "start": 683520,
+          "end": 1132320
+        },
+        {
+          "titel": "Dino-Museum",
+          "start": 1132320,
+          "end": 1842533
+        },
+        {
+          "titel": "Angriff bei Nacht",
+          "start": 1842533,
+          "end": 2415187
+        },
+        {
+          "titel": "Gefährliche Spur",
+          "start": 2415187,
+          "end": 2716147
+        },
+        {
+          "titel": "Farbenrausch",
+          "start": 2716147,
+          "end": 3161173
+        },
+        {
+          "titel": "Überlistet",
+          "start": 3161173,
+          "end": 3587000
+        }
+      ],
+      "musicBrainzID": "viB7SLi.kAf0i.EpSOzD5MPspME-"
+    }
+  ]
+}

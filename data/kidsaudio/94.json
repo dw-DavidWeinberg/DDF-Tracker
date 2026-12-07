@@ -1,0 +1,166 @@
+{
+  "nummer": 94,
+  "titel": "Falsche Vampire",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Vampir-Alarm in Rocky Beach.\nFlatterhafte Wesen werden am Nachthimmel gesichtet, und Fred Fireman hat plötzlich zwei verdächtige rote Punkte am Hals. Justus, Peter und Bob gehen der Sache auf den Grund, und eine gruselige Vampirjagd beginnt.",
+  "kurzbeschreibung": "Vampir-Alarm in Rocky Beach.",
+  "beschreibung": "Flatterhafte Wesen werden am Nachthimmel gesichtet, und Fred Fireman hat plötzlich zwei verdächtige rote Punkte am Hals. Justus, Peter und Bob gehen der Sache auf den Grund, und eine gruselige Vampirjagd beginnt.",
+  "veröffentlichungsdatum": "2023-12-08",
+  "gesamtdauer": 4432667,
+  "kapitel": [
+    {
+      "titel": "Sturmnacht",
+      "start": 0,
+      "end": 439267
+    },
+    {
+      "titel": "Vampirgeschichten",
+      "start": 439267,
+      "end": 1016453
+    },
+    {
+      "titel": "Fledermäuse",
+      "start": 1016453,
+      "end": 1503867
+    },
+    {
+      "titel": "Falsche Fährte",
+      "start": 1503867,
+      "end": 1992680
+    },
+    {
+      "titel": "Höhlenforscher",
+      "start": 1992680,
+      "end": 2673680
+    },
+    {
+      "titel": "Tanz der Vampire",
+      "start": 2673680,
+      "end": 3603587
+    },
+    {
+      "titel": "Fürst der Finsternis",
+      "start": 3603587,
+      "end": 4432667
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Tommi Piper"
+    },
+    {
+      "rolle": "Jeffrey Jordan",
+      "sprecher": "Dirc Simpson"
+    },
+    {
+      "rolle": "Schäfer",
+      "sprecher": "Till Hagen"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    },
+    {
+      "rolle": "Ms. Jordan",
+      "sprecher": "Nadine Schreier"
+    },
+    {
+      "rolle": "Stuart Knox",
+      "sprecher": "Oliver Stritzel"
+    },
+    {
+      "rolle": "Küstenwache",
+      "sprecher": "Andreas Ersson"
+    },
+    {
+      "rolle": "Anton Kleyn",
+      "sprecher": "Florian Walter"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/094/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/094/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music211/v4/f8/1e/09/f81e09a8-9de6-ec9d-60d5-ac9675236f15/196872226485.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk-94.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/falsche-vampire",
+    "appleMusic": "https://music.apple.com/de/album/1752882887",
+    "spotify": "https://open.spotify.com/intl-de/album/4I3xNROKxdLC2GFcpp8o2R",
+    "bookbeat": "https://www.bookbeat.com/de/book/1192313",
+    "amazonMusic": "https://music.amazon.de/albums/B0CLM37Y9F",
+    "amazon": "https://www.amazon.de/gp/product/3803260779",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_T1wG9f36MYp"
+  },
+  "ids": {
+    "dreimetadaten": 402,
+    "appleMusic": "1752882887",
+    "spotify": "4I3xNROKxdLC2GFcpp8o2R",
+    "bookbeat": "1192313",
+    "amazonMusic": "B0CLM37Y9F",
+    "amazon": "3803260779",
+    "youTubeMusic": "MPREb_T1wG9f36MYp"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Sturmnacht",
+          "start": 0,
+          "end": 439267
+        },
+        {
+          "titel": "Vampirgeschichten",
+          "start": 439267,
+          "end": 1016453
+        },
+        {
+          "titel": "Fledermäuse",
+          "start": 1016453,
+          "end": 1503867
+        },
+        {
+          "titel": "Falsche Fährte",
+          "start": 1503867,
+          "end": 1992680
+        },
+        {
+          "titel": "Höhlenforscher",
+          "start": 1992680,
+          "end": 2673680
+        },
+        {
+          "titel": "Tanz der Vampire",
+          "start": 2673680,
+          "end": 3603587
+        },
+        {
+          "titel": "Fürst der Finsternis",
+          "start": 3603587,
+          "end": 4432667
+        }
+      ],
+      "musicBrainzID": "D2mfLUT4Taze5yUqW9PK8iaSa.g-"
+    }
+  ]
+}

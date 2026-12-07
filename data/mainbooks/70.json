@@ -1,0 +1,28 @@
+{
+  "nummer": 70,
+  "titel": "Die verschwundene Seglerin",
+  "cover_archiv": {
+    "70a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de071-de-fk-ar.jpg"
+    },
+    "70b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de071-de-dt-1.jpg"
+    },
+    "70c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de071-de-dt-2.jpg"
+    },
+    "70d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de071-de-dt-3.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de071-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_verschwundene_Seglerin"
+  },
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "erscheinungsjahr": 1996
+}

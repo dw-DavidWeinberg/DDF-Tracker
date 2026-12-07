@@ -1,0 +1,28 @@
+{
+  "nummer": 120,
+  "titel": "Spur ins Nichts",
+  "cover_archiv": {
+    "120a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de121-de-fk-sc.jpg"
+    },
+    "120b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de121-de-fk-sc-3.jpg"
+    },
+    "120c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de121-de-en-fk-sc.jpg"
+    },
+    "120d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de121-de-om-4.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de121-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spur_ins_Nichts"
+  },
+  "autor": "André Marx",
+  "erscheinungsjahr": 2005
+}

@@ -1,0 +1,39 @@
+{
+  "nummer": 43,
+  "titel": "Der gestohlene Preis",
+  "cover_archiv": {
+    "43a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/40-de-fk-ar.jpg"
+    },
+    "43b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/40-de-om-1.jpg"
+    },
+    "43c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/40-de-om-2.jpg"
+    },
+    "43d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/40-de-om-3.jpg"
+    },
+    "43e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-28+40+cb05.jpg"
+    },
+    "43f.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/40-us-cp.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/040-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_gestohlene_Preis"
+  },
+  "autor": "Marc Brandel",
+  "originaltitel": "The Mystery of the Rogues’ Reunion",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1988",
+  "veröffentlichungsdatum": "1985-03-12"
+}

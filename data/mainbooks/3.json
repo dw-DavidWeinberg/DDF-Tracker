@@ -1,0 +1,99 @@
+{
+  "nummer": 3,
+  "titel": "Der Fluch des Rubins",
+  "cover_archiv": {
+    "3a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-de-fk-ar-1.jpg"
+    },
+    "3b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-de-fk-ar-2.jpg"
+    },
+    "3c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-de-fk-ar-3.jpg"
+    },
+    "3d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-de-fk-aru-1.jpg"
+    },
+    "3e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-de-en-fk-ar-1.jpg"
+    },
+    "3f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-de-ul.jpg"
+    },
+    "3g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-de-ul-2.jpg"
+    },
+    "3h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-de-ca-1.jpg"
+    },
+    "3i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-de-en-po-aru-1.jpg"
+    },
+    "3j.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-03+07+18.jpg"
+    },
+    "3k.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ul-20+14+07.jpg"
+    },
+    "3l.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ul-32+14+07.jpg"
+    },
+    "3m.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-db-07+24.jpg"
+    },
+    "3n.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-13+07+11-1.jpg"
+    },
+    "3o.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-13+07+11-2.jpg"
+    },
+    "3p.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-us-rh.jpg"
+    },
+    "3q.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-us-ap.jpg"
+    },
+    "3r.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-us-ke.jpg"
+    },
+    "3s.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-us-sc.jpg"
+    },
+    "3t.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-us-bd.jpg"
+    },
+    "3u.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/07-us-ht-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/007-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Fluch_des_Rubins"
+  },
+  "autor": "Robert Arthur",
+  "originaltitel": "The Mystery of the Fiery Eye",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1970",
+  "veröffentlichungsdatum": "1967-08-12"
+}

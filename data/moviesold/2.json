@@ -1,0 +1,69 @@
+{
+  "erscheinungsjahr": 2009,
+  "besetzung": [
+    {
+      "name": "Chancellor Miller",
+      "rolle": "Jupiter Jones"
+    },
+    {
+      "name": "Nick Price",
+      "rolle": "Pete Crenshaw"
+    },
+    {
+      "name": "Cameron Monaghan",
+      "rolle": "Bob Andrews"
+    },
+    {
+      "name": "James Faulkner",
+      "rolle": "Victor Hugenay"
+    },
+    {
+      "name": "Jonathan Pienaar",
+      "rolle": "Sheriff Hanson"
+    },
+    {
+      "name": "Ron Smerczak",
+      "rolle": "der Chauffeur"
+    },
+    {
+      "name": "Anette Kemp",
+      "rolle": "Caroline"
+    },
+    {
+      "name": "Martin Le Maitre",
+      "rolle": "Uncle Titus"
+    },
+    {
+      "name": "Catharine Cooke",
+      "rolle": "Aunt Mathilda"
+    },
+    {
+      "name": "Julia Bremermann",
+      "rolle": "Mrs. Jones"
+    },
+    {
+      "name": "Axel Milberg",
+      "rolle": "Mr. Jones"
+    }
+  ],
+  "nummer": 2,
+  "titel": "Das verfluchte Schloss",
+  "ids": {
+    "tmdb": 28479
+  },
+  "links": {
+    "cover": "https://image.tmdb.org/t/p/w500/5sqlf9aa2VQjDpYZWr1Z84WsdEN.jpg",
+    "tmdb": "https://www.themoviedb.org/movie/28479"
+  },
+  "originaltitel": "Die drei ??? – Das verfluchte Schloss",
+  "beschreibung": "Ausgerechnet während Justus' Geburtstagsfeier in Rocky Beach fällt Justus Jonas, Peter Shaw und Bob Andrews ein mysteriöses Videoband in die Hände, auf dem Justus' verstorbene Eltern zu sehen sind. Mit ihrer Botschaft wollen sie ihrem Sohn den Schlüssel zu einem besonders schwierigen Rätsel übermitteln. Unverzüglich machen sich \"Die drei ???\" auf den Weg zu dem verlassenen Anwesen des verrückten Erfinders Terrill, das in einem einsamen Wald in Nordkalifornien gelegen ist. Schnell ist klar, dass es dort nicht mit rechten Dingen zugeht und ein Fluch auf dem Haus zu liegen scheint. Doch damit nicht genug: Der verbissene Sheriff Hanson hat es auf die Jungs abgesehen. Und seine übersinnlich veranlagte Tochter Caroline wirft ausgerechnet auf Bob ein Auge und sieht in ihm einen Seelenverwandten aus grauer Vorzeit. Kein Zweifel: Das ist der unheimlichste und verrückteste Fall, den \"Die drei ???\" jemals zu meistern hatten...",
+  "genres": [
+    "Mystery",
+    "Abenteuer",
+    "Familie"
+  ],
+  "regie": "Florian Baxmeyer",
+  "drehbuch": "Philip LaZebnik, Aaron Mendelsohn",
+  "veröffentlichungsdatum": "2009-03-19",
+  "gesamtdauer": 5820000
+}

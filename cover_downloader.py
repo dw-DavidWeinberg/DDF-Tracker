@@ -1,304 +1,172 @@
-
 import argparse
-import json
-import re
-import sys
 import time
-import mimetypes
-import urllib.request
-import urllib.error
 from pathlib import Path
-from urllib.parse import urljoin, urlparse
+from tempfile import NamedTemporaryFile
+from urllib.error import URLError
+from urllib.parse import urlsplit
+from urllib.request import Request, urlopen
 
-# --------------------------------------------------
-# EINSTELLUNGEN
-# --------------------------------------------------
-
-INDEX_URL = "https://dreimetadaten.de/index.html"
-
-TARGET_DIR = Path(__file__).resolve().parent / "covers" / "mainaudio"
+from catalog_index import write_catalog_index
+from metadata_downloader import (
+    TIMEOUT,
+    add_series_arguments,
+    download_metadata,
+    get_episodes,
+    select_episodes,
+    select_series,
+)
+from project_files import COVER_EXTENSIONS, COVERS_DIR, DATA_DIR, write_lock
 
 USER_AGENT = "DDF-Tracker-CoverDownloader/1.0"
-
-TIMEOUT = 30
-
-# Bevorzugte Reihenfolge der Coverquellen
-COVER_FIELDS = [
-    "cover",
-    "cover_dreimetadaten",
-    "cover_dreifragezeichen",
-    "cover_itunes"
-]
+COVER_FIELDS = ("cover", "cover_dreimetadaten", "cover_dreifragezeichen", "cover_itunes")
 
 
-# --------------------------------------------------
-# HTTP-ABRUF
-# --------------------------------------------------
+def get_cover_urls(metadata):
+    links = metadata.get("links")
+    if not isinstance(links, dict):
+        return
 
-def fetch(url):
-
-    request = urllib.request.Request(
-        url,
-        headers={"User-Agent": USER_AGENT}
-    )
-
-    with urllib.request.urlopen(
-        request,
-        timeout=TIMEOUT
-    ) as response:
-
-        return response.read(), response.headers
-
-
-# --------------------------------------------------
-# FOLGEN AUS DER ÜBERSICHT ERMITTELN
-# --------------------------------------------------
-
-def get_episode_numbers():
-
-    html, _ = fetch(INDEX_URL)
-
-    content = html.decode("utf-8", errors="replace")
-
-    pattern = (
-        r'href=["\']([^"\']*'
-        r'data/Serie/(\d+)/metadata\.json)["\']'
-    )
-
-    matches = re.findall(pattern, content)
-
-    episodes = {}
-
-    for href, number in matches:
-
-        episodes[int(number)] = urljoin(
-            INDEX_URL,
-            href
-        )
-
-    return episodes
-
-
-# --------------------------------------------------
-# METADATEN ABRUFEN
-# --------------------------------------------------
-
-def get_metadata(url):
-
-    data, _ = fetch(url)
-
-    return json.loads(data.decode("utf-8"))
-
-
-# --------------------------------------------------
-# VORHANDENES COVER PRÜFEN
-# --------------------------------------------------
-
-def existing_cover(number):
-
-    for extension in ["jpg", "jpeg", "png", "webp"]:
-
-        path = TARGET_DIR / f"{number}.{extension}"
-
-        if path.is_file():
-            return path
-
-    return None
-
-
-# --------------------------------------------------
-# COVER-URL ERMITTELN
-# --------------------------------------------------
-
-def get_cover_url(metadata):
-
-    links = metadata.get("links", {})
-
+    seen = set()
     for field in COVER_FIELDS:
-
         url = links.get(field)
+        if not isinstance(url, str):
+            continue
+        if url.startswith("http://"):
+            url = "https://" + url[len("http://"):]
+        try:
+            address = urlsplit(url)
+        except ValueError:
+            continue
+        if address.scheme == "https" and address.hostname and url not in seen:
+            seen.add(url)
+            yield url
 
-        if url:
-            return url
 
-    return None
-
-
-# --------------------------------------------------
-# BILDFORMAT ERKENNEN
-# --------------------------------------------------
-
-def get_image_extension(data, content_type):
-
-    # JPEG
+def get_image_extension(data):
     if data.startswith(b"\xff\xd8\xff"):
         return "jpg"
-
-    # PNG
     if data.startswith(b"\x89PNG\r\n\x1a\n"):
         return "png"
-
-    # WEBP
-    if (
-        len(data) >= 12
-        and data[:4] == b"RIFF"
-        and data[8:12] == b"WEBP"
-    ):
+    if data.startswith(b"RIFF") and data[8:12] == b"WEBP":
         return "webp"
-
     return None
 
 
-# --------------------------------------------------
-# COVER HERUNTERLADEN
-# --------------------------------------------------
+def download_cover(target_dir, key, urls, existing):
+    for url in urls:
+        try:
+            request = Request(url, headers={"User-Agent": USER_AGENT})
+            with urlopen(request, timeout=TIMEOUT) as response:
+                data = response.read()
+        except (URLError, OSError, ValueError) as error:
+            print(f"  Coverquelle fehlgeschlagen: {error}")
+            continue
 
-def download_cover(number, url):
+        extension = get_image_extension(data)
+        if extension is None:
+            print(f"  Kein unterstütztes Bildformat von {url}")
+            continue
 
-    try:
+        destination = target_dir / f"{key}.{extension}"
+        with NamedTemporaryFile(dir=target_dir, delete=False) as temporary:
+            temporary_path = Path(temporary.name)
+            try:
+                temporary.write(data)
+                temporary.close()
+                temporary_path.replace(destination)
+            finally:
+                temporary_path.unlink(missing_ok=True)
 
-        data, headers = fetch(url)
+        # Nach einem Formatwechsel soll das Frontend nur das aktuelle Cover finden.
+        for previous in existing:
+            if previous != destination:
+                previous.unlink(missing_ok=True)
 
-        extension = get_image_extension(
-            data,
-            headers.get("Content-Type", "")
-        )
-
-        if not extension:
-
-            print(
-                f"  FEHLER: Kein gültiges Bild für Folge {number}"
-            )
-
-            return False
-
-        destination = TARGET_DIR / (
-            f"{number}.{extension}"
-        )
-
-        destination.write_bytes(data)
-
-        print(
-            f"  OK: {destination.name} "
-            f"({len(data) // 1024} KB)"
-        )
-
+        print(f"  OK: {destination.name} ({len(data) // 1024} KB)")
         return True
 
-    except Exception as error:
+    return False
 
-        print(
-            f"  FEHLER bei Folge {number}: {error}"
-        )
-
-        return False
-
-
-# --------------------------------------------------
-# HAUPTPROGRAMM
-# --------------------------------------------------
 
 def main():
-
-    parser = argparse.ArgumentParser(
-        description="Lädt fehlende Die drei ??? Hörspiel-Cover."
-    )
-
+    parser = argparse.ArgumentParser(description="Lädt Cover zu Hörspielen.")
+    add_series_arguments(parser)
     parser.add_argument(
-        "--force",
-        action="store_true",
+        "--force", "--all", action="store_true",
         help="Vorhandene Cover erneut herunterladen."
     )
-
     args = parser.parse_args()
-
-    TARGET_DIR.mkdir(
-        parents=True,
-        exist_ok=True
-    )
-
-    print()
-    print("====================================")
-    print(" DIE DREI ??? COVER DOWNLOADER")
-    print("====================================")
-    print()
+    series = select_series(args.series)
+    if series is None:
+        return 1
 
     try:
+        with write_lock(DATA_DIR / series.directory):
+            result = update_covers(series, args)
+        write_catalog_index(DATA_DIR, COVERS_DIR)
+        return result
+    except (OSError, ValueError, RuntimeError) as error:
+        print(f"Fehler beim Aktualisieren: {error}")
+        return 1
 
-        episodes = get_episode_numbers()
 
-    except Exception as error:
-
+def update_covers(series, args):
+    try:
+        episodes = get_episodes(series)
+    except (OSError, ValueError) as error:
         print(f"Fehler beim Laden der Folgenübersicht: {error}")
         return 1
 
-    print(
-        f"{len(episodes)} Folgen in der Übersicht gefunden."
-    )
+    episodes = select_episodes(episodes, args.from_number, args.to_number)
+    target_dir = COVERS_DIR / series.directory
+    target_dir.mkdir(parents=True, exist_ok=True)
+    special_titles = dict(series.specials)
 
-    downloaded = 0
-    skipped = 0
-    failed = 0
+    print(f"Cover-Downloader – {series.title}")
+    print(f"{len(episodes)} Folgen in der Übersicht gefunden.")
+    downloaded = skipped = missing = failed = 0
 
-    for number in sorted(episodes):
+    for key, metadata_url in episodes.items():
+        label = special_titles.get(key, f"Folge {key}" if isinstance(key, int) else key)
+        print(f"\n{label}:")
+        existing = [
+            path for extension in COVER_EXTENSIONS
+            if (path := target_dir / f"{key}.{extension}").is_file()
+        ]
+        if existing and not args.force:
+            print(f"  Übersprungen: {existing[0].name} (bereits vorhanden)")
+            skipped += 1
+            continue
 
-        print(f"\nFolge {number}:")
+        metadata = download_metadata(key, metadata_url, series)
+        if metadata is None:
+            failed += 1
+            continue
 
-        if not args.force:
-
-            existing = existing_cover(number)
-
-            if existing:
-
-                print(
-                    f"  Übersprungen: {existing.name} "
-                    "(bereits vorhanden)"
-                )
-
-                skipped += 1
-                continue
+        urls = list(get_cover_urls(metadata))
+        if not urls:
+            print("  Kein Cover in den Metadaten vorhanden.")
+            missing += 1
+            continue
 
         try:
-
-            metadata = get_metadata(
-                episodes[number]
-            )
-
-            cover_url = get_cover_url(metadata)
-
-            if not cover_url:
-
-                print("  Kein Cover in den Metadaten vorhanden.")
-
-                failed += 1
-                continue
-
-            if download_cover(number, cover_url):
-
+            if download_cover(target_dir, key, urls, existing):
                 downloaded += 1
-                time.sleep(0.2)
-
             else:
-
+                print("  Keine der Coverquellen lieferte ein gültiges Bild.")
                 failed += 1
-
-        except Exception as error:
-
-            print(f"  Fehler: {error}")
+        except OSError as error:
+            print(f"  Cover konnte nicht gespeichert werden: {error}")
             failed += 1
+        time.sleep(0.2)
 
-    print()
-    print("====================================")
-    print(" FERTIG!")
-    print("====================================")
-    print(f"Heruntergeladen: {downloaded}")
+    print(f"\nHeruntergeladen: {downloaded}")
     print(f"Übersprungen:    {skipped}")
+    print(f"Ohne Coverlink:  {missing}")
     print(f"Fehler:          {failed}")
-    print()
-    print(f"Speicherort: {TARGET_DIR}")
-    print()
-    return 1 if failed else 0
+    print(f"Speicherort:     {target_dir}")
+    return 1 if failed or missing else 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())

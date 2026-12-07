@@ -1,0 +1,183 @@
+{
+  "nummer": 78,
+  "titel": "Schrottplatz in Gefahr",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Der Schrottplatz von Onkel Titus brennt! Ausgerechnet vor der großen \"20-Jahre-Jubiläumsfeier\". Die drei ??? Kids sind ganz sicher: Das kann kein Zufall sein … Rätselhafte Spuren führen Justus, Peter und Bob hinaus aus Rocky Beach und weit zurück in die Vergangenheit …",
+  "beschreibung": "Der Schrottplatz von Onkel Titus brennt! Ausgerechnet vor der großen \"20-Jahre-Jubiläumsfeier\". Die drei ??? Kids sind ganz sicher: Das kann kein Zufall sein … Rätselhafte Spuren führen Justus, Peter und Bob hinaus aus Rocky Beach und weit zurück in die Vergangenheit …",
+  "veröffentlichungsdatum": "2020-09-25",
+  "gesamtdauer": 4142120,
+  "kapitel": [
+    {
+      "titel": "Jubiläum: 20 Jahre!",
+      "start": 0,
+      "end": 354733
+    },
+    {
+      "titel": "Feueralarm",
+      "start": 354733,
+      "end": 814627
+    },
+    {
+      "titel": "Brandforscher",
+      "start": 814627,
+      "end": 1298947
+    },
+    {
+      "titel": "Geisterstadt",
+      "start": 1298947,
+      "end": 2126933
+    },
+    {
+      "titel": "Mono See",
+      "start": 2126933,
+      "end": 2574013
+    },
+    {
+      "titel": "Minenarbeiter",
+      "start": 2574013,
+      "end": 3000960
+    },
+    {
+      "titel": "Kellergeister",
+      "start": 3000960,
+      "end": 3411333
+    },
+    {
+      "titel": "Schatzjäger",
+      "start": 3411333,
+      "end": 3748413
+    },
+    {
+      "titel": "Goldregen",
+      "start": 3748413,
+      "end": 4142120
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Rinker",
+      "sprecher": "Manfred Lehmann"
+    },
+    {
+      "rolle": "Marvin",
+      "sprecher": "Sebastian Führ"
+    },
+    {
+      "rolle": "Eva",
+      "sprecher": "Christine Schaller"
+    },
+    {
+      "rolle": "Mr. Andrews",
+      "sprecher": "Ole Jacobsen"
+    },
+    {
+      "rolle": "Santiago",
+      "sprecher": "Douglas Welbat"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/078/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/078/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music114/v4/59/f7/85/59f78529-63db-5702-2fab-68da5a071d9d/886447878552.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_078.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/schrottplatz-in-gefahr-1",
+    "appleMusic": "https://music.apple.com/de/album/1524265516",
+    "spotify": "https://open.spotify.com/intl-de/album/15aFL9eaT1bjrURanvEKEn",
+    "bookbeat": "https://www.bookbeat.com/de/book/534815",
+    "amazonMusic": "https://music.amazon.de/albums/B08D9LV999",
+    "amazon": "https://www.amazon.de/gp/product/3803260612",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_WDn1liHCfSR",
+    "deezer": "https://www.deezer.com/de/album/168344542"
+  },
+  "ids": {
+    "dreimetadaten": 386,
+    "appleMusic": "1524265516",
+    "spotify": "15aFL9eaT1bjrURanvEKEn",
+    "bookbeat": "534815",
+    "amazonMusic": "B08D9LV999",
+    "amazon": "3803260612",
+    "youTubeMusic": "MPREb_WDn1liHCfSR",
+    "deezer": "168344542"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Jubiläum: 20 Jahre!",
+          "start": 0,
+          "end": 354733
+        },
+        {
+          "titel": "Feueralarm",
+          "start": 354733,
+          "end": 814627
+        },
+        {
+          "titel": "Brandforscher",
+          "start": 814627,
+          "end": 1298947
+        },
+        {
+          "titel": "Geisterstadt",
+          "start": 1298947,
+          "end": 2126933
+        },
+        {
+          "titel": "Mono See",
+          "start": 2126933,
+          "end": 2574013
+        },
+        {
+          "titel": "Minenarbeiter",
+          "start": 2574013,
+          "end": 3000960
+        },
+        {
+          "titel": "Kellergeister",
+          "start": 3000960,
+          "end": 3411333
+        },
+        {
+          "titel": "Schatzjäger",
+          "start": 3411333,
+          "end": 3748413
+        },
+        {
+          "titel": "Goldregen",
+          "start": 3748413,
+          "end": 4142120
+        }
+      ],
+      "musicBrainzID": "Qw23.lhxzVrwNsEo36scrvzjtNg-"
+    }
+  ]
+}

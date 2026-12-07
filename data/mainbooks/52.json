@@ -1,0 +1,39 @@
+{
+  "nummer": 52,
+  "titel": "Der riskante Ritt",
+  "cover_archiv": {
+    "52a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb05-de-fk-ar.jpg"
+    },
+    "52b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb05-de-dt-1.jpg"
+    },
+    "52c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb05-de-dt-2.jpg"
+    },
+    "52d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb05-de-om-4.jpg"
+    },
+    "52e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-28+40+cb05.jpg"
+    },
+    "52f.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb05-us-ak.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/cb05-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_riskante_Ritt"
+  },
+  "autor": "Marc Brandel",
+  "originaltitel": "An Ear for Danger",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1990",
+  "erscheinungsjahr": 1989
+}

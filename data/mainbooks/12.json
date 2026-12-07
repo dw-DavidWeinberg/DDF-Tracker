@@ -1,0 +1,59 @@
+{
+  "nummer": 12,
+  "titel": "Der rasende Löwe",
+  "cover_archiv": {
+    "12a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/16-de-fk-ar.jpg"
+    },
+    "12b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/16-de-fk-ar-3.jpg"
+    },
+    "12c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/16-de-om.jpg"
+    },
+    "12d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/16-de-om-4.jpg"
+    },
+    "12e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/16-de-tc-ar.jpg"
+    },
+    "12f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-16+15+19.jpg"
+    },
+    "12g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-db-20+16.jpg"
+    },
+    "12h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/16-de-eu.jpg"
+    },
+    "12i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-12+20+16.jpg"
+    },
+    "12j.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/16-us-rh.jpg"
+    },
+    "12k.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/16-us-cp.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/016-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_rasende_L%C3%B6we"
+  },
+  "autor": "Nick West",
+  "originaltitel": "The Mystery of the Nervous Lion",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1974",
+  "veröffentlichungsdatum": "1971-08-12"
+}

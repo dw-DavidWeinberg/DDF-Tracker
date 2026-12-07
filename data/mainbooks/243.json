@@ -1,0 +1,16 @@
+{
+  "nummer": 243,
+  "titel": "Rätsel des Mondes",
+  "cover_archiv": {
+    "243a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de244-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de244-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/R%C3%A4tsel_des_Mondes"
+  },
+  "autor": "Hendrik Buchna",
+  "veröffentlichungsdatum": "2026-02-16"
+}

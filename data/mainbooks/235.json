@@ -1,0 +1,16 @@
+{
+  "nummer": 235,
+  "titel": "Der lebende Tresor",
+  "cover_archiv": {
+    "235a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de234-de-fk-aru.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de234-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_lebende_Tresor"
+  },
+  "autor": "André Minninger",
+  "veröffentlichungsdatum": "2024-09-23"
+}

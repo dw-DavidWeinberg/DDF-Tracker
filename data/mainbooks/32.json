@@ -1,0 +1,51 @@
+{
+  "nummer": 32,
+  "titel": "Die bedrohte Ranch",
+  "cover_archiv": {
+    "32a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/32-de-fk-ar.jpg"
+    },
+    "32b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/32-de-ul.jpg"
+    },
+    "32c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/32-de-om.jpg"
+    },
+    "32d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/32-de-om-4.jpg"
+    },
+    "32e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-24+21+32.jpg"
+    },
+    "32f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ul-32+14+07.jpg"
+    },
+    "32g.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/32-us-rh.jpg"
+    },
+    "32h.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/32-us-sc.jpg"
+    },
+    "32i.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/32-us-be.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/032-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_bedrohte_Ranch"
+  },
+  "autor": "M. V. Carey",
+  "originaltitel": "The Mystery of the Blazing Cliffs",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1983",
+  "veröffentlichungsdatum": "1981-08-12"
+}

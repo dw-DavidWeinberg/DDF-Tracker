@@ -1,0 +1,20 @@
+{
+  "nummer": 159,
+  "titel": "Der schreiende Nebel",
+  "cover_archiv": {
+    "159a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de162-de-fk-sc.jpg"
+    },
+    "159b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de162-de-dt-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de162-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_schreiende_Nebel"
+  },
+  "autor": "Hendrik Buchna",
+  "veröffentlichungsdatum": "2011-08"
+}

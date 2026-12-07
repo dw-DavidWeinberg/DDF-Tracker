@@ -1,0 +1,16 @@
+{
+  "nummer": 172,
+  "titel": "Der Eisenmann",
+  "cover_archiv": {
+    "172a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de172-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de172-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Eisenmann"
+  },
+  "autor": "Ben Nevis",
+  "veröffentlichungsdatum": "2013-08-02"
+}

@@ -1,0 +1,16 @@
+{
+  "nummer": 182,
+  "titel": "Der letzte Song",
+  "cover_archiv": {
+    "182a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de183-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de183-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_letzte_Song"
+  },
+  "autor": "Ben Nevis",
+  "veröffentlichungsdatum": "2015-07-07"
+}

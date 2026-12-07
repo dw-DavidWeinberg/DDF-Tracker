@@ -1,0 +1,20 @@
+{
+  "nummer": 197,
+  "titel": "Im Auge des Sturms",
+  "cover_archiv": {
+    "197a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de197-de-fk-sc.jpg"
+    },
+    "197b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de197-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de197-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Auge_des_Sturms"
+  },
+  "autor": "Kari Erlhoff",
+  "veröffentlichungsdatum": "2018-03-08"
+}

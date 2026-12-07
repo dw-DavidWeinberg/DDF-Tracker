@@ -1,0 +1,24 @@
+{
+  "nummer": 158,
+  "titel": "Der Feuergeist",
+  "cover_archiv": {
+    "158a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de158-de-fk-sc.jpg"
+    },
+    "158b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de090+de158.jpg"
+    },
+    "158c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-ca-de158+de086.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de158-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Feuergeist"
+  },
+  "autor": "Marco Sonnleitner",
+  "erscheinungsjahr": 2011
+}

@@ -1,0 +1,24 @@
+{
+  "nummer": 166,
+  "titel": "Das blaue Biest",
+  "cover_archiv": {
+    "166a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de167-de-fk-sc.jpg"
+    },
+    "166b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de094+de167.jpg"
+    },
+    "166c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de167-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de167-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_blaue_Biest"
+  },
+  "autor": "Hendrik Buchna",
+  "veröffentlichungsdatum": "2012-08-07"
+}

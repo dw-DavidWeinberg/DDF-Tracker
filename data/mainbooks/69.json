@@ -1,0 +1,28 @@
+{
+  "nummer": 69,
+  "titel": "Schüsse aus dem Dunkel",
+  "cover_archiv": {
+    "69a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de070-de-fk-ar.jpg"
+    },
+    "69b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de070-de-om.jpg"
+    },
+    "69c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de070-de-om-2.jpg"
+    },
+    "69d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de070-de-om-4.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de070-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Sch%C3%BCsse_aus_dem_Dunkel"
+  },
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "erscheinungsjahr": 1996
+}

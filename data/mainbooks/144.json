@@ -1,0 +1,20 @@
+{
+  "nummer": 144,
+  "titel": "Grusel auf Campbell Castle",
+  "cover_archiv": {
+    "144a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de147-de-fk-sc.jpg"
+    },
+    "144b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de147-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de147-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Grusel_auf_Campbell_Castle"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2009-02"
+}

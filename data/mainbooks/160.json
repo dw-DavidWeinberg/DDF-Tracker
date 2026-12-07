@@ -1,0 +1,20 @@
+{
+  "nummer": 160,
+  "titel": "Geheimnisvolle Botschaften",
+  "cover_archiv": {
+    "160a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de160-de-fk-sc.jpg"
+    },
+    "160b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de160-de-dt-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de160-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geheimnisvolle_Botschaften"
+  },
+  "autor": "Christoph Dittert",
+  "veröffentlichungsdatum": "2011-08"
+}

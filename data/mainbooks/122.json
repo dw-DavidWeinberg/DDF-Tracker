@@ -1,0 +1,40 @@
+{
+  "nummer": 122,
+  "titel": "Fußballfieber",
+  "cover_archiv": {
+    "122a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de123-de-fk-sc.jpg"
+    },
+    "122b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de123-de-fk-sc-3.jpg"
+    },
+    "122c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de123-de-en-fk-sc.jpg"
+    },
+    "122d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de123-de-dt-1.jpg"
+    },
+    "122e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de063+de081+de123.jpg"
+    },
+    "122f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de123+de141+de081.jpg"
+    },
+    "122g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ca-de063+de123+de153.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de123-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fballfieber"
+  },
+  "autor": "Marco Sonnleitner",
+  "erscheinungsjahr": 2005
+}

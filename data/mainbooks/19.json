@@ -1,0 +1,55 @@
+{
+  "nummer": 19,
+  "titel": "Der Zauberspiegel",
+  "cover_archiv": {
+    "19a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/21-de-fk-ar-1.jpg"
+    },
+    "19b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/21-de-fk-ar-2.jpg"
+    },
+    "19c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/21-de-ul.jpg"
+    },
+    "19d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/21-de-om.jpg"
+    },
+    "19e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-24+21+32.jpg"
+    },
+    "19f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-01+21.jpg"
+    },
+    "19g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-om-21+de062.jpg"
+    },
+    "19h.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/21-us-rh.jpg"
+    },
+    "19i.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/21-us-cp.jpg"
+    },
+    "19j.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/21-us-be.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/021-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Zauberspiegel"
+  },
+  "autor": "M. V. Carey",
+  "originaltitel": "The Secret of the Haunted Mirror",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1977",
+  "veröffentlichungsdatum": "1974-08-12"
+}

@@ -1,0 +1,16 @@
+{
+  "nummer": 228,
+  "titel": "Der Tag der Toten",
+  "cover_archiv": {
+    "228a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de229-de-fk-aru.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de229-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Tag_der_Toten"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2023-07-20"
+}

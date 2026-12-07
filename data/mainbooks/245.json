@@ -1,0 +1,16 @@
+{
+  "nummer": 245,
+  "titel": "Spuk in Hollywood",
+  "cover_archiv": {
+    "245a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de246-de-fk-aru.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de246-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spuk_in_Hollywood"
+  },
+  "autor": "Fritz Schaefer",
+  "veröffentlichungsdatum": "2026-07-20"
+}

@@ -1,0 +1,20 @@
+{
+  "nummer": 96,
+  "titel": "Rufmord",
+  "cover_archiv": {
+    "96a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de099-de-fk-sc.jpg"
+    },
+    "96b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de099-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de099-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Rufmord"
+  },
+  "autor": "André Minninger",
+  "veröffentlichungsdatum": "2001-02"
+}

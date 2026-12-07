@@ -1,0 +1,20 @@
+{
+  "nummer": 208,
+  "titel": "Die schweigende Grotte",
+  "cover_archiv": {
+    "208a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de210-de-fk-sc.jpg"
+    },
+    "208b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de210-de-fk-sc-2.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de210-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_schweigende_Grotte"
+  },
+  "autor": "Christoph Dittert",
+  "veröffentlichungsdatum": "2020-03-12"
+}

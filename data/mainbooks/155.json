@@ -1,0 +1,24 @@
+{
+  "nummer": 155,
+  "titel": "Im Netz des Drachen",
+  "cover_archiv": {
+    "155a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de156-de-fk-sc.jpg"
+    },
+    "155b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de156-de-ca-1.jpg"
+    },
+    "155c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de113+de156.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de156-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Netz_des_Drachen"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2010-08-07"
+}

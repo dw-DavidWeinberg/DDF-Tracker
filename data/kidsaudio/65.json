@@ -1,0 +1,199 @@
+{
+  "nummer": 65,
+  "titel": "Mission Goldhund",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Ein junger Hund taucht bei den drei ??? Kids auf und weicht ihnen nicht mehr von der Seite. Was will er von ihnen? Sein Halsband ist aus echtem Gold und schon bald geraten Justus, Peter und Bob in eine gefährliche Verfolgungsjagd …",
+  "beschreibung": "Ein junger Hund taucht bei den drei ??? Kids auf und weicht ihnen nicht mehr von der Seite. Was will er von ihnen? Sein Halsband ist aus echtem Gold und schon bald geraten Justus, Peter und Bob in eine gefährliche Verfolgungsjagd …",
+  "veröffentlichungsdatum": "2018-07-27",
+  "gesamtdauer": 4344493,
+  "kapitel": [
+    {
+      "titel": "Endlich Ferien!",
+      "start": 0,
+      "end": 464413
+    },
+    {
+      "titel": "Auf der Flucht",
+      "start": 464413,
+      "end": 973453
+    },
+    {
+      "titel": "Beim Tierarzt",
+      "start": 973453,
+      "end": 1496333
+    },
+    {
+      "titel": "Eiszeit",
+      "start": 1496333,
+      "end": 1949360
+    },
+    {
+      "titel": "Bootsfahrt",
+      "start": 1949360,
+      "end": 2459387
+    },
+    {
+      "titel": "Miss Medusa",
+      "start": 2459387,
+      "end": 3057280
+    },
+    {
+      "titel": "Hollywood",
+      "start": 3057280,
+      "end": 3468333
+    },
+    {
+      "titel": "Applaus, Applaus!",
+      "start": 3468333,
+      "end": 3867280
+    },
+    {
+      "titel": "Spezialeinheit",
+      "start": 3867280,
+      "end": 4344493
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Radiomoderator",
+      "sprecher": "Christian Blecken"
+    },
+    {
+      "rolle": "Jim",
+      "sprecher": "Thomas Arnold"
+    },
+    {
+      "rolle": "John",
+      "sprecher": "Sven Brieger"
+    },
+    {
+      "rolle": "Sergeant Bofinger",
+      "sprecher": "Michael Lott"
+    },
+    {
+      "rolle": "Doktor Marx",
+      "sprecher": "Karim Khawatmi"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Giovanni",
+      "sprecher": "Roland Geiger"
+    },
+    {
+      "rolle": "Emily Carter",
+      "sprecher": "Lara Trautmann"
+    },
+    {
+      "rolle": "Miss Medusa",
+      "sprecher": "Jana Kozewa"
+    },
+    {
+      "rolle": "Pressefrau",
+      "sprecher": "Tina Haseney"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/065/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/065/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music124/v4/16/d1/5e/16d15ef8-b3d2-cd09-d13a-9a918a7cf16d/contsched.qlgkvagp.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/7512563_cover.jpeg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/mission-goldhund",
+    "appleMusic": "https://music.apple.com/de/album/1373160803",
+    "spotify": "https://open.spotify.com/intl-de/album/4ErYqkUdfkAmsgltEPJKH7",
+    "bookbeat": "https://www.bookbeat.com/de/book/534836",
+    "amazonMusic": "https://music.amazon.de/albums/B07C7XBGTK",
+    "amazon": "https://www.amazon.de/gp/product/3803260477",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_a6U29oVTOMn",
+    "deezer": "https://www.deezer.com/de/album/66158152"
+  },
+  "ids": {
+    "dreimetadaten": 373,
+    "appleMusic": "1373160803",
+    "spotify": "4ErYqkUdfkAmsgltEPJKH7",
+    "bookbeat": "534836",
+    "amazonMusic": "B07C7XBGTK",
+    "amazon": "3803260477",
+    "youTubeMusic": "MPREb_a6U29oVTOMn",
+    "deezer": "66158152"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Endlich Ferien!",
+          "start": 0,
+          "end": 464413
+        },
+        {
+          "titel": "Auf der Flucht",
+          "start": 464413,
+          "end": 973453
+        },
+        {
+          "titel": "Beim Tierarzt",
+          "start": 973453,
+          "end": 1496333
+        },
+        {
+          "titel": "Eiszeit",
+          "start": 1496333,
+          "end": 1949360
+        },
+        {
+          "titel": "Bootsfahrt",
+          "start": 1949360,
+          "end": 2459387
+        },
+        {
+          "titel": "Miss Medusa",
+          "start": 2459387,
+          "end": 3057280
+        },
+        {
+          "titel": "Hollywood",
+          "start": 3057280,
+          "end": 3468333
+        },
+        {
+          "titel": "Applaus, Applaus!",
+          "start": 3468333,
+          "end": 3867280
+        },
+        {
+          "titel": "Spezialeinheit",
+          "start": 3867280,
+          "end": 4344493
+        }
+      ],
+      "musicBrainzID": "jEWJHFo_j3zeKIB1xlBv89GyRXM-"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "nummer": 125,
+  "titel": "Feuermond",
+  "cover_archiv": {
+    "125a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de125a-de-fk-sc.jpg"
+    },
+    "125b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de125b-de-fk-sc.jpg"
+    },
+    "125c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de125c-de-fk-sc.jpg"
+    },
+    "125d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de125a+de125b+de125c.jpg"
+    },
+    "125e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-dt-de125a+de125b+de125c-1.jpg"
+    },
+    "125f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ca-de125a+de125b+de125c.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de125-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Feuermond"
+  },
+  "autor": "André Marx",
+  "erscheinungsjahr": 2005
+}

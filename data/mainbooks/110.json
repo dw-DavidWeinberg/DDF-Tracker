@@ -1,0 +1,32 @@
+{
+  "nummer": 110,
+  "titel": "Das Auge des Drachen",
+  "cover_archiv": {
+    "110a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de113-de-fk-sc.jpg"
+    },
+    "110b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de113-de-fk-sc-2.jpg"
+    },
+    "110c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de113-de-fk-sc-3.jpg"
+    },
+    "110d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de113+de118-1.jpg"
+    },
+    "110e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de113+de156.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de113-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Auge_des_Drachen"
+  },
+  "autor": "André Marx",
+  "erscheinungsjahr": 2003
+}

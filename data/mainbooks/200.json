@@ -1,0 +1,24 @@
+{
+  "nummer": 200,
+  "titel": "Feuriges Auge",
+  "cover_archiv": {
+    "200a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de200a-de-fk-sc.jpg"
+    },
+    "200b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de200b-de-fk-sc.jpg"
+    },
+    "200c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de200c-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de200-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Feuriges_Auge"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "2018-09-13"
+}

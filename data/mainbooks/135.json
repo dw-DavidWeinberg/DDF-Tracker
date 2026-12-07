@@ -1,0 +1,24 @@
+{
+  "nummer": 135,
+  "titel": "Die geheime Treppe",
+  "cover_archiv": {
+    "135a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de138-de-fk-sc.jpg"
+    },
+    "135b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de138-de-fk-sc-3.jpg"
+    },
+    "135c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de138-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de138-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_geheime_Treppe"
+  },
+  "autor": "Marco Sonnleitner",
+  "erscheinungsjahr": 2007
+}

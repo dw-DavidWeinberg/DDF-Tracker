@@ -1,0 +1,24 @@
+{
+  "nummer": 131,
+  "titel": "Haus des Schreckens",
+  "cover_archiv": {
+    "131a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de131-de-fk-sc.jpg"
+    },
+    "131b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de131-de-fk-sc-3.jpg"
+    },
+    "131c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de131+de129-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de131-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Haus_des_Schreckens"
+  },
+  "autor": "Marco Sonnleitner",
+  "erscheinungsjahr": 2006
+}

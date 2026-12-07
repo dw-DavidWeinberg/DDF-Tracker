@@ -1,0 +1,16 @@
+{
+  "nummer": 171,
+  "titel": "Das Tuch der Toten",
+  "cover_archiv": {
+    "171a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de174-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de174-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Tuch_der_Toten"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2013-08"
+}

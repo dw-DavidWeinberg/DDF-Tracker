@@ -1,0 +1,83 @@
+{
+  "nummer": 11,
+  "titel": "Die Geisterinsel",
+  "cover_archiv": {
+    "11a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-de-fk-ar.jpg"
+    },
+    "11b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-de-fk-ar-2.jpg"
+    },
+    "11c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-de-fk-ar-3.jpg"
+    },
+    "11d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-de-fk-ar-3b.jpg"
+    },
+    "11e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-de-ul-1.jpg"
+    },
+    "11f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-de-ul-2.jpg"
+    },
+    "11g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-de-ca-1.jpg"
+    },
+    "11h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-de-db.jpg"
+    },
+    "11i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-04+10+06.jpg"
+    },
+    "11j.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-db-01+06.jpg"
+    },
+    "11k.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-bg-06+02.jpg"
+    },
+    "11l.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-us-rh.jpg"
+    },
+    "11m.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-us-ap.jpg"
+    },
+    "11n.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-us-cp.jpg"
+    },
+    "11o.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-us-sc.jpg"
+    },
+    "11p.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-us-bd.jpg"
+    },
+    "11q.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/06-us-ht-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/006-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Geisterinsel"
+  },
+  "autor": "Robert Arthur",
+  "originaltitel": "The Secret of Skeleton Island",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1973",
+  "veröffentlichungsdatum": "1966-01-01"
+}

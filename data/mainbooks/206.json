@@ -1,0 +1,20 @@
+{
+  "nummer": 206,
+  "titel": "Die falschen Detektive",
+  "cover_archiv": {
+    "206a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de207-de-fk-sc.jpg"
+    },
+    "206b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de207-de-fk-sc-2.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de207-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_falschen_Detektive"
+  },
+  "autor": "Ben Nevis",
+  "veröffentlichungsdatum": "2019-09-19"
+}

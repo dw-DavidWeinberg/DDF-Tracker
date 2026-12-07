@@ -1,0 +1,28 @@
+{
+  "nummer": 136,
+  "titel": "Das versunkene Dorf",
+  "cover_archiv": {
+    "136a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de136-de-fk-sc.jpg"
+    },
+    "136b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de136-de-fk-sc-3.jpg"
+    },
+    "136c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de136-de-en-fk-sc.jpg"
+    },
+    "136d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de135+de136-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de136-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_versunkene_Dorf"
+  },
+  "autor": "André Marx",
+  "erscheinungsjahr": 2007
+}

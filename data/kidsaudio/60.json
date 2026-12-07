@@ -1,0 +1,175 @@
+{
+  "nummer": 60,
+  "titel": "Gespensterjagd",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Im großen Kino von Rocky Beach spukt es! Doch nicht nur dort, überall in der Stadt tauchen plötzlich geisterhafte Gestalten auf. Und das alles an Halloween! Die drei ??? Kids gehen auf Gespensterjagd.",
+  "beschreibung": "Im großen Kino von Rocky Beach spukt es! Doch nicht nur dort, überall in der Stadt tauchen plötzlich geisterhafte Gestalten auf. Und das alles an Halloween! Die drei ??? Kids gehen auf Gespensterjagd.",
+  "veröffentlichungsdatum": "2017-09-29",
+  "gesamtdauer": 4225533,
+  "kapitel": [
+    {
+      "titel": "Klappergespenster",
+      "start": 0,
+      "end": 492707
+    },
+    {
+      "titel": "Friedhofsgeschichten",
+      "start": 492707,
+      "end": 1057320
+    },
+    {
+      "titel": "Auf der Titelseite",
+      "start": 1057320,
+      "end": 1622987
+    },
+    {
+      "titel": "Katzenbande",
+      "start": 1622987,
+      "end": 2184240
+    },
+    {
+      "titel": "Geister-Labyrinth",
+      "start": 2184240,
+      "end": 2729547
+    },
+    {
+      "titel": "Halloween",
+      "start": 2729547,
+      "end": 3399160
+    },
+    {
+      "titel": "Gruseltheater",
+      "start": 3399160,
+      "end": 4225533
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Snyder",
+      "sprecher": "Elmar Gutmann"
+    },
+    {
+      "rolle": "Mann",
+      "sprecher": "Holger Löwenberg"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Bert Franzke"
+    },
+    {
+      "rolle": "Maria Collodi",
+      "sprecher": "Irmelin Krause-Latarius"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Tommi Piper"
+    },
+    {
+      "rolle": "Giovanni",
+      "sprecher": "Robert Missler"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Tim Kreuer"
+    },
+    {
+      "rolle": "Giuseppe Collodi",
+      "sprecher": "Ernst Meincke"
+    },
+    {
+      "rolle": "Kinder",
+      "sprecher": "Lentje Ehlers, Lolle Ehlers"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/060/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/060/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music118/v4/ab/88/48/ab884878-5cb4-07f0-65f2-d7891f788b93/886445991932.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_060.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/gespensterjagd",
+    "appleMusic": "https://music.apple.com/de/album/1257755625",
+    "spotify": "https://open.spotify.com/intl-de/album/5XKW97txqaNv82dIUDWf6D",
+    "bookbeat": "https://www.bookbeat.com/de/book/534908",
+    "amazonMusic": "https://music.amazon.de/albums/B073V3P2YG",
+    "amazon": "https://www.amazon.de/gp/product/3803260426",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_0JJIIitrxLO",
+    "deezer": "https://www.deezer.com/de/album/47042442"
+  },
+  "ids": {
+    "dreimetadaten": 368,
+    "appleMusic": "1257755625",
+    "spotify": "5XKW97txqaNv82dIUDWf6D",
+    "bookbeat": "534908",
+    "amazonMusic": "B073V3P2YG",
+    "amazon": "3803260426",
+    "youTubeMusic": "MPREb_0JJIIitrxLO",
+    "deezer": "47042442"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Klappergespenster",
+          "start": 0,
+          "end": 492707
+        },
+        {
+          "titel": "Friedhofsgeschichten",
+          "start": 492707,
+          "end": 1057320
+        },
+        {
+          "titel": "Auf der Titelseite",
+          "start": 1057320,
+          "end": 1622987
+        },
+        {
+          "titel": "Katzenbande",
+          "start": 1622987,
+          "end": 2184240
+        },
+        {
+          "titel": "Geister-Labyrinth",
+          "start": 2184240,
+          "end": 2729547
+        },
+        {
+          "titel": "Halloween",
+          "start": 2729547,
+          "end": 3399160
+        },
+        {
+          "titel": "Gruseltheater",
+          "start": 3399160,
+          "end": 4225533
+        }
+      ],
+      "musicBrainzID": "HSXi23a5.DZmHRn0woLu.8XEVaA-"
+    }
+  ]
+}

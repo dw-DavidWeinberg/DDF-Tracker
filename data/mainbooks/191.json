@@ -1,0 +1,20 @@
+{
+  "nummer": 191,
+  "titel": "Im Bann des Drachen",
+  "cover_archiv": {
+    "191a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de192-de-fk-sc.jpg"
+    },
+    "191b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-ca-30+de192.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de192-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Bann_des_Drachen"
+  },
+  "autor": "Christoph Dittert",
+  "veröffentlichungsdatum": "2017-03-09"
+}

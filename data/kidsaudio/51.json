@@ -1,0 +1,171 @@
+{
+  "nummer": 51,
+  "titel": "Tatort Kletterpark",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Ein neuer Kletterpark wird eröffnet, und die drei ??? Kids dürfen zusammen mit Bobs Vater als erste auf das Gelände. Doch schon bald merken sie, dass jemand mit Absicht die Besucher in große Gefahr bringt. Wer steckt hinter dieser bösen Sabotage? Ein Fall mit viel Nervenkitzel …",
+  "beschreibung": "Ein neuer Kletterpark wird eröffnet, und die drei ??? Kids dürfen zusammen mit Bobs Vater als erste auf das Gelände. Doch schon bald merken sie, dass jemand mit Absicht die Besucher in große Gefahr bringt. Wer steckt hinter dieser bösen Sabotage? Ein Fall mit viel Nervenkitzel …",
+  "veröffentlichungsdatum": "2016-05-13",
+  "gesamtdauer": 4375547,
+  "kapitel": [
+    {
+      "titel": "Kirschernte",
+      "start": 0,
+      "end": 558693
+    },
+    {
+      "titel": "Tarzanflug",
+      "start": 558693,
+      "end": 1162227
+    },
+    {
+      "titel": "Sensationsreporter",
+      "start": 1162227,
+      "end": 1695067
+    },
+    {
+      "titel": "Holzfäller",
+      "start": 1695067,
+      "end": 2415147
+    },
+    {
+      "titel": "Höhenrettung",
+      "start": 2415147,
+      "end": 3148133
+    },
+    {
+      "titel": "Erpresser",
+      "start": 3148133,
+      "end": 3719320
+    },
+    {
+      "titel": "Schatzräuber",
+      "start": 3719320,
+      "end": 4375547
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Mr. Andrews",
+      "sprecher": "Ole Jacobsen"
+    },
+    {
+      "rolle": "Steve Landers",
+      "sprecher": "Jacob Weigert"
+    },
+    {
+      "rolle": "Ed Roney",
+      "sprecher": "Goetz Bielefeldt"
+    },
+    {
+      "rolle": "Paul Mandock",
+      "sprecher": "Christopher Karatsonyi"
+    },
+    {
+      "rolle": "Carter",
+      "sprecher": "Rolf Berg"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Klaus Dittmann"
+    },
+    {
+      "rolle": "Nick",
+      "sprecher": "Christian Senger"
+    },
+    {
+      "rolle": "Leila",
+      "sprecher": "Claudia Urbschat-Mingues"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/051/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/051/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music124/v4/e6/3d/ae/e63dae8d-89ed-b25c-e8ab-a0a4a4e9ee37/886445362602.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_051.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/tatort-kletterpark",
+    "appleMusic": "https://music.apple.com/de/album/1098177344",
+    "spotify": "https://open.spotify.com/intl-de/album/2Vu69KfWoS6eAzwnhqssWk",
+    "bookbeat": "https://www.bookbeat.com/de/book/534805",
+    "amazonMusic": "https://music.amazon.de/albums/B01DMXGTZ6",
+    "amazon": "https://www.amazon.de/gp/product/3803260337",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_zhXiPSrJmAb",
+    "deezer": "https://www.deezer.com/de/album/14530534"
+  },
+  "ids": {
+    "dreimetadaten": 359,
+    "appleMusic": "1098177344",
+    "spotify": "2Vu69KfWoS6eAzwnhqssWk",
+    "bookbeat": "534805",
+    "amazonMusic": "B01DMXGTZ6",
+    "amazon": "3803260337",
+    "youTubeMusic": "MPREb_zhXiPSrJmAb",
+    "deezer": "14530534"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Kirschernte",
+          "start": 0,
+          "end": 558693
+        },
+        {
+          "titel": "Tarzanflug",
+          "start": 558693,
+          "end": 1162227
+        },
+        {
+          "titel": "Sensationsreporter",
+          "start": 1162227,
+          "end": 1695067
+        },
+        {
+          "titel": "Holzfäller",
+          "start": 1695067,
+          "end": 2415147
+        },
+        {
+          "titel": "Höhenrettung",
+          "start": 2415147,
+          "end": 3148133
+        },
+        {
+          "titel": "Erpresser",
+          "start": 3148133,
+          "end": 3719320
+        },
+        {
+          "titel": "Schatzräuber",
+          "start": 3719320,
+          "end": 4375547
+        }
+      ],
+      "musicBrainzID": "xKEP_WUwNwFi6Hjqj8gNKHP8zC0-"
+    }
+  ]
+}

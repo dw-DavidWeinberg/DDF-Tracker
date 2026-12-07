@@ -1,0 +1,40 @@
+{
+  "nummer": 138,
+  "titel": "Die Fußball-Falle",
+  "cover_archiv": {
+    "138a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de141-de-fk-sc.jpg"
+    },
+    "138b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de141-de-fk-sc-3.jpg"
+    },
+    "138c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de141-de-en-fk-sc.jpg"
+    },
+    "138d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de141-de-ca-1.jpg"
+    },
+    "138e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de141-de-ca-2.jpg"
+    },
+    "138f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de123+de141+de081.jpg"
+    },
+    "138g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de063+de141+de153.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de141-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Fu%C3%9Fball-Falle"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2008-09"
+}

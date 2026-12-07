@@ -1,0 +1,24 @@
+{
+  "nummer": 137,
+  "titel": "Pfad der Angst",
+  "cover_archiv": {
+    "137a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de137-de-fk-sc.jpg"
+    },
+    "137b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de137-de-fk-sc-3.jpg"
+    },
+    "137c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de137-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de137-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Pfad_der_Angst"
+  },
+  "autor": "Astrid Vollenbruch",
+  "veröffentlichungsdatum": "2007-09"
+}

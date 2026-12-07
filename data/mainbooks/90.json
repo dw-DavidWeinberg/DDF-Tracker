@@ -1,0 +1,28 @@
+{
+  "nummer": 90,
+  "titel": "Todesflug",
+  "cover_archiv": {
+    "90a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de092-de-fk-sc.jpg"
+    },
+    "90b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de092-de-fk-sc-2.jpg"
+    },
+    "90c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de092-de-fk-eb-1.jpg"
+    },
+    "90d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de092+de109+de102.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de092-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Todesflug"
+  },
+  "autor": "Ben Nevis",
+  "erscheinungsjahr": 2000
+}

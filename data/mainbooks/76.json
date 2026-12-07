@@ -1,0 +1,32 @@
+{
+  "nummer": 76,
+  "titel": "Stimmen aus dem Nichts",
+  "cover_archiv": {
+    "76a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de076-de-fk-ar.jpg"
+    },
+    "76b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de076-de-dt-1.jpg"
+    },
+    "76c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de076-de-dt-2.jpg"
+    },
+    "76d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de062+de074+de076.jpg"
+    },
+    "76e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de076+de082+de114.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de076-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Stimmen_aus_dem_Nichts"
+  },
+  "autor": "André Minninger",
+  "veröffentlichungsdatum": "1997-08"
+}

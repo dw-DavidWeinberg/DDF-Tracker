@@ -1,0 +1,145 @@
+{
+  "nummer": 43,
+  "titel": "Duell der Ritter",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "\"Was war das?\", rief Peter erschrocken und sah sich unsicher um. Auf der obersten Treppenstufe stand ein Mann in einem schwarzen Umhang. Seine Augen waren mit einer Maske bedeckt und in der Hand trug er einen langen Säbel. \"Tod dem König!\", brüllte er. Auf Burg Drachenfels finden Ritterspiele statt, mit einer Menge spannender Wettkämpfe. Dem Sieger winkt viel Geld und die Tochter des Königs. Doch nicht alle kämpfen mit fairen Mitteln. Bald schon sind die drei ??? einem gefährlichen schwarzen Ritter auf der Spur …",
+  "beschreibung": "\"Was war das?\", rief Peter erschrocken und sah sich unsicher um. Auf der obersten Treppenstufe stand ein Mann in einem schwarzen Umhang. Seine Augen waren mit einer Maske bedeckt und in der Hand trug er einen langen Säbel. \"Tod dem König!\", brüllte er. Auf Burg Drachenfels finden Ritterspiele statt, mit einer Menge spannender Wettkämpfe. Dem Sieger winkt viel Geld und die Tochter des Königs. Doch nicht alle kämpfen mit fairen Mitteln. Bald schon sind die drei ??? einem gefährlichen schwarzen Ritter auf der Spur …",
+  "veröffentlichungsdatum": "2015-03-06",
+  "gesamtdauer": 4474507,
+  "kapitel": [
+    {
+      "titel": "Burg Drachenfels",
+      "start": 0,
+      "end": 585133
+    },
+    {
+      "titel": "Tod dem König!",
+      "start": 585133,
+      "end": 1387493
+    },
+    {
+      "titel": "Heldentat",
+      "start": 1387493,
+      "end": 2063133
+    },
+    {
+      "titel": "Ritterspiele",
+      "start": 2063133,
+      "end": 2878653
+    },
+    {
+      "titel": "Geheimgänge",
+      "start": 2878653,
+      "end": 3719613
+    },
+    {
+      "titel": "Duell der Ritter",
+      "start": 3719613,
+      "end": 4474507
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Drachenfels",
+      "sprecher": "Lutz Mackensy"
+    },
+    {
+      "rolle": "David Hooks",
+      "sprecher": "Daniel Montoya"
+    },
+    {
+      "rolle": "Leibgarde",
+      "sprecher": "Stefan Mitrenga"
+    },
+    {
+      "rolle": "Amalie",
+      "sprecher": "Julia Casper"
+    },
+    {
+      "rolle": "Adebar",
+      "sprecher": "Michael Krüger"
+    },
+    {
+      "rolle": "Schwarzer Ritter",
+      "sprecher": "Raúl Semmler"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/043/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/043/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music20/v4/4f/40/01/4f4001bd-629e-a991-6115-8432c82b1a20/886445753684.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_043.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/duell-der-ritter-2",
+    "appleMusic": "https://music.apple.com/de/album/1134540248",
+    "spotify": "https://open.spotify.com/intl-de/album/5J0AsPaix5KTMNjTFpj624",
+    "bookbeat": "https://www.bookbeat.com/de/book/534885",
+    "amazonMusic": "https://music.amazon.de/albums/B01IG5JPSS",
+    "amazon": "https://www.amazon.de/gp/product/B00P35TQ3Y",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_NtcD0oX7tKX",
+    "deezer": "https://www.deezer.com/de/album/14054248"
+  },
+  "ids": {
+    "dreimetadaten": 351,
+    "appleMusic": "1134540248",
+    "spotify": "5J0AsPaix5KTMNjTFpj624",
+    "bookbeat": "534885",
+    "amazonMusic": "B01IG5JPSS",
+    "amazon": "B00P35TQ3Y",
+    "youTubeMusic": "MPREb_NtcD0oX7tKX",
+    "deezer": "14054248"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Burg Drachenfels",
+          "start": 0,
+          "end": 585133
+        },
+        {
+          "titel": "Tod dem König!",
+          "start": 585133,
+          "end": 1387493
+        },
+        {
+          "titel": "Heldentat",
+          "start": 1387493,
+          "end": 2063133
+        },
+        {
+          "titel": "Ritterspiele",
+          "start": 2063133,
+          "end": 2878653
+        },
+        {
+          "titel": "Geheimgänge",
+          "start": 2878653,
+          "end": 3719613
+        },
+        {
+          "titel": "Duell der Ritter",
+          "start": 3719613,
+          "end": 4474507
+        }
+      ],
+      "musicBrainzID": "CjLvrHQDCWvRLtupvTx2N093Gaw-"
+    }
+  ]
+}

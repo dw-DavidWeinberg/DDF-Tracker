@@ -1,0 +1,16 @@
+{
+  "nummer": 198,
+  "titel": "Die Legende der Gaukler",
+  "cover_archiv": {
+    "198a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de198-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de198-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Legende_der_Gaukler"
+  },
+  "autor": "Christoph Dittert",
+  "veröffentlichungsdatum": "2018-03-08"
+}

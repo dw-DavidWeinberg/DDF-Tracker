@@ -1,0 +1,20 @@
+{
+  "nummer": 203,
+  "titel": "Der dunkle Wächter",
+  "cover_archiv": {
+    "203a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de204-de-fk-sc.jpg"
+    },
+    "203b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de204-de-fk-sc-2.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de204-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_dunkle_W%C3%A4chter"
+  },
+  "autor": "Ben Nevis",
+  "veröffentlichungsdatum": "2019-03-14"
+}

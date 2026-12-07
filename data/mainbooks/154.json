@@ -1,0 +1,28 @@
+{
+  "nummer": 154,
+  "titel": "Der Meister des Todes",
+  "cover_archiv": {
+    "154a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de155-de-fk-sc.jpg"
+    },
+    "154b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de155-de-en-po-sc-1.jpg"
+    },
+    "154c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de155-de-en-po-sc-2.jpg"
+    },
+    "154d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de155-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de155-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Meister_des_Todes"
+  },
+  "autor": "Kari Erlhoff",
+  "veröffentlichungsdatum": "2010-08-07"
+}

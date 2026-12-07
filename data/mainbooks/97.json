@@ -1,0 +1,36 @@
+{
+  "nummer": 97,
+  "titel": "Tal des Schreckens",
+  "cover_archiv": {
+    "97a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de098-de-fk-sc.jpg"
+    },
+    "97b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de098-de-fk-sc-2.jpg"
+    },
+    "97c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de098-de-fk-sc-3.jpg"
+    },
+    "97d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de098-de-en-fk-sc.jpg"
+    },
+    "97e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de101+de098-1.jpg"
+    },
+    "97f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de080+de122+de098.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de098-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tal_des_Schreckens"
+  },
+  "autor": "Ben Nevis",
+  "veröffentlichungsdatum": "2001-02"
+}

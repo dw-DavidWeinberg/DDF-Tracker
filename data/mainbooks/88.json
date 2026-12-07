@@ -1,0 +1,32 @@
+{
+  "nummer": 88,
+  "titel": "Vampir im Internet",
+  "cover_archiv": {
+    "88a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de088-de-fk-ar.jpg"
+    },
+    "88b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de088-de-fk-ar-2.jpg"
+    },
+    "88c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de088-de-fk-ar-3.jpg"
+    },
+    "88d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de088-de-om-4.jpg"
+    },
+    "88e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de088+de140.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de088-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Vampir_im_Internet"
+  },
+  "autor": "André Minninger",
+  "erscheinungsjahr": 1999
+}

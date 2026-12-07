@@ -1,0 +1,20 @@
+{
+  "nummer": 162,
+  "titel": "Fußball-Teufel",
+  "cover_archiv": {
+    "162a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de164-de-fk-sc.jpg"
+    },
+    "162b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de164-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de164-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fball-Teufel"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2012-02"
+}

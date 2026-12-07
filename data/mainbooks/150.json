@@ -1,0 +1,28 @@
+{
+  "nummer": 150,
+  "titel": "Geisterbucht",
+  "cover_archiv": {
+    "150a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de150a-de-fk-sc.jpg"
+    },
+    "150b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de150b-de-fk-sc.jpg"
+    },
+    "150c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de150c-de-fk-sc.jpg"
+    },
+    "150d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-dt-de150a+de150b+de150c-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de150-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geisterbucht"
+  },
+  "autor": "Astrid Vollenbruch",
+  "veröffentlichungsdatum": "2010-04-01"
+}

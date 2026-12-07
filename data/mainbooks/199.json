@@ -1,0 +1,20 @@
+{
+  "nummer": 199,
+  "titel": "Höhenangst",
+  "cover_archiv": {
+    "199a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de201-de-fk-sc.jpg"
+    },
+    "199b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de201-de-fk-sc-2.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de201-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/H%C3%B6henangst"
+  },
+  "autor": "André Minninger",
+  "veröffentlichungsdatum": "2018-09-13"
+}

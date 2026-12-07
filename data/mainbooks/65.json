@@ -1,0 +1,32 @@
+{
+  "nummer": 65,
+  "titel": "Die Schattenmänner",
+  "cover_archiv": {
+    "65a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de066-de-fk-ar.jpg"
+    },
+    "65b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de066-de-om.jpg"
+    },
+    "65c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de066-de-om-3.jpg"
+    },
+    "65d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de066-de-om-4.jpg"
+    },
+    "65e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de066+de091+de101.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de066-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Schattenm%C3%A4nner"
+  },
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "erscheinungsjahr": 1995
+}

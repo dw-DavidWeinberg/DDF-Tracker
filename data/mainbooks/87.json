@@ -1,0 +1,32 @@
+{
+  "nummer": 87,
+  "titel": "Tödliche Spur",
+  "cover_archiv": {
+    "87a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de089-de-fk-ar.jpg"
+    },
+    "87b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de089-de-fk-eb-1.jpg"
+    },
+    "87c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de089-de-dt-1.jpg"
+    },
+    "87d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de089-de-dt-2.jpg"
+    },
+    "87e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de059+de089+de086.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de089-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/T%C3%B6dliche_Spur"
+  },
+  "autor": "André Marx",
+  "erscheinungsjahr": 1999
+}

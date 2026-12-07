@@ -1,0 +1,39 @@
+{
+  "nummer": 45,
+  "titel": "Der schrullige Millionär",
+  "cover_archiv": {
+    "45a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/43-de-fk-ar.jpg"
+    },
+    "45b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/43-de-om.jpg"
+    },
+    "45c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/43-de-om-4.jpg"
+    },
+    "45d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-43+08+34.jpg"
+    },
+    "45e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-om-43+34.jpg"
+    },
+    "45f.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/43-us-cp.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/043-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_schrullige_Million%C3%A4r"
+  },
+  "autor": "M. V. Carey",
+  "originaltitel": "The Mystery of the Cranky Collector",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1989",
+  "veröffentlichungsdatum": "1987-09-12"
+}

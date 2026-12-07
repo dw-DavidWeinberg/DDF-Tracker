@@ -1,0 +1,187 @@
+{
+  "nummer": 35,
+  "titel": "Im Wilden Westen",
+  "autor": "Ulf Blanck",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "\"Das da vorne sind doch nie im Leben echte Indianer!\" Bob griff zur Wasserpistole. Justus schob seinen Hut tief ins Gesicht. \"Das werden wir erst wissen, wenn uns der erste Pfeil trifft.\" Für Filmaufnahmen verwandelt sich Rocky Beach in eine Westernstadt. Auch Justus, Peter und Bob sehen plötzlich wie richtige Cowboys aus. Doch leider gibt es im Wilden Westen auch eine Menge Bösewichte.",
+  "beschreibung": "\"Das da vorne sind doch nie im Leben echte Indianer!\" Bob griff zur Wasserpistole. Justus schob seinen Hut tief ins Gesicht. \"Das werden wir erst wissen, wenn uns der erste Pfeil trifft.\" Für Filmaufnahmen verwandelt sich Rocky Beach in eine Westernstadt. Auch Justus, Peter und Bob sehen plötzlich wie richtige Cowboys aus. Doch leider gibt es im Wilden Westen auch eine Menge Bösewichte.",
+  "veröffentlichungsdatum": "2013-10-04",
+  "gesamtdauer": 4602627,
+  "kapitel": [
+    {
+      "titel": "Cowboy-Frühstück",
+      "start": 0,
+      "end": 493733
+    },
+    {
+      "titel": "Stromausfall",
+      "start": 493733,
+      "end": 908080
+    },
+    {
+      "titel": "Erzfeinde",
+      "start": 908080,
+      "end": 1396427
+    },
+    {
+      "titel": "Sabotage",
+      "start": 1396427,
+      "end": 1874400
+    },
+    {
+      "titel": "Topanga Beach",
+      "start": 1874400,
+      "end": 2593947
+    },
+    {
+      "titel": "Indianer",
+      "start": 2593947,
+      "end": 3035000
+    },
+    {
+      "titel": "Red Rock",
+      "start": 3035000,
+      "end": 3580707
+    },
+    {
+      "titel": "Duell",
+      "start": 3580707,
+      "end": 4165773
+    },
+    {
+      "titel": "Falscher Film",
+      "start": 4165773,
+      "end": 4602627
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Plimsfield",
+      "sprecher": "Raimund Krone"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Tommi Piper"
+    },
+    {
+      "rolle": "Skinny Norris",
+      "sprecher": "Tim Kreuer"
+    },
+    {
+      "rolle": "Camilla Fox",
+      "sprecher": "Sabine König"
+    },
+    {
+      "rolle": "Bud Norris",
+      "sprecher": "Tobias Brecklinghaus"
+    },
+    {
+      "rolle": "Gordon Flanders",
+      "sprecher": "Detlef Tams"
+    },
+    {
+      "rolle": "Kommissar Reynolds",
+      "sprecher": "Klaus Dittmann"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/035/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/035/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music20/v4/42/11/e8/4211e8dd-38c5-515e-f1f9-ca86dd466814/886445753363.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_035.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/im-wilden-westen-1",
+    "appleMusic": "https://music.apple.com/de/album/1112972954",
+    "spotify": "https://open.spotify.com/intl-de/album/1bK1QqLOaESZgs2pXYY4J6",
+    "bookbeat": "https://www.bookbeat.com/de/book/534876",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIM5WP2",
+    "amazon": "https://www.amazon.de/gp/product/B00D4FA6PW",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_p1fsnhKSCjf",
+    "deezer": "https://www.deezer.com/de/album/13638390"
+  },
+  "ids": {
+    "dreimetadaten": 343,
+    "appleMusic": "1112972954",
+    "spotify": "1bK1QqLOaESZgs2pXYY4J6",
+    "bookbeat": "534876",
+    "amazonMusic": "B01FIM5WP2",
+    "amazon": "B00D4FA6PW",
+    "youTubeMusic": "MPREb_p1fsnhKSCjf",
+    "deezer": "13638390"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Cowboy-Frühstück",
+          "start": 0,
+          "end": 493733
+        },
+        {
+          "titel": "Stromausfall",
+          "start": 493733,
+          "end": 908080
+        },
+        {
+          "titel": "Erzfeinde",
+          "start": 908080,
+          "end": 1396427
+        },
+        {
+          "titel": "Sabotage",
+          "start": 1396427,
+          "end": 1874400
+        },
+        {
+          "titel": "Topanga Beach",
+          "start": 1874400,
+          "end": 2593947
+        },
+        {
+          "titel": "Indianer",
+          "start": 2593947,
+          "end": 3035000
+        },
+        {
+          "titel": "Red Rock",
+          "start": 3035000,
+          "end": 3580707
+        },
+        {
+          "titel": "Duell",
+          "start": 3580707,
+          "end": 4165773
+        },
+        {
+          "titel": "Falscher Film",
+          "start": 4165773,
+          "end": 4602627
+        }
+      ],
+      "musicBrainzID": "cPVtbGXPJFJR_fmmhCR0N7yRoIc-"
+    }
+  ]
+}

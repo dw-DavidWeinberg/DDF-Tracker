@@ -1,0 +1,93 @@
+{
+  "erscheinungsjahr": 2025,
+  "besetzung": [
+    {
+      "name": "Julius Weckauf",
+      "rolle": "Justus Jonas"
+    },
+    {
+      "name": "Nevio Wendt",
+      "rolle": "Peter Shaw"
+    },
+    {
+      "name": "Levi Brandl",
+      "rolle": "Bob Andrews"
+    },
+    {
+      "name": "Ulrich Tukur",
+      "rolle": "Mr. Prentice"
+    },
+    {
+      "name": "Jördis Triebel",
+      "rolle": "Aunt Mathilda"
+    },
+    {
+      "name": "Florian Lukas",
+      "rolle": "Uncle Titus"
+    },
+    {
+      "name": "Sunnyi Melles",
+      "rolle": "Evelyn Boogle"
+    },
+    {
+      "name": "Johannes Nussbaum",
+      "rolle": "Sonny Elmquist"
+    },
+    {
+      "name": "Philipp Christopher",
+      "rolle": "Detective Cotta"
+    },
+    {
+      "name": "Jana Sophia Blessing",
+      "rolle": "Stellara Stargirl"
+    },
+    {
+      "name": "Filip Schnack",
+      "rolle": "Skinny Norris"
+    },
+    {
+      "name": "Florentine Behrend",
+      "rolle": "Barbara Jefferson"
+    },
+    {
+      "name": "Luis Dyangani",
+      "rolle": "Cook Diner"
+    },
+    {
+      "name": "Sira-Anna Faal",
+      "rolle": "Gwen Chalmers"
+    },
+    {
+      "name": "Christoph Bach",
+      "rolle": "John Murphy"
+    },
+    {
+      "name": "Bernd Hölscher",
+      "rolle": "Charles Niedland"
+    },
+    {
+      "name": "Tamara Lopez",
+      "rolle": "Alexandra Hassell"
+    }
+  ],
+  "nummer": 2,
+  "titel": "und der Karpatenhund",
+  "ids": {
+    "tmdb": 1219537
+  },
+  "links": {
+    "cover": "https://image.tmdb.org/t/p/w500/6JhviXn2eE0Km4zG00EtT7fNvX3.jpg",
+    "tmdb": "https://www.themoviedb.org/movie/1219537"
+  },
+  "originaltitel": "Die drei ??? und der Karpatenhund",
+  "beschreibung": "Nachdem sie ihren letzten Fall in einem rumänischen Schloss erfolgreich gelöst haben, sind Justus Jonas, Peter Shaw und Bob Andrews als Detektiv-Trio in Rocky Beach, Kalifornien, zu einigem Ruhm gelangt. Das Telefon in ihrer geheimen Zentrale auf dem Schrottplatz von Justus' Onkel Titus und Tante Mathilda steht nicht mehr still. Dennoch lässt ein interessanter, neuer Fall erstmal auf sich warten. Denn die Jungs wollen keine verlorenen Plüschtiere und entlaufene Kater wiederfinden, sondern ihrer Leidenschaft für Mysterien und scheinbar unerklärliche Geheimnisse nachgehen. Endlich gibt es einen aufregenden Fall! In der Wohnung von Mr. Prentice geschehen rätselhafte Dinge. Laute Geräusche ertönen, Dinge vibrieren und Gegenstände bewegen sich. Und dann wird auch noch eine wertvolle Kristallskulptur gestohlen: der Karpatenhund.",
+  "genres": [
+    "Abenteuer",
+    "Familie",
+    "Krimi"
+  ],
+  "regie": "Tim Dünschede",
+  "drehbuch": "Anıl Kizilbuga, Tim Dünschede",
+  "veröffentlichungsdatum": "2025-01-23",
+  "gesamtdauer": 6480000
+}

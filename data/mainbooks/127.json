@@ -1,0 +1,36 @@
+{
+  "nummer": 127,
+  "titel": "Schwarze Madonna",
+  "cover_archiv": {
+    "127a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de127-de-fk-sc.jpg"
+    },
+    "127b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de127-de-fk-sc-3.jpg"
+    },
+    "127c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de127-de-en-po-sc-1.jpg"
+    },
+    "127d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de127-de-en-po-sc-2.jpg"
+    },
+    "127e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de127-de-en-po-sc-3.jpg"
+    },
+    "127f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de146+de127-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de127-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schwarze_Madonna"
+  },
+  "autor": "Astrid Vollenbruch",
+  "erscheinungsjahr": 2006
+}

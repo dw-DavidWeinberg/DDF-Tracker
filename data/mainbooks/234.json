@@ -1,0 +1,16 @@
+{
+  "nummer": 234,
+  "titel": "Im Bann des Barrakudas",
+  "cover_archiv": {
+    "234a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de236-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de236-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Bann_des_Barrakudas"
+  },
+  "autor": "Hendrik Buchna",
+  "veröffentlichungsdatum": "2024-07-22"
+}

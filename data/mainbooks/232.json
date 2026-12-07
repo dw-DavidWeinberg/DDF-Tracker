@@ -1,0 +1,16 @@
+{
+  "nummer": 232,
+  "titel": "Die Nacht der Gewitter",
+  "cover_archiv": {
+    "232a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de233-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de233-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Nacht_der_Gewitter"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2024-02-19"
+}

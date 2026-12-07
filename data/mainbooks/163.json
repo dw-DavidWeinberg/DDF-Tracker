@@ -1,0 +1,20 @@
+{
+  "nummer": 163,
+  "titel": "Der verschollene Pilot",
+  "cover_archiv": {
+    "163a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de163-de-fk-sc.jpg"
+    },
+    "163b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de163-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de163-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_verschollene_Pilot"
+  },
+  "autor": "Ben Nevis",
+  "veröffentlichungsdatum": "2012-02-06"
+}

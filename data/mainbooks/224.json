@@ -1,0 +1,16 @@
+{
+  "nummer": 224,
+  "titel": "Die Spur der Toten",
+  "cover_archiv": {
+    "224a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de226-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de226-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Spur_der_Toten"
+  },
+  "autor": "André Minninger",
+  "veröffentlichungsdatum": "2023-02-17"
+}

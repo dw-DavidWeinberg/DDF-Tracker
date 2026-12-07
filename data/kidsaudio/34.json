@@ -1,0 +1,165 @@
+{
+  "nummer": 34,
+  "titel": "Falsches Gold",
+  "autor": "Boris Pfeiffer",
+  "hörspielskriptautor": "Ulf Blanck",
+  "gesamtbeschreibung": "Vier rätselhafte alte Münzen und ein Adler, der nicht mehr fliegen soll. Welches Geheimnis verbirgt sich in der verbotenen Werkstatt? Eins wird schnell klar: Es geht um viele Millionen. Die drei ??? Kids müssen sich durch eine ganze Menge Dreck wühlen, bis sie alle Unklarheiten in diesem Fall bereinigt haben …",
+  "beschreibung": "Vier rätselhafte alte Münzen und ein Adler, der nicht mehr fliegen soll. Welches Geheimnis verbirgt sich in der verbotenen Werkstatt? Eins wird schnell klar: Es geht um viele Millionen. Die drei ??? Kids müssen sich durch eine ganze Menge Dreck wühlen, bis sie alle Unklarheiten in diesem Fall bereinigt haben …",
+  "veröffentlichungsdatum": "2013-08-30",
+  "gesamtdauer": 3798587,
+  "kapitel": [
+    {
+      "titel": "Totalschaden",
+      "start": 0,
+      "end": 258440
+    },
+    {
+      "titel": "Golddollar",
+      "start": 258440,
+      "end": 800627
+    },
+    {
+      "titel": "Krankenbesuch",
+      "start": 800627,
+      "end": 1181107
+    },
+    {
+      "titel": "Lateinstunde",
+      "start": 1181107,
+      "end": 1844000
+    },
+    {
+      "titel": "Gedenkmünzen",
+      "start": 1844000,
+      "end": 2451027
+    },
+    {
+      "titel": "Eingesperrt",
+      "start": 2451027,
+      "end": 2917253
+    },
+    {
+      "titel": "Taschenspielertricks",
+      "start": 2917253,
+      "end": 3302680
+    },
+    {
+      "titel": "Geldübergabe",
+      "start": 3302680,
+      "end": 3798587
+    }
+  ],
+  "sprechrollen": [
+    {
+      "rolle": "Erzähler",
+      "sprecher": "Johannes Steck"
+    },
+    {
+      "rolle": "Justus Jonas, Erster Detektiv",
+      "sprecher": "Jannik Schümann"
+    },
+    {
+      "rolle": "Peter Shaw, Zweiter Detektiv",
+      "sprecher": "Yoshij Grimm"
+    },
+    {
+      "rolle": "Bob Andrews, Recherchen und Archiv",
+      "sprecher": "David Wittmann"
+    },
+    {
+      "rolle": "Onkel Titus",
+      "sprecher": "Achim Schülke"
+    },
+    {
+      "rolle": "Tante Mathilda",
+      "sprecher": "Ingrid Capelle"
+    },
+    {
+      "rolle": "Edward Augustus",
+      "sprecher": "Michael Grimm"
+    },
+    {
+      "rolle": "George Forger",
+      "sprecher": "Robert Glatzeder"
+    },
+    {
+      "rolle": "Porter",
+      "sprecher": "Tommi Piper"
+    },
+    {
+      "rolle": "Blackbeard",
+      "sprecher": "Klaus Hoser"
+    }
+  ],
+  "links": {
+    "json": "http://dreimetadaten.de/data/Kids/034/metadata.json",
+    "ffmetadata": "http://dreimetadaten.de/data/Kids/034/ffmetadata.txt",
+    "cover_itunes": "http://a1.mzstatic.com/r40/Music30/v4/9f/d5/ff/9fd5ff7c-7aef-400e-87bd-cf39090d5071/886445753356.jpg",
+    "cover_dreifragezeichen": "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_034.jpg",
+    "dreifragezeichen": "https://www.dreifragezeichen-kids.de/produktwelt/produkt-details/falsches-gold-1",
+    "appleMusic": "https://music.apple.com/de/album/1112966083",
+    "spotify": "https://open.spotify.com/intl-de/album/7ATza45Jb2B3MhSD0icgPi",
+    "bookbeat": "https://www.bookbeat.com/de/book/534924",
+    "amazonMusic": "https://music.amazon.de/albums/B01FIM5G0I",
+    "amazon": "https://www.amazon.de/gp/product/B00D4FAK4E",
+    "youTubeMusic": "https://music.youtube.com/browse/MPREb_4R0yuf4xqZE",
+    "deezer": "https://www.deezer.com/de/album/13585865"
+  },
+  "ids": {
+    "dreimetadaten": 342,
+    "appleMusic": "1112966083",
+    "spotify": "7ATza45Jb2B3MhSD0icgPi",
+    "bookbeat": "534924",
+    "amazonMusic": "B01FIM5G0I",
+    "amazon": "B00D4FAK4E",
+    "youTubeMusic": "MPREb_4R0yuf4xqZE",
+    "deezer": "13585865"
+  },
+  "medien": [
+    {
+      "tracks": [
+        {
+          "titel": "Totalschaden",
+          "start": 0,
+          "end": 258440
+        },
+        {
+          "titel": "Golddollar",
+          "start": 258440,
+          "end": 800627
+        },
+        {
+          "titel": "Krankenbesuch",
+          "start": 800627,
+          "end": 1181107
+        },
+        {
+          "titel": "Lateinstunde",
+          "start": 1181107,
+          "end": 1844000
+        },
+        {
+          "titel": "Gedenkmünzen",
+          "start": 1844000,
+          "end": 2451027
+        },
+        {
+          "titel": "Eingesperrt",
+          "start": 2451027,
+          "end": 2917253
+        },
+        {
+          "titel": "Taschenspielertricks",
+          "start": 2917253,
+          "end": 3302680
+        },
+        {
+          "titel": "Geldübergabe",
+          "start": 3302680,
+          "end": 3798587
+        }
+      ],
+      "musicBrainzID": "JrqIR1XXhVx3JCUIIts.SynupL0-"
+    }
+  ]
+}

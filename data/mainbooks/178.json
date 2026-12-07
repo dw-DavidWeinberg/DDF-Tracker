@@ -1,0 +1,20 @@
+{
+  "nummer": 178,
+  "titel": "Die Rache des Untoten",
+  "cover_archiv": {
+    "178a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de179-de-fk-sc.jpg"
+    },
+    "178b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-ca-05+de179.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de179-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Rache_des_Untoten"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2014-07-07"
+}

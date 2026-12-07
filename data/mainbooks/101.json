@@ -1,0 +1,44 @@
+{
+  "nummer": 101,
+  "titel": "Das Erbe des Meisterdiebs",
+  "cover_archiv": {
+    "101a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de103-de-fk-sc.jpg"
+    },
+    "101b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de103-de-fk-sc-2.jpg"
+    },
+    "101c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de103-de-om.jpg"
+    },
+    "101d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de103-de-en-po-sc-1.jpg"
+    },
+    "101e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de103-de-en-po-sc-2.jpg"
+    },
+    "101f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de103-de-en-po-sc-3.jpg"
+    },
+    "101g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de103+de110+de119.jpg"
+    },
+    "101h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de073+de103.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de103-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Erbe_des_Meisterdiebs"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "2002-02"
+}

@@ -1,0 +1,20 @@
+{
+  "nummer": 141,
+  "titel": "Zwillinge der Finsternis",
+  "cover_archiv": {
+    "141a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de144-de-fk-sc.jpg"
+    },
+    "141b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de143+de144-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de144-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Zwillinge_der_Finsternis"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2008-09"
+}

@@ -1,0 +1,16 @@
+{
+  "nummer": 230,
+  "titel": "Der dreiäugige Schakal",
+  "cover_archiv": {
+    "230a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de231-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de231-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Drei%C3%A4ugige_Schakal"
+  },
+  "autor": "Ben Nevis",
+  "veröffentlichungsdatum": "2024-02-19"
+}

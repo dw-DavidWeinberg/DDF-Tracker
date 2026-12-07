@@ -1,0 +1,36 @@
+{
+  "nummer": 112,
+  "titel": "Die Villa der Toten",
+  "cover_archiv": {
+    "112a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de114-de-fk-sc.jpg"
+    },
+    "112b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de114-de-fk-sc-2.jpg"
+    },
+    "112c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de114-de-fk-sc-3.jpg"
+    },
+    "112d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de114-de-om.jpg"
+    },
+    "112e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de076+de082+de114.jpg"
+    },
+    "112f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ca-de182+de114+de180.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de114-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Villa_der_Toten"
+  },
+  "autor": "André Marx",
+  "erscheinungsjahr": 2003
+}

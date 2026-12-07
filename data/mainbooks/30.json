@@ -1,0 +1,47 @@
+{
+  "nummer": 30,
+  "titel": "Das Narbengesicht",
+  "cover_archiv": {
+    "30a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/31-de-fk-ar-1.jpg"
+    },
+    "30b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/31-de-fk-ar-2.jpg"
+    },
+    "30c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/31-de-om.jpg"
+    },
+    "30d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-cb06+31+cb07.jpg"
+    },
+    "30e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-27+31.jpg"
+    },
+    "30f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-om-23+31-1.jpg"
+    },
+    "30g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-om-23+31-2.jpg"
+    },
+    "30h.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/31-us-rh.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/031-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Narbengesicht"
+  },
+  "autor": "M. V. Carey",
+  "originaltitel": "The Mystery of the Scar-Faced Beggar",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1982",
+  "veröffentlichungsdatum": "1981-08-12"
+}

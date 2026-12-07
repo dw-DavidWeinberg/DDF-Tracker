@@ -1,0 +1,39 @@
+{
+  "nummer": 50,
+  "titel": "Die Musikpiraten",
+  "cover_archiv": {
+    "50a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb07-de-fk-ar.jpg"
+    },
+    "50b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb07-de-om-1.jpg"
+    },
+    "50c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb07-de-om-2.jpg"
+    },
+    "50d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb07-de-om-3.jpg"
+    },
+    "50e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-cb06+31+cb07.jpg"
+    },
+    "50f.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb07-us-ak.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/cb07-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Musikpiraten"
+  },
+  "autor": "G. H. Stone",
+  "originaltitel": "Reel Trouble",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1991",
+  "erscheinungsjahr": 1989
+}

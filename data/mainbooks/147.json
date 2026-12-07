@@ -1,0 +1,20 @@
+{
+  "nummer": 147,
+  "titel": "Schwarze Sonne",
+  "cover_archiv": {
+    "147a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de151-de-fk-sc.jpg"
+    },
+    "147b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de151-de-dt-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de151-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schwarze_Sonne"
+  },
+  "autor": "Marco Sonnleitner",
+  "erscheinungsjahr": 2009
+}

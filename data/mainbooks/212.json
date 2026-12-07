@@ -1,0 +1,20 @@
+{
+  "nummer": 212,
+  "titel": "Der weiße Leopard",
+  "cover_archiv": {
+    "212a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de212-de-fk-sc.jpg"
+    },
+    "212b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de212-de-fk-sc-2.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de212-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_wei%C3%9Fe_Leopard"
+  },
+  "autor": "Hendrik Buchna",
+  "veröffentlichungsdatum": "2020-09-17"
+}

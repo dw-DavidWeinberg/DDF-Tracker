@@ -1,0 +1,59 @@
+{
+  "updatedAt": "2026-12-07T12:34:17.019954+00:00",
+  "episodes": {
+    "1": {
+      "nummer": 1,
+      "titel": "Gefährliche Gentlemen",
+      "autor": "Evelyn Boyd",
+      "veröffentlichungsdatum": "2025-02-17",
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gef%C3%A4hrliche_Gentlemen"
+      }
+    },
+    "2": {
+      "nummer": 2,
+      "titel": "Der blutrote Kondor",
+      "autor": "Kari Erlhoff",
+      "veröffentlichungsdatum": "2024-02-19",
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_blutrote_Kondor"
+      }
+    },
+    "3": {
+      "nummer": 3,
+      "titel": "Eiskalter Rausch",
+      "autor": "Evelyn Boyd",
+      "veröffentlichungsdatum": "2023-07-20",
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Eiskalter_Rausch"
+      }
+    },
+    "4": {
+      "nummer": 4,
+      "titel": "Mord unter Palmen",
+      "autor": "Evelyn Boyd",
+      "veröffentlichungsdatum": "2023-02-17",
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Mord_unter_Palmen"
+      }
+    },
+    "5": {
+      "nummer": 5,
+      "titel": "Tödliche Törtchen",
+      "autor": "Kari Erlhoff",
+      "veröffentlichungsdatum": "2023-02-17",
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/T%C3%B6dliche_T%C3%B6rtchen"
+      }
+    },
+    "6": {
+      "nummer": 6,
+      "titel": "Salto Mortale - Onkel Titus ermittelt",
+      "autor": "Kari Erlhoff, Evelyn Boyd",
+      "erscheinungsjahr": 2026,
+      "links": {
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Rocky_Beach_Crimes"
+      }
+    }
+  }
+}

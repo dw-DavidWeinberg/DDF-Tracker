@@ -1,0 +1,20 @@
+{
+  "nummer": 193,
+  "titel": "Die Zeitreisende",
+  "cover_archiv": {
+    "193a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de194-de-fk-sc.jpg"
+    },
+    "193b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de194-de-fk-sc-2.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de194-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Zeitreisende"
+  },
+  "autor": "André Minninger",
+  "veröffentlichungsdatum": "2017-09-07"
+}

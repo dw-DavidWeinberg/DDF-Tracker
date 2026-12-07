@@ -1,0 +1,28 @@
+{
+  "nummer": 129,
+  "titel": "Spuk im Netz",
+  "cover_archiv": {
+    "129a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de132-de-fk-sc.jpg"
+    },
+    "129b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de132-de-fk-sc-3.jpg"
+    },
+    "129c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de132-de-en-fk-sc.jpg"
+    },
+    "129d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de132-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de132-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spuk_im_Netz"
+  },
+  "autor": "Astrid Vollenbruch",
+  "erscheinungsjahr": 2006
+}

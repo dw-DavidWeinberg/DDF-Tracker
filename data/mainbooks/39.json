@@ -1,0 +1,35 @@
+{
+  "nummer": 39,
+  "titel": "Der Automarder",
+  "cover_archiv": {
+    "39a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/38-de-fk-ar.jpg"
+    },
+    "39b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/38-de-fk-ar-3.jpg"
+    },
+    "39c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/38-de-om.jpg"
+    },
+    "39d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/38-de-om-3.jpg"
+    },
+    "39e.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/38-us-rh.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/038-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Automarder"
+  },
+  "autor": "William Arden",
+  "originaltitel": "The Mystery of the Smashing Glass",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1987",
+  "veröffentlichungsdatum": "1984-09-12"
+}

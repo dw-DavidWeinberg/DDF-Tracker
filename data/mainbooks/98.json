@@ -1,0 +1,32 @@
+{
+  "nummer": 98,
+  "titel": "Doppelte Täuschung",
+  "cover_archiv": {
+    "98a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de102-de-fk-sc.jpg"
+    },
+    "98b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de102-de-fk-sc-2.jpg"
+    },
+    "98c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de102-de-ca-1.jpg"
+    },
+    "98d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de102+de087.jpg"
+    },
+    "98e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de092+de109+de102.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de102-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Doppelte_T%C3%A4uschung"
+  },
+  "autor": "André Marx",
+  "veröffentlichungsdatum": "2001-09"
+}

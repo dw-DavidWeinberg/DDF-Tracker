@@ -1,0 +1,39 @@
+{
+  "nummer": 53,
+  "titel": "Gekaufte Spieler",
+  "cover_archiv": {
+    "53a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb10-de-fk-ar.jpg"
+    },
+    "53b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb10-de-fk-ar-2.jpg"
+    },
+    "53c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb10-de-dt-1.jpg"
+    },
+    "53d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb10-de-dt-2.jpg"
+    },
+    "53e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-37+cb10+cb09.jpg"
+    },
+    "53f.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb10-us-ak.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/cb10-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gekaufte_Spieler"
+  },
+  "autor": "Megan und H. William Stine",
+  "originaltitel": "Long Shot",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1992",
+  "erscheinungsjahr": 1990
+}

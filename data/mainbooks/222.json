@@ -1,0 +1,16 @@
+{
+  "nummer": 222,
+  "titel": "Die Gesetzlosen",
+  "cover_archiv": {
+    "222a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de222-de-fk-sc.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de222-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Gesetzlosen"
+  },
+  "autor": "Kari Erlhoff",
+  "veröffentlichungsdatum": "2022-07-18"
+}

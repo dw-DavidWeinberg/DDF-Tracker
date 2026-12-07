@@ -1,0 +1,43 @@
+{
+  "nummer": 34,
+  "titel": "Der Höhlenmensch",
+  "cover_archiv": {
+    "34a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/34-de-fk-ar-1.jpg"
+    },
+    "34b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/34-de-fk-ar-2.jpg"
+    },
+    "34c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/34-de-om.jpg"
+    },
+    "34d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/34-de-om-2.jpg"
+    },
+    "34e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-43+08+34.jpg"
+    },
+    "34f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-om-43+34.jpg"
+    },
+    "34g.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/34-us-rh.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/034-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_H%C3%B6hlenmensch"
+  },
+  "autor": "M. V. Carey",
+  "originaltitel": "The Mystery of the Wandering Caveman",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1984",
+  "veröffentlichungsdatum": "1982-08-12"
+}

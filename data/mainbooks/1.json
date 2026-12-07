@@ -1,0 +1,77 @@
+{
+  "nummer": 1,
+  "titel": "Das Gespensterschloss",
+  "cover_archiv": {
+    "1i.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/01-de-fk-jb.jpg"
+    },
+    "1j.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/01-de-fk-ar-2.jpg"
+    },
+    "1k.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/01-de-fk-ar-3.jpg"
+    },
+    "1l.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/01-de-fk-aru-1.jpg"
+    },
+    "1m.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/01-de-en-fk-ar-1.jpg"
+    },
+    "1n.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/01-de-dt-1.jpg"
+    },
+    "1o.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/01-de-dt-2.jpg"
+    },
+    "1p.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-01+21.jpg"
+    },
+    "1q.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-db-01+06.jpg"
+    },
+    "1r.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-ze-01+02.jpg"
+    },
+    "1s.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-eu-03+01+09.jpg"
+    },
+    "1t.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/01-us-bd-2.jpg"
+    },
+    "1u.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/01-us-ht-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/001-cover.html",
+    "cover2": [
+      "https://www.rocky-beach.com/cover/bilder/01-de-fk-ar-1.jpg",
+      "https://www.rocky-beach.com/cover/bilder/01-us-ww.jpg",
+      "https://www.rocky-beach.com/cover/bilder/01-us-rh.jpg",
+      "https://www.rocky-beach.com/cover/bilder/01-us-ap.jpg",
+      "https://www.rocky-beach.com/cover/bilder/01-us-cp.jpg",
+      "https://www.rocky-beach.com/cover/bilder/01-us-be.jpg",
+      "https://www.rocky-beach.com/cover/bilder/01-us-bd-1.jpg",
+      "https://www.rocky-beach.com/cover/bilder/01-sk-ml-2.jpg"
+    ],
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Gespensterschloss"
+  },
+  "autor": "Robert Arthur",
+  "originaltitel": "The Secret of Terror Castle",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1968",
+  "veröffentlichungsdatum": "1964-09-12"
+}

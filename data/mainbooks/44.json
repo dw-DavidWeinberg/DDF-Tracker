@@ -1,0 +1,47 @@
+{
+  "nummer": 44,
+  "titel": "Das Gold der Wikinger",
+  "cover_archiv": {
+    "44a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/42-de-fk-ar.jpg"
+    },
+    "44b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/42-de-fk-ar-3.jpg"
+    },
+    "44c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/42-de-om.jpg"
+    },
+    "44d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/42-de-om-4.jpg"
+    },
+    "44e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-42+26+05.jpg"
+    },
+    "44f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ul-35+42+19.jpg"
+    },
+    "44g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-om-42+de085.jpg"
+    },
+    "44h.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/42-us-cp.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/042-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Gold_der_Wikinger"
+  },
+  "autor": "William Arden",
+  "originaltitel": "The Mystery of Wreckers’ Rock",
+  "übersetzt_von": "Leonore Puschert",
+  "deutsche_ersterscheinung": "1989",
+  "veröffentlichungsdatum": "1986-09-12"
+}

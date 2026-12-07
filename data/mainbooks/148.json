@@ -1,0 +1,20 @@
+{
+  "nummer": 148,
+  "titel": "Die feurige Flut",
+  "cover_archiv": {
+    "148a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de148-de-fk-sc.jpg"
+    },
+    "148b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-ca-19+de148.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de148-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_feurige_Flut"
+  },
+  "autor": "Kari Erlhoff",
+  "erscheinungsjahr": 2009
+}

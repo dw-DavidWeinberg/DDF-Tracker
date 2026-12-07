@@ -1,0 +1,44 @@
+{
+  "nummer": 140,
+  "titel": "Stadt der Vampire",
+  "cover_archiv": {
+    "140a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de140-de-fk-sc.jpg"
+    },
+    "140b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de140-de-fk-sc-3.jpg"
+    },
+    "140c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de140-de-ca-1.jpg"
+    },
+    "140d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de140-de-en-po-sc-1.jpg"
+    },
+    "140e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de140-de-en-po-sc-2.jpg"
+    },
+    "140f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de120+de104+de140.jpg"
+    },
+    "140g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-de088+de140.jpg"
+    },
+    "140h.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ca-de120+de104+de140.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de140-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Stadt_der_Vampire"
+  },
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2008-02"
+}

@@ -1,0 +1,40 @@
+{
+  "nummer": 102,
+  "titel": "Gift per E-Mail",
+  "cover_archiv": {
+    "102a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de104-de-fk-sc.jpg"
+    },
+    "102b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de104-de-fk-sc-2.jpg"
+    },
+    "102c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de104-de-fk-sc-3.jpg"
+    },
+    "102d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de104-de-en-fk-sc.jpg"
+    },
+    "102e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-dt-de108+de104-1.jpg"
+    },
+    "102f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de120+de104+de140.jpg"
+    },
+    "102g.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-ca-de120+de104+de140.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de104-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gift_per_E-Mail"
+  },
+  "autor": "Ben Nevis",
+  "erscheinungsjahr": 2002
+}

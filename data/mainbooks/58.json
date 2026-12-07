@@ -1,0 +1,24 @@
+{
+  "nummer": 58,
+  "titel": "Giftiges Wasser",
+  "cover_archiv": {
+    "58a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de059-de-fk-ar.jpg"
+    },
+    "58b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de059-de-dt-1.jpg"
+    },
+    "58c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de059+de089+de086.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de059-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Giftiges_Wasser"
+  },
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "erscheinungsjahr": 1993
+}

@@ -1,16 +1,8 @@
 # 🔍 Die drei ??? Tracker
 
-Überarbeiteter Fork von mycollectos Lesetracker (https://mycollecto.github.io/drei-fragezeichen-tracker/) für alle Die drei ??? Bücher und Hörspiele.
+Tracker für Bücher, Hörspiele, Graphic Novels, Videospiele und Filme aus der Welt der drei ???. Die veröffentlichte App liegt unter [ddf-tracker.kwerbeat.com](https://ddf-tracker.kwerbeat.com/).
 
-Geplante Feature:
-- 📚 **Alle Fälle** sortiert in ihre eigenen Rubriken
-- 📋 Mehrere Listen zum Abhaken: "besitze ich", "gehört", "gelesen", "als nächstes"
-- 🖼️ Echte Cover vom Fandom-Wiki und Kosmos für die Bücher
-- 🖼️ CD Cover vom Fandom-Wiki, Kosmos und dreimetadaten.de für die Hörspiele
-- 🛒 Amazon oder Thalia Kaufen-Links zu den Büchern
-- 🎧 Spotify Links zu den Hörspielen
-- 💾 Fortschritt lokal gespeichert
-- 📱 PWA – auf Homescreen installierbar
+Der Tracker speichert Besitz und Fortschritt lokal im Browser. Über **Einstellungen → Backup** kannst du deine Sammlung sichern und wiederherstellen. Der Fortschrittsstatus passt zur Medienart und heißt „Gelesen“, „Gehört“, „Gespielt“ oder „Gesehen“.
 
 ## Reihenfolge
 ## Bücher
@@ -23,18 +15,31 @@ Die App folgt der **offiziellen Kosmos-Reihenfolge** – bestätigt durch den Ko
 ## Hörspiele
 Die Hörspiele folgen der Sortierung von Europa
 
-## Reihen
+## Daten und Cover aktualisieren
 
-| Reihe | Bände | Bemerkung |
-|---|---|---|
-| Die drei ??? Bücher | 247 | Offizielle Kosmos-Reihenfolge |
-| Die drei ??? Hörspiele | 242 | Europa-Reihenfolge |
-| Die drei ??? Kids | 109 | aktiv seit 1999 |
-| Rocky Beach Crimes | 6 | Spin-Off ab 2023 |
-| Graphic Novel - Neue Fälle| 6 |  |
-| Graphic Novel - Klassiker| 3 |  |
-| Rocky Beach - Eine Interpretation| 3 |  |
+```bash
+python metadata_downloader.py
+python cover_downloader.py
+python movie_downloader.py
+python book_downloader.py --number 1
+```
 
-*© Kosmos Verlag / Cover via Die drei ??? Fandom Wiki, dreimetadaten.de*
-*Titelliste: Wikipedia (Liste der Die-drei-???-Folgen), dreimetadaten.de*
-*Vielen Dank an mycollecto für das Projekt*
+Die ersten beiden Programme fragen nach der Hörspielreihe und unterstützen `--series` für direkte Aufrufe. Der Film-Downloader liest `TMDB_API_KEY` aus der Umgebung oder fragt den Schlüssel verdeckt im Terminal ab.
+
+Der Buch-Downloader ersetzt die Werkdaten durch Titel, Originaltitel, Autor, Ersterscheinung, Übersetzung und deutsche Ersterscheinung aus dem Drei-Fragezeichen-Wiki, soweit verfügbar. Mit `--number` kannst du einzelne Bände wählen und mit `--series` zwischen `mainbooks`, `kidsbooks` und `rbc` wechseln. Ohne Bandnummer läuft der Downloader über die ausgewählte Reihe. Mit `--no-covers` aktualisierst du nur die Metadaten. Die Quellen stehen in [book_sources.txt](book_sources.txt).
+
+Die Downloader aktualisieren den Startindex `data/catalog-index.json`. Wenn du Cover von Hand hinzufügst, führe anschließend `python catalog_index.py` aus und veröffentliche den aktualisierten Index zusammen mit den Bildern. Zusatzcover einer Folge heißen beispielsweise `1_a.png` und `1_b.webp`.
+
+## Lokal testen
+
+```bash
+python -m http.server 8000
+node test.js
+python -B -m unittest test_downloaders
+```
+
+Öffne für den lokalen Betrieb `http://localhost:8000/`.
+
+Änderungen zum nächsten GitHub-Release stehen im [Changelog](CHANGELOG.md). Die Herkunft der Daten und Cover ist in der [Quellenliste](sources.txt) dokumentiert.
+
+*Vielen Dank an [mycollecto](https://mycollecto.github.io/drei-fragezeichen-tracker/) für den ursprünglichen Lesetracker.*

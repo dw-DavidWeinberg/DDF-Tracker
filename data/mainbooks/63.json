@@ -1,0 +1,28 @@
+{
+  "nummer": 63,
+  "titel": "Geisterstadt",
+  "cover_archiv": {
+    "63a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de064-de-fk-ar.jpg"
+    },
+    "63b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de064-de-dt-1.jpg"
+    },
+    "63c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de064-de-ca-1.jpg"
+    },
+    "63d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/3in1-de-fk-de064+de077+de106.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de064-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geisterstadt"
+  },
+  "autor": "Brigitte Johanna Henkel-Waidhofer",
+  "erscheinungsjahr": 1995
+}

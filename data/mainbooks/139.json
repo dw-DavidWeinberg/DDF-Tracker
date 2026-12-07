@@ -1,0 +1,24 @@
+{
+  "nummer": 139,
+  "titel": "Das Geheimnis der Diva",
+  "cover_archiv": {
+    "139a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de139-de-fk-sc.jpg"
+    },
+    "139b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de139-de-fk-sc-3.jpg"
+    },
+    "139c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de139-de-ca-1.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/de139-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Geheimnis_der_Diva"
+  },
+  "autor": "Astrid Vollenbruch",
+  "veröffentlichungsdatum": "2008-03"
+}

@@ -1,0 +1,46 @@
+{
+  "nummer": 49,
+  "titel": "Die Automafia",
+  "cover_archiv": {
+    "49a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb01-de-fk-ar.jpg"
+    },
+    "49b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb01-de-ul.jpg"
+    },
+    "49c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb01-de-ul-2.jpg"
+    },
+    "49d.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb01-de-om.jpg"
+    },
+    "49e.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-om-de105+cb01.jpg"
+    },
+    "49f.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-be-cb01+cb11.jpg"
+    },
+    "49g.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb01-us-ak.jpg"
+    },
+    "49h.jpg": {
+      "land": "US",
+      "url": "https://www.rocky-beach.com/cover/bilder/cb01-us-be.jpg"
+    }
+  },
+  "links": {
+    "cover_quelle": "https://www.rocky-beach.com/cover/cb01-cover.html",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Automafia"
+  },
+  "autor": "William Arden",
+  "originaltitel": "Hot Wheels",
+  "deutsche_ersterscheinung": "1991",
+  "erscheinungsjahr": 1989
+}
