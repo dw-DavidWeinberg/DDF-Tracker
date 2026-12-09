@@ -92,13 +92,17 @@ async function testTracker() {
     let activeElement;
     let failWrite = false;
     let reloaded = false;
+    let categoryTimeout;
+    let confirmed = true;
 
     function element() {
         return {
             children: [], events: {}, attrs: {}, parts: {}, style: {}, isConnected: true,
             classList: {add() {}, remove() {}, toggle() {}},
+            get firstElementChild() { return this.children[0]; },
             get innerHTML() { return this.html || ''; },
             set innerHTML(html) { this.html = html; this.children = []; this.parts = {}; },
+            contains(child) { return this.children.includes(child); },
             appendChild(child) { this.children.push(child); },
             setAttribute(key, value) { this.attrs[key] = value; },
             removeAttribute(key) { delete this[key]; },
@@ -119,6 +123,11 @@ async function testTracker() {
 
     const app = {
         console, Date: FixedDate,
+        setTimeout(callback, delay) {
+            categoryTimeout = {callback, delay};
+            return categoryTimeout;
+        },
+        clearTimeout() { categoryTimeout = undefined; },
         localStorage: {
             getItem(key) { return stored.get(key) ?? null; },
             setItem(key, value) {
@@ -127,7 +136,7 @@ async function testTracker() {
             }
         },
         window: {
-            confirm: () => true,
+            confirm: () => confirmed,
             alert: message => notices.push(message),
             location: {reload() { reloaded = true; }}
         },
@@ -149,7 +158,12 @@ async function testTracker() {
             createElement: element,
             createDocumentFragment: element,
             getElementById(id) { return elements[id] ||= element(); },
-            querySelector: element,
+            querySelector(selector) {
+                if (selector === '#tabsrow [aria-expanded="true"]') {
+                    return elements.tabsrow.children.find(button => button.attrs['aria-expanded'] === 'true');
+                }
+                return element();
+            },
             querySelectorAll() { return []; }
         }
     };
@@ -172,6 +186,82 @@ async function testTracker() {
     const selected = app.cur.series;
     app.setSeries('moderngames');
     assert.equal(app.cur.series, selected);
+
+    const category = elements.tabsrow.children.find(tab => tab.attrs['data-category'] === 'audio');
+    assert.ok(category);
+    category.onclick();
+    assert.equal(elements.categorySeries.hidden, false);
+    assert.ok(elements.categorySeries.children.some(tab => tab.attrs['data-key'] === 'mainaudio'));
+    assert.equal(categoryTimeout.delay, 5000);
+    categoryTimeout.callback();
+    assert.equal(elements.categorySeries.hidden, true);
+    assert.equal(app.openCategory, null);
+
+    const filterOptions = app.document.getElementById('filterOptions');
+    const filterToggle = app.document.getElementById('filterToggle');
+    filterOptions.hidden = true;
+    filterOptions.appendChild(element());
+    app.toggleFilterOptions();
+    assert.equal(filterOptions.hidden, false);
+    assert.equal(filterToggle.attrs['aria-expanded'], 'true');
+    assert.equal(categoryTimeout.delay, 5000);
+    categoryTimeout.callback();
+    assert.equal(filterOptions.hidden, true);
+    assert.equal(filterToggle.attrs['aria-expanded'], 'false');
+
+    const getVisibleSeries = app.getVisibleSeries;
+    const visible = getVisibleSeries();
+    assert.ok(visible.length > 5);
+    app.getVisibleSeries = () => visible.slice(0, 5);
+    app.buildTabs();
+    assert.deepEqual(elements.tabsrow.children.map(tab => tab.attrs['data-key']),
+        Array.from(visible.slice(0, 5), series => series.key));
+    app.getVisibleSeries = getVisibleSeries;
+    app.buildTabs();
+
+    const mainBooksSetting = elements.seriesSettings.children[0].children[1].children[0];
+    const visibilityBefore = stored.get('ddd-tracker-state');
+    mainBooksSetting.checked = false;
+    mainBooksSetting.onchange();
+    assert.equal(stored.get('ddd-tracker-state'), visibilityBefore);
+    assert.equal(app.visibleSeries.mainbooks, true);
+    app.applySeriesVisibility();
+    assert.equal(app.readTrackerStorage()['ddd-visible-series'].mainbooks, false);
+
+    assert.deepEqual(Array.from(app.parseBulkNumbers('1, 3, 5-7, 5', ['1', '3', '5', '6', '7'])),
+        ['1', '3', '5', '6', '7']);
+    assert.throws(() => app.parseBulkNumbers('1-3', ['1', '3', '4']), /Ausgabe 2/);
+    assert.throws(() => app.parseBulkNumbers('5-1', ['1', '5']), /aufsteigende/);
+
+    app.document.getElementById('settingsMenu').hidden = false;
+    app.document.getElementById('bulkSeries').value = 'mainaudio';
+    app.document.getElementById('bulkNumbers').value = '2, 4-5';
+    Object.assign(app.document.getElementById('bulkStatus'), {
+        value: 'both', selectedIndex: 0, options: [{textContent: 'In Besitz und gehört'}]
+    });
+    let celebrations = 0;
+    app.spawnConfetti = () => { celebrations++; };
+    const submit = () => app.applyBulkSelection({preventDefault() {}});
+    const bulkBefore = stored.get('ddd-tracker-state');
+    confirmed = false;
+    await submit();
+    assert.equal(stored.get('ddd-tracker-state'), bulkBefore);
+    confirmed = true;
+    failWrite = true;
+    await submit();
+    assert.match(elements.bulkResult.textContent, /nicht gespeichert/);
+    assert.equal(stored.get('ddd-tracker-state'), bulkBefore);
+    assert.equal(app.owned['mainaudio:2'], undefined);
+    failWrite = false;
+    await submit();
+    assert.match(elements.bulkResult.textContent, /3 Ausgaben erfolgreich/);
+    const bulkSaved = app.readTrackerStorage();
+    for (const key of ['2', '4', '5']) {
+        assert.equal(bulkSaved['ddd-v1-owned']['mainaudio:' + key], true);
+        assert.equal(bulkSaved['ddd-v1-heard']['mainaudio:' + key], true);
+    }
+    assert.equal(bulkSaved['ddd-v1-heard']['mainaudio:1'], true);
+    assert.equal(celebrations, 0);
 
     const restore = payload => app.restoreBackup({target: {files: [JSON.stringify({
         format: 'DDF-Tracker-Backup', version: 1, data: payload
@@ -216,6 +306,40 @@ async function testTracker() {
     ));
     app.closeEpisodeCard();
 
+    for (const [series, label] of [
+        ['mainbooks', 'gelesen'], ['mainaudio', 'gehört'],
+        ['moviesnew', 'gesehen'], ['classicgames', 'gespielt']
+    ]) {
+        app.cur.series = series;
+        app.updateHeader();
+        assert.equal(elements.unfinishedFilter.textContent, 'Noch nicht ' + label);
+    }
+
+    app.cur.series = 'mainaudio';
+    app.setFilter({getAttribute: () => 'nichtinbesitz'});
+    const visibleNumbers = () => elements.grid.children.at(-1).children.map(entry => entry.attrs['data-n']);
+    assert.ok(visibleNumbers().includes('1'));
+    assert.ok(!visibleNumbers().includes('2'));
+    app.updateHeader();
+    const seriesTotal = app.getSeriesEntryKeys('mainaudio').length;
+    assert.equal(elements.seriesOwnedText.textContent, '3 / ' + seriesTotal);
+    assert.equal(elements.totalOwnedText.textContent, '3 / ' + app.getVisibleTotal());
+    const progressBefore = stored.get('ddd-tracker-state');
+    elements.seriesOwnedSetting.checked = false;
+    app.updateProgressBarApplyButton();
+    assert.equal(elements.applyProgressBars.disabled, false);
+    assert.equal(elements.seriesOwnedBar.hidden, false);
+    assert.equal(stored.get('ddd-tracker-state'), progressBefore);
+    app.saveProgressBarVisibility();
+    assert.equal(elements.applyProgressBars.disabled, true);
+    assert.equal(elements.seriesOwnedBar.hidden, true);
+    assert.equal(elements.totalOwnedBar.hidden, false);
+    assert.equal(app.readTrackerStorage()['ddd-progress-bars'].seriesOwned, false);
+    app.toggleStatus('owned', 'mainaudio', '1');
+    assert.ok(!visibleNumbers().includes('1'));
+    assert.equal(elements.seriesOwnedText.textContent, '4 / ' + seriesTotal);
+    assert.equal(elements.totalOwnedText.textContent, '4 / ' + app.getVisibleTotal());
+
     assert.equal(app.getUpcomingRelease('moviesnew', '4'), '19.08.2027');
     app.entryDetails.delete('mainbooks:1');
     app.seriesMetadata.mainbooks = {1: {veröffentlichungsdatum: '2027-02-30'}};
@@ -223,6 +347,23 @@ async function testTracker() {
     app.seriesMetadata.mainbooks[1].veröffentlichungsdatum = '2026-12-06';
     assert.equal(app.getUpcomingRelease('mainbooks', '1'), '');
     app.seriesMetadata.mainbooks[1].veröffentlichungsdatum = '2026-12-07';
+    app.cur.series = 'moviesnew';
+    app.setFilter({getAttribute: () => 'alle'});
+    const originalOrder = visibleNumbers();
+    const orderButton = element();
+    app.toggleSeriesOrder(orderButton);
+    assert.deepEqual(visibleNumbers(), originalOrder.slice().reverse());
+    assert.equal(orderButton.attrs['aria-pressed'], 'true');
+    app.toggleSeriesOrder(orderButton);
+    assert.deepEqual(visibleNumbers(), originalOrder);
+
+    app.cur.series = 'specials';
+    app.toggleSeriesOrder(orderButton);
+    const specialDates = visibleNumbers().map(key => app.getEntryMetadata('specials', key).veröffentlichungsdatum);
+    assert.deepEqual(specialDates, specialDates.slice().sort().reverse());
+    app.toggleSeriesOrder(orderButton);
+
+    app.cur.series = 'mainbooks';
     app.toggleStatus('read', 'mainbooks', '1');
     assert.equal(app.read['mainbooks:1'], undefined);
 }

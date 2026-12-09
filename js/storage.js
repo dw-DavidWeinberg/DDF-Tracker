@@ -1,7 +1,7 @@
 var TRACKER_STORAGE_KEY = 'ddd-tracker-state';
 var TRACKER_BACKUP_KEYS = [
     'ddd-v1', 'ddd-v1-heard', 'ddd-v1-played', 'ddd-v1-seen', 'ddd-v1-owned',
-    'ddd-theme-mode', 'ddd-visible-series'
+    'ddd-theme-mode', 'ddd-visible-series', 'ddd-progress-bars'
 ];
 
 function isTrackerObject(value) {

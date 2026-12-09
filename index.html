@@ -52,7 +52,7 @@
 </script>
 <body>
 <div class="tracker-toolbar">
-<header id="hdr" style="background:linear-gradient(135deg,#1A237E,#283593)">
+<header id="hdr" tabindex="-1" style="background:linear-gradient(135deg,#1A237E,#283593)">
   <div style="max-width:1200px;margin:0 auto">
     <div class="htop">
       <span style="font-size:1.9rem">🔍</span>
@@ -68,7 +68,14 @@
           title="Darstellung: Systemeinstellung">🌓</button>
 </div>
     </div>
-    <div class="pbg"><div class="pfill" id="pfill" style="width:0%"></div></div>
+    <div class="pbg" id="seriesProgressBar"><div class="pfill" id="pfill" style="width:0%"></div></div>
+    <div id="seriesOwnedBar" class="owned-progress">
+      <div class="tlabel">
+        <span>IN BESITZ · AKTUELLE SERIE</span>
+        <span id="seriesOwnedText">–</span>
+      </div>
+      <div class="pbg"><div id="seriesOwnedFill" class="pfill"></div></div>
+    </div>
     <div id="totalbar">
       <div class="tlabel">
         <span>GESAMT SICHTBARE REIHEN</span>
@@ -76,37 +83,88 @@
       </div>
       <div class="pbg"><div id="totalfill" style="height:100%;background:rgba(255,255,255,0.4);border-radius:20px;width:0%;transition:width 0.5s"></div></div>
     </div>
+    <div id="totalOwnedBar" class="owned-progress">
+      <div class="tlabel">
+        <span>IN BESITZ · ALLE SICHTBAREN SERIEN</span>
+        <span id="totalOwnedText">–</span>
+      </div>
+      <div class="pbg"><div id="totalOwnedFill" class="pfill"></div></div>
+    </div>
   </div>
 </header>
 
-<div class="tracker-navigation">
-<nav class="stabs" aria-label="Reihen">
-  <div class="tabsrow" id="tabsrow"></div>
-  <button class="settings-toggle" id="settingsToggle" type="button"
-          onclick="toggleSettingsMenu()"
-          aria-expanded="false"
-          aria-controls="settingsMenu"
-          aria-label="Einstellungen"
-          title="Einstellungen"><span aria-hidden="true">⚙️</span><span class="settings-toggle-label">Einstellungen</span></button>
-</nav>
-
 <aside class="settings-menu" id="settingsMenu" hidden>
   <button class="settings-close" type="button"
-          onclick="closeSettingsMenu()"
+          onclick="closeSettingsMenu(); document.getElementById('settingsToggle').focus()"
           aria-label="Einstellungen schließen">×</button>
   <div class="settings-title">Einstellungen</div>
   <div class="settings-body">
-  <div class="settings-section-title">Serien anzeigen</div>
-  <div id="seriesSettings"></div>
-  <div class="settings-section-title backup-heading">Backup</div>
-  <div class="backup-actions">
-    <button type="button" onclick="createBackup()">Backup erstellen</button>
-    <button type="button" onclick="openBackupFilePicker()">Backup wiederherstellen</button>
-    <input type="file" id="backupFileInput"
-           accept="application/json,.json"
-           onchange="restoreBackup(event)"
-           hidden>
-  </div>
+  <details>
+    <summary class="settings-section-title">Serien anzeigen</summary>
+    <div id="seriesSettings"></div>
+    <div class="backup-actions">
+      <button id="applySeriesVisibility" type="button" onclick="applySeriesVisibility()" disabled>Auswahl übernehmen</button>
+    </div>
+  </details>
+  <details class="backup-heading">
+    <summary class="settings-section-title">Fortschrittsbalken</summary>
+    <label class="series-setting">
+      <input id="seriesProgressSetting" type="checkbox" aria-controls="seriesProgressBar" checked
+             onchange="updateProgressBarApplyButton()">
+      Aktuelle Serie · Fortschritt
+    </label>
+    <label class="series-setting">
+      <input id="totalProgressSetting" type="checkbox" aria-controls="totalbar" checked
+             onchange="updateProgressBarApplyButton()">
+      Alle sichtbaren Serien · Fortschritt
+    </label>
+    <label class="series-setting">
+      <input id="seriesOwnedSetting" type="checkbox" aria-controls="seriesOwnedBar" checked
+             onchange="updateProgressBarApplyButton()">
+      Aktuelle Serie · In Besitz
+    </label>
+    <label class="series-setting">
+      <input id="totalOwnedSetting" type="checkbox" aria-controls="totalOwnedBar" checked
+             onchange="updateProgressBarApplyButton()">
+      Alle sichtbaren Serien · In Besitz
+    </label>
+    <div class="backup-actions">
+      <button id="applyProgressBars" type="button" onclick="saveProgressBarVisibility()" disabled>Auswahl übernehmen</button>
+    </div>
+  </details>
+  <details class="backup-heading">
+    <summary class="settings-section-title">Backup</summary>
+    <div class="backup-actions">
+      <button type="button" onclick="createBackup()">Backup erstellen</button>
+      <button type="button" onclick="openBackupFilePicker()">Backup wiederherstellen</button>
+      <input type="file" id="backupFileInput"
+             accept="application/json,.json"
+             onchange="restoreBackup(event)"
+             hidden>
+    </div>
+  </details>
+  <details class="backup-heading" id="bulkSelection">
+    <summary class="settings-section-title">Massenauswahl</summary>
+    <form class="backup-actions bulk-form" onsubmit="applyBulkSelection(event)">
+      <div class="bulk-fields">
+        <label>Serie
+          <select id="bulkSeries" required onchange="updateBulkStatusOptions()"></select>
+        </label>
+        <label>Ausgaben
+          <input id="bulkNumbers" type="text" placeholder="1, 3, 5-10" required>
+        </label>
+      </div>
+      <label>Status
+        <select id="bulkStatus">
+          <option value="owned">In Besitz</option>
+          <option value="finished">Gelesen</option>
+          <option value="both">In Besitz und gelesen</option>
+        </select>
+      </label>
+      <button id="bulkApply" type="submit">Status übernehmen</button>
+      <p id="bulkResult" role="status"></p>
+    </form>
+  </details>
   <div class="settings-links">
     <a href="https://github.com/dw-DavidWeinberg/DDF-Tracker/"
        target="_blank" rel="noopener">GitHub</a>
@@ -128,14 +186,25 @@
 </aside>
 
 <div class="fbar" id="seriesFilters">
-  <div class="frow">
-    <button class="fbtn on" data-f="alle" onclick="setFilter(this)">Alle</button>
-    <button class="fbtn" data-f="finished" onclick="setFilter(this)" id="finishedFilter">Gelesen</button>
-    <button class="fbtn" data-f="ungelesen" onclick="setFilter(this)">Noch nicht</button>
-    <button class="fbtn" data-f="inbesitz" onclick="setFilter(this)">In Besitz</button>
-    <input class="sbox" type="search" aria-label="Reihe durchsuchen" placeholder="🔍 Suchen..." oninput="setSearch(this.value)">
+  <div class="frow" id="filterRow">
+    <div class="filter-options" id="filterOptions">
+      <button class="fbtn on" data-f="alle" onclick="setFilter(this)">Alle</button>
+      <button class="fbtn" data-f="finished" onclick="setFilter(this)" id="finishedFilter">Gelesen</button>
+      <button class="fbtn" data-f="ungelesen" onclick="setFilter(this)" id="unfinishedFilter">Noch nicht gelesen</button>
+      <button class="fbtn" data-f="inbesitz" onclick="setFilter(this)">In Besitz</button>
+      <button class="fbtn" data-f="nichtinbesitz" onclick="setFilter(this)">Nicht in Besitz</button>
+    </div>
+    <button class="fbtn" id="filterToggle" type="button" aria-expanded="false"
+            aria-controls="filterOptions" onclick="toggleFilterOptions()" hidden>Filter</button>
+    <button class="fbtn" id="seriesOrder" type="button" aria-pressed="false"
+            onclick="toggleSeriesOrder(this)">Neueste zuerst</button>
+    <button class="fbtn search-toggle" id="searchToggle" type="button" aria-label="Suche einblenden"
+            aria-expanded="false" aria-controls="seriesSearch" onclick="toggleSeriesSearch()" hidden>
+      <span aria-hidden="true">🔍</span>
+    </button>
+    <input class="sbox" id="seriesSearch" type="search" aria-label="Reihe durchsuchen" placeholder="🔍 Suchen..." oninput="setSearch(this.value)">
   </div>
-</div>
+  <div class="filter-search" id="filterSearch"></div>
 </div>
 </div>
 
@@ -201,6 +270,23 @@
     </div>
 </dialog>
 <footer>Cover via Die drei ??? Fandom Wiki & Kosmos &middot; Fortschritt lokal gespeichert &middot; &copy; Kosmos Verlag</footer>
+
+<div class="tracker-navigation">
+<div class="stabs tabsrow category-series" id="categorySeries" hidden></div>
+<nav class="stabs" aria-label="Reihen">
+  <div class="tabsrow" id="tabsrow"></div>
+  <div class="navigation-actions">
+    <button class="scroll-top" id="scrollTopButton" type="button" onclick="scrollToPageTop()"
+            aria-label="Nach oben scrollen" title="Nach oben scrollen" hidden>↑</button>
+    <button class="settings-toggle" id="settingsToggle" type="button"
+            onclick="toggleSettingsMenu()"
+            aria-expanded="false"
+            aria-controls="settingsMenu"
+            aria-label="Einstellungen"
+            title="Einstellungen"><span aria-hidden="true">⚙️</span><span class="settings-toggle-label">Einstellungen</span></button>
+  </div>
+</nav>
+</div>
 
 <script src="js/storage.js" defer></script>
 <script src="js/theme.js" defer></script>

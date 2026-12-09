@@ -4,7 +4,18 @@ var SERIES_CATEGORIES = [];
 var TITLES = {};
 var TOTAL_ALL = 0;
 var VISIBLE_SERIES_KEY = 'ddd-visible-series';
+var PROGRESS_BARS_KEY = 'ddd-progress-bars';
+var progressBars = {
+    series: { bar: 'seriesProgressBar', setting: 'seriesProgressSetting' },
+    total: { bar: 'totalbar', setting: 'totalProgressSetting' },
+    seriesOwned: { bar: 'seriesOwnedBar', setting: 'seriesOwnedSetting' },
+    totalOwned: { bar: 'totalOwnedBar', setting: 'totalOwnedSetting' }
+};
 var visibleSeries = {};
+var draftVisibility = {};
+var openCategory = null;
+var categoryTimer;
+var filterOptionsTimer;
 
 async function loadSeriesData() {
     var response = await fetch('data/series.json');
@@ -28,7 +39,7 @@ async function loadSeriesData() {
     TOTAL_ALL = getVisibleTotal();
 }
 
-var cur={series:'mainbooks',filter:'alle',search:''};
+var cur={series:'mainbooks',filter:'alle',search:'',newestFirst:false};
 var read={};
 var heard = {};
 var played = {};
@@ -123,7 +134,7 @@ function updateTmdbCredits() {
 }
 
 function ensureSeriesMetadata(series) {
-    if (metadataRequests.has(series.key)) return;
+    if (metadataRequests.has(series.key)) return metadataRequests.get(series.key);
     metadataRequests.set(series.key, loadSeriesMetadata(series).then(function(entries) {
         seriesMetadata[series.key] = entries;
         TOTAL_ALL = getVisibleTotal();
@@ -132,6 +143,7 @@ function ensureSeriesMetadata(series) {
         updateHeader();
         buildTabs();
     }));
+    return metadataRequests.get(series.key);
 }
 
 async function loadEntryDetails(series, key) {
@@ -173,10 +185,14 @@ owned = readStatusFlags(storedTracker[SK + '-owned']);
 played = readStatusFlags(storedTracker[SK + '-played']);
 seen = readStatusFlags(storedTracker[SK + '-seen']);
 
+function getStatusStorageKey(type) {
+    return type === 'read' ? SK : SK + '-' + type;
+}
+
 function save(statusType, entryKey, marked) {
     try {
         if (statusType) {
-            var key = statusType === 'read' ? SK : SK + '-' + statusType;
+            var key = getStatusStorageKey(statusType);
             var flags = readStatusFlags(readTrackerStorage()[key]);
             if (marked) flags[entryKey] = true;
             else delete flags[entryKey];
@@ -221,13 +237,13 @@ function validateBackupData(data) {
                 throw new Error('Ungültiger Theme-Wert');
             }
             result[key] = value;
-        } else if (key === VISIBLE_SERIES_KEY) {
+        } else if (key === VISIBLE_SERIES_KEY || key === PROGRESS_BARS_KEY) {
             if (typeof value !== 'object' || value === null || Array.isArray(value)) {
-                throw new Error('Ungültiger sichtbare Serien-Wert');
+                throw new Error('Ungültiger Einstellungswert für ' + key);
             }
             for (var k in value) {
                 if (typeof value[k] !== 'boolean') {
-                    throw new Error('Ungültiger sichtbare Serien-Wert');
+                    throw new Error('Ungültiger Einstellungswert für ' + key);
                 }
             }
             result[key] = value;
@@ -246,7 +262,7 @@ function createBackup() {
         if (key === 'ddd-theme-mode') {
             var mode = normalizeTrackerTheme(stored[key]);
             if (mode) data[key] = mode;
-        } else if (key === VISIBLE_SERIES_KEY) {
+        } else if (key === VISIBLE_SERIES_KEY || key === PROGRESS_BARS_KEY) {
             if (isTrackerObject(stored[key])) {
                 data[key] = Object.fromEntries(Object.entries(stored[key]).filter(function(entry) {
                     return typeof entry[1] === 'boolean';
@@ -395,6 +411,7 @@ function loadVisibleSeries() {
         visibleSeries[series.key] = enabled !== false;
     });
 
+    draftVisibility = Object.assign({}, visibleSeries);
     selectVisibleSeries();
 }
 
@@ -408,17 +425,14 @@ function selectVisibleSeries() {
     updateFilterButtons();
 }
 
-function saveVisibleSeries() {
-    try {
-        updateTrackerStorage({[VISIBLE_SERIES_KEY]: visibleSeries});
-    } catch(e) {}
-}
-
 function buildSettingsMenu() {
     var container = document.getElementById('seriesSettings');
     if (!container) return;
 
     container.innerHTML = '';
+    document.getElementById('applySeriesVisibility').disabled = !Object.keys(draftVisibility).some(function(key) {
+        return draftVisibility[key] !== visibleSeries[key];
+    });
     function addCheckbox(parent, keys, title, isCategory) {
         var label = document.createElement('label');
         label.className = isCategory ? 'series-setting series-category' : 'series-setting';
@@ -426,11 +440,12 @@ function buildSettingsMenu() {
         var checkbox = document.createElement('input');
         checkbox.type = 'checkbox';
         checkbox.id = 'visibility-' + (isCategory ? 'category-' : 'series-') + keys[0];
-        var visibleCount = keys.filter(function(key) { return visibleSeries[key]; }).length;
+        var visibleCount = keys.filter(function(key) { return draftVisibility[key]; }).length;
         checkbox.checked = visibleCount === keys.length;
         checkbox.indeterminate = visibleCount > 0 && !checkbox.checked;
         checkbox.onchange = function() {
-            setSeriesVisibility(keys, checkbox.checked);
+            keys.forEach(function(key) { draftVisibility[key] = checkbox.checked; });
+            buildSettingsMenu();
             document.getElementById(checkbox.id).focus();
         };
 
@@ -460,15 +475,55 @@ function buildSettingsMenu() {
     });
 }
 
+function applyProgressBarVisibility(preferences) {
+    Object.keys(progressBars).forEach(function(key) {
+        var visible = !preferences || preferences[key] !== false;
+        document.getElementById(progressBars[key].bar).hidden = !visible;
+        document.getElementById(progressBars[key].setting).checked = visible;
+    });
+    updateProgressBarApplyButton();
+}
+
+function updateProgressBarApplyButton() {
+    var changed = Object.values(progressBars).some(function(progressBar) {
+        return document.getElementById(progressBar.setting).checked ===
+            document.getElementById(progressBar.bar).hidden;
+    });
+    document.getElementById('applyProgressBars').disabled = !changed;
+}
+
+function saveProgressBarVisibility() {
+    var preferences = {};
+    Object.keys(progressBars).forEach(function(key) {
+        preferences[key] = document.getElementById(progressBars[key].setting).checked;
+    });
+    try {
+        updateTrackerStorage({[PROGRESS_BARS_KEY]: preferences});
+    } catch (error) {
+        window.alert('Die Einstellung für die Fortschrittsbalken konnte nicht gespeichert werden.');
+        return;
+    }
+    applyProgressBarVisibility(preferences);
+    closeSettingsMenu();
+    document.getElementById('settingsToggle').focus();
+}
+
 function toggleSettingsMenu() {
     var menu = document.getElementById('settingsMenu');
     var button = document.getElementById('settingsToggle');
     if (!menu || !button) return;
 
     var open = menu.hidden;
-    if (open) buildSettingsMenu();
+    if (open) {
+        hideCategorySeries();
+        draftVisibility = Object.assign({}, visibleSeries);
+        buildSettingsMenu();
+        applyProgressBarVisibility(readTrackerStorage()[PROGRESS_BARS_KEY]);
+        populateBulkSeries();
+    }
     menu.hidden = !open;
-    button.setAttribute('aria-expanded', open ? 'true' : 'false');
+    button.setAttribute('aria-expanded', String(open));
+    if (open) menu.querySelector('.settings-close').focus();
 }
 
 function closeSettingsMenu() {
@@ -492,26 +547,135 @@ document.addEventListener('click', function(event) {
 
 document.addEventListener('keydown', function(event) {
     var menu = document.getElementById('settingsMenu');
-    if (event.key === 'Escape' && menu && !menu.hidden) {
+    if (event.key !== 'Escape') return;
+    if (menu && !menu.hidden) {
         closeSettingsMenu();
         document.getElementById('settingsToggle').focus();
+    } else if (openCategory !== null) {
+        hideCategorySeries();
+    } else if (filterOptionsTimer !== undefined) {
+        hideFilterOptions();
     }
 });
 
-function setSeriesVisibility(keys, enabled) {
-    keys.forEach(function(key) {
-        var series = getMeta(key);
-        if (series && !series.hidden) visibleSeries[key] = enabled;
-    });
-    saveVisibleSeries();
+function applySeriesVisibility() {
+    try {
+        updateTrackerStorage({[VISIBLE_SERIES_KEY]: draftVisibility});
+    } catch (error) {
+        window.alert('Die Serienauswahl konnte nicht gespeichert werden.');
+        return;
+    }
+    visibleSeries = Object.assign({}, draftVisibility);
     TOTAL_ALL = getVisibleTotal();
-
     selectVisibleSeries();
 
-    buildSettingsMenu();
     buildTabs();
     updateHeader();
     renderGrid();
+    closeSettingsMenu();
+    document.getElementById('settingsToggle').focus();
+}
+
+function populateBulkSeries() {
+    var select = document.getElementById('bulkSeries');
+    var previous = select.value;
+    select.innerHTML = '';
+    SERIES_META.filter(function(series) { return !series.hidden; }).forEach(function(series) {
+        var option = document.createElement('option');
+        option.value = series.key;
+        option.textContent = getCompletionStatus(series.key).icon + ' ' + series.label;
+        select.appendChild(option);
+    });
+    if (getMeta(previous)) select.value = previous;
+    else if (cur.series) select.value = cur.series;
+    updateBulkStatusOptions();
+}
+
+function updateBulkStatusOptions() {
+    var series = document.getElementById('bulkSeries').value;
+    if (!getMeta(series)) return;
+    var status = getCompletionStatus(series).label;
+    var options = document.getElementById('bulkStatus').options;
+    options[1].textContent = status;
+    options[2].textContent = 'In Besitz und ' + status.toLowerCase();
+    document.getElementById('bulkResult').textContent = '';
+}
+
+function parseBulkNumbers(input, availableKeys) {
+    var available = new Set(availableKeys.filter(function(key) { return /^[1-9]\d*$/.test(key); }));
+    var selected = new Set();
+    input.split(',').forEach(function(part) {
+        var range = /^(\d+)(?:\s*[-–]\s*(\d+))?$/.exec(part.trim());
+        if (!range) throw new Error('Bitte gib Ausgaben wie 1, 3, 5-10 ein.');
+        var first = Number(range[1]);
+        var last = range[2] ? Number(range[2]) : first;
+        if (!Number.isSafeInteger(first) || !Number.isSafeInteger(last) || first < 1 || last < first) {
+            throw new Error('Bitte gib positive Ausgabenummern und aufsteigende Bereiche ein.');
+        }
+        if (last - first + 1 > available.size) {
+            throw new Error('Der Bereich ' + part.trim() + ' enthält unbekannte Ausgaben.');
+        }
+        for (var number = first; number <= last; number++) {
+            var key = String(number);
+            if (!available.has(key)) throw new Error('Ausgabe ' + key + ' ist in dieser Serie nicht vorhanden.');
+            selected.add(key);
+        }
+    });
+    return Array.from(selected);
+}
+
+async function applyBulkSelection(event) {
+    event.preventDefault();
+    var result = document.getElementById('bulkResult');
+    var button = document.getElementById('bulkApply');
+    if (button.disabled) return;
+    result.textContent = '';
+    var series = getMeta(document.getElementById('bulkSeries').value);
+    if (!series || series.hidden) return;
+    var input = document.getElementById('bulkNumbers').value;
+    var choice = document.getElementById('bulkStatus');
+    var selection = choice.value;
+    var label = choice.options[choice.selectedIndex].textContent;
+    var status = getCompletionStatus(series.key);
+    var types = selection === 'both' ? ['owned', status.type] :
+        [selection === 'owned' ? 'owned' : status.type];
+
+    button.disabled = true;
+    try {
+        if (!seriesMetadata[series.key]) await ensureSeriesMetadata(series);
+        var keys = parseBulkNumbers(input, getSeriesEntryKeys(series.key));
+        var upcoming = keys.find(function(key) { return getUpcomingRelease(series.key, key); });
+        if (upcoming) throw new Error('Ausgabe ' + upcoming + ' ist noch nicht erschienen.');
+        if (document.getElementById('settingsMenu').hidden) return;
+        var count = keys.length + (keys.length === 1 ? ' Ausgabe' : ' Ausgaben');
+        if (!window.confirm(series.label + ' – ' + count + ' (' + input.trim() +
+            ') als „' + label + '“ markieren?')) return;
+
+        var stored = readTrackerStorage();
+        var changes = {};
+        types.forEach(function(type) {
+            var storageKey = getStatusStorageKey(type);
+            var flags = readStatusFlags(stored[storageKey]);
+            keys.forEach(function(key) { flags[rkey(series.key, key)] = true; });
+            changes[storageKey] = flags;
+        });
+        try {
+            updateTrackerStorage(changes);
+        } catch (error) {
+            throw new Error('Die Änderungen konnten nicht gespeichert werden.');
+        }
+        types.forEach(function(type) {
+            Object.assign(getStatusStorage(type), changes[getStatusStorageKey(type)]);
+        });
+        updateHeader();
+        buildTabs();
+        if (cur.series === series.key) renderGrid();
+        result.textContent = count + ' erfolgreich als „' + label + '“ markiert.';
+    } catch (error) {
+        result.textContent = error.message;
+    } finally {
+        button.disabled = false;
+    }
 }
 
 function getTitle(series, n) {
@@ -521,40 +685,93 @@ function getTitle(series, n) {
     return (t && t[n]) ? t[n] : null;
 }
 
-function getTotalDone() {
-    var done = 0;
-
-    getVisibleSeries().forEach(function(series) {
-        done += getSeriesDone(series.key);
-    });
-
-    return done;
+function updateProgressBar(textId, fillId, count, total) {
+    document.getElementById(textId).textContent = count + ' / ' + total;
+    document.getElementById(fillId).style.width = (total ? Math.round(count / total * 100) : 0) + '%';
 }
 
 function updateTotal() {
-    var done = getTotalDone();
-    var pct = TOTAL_ALL ? Math.round(done / TOTAL_ALL * 100) : 0;
-
-    document.getElementById('totaltext').textContent =
-        done + ' / ' + TOTAL_ALL;
-
-    document.getElementById('totalfill').style.width = pct + '%';
+    var done = 0;
+    var inPossession = 0;
+    getVisibleSeries().forEach(function(series) {
+        done += getSeriesDone(series.key);
+        inPossession += countMarkedEntries(series.key, owned);
+    });
+    updateProgressBar('totaltext', 'totalfill', done, TOTAL_ALL);
+    updateProgressBar('totalOwnedText', 'totalOwnedFill', inPossession, TOTAL_ALL);
 }
 
-function buildTabs(){
-  var row=document.getElementById('tabsrow');
-  row.innerHTML='';
-  getVisibleSeries().forEach(function(s){
-    var done = getSeriesDone(s.key);
-    var count = getSeriesEntryKeys(s.key).length;
-    var btn=document.createElement('button');
-    btn.className='tbtn'+(s.key===cur.series?' on':'');
-    btn.innerHTML=s.emoji+' '+s.label+'<span class="tbadge">'+done+'/'+count+'</span>';
-    btn.setAttribute('data-key',s.key);
-    btn.setAttribute('aria-pressed', String(s.key === cur.series));
-    btn.onclick=function(){setSeries(this.getAttribute('data-key'));};
-    row.appendChild(btn);
-  });
+function addSeriesTab(row, series) {
+    var active = series.key === cur.series;
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'tbtn' + (active ? ' on' : '');
+    button.textContent = series.emoji + ' ' + series.label;
+    button.setAttribute('data-key', series.key);
+    button.setAttribute('aria-pressed', String(active));
+    var badge = document.createElement('span');
+    badge.className = 'tbadge';
+    badge.textContent = getSeriesDone(series.key) + '/' + getSeriesEntryKeys(series.key).length;
+    button.appendChild(badge);
+    button.onclick = function() { setSeries(series.key); };
+    row.appendChild(button);
+}
+
+function hideCategorySeries() {
+    clearTimeout(categoryTimer);
+    var panel = document.getElementById('categorySeries');
+    var trigger = document.querySelector('#tabsrow [aria-expanded="true"]');
+    if (trigger) {
+        trigger.setAttribute('aria-expanded', 'false');
+        if (panel.contains(document.activeElement)) trigger.focus();
+    }
+    openCategory = null;
+    panel.hidden = true;
+}
+
+function showCategorySeries(panel, members) {
+    panel.innerHTML = '';
+    members.forEach(function(series) { addSeriesTab(panel, series); });
+    panel.hidden = false;
+    panel.scrollLeft = 0;
+}
+
+function buildTabs() {
+    var row = document.getElementById('tabsrow');
+    var panel = document.getElementById('categorySeries');
+    var visible = getVisibleSeries();
+    var current = getMeta(cur.series);
+    row.innerHTML = '';
+    panel.innerHTML = '';
+    panel.hidden = true;
+    if (visible.length <= 5) {
+        visible.forEach(function(series) { addSeriesTab(row, series); });
+        return;
+    }
+    SERIES_CATEGORIES.forEach(function(category) {
+        var members = visible.filter(function(series) { return series.category === category.key; });
+        if (!members.length) return;
+        var expanded = openCategory === category.key;
+        var button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'tbtn' + (current && current.category === category.key ? ' on' : '');
+        button.textContent = category.label;
+        button.setAttribute('data-category', category.key);
+        button.setAttribute('aria-controls', 'categorySeries');
+        button.setAttribute('aria-expanded', String(expanded));
+        button.onclick = function() {
+            var wasOpen = openCategory === category.key;
+            hideCategorySeries();
+            if (wasOpen) return;
+            openCategory = category.key;
+            button.setAttribute('aria-expanded', 'true');
+            showCategorySeries(panel, members);
+            panel.firstElementChild.focus();
+            categoryTimer = setTimeout(hideCategorySeries, 5000);
+        };
+        row.appendChild(button);
+        if (expanded) showCategorySeries(panel, members);
+    });
 }
 
 function updateHeader(){
@@ -564,6 +781,7 @@ function updateHeader(){
     document.getElementById('htitle').textContent = 'Keine Serie eingeblendet';
     document.getElementById('hsub').textContent = '';
     document.getElementById('pfill').style.width = '0%';
+    updateProgressBar('seriesOwnedText', 'seriesOwnedFill', 0, 0);
     document.getElementById('hdr').style.background = '';
     updateTotal();
     return;
@@ -578,33 +796,31 @@ function updateHeader(){
   if (finishedFilter) {
     finishedFilter.textContent = status.label;
   }
+  document.getElementById('unfinishedFilter').textContent = 'Noch nicht ' + status.label.toLowerCase();
 
   document.getElementById('hsub').innerHTML =
     done + ' von ' + count + ' ' + status.label.toLowerCase() + ' &middot; ' + pct + '%'
     +' <span class="schip s-'+m.status+'">'+smap[m.status]+'</span>';
   document.getElementById('pfill').style.width=pct+'%';
+  updateProgressBar('seriesOwnedText', 'seriesOwnedFill', countMarkedEntries(cur.series, owned), count);
   document.getElementById('hdr').style.background='linear-gradient(135deg,'+m.c1+','+m.c2+')';
   updateTotal();
 }
 
 function setSeries(key){
-  if (!isSeriesVisible(getMeta(key))) return;
+  var series = getMeta(key);
+  if (!isSeriesVisible(series)) return;
+  var categoryWasOpen = openCategory !== null;
+  if (categoryWasOpen) hideCategorySeries();
   detailRequest++;
   cur.series=key;cur.filter='alle';cur.search='';
   document.querySelector('.sbox').value='';
-  document.querySelectorAll('.fbtn').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')==='alle');});
-  var row = document.getElementById('tabsrow');
-  Array.from(row.children).forEach(function(tab) {
-    var active = tab.getAttribute('data-key') === key;
-    tab.classList.toggle('on', active);
-    tab.setAttribute('aria-pressed', String(active));
-    if (!active) return;
-
-    var visible = row.getBoundingClientRect();
-    var position = tab.getBoundingClientRect();
-    if (position.left < visible.left) row.scrollLeft += position.left - visible.left;
-    else if (position.right > visible.right) row.scrollLeft += position.right - visible.right;
-  });
+  updateFilterButtons();
+  buildTabs();
+  var selector = categoryWasOpen ? '[data-category="' + series.category + '"]' : '[data-key="' + key + '"]';
+  var activeTab = document.querySelector('#tabsrow ' + selector);
+  if (activeTab) activeTab.focus({preventScroll: true});
+  if (typeof window.scrollTo === 'function') window.scrollTo(0, 0);
   updateHeader();
   renderGrid();
 }
@@ -988,17 +1204,23 @@ function toggleStatus(type, series, n) {
     // Prüfen, ob die Karte noch zum aktiven Filter passt
     var finished = getStatusStorage(getCompletionStatus(series).type)[key];
 
-    var shouldHide =
-        (cur.filter === 'finished' && !finished) ||
-        (cur.filter === 'ungelesen' && finished) ||
-        (cur.filter === 'inbesitz' && !owned[key]);
-
-    if (shouldHide) {
+    if (!matchesStatusFilter(finished, owned[key])) {
         renderGrid();
     }
 }
+
+function matchesStatusFilter(finished, inPossession) {
+    switch (cur.filter) {
+        case 'finished': return !!finished;
+        case 'ungelesen': return !finished;
+        case 'inbesitz': return !!inPossession;
+        case 'nichtinbesitz': return !inPossession;
+        default: return true;
+    }
+}
+
 function updateFilterButtons() {
-    document.querySelectorAll('.fbtn').forEach(function(btn) {
+    document.querySelectorAll('.fbtn[data-f]').forEach(function(btn) {
         btn.classList.toggle(
             'on',
             btn.getAttribute('data-f') === cur.filter
@@ -1110,11 +1332,21 @@ function renderGrid() {
         if (s && n.indexOf(s) < 0 && title.toLowerCase().indexOf(s) < 0) return false;
 
         var k = rkey(series, n);
-        if (cur.filter === 'finished') return !!completion[k];
-        if (cur.filter === 'ungelesen') return !completion[k];
-        if (cur.filter === 'inbesitz') return !!owned[k];
-        return true;
+        return matchesStatusFilter(completion[k], owned[k]);
     });
+
+    if (cur.newestFirst) {
+        entries.reverse();
+        if (entries.some(function(key) { return !/^\d+$/.test(key); })) {
+            entries.sort(function(a, b) {
+                var aEntry = getEntryMetadata(series, a);
+                var bEntry = getEntryMetadata(series, b);
+                var aDate = aEntry && aEntry.veröffentlichungsdatum || '';
+                var bDate = bEntry && bEntry.veröffentlichungsdatum || '';
+                return bDate.localeCompare(aDate);
+            });
+        }
+    }
 
     grid.innerHTML = '';
 
@@ -1262,19 +1494,161 @@ function renderGrid() {
     grid.appendChild(frag);
 }
 
+function toggleSeriesOrder(button) {
+    cur.newestFirst = !cur.newestFirst;
+    button.setAttribute('aria-pressed', String(cur.newestFirst));
+    button.classList.toggle('on', cur.newestFirst);
+    renderGrid();
+}
+
 function setFilter(btn) {
     cur.filter = btn.getAttribute('data-f');
 
     updateFilterButtons();
     renderGrid();
 }
-function getSeriesDone(series) {
-    var storage = getStatusStorage(getCompletionStatus(series).type);
+function countMarkedEntries(series, flags) {
     return getSeriesEntryKeys(series).filter(function(key) {
-        return storage[rkey(series, key)];
+        return flags[rkey(series, key)];
     }).length;
 }
+
+function getSeriesDone(series) {
+    return countMarkedEntries(series, getStatusStorage(getCompletionStatus(series).type));
+}
 function setSearch(v){cur.search=v;renderGrid();}
+
+function toggleSeriesSearch() {
+    var search = document.getElementById('seriesSearch');
+    var button = document.getElementById('searchToggle');
+    search.hidden = !search.hidden;
+    button.setAttribute('aria-expanded', String(!search.hidden));
+    button.setAttribute('aria-label', search.hidden ? 'Suche einblenden' : 'Suche ausblenden');
+    if (!search.hidden) search.focus();
+}
+
+function hideFilterOptions() {
+    clearTimeout(filterOptionsTimer);
+    filterOptionsTimer = undefined;
+    var options = document.getElementById('filterOptions');
+    var toggle = document.getElementById('filterToggle');
+    if (toggle.hidden) return;
+    if (options.contains(document.activeElement)) toggle.focus({preventScroll: true});
+    options.hidden = true;
+    toggle.setAttribute('aria-expanded', 'false');
+}
+
+function toggleFilterOptions() {
+    var options = document.getElementById('filterOptions');
+    if (!options.hidden) {
+        hideFilterOptions();
+        return;
+    }
+    options.hidden = false;
+    options.scrollLeft = 0;
+    document.getElementById('filterToggle').setAttribute('aria-expanded', 'true');
+    options.firstElementChild.focus({preventScroll: true});
+    filterOptionsTimer = setTimeout(hideFilterOptions, 5000);
+}
+
+function layoutSeriesFilters(row, options, buttons) {
+    if (!row.clientWidth) return;
+    var search = document.getElementById('seriesSearch');
+    var compact = document.getElementById('filterSearch');
+    var gap = parseFloat(window.getComputedStyle(options).columnGap);
+    var filtersWidth = gap * (buttons.length - 1);
+    buttons.forEach(function(button) { filtersWidth += button.getBoundingClientRect().width; });
+
+    var filterToggle = document.getElementById('filterToggle');
+    var toggle = document.getElementById('searchToggle');
+    var order = document.getElementById('seriesOrder');
+    var rowGap = parseFloat(window.getComputedStyle(row).columnGap);
+    var controlsWidth = order.getBoundingClientRect().width + 2 * rowGap;
+    var searchWidth = parseFloat(window.getComputedStyle(search).minWidth);
+    var inlineWidth = filtersWidth + controlsWidth;
+    var inlineSearchFits = inlineWidth + searchWidth <= row.clientWidth;
+    var showInline = inlineSearchFits ||
+        inlineWidth + parseFloat(window.getComputedStyle(toggle).width) <= row.clientWidth;
+    if (showInline !== filterToggle.hidden) {
+        var optionFocused = options.contains(document.activeElement);
+        if (showInline) {
+            var toggleFocused = document.activeElement === filterToggle;
+            var focusedOption = document.activeElement;
+            clearTimeout(filterOptionsTimer);
+            filterOptionsTimer = undefined;
+            row.insertBefore(options, filterToggle);
+            options.hidden = false;
+            filterToggle.hidden = true;
+            filterToggle.setAttribute('aria-expanded', 'false');
+            if (optionFocused) focusedOption.focus({preventScroll: true});
+            if (toggleFocused) options.firstElementChild.focus({preventScroll: true});
+        } else {
+            filterToggle.hidden = false;
+            compact.before(options);
+            options.hidden = true;
+            if (optionFocused) filterToggle.focus({preventScroll: true});
+        }
+    }
+
+    var searchFits = showInline ? inlineSearchFits :
+        filterToggle.getBoundingClientRect().width + controlsWidth + searchWidth <= row.clientWidth;
+    var target = searchFits ? row : compact;
+    if (search.parentElement === target) return;
+
+    var focused = document.activeElement === search;
+    var restoreFocus = focused || (searchFits && document.activeElement === toggle);
+    toggle.hidden = searchFits;
+    if (searchFits) {
+        search.hidden = false;
+    } else {
+        search.hidden = !focused && !search.value;
+        toggle.setAttribute('aria-expanded', String(!search.hidden));
+        toggle.setAttribute('aria-label', search.hidden ? 'Suche einblenden' : 'Suche ausblenden');
+    }
+    target.appendChild(search);
+    if (restoreFocus) search.focus({preventScroll: true});
+}
+
+function updateScrollTopButton() {
+    var page = document.scrollingElement;
+    if (!page) return;
+    var distance = page.scrollHeight - page.clientHeight;
+    document.getElementById('scrollTopButton').hidden = distance <= 0 || page.scrollTop / distance < 0.2;
+}
+
+function scrollToPageTop() {
+    document.getElementById('hdr').focus({preventScroll: true});
+    window.scrollTo({top: 0, behavior: 'instant'});
+}
+
+document.addEventListener('scroll', updateScrollTopButton, {passive: true});
+
+if (typeof ResizeObserver === 'function') {
+    var trackerHeader = document.getElementById('hdr');
+    var trackerNavigation = document.querySelector('.tracker-navigation');
+    var trackerLayout = new ResizeObserver(function() {
+        document.body.style.setProperty('--header-height', trackerHeader.offsetHeight + 'px');
+        document.body.style.setProperty('--navigation-height', trackerNavigation.offsetHeight + 'px');
+    });
+    trackerLayout.observe(trackerHeader);
+    trackerLayout.observe(trackerNavigation);
+
+    var filterRow = document.getElementById('filterRow');
+    var filterOptions = document.getElementById('filterOptions');
+    var filterButtons = filterOptions.querySelectorAll('.fbtn');
+    var filterLayout = new ResizeObserver(function() {
+        layoutSeriesFilters(filterRow, filterOptions, filterButtons);
+    });
+    filterLayout.observe(filterRow);
+    filterButtons.forEach(function(button) { filterLayout.observe(button); });
+    filterLayout.observe(document.getElementById('seriesOrder'));
+
+    var pageLayout = new ResizeObserver(updateScrollTopButton);
+    pageLayout.observe(document.body);
+    pageLayout.observe(document.documentElement);
+}
+
+applyProgressBarVisibility(storedTracker[PROGRESS_BARS_KEY]);
 
 loadSeriesData()
     .then(loadCatalogIndex)
