@@ -1,0 +1,19 @@
+{
+  "nummer": 7,
+  "titel": "O Geisterbaum",
+  "links": {
+    "kosmos": "https://www.kosmos.de/products/die-drei-o-geisterbaum",
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1072503189",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/O_Geisterbaum",
+    "cover_quelle": "https://www.rocky-beach.com/cover/de-ogeisterbaum-cover.html"
+  },
+  "autor": "Hendrik Buchna",
+  "veröffentlichungsdatum": "2025-09-22",
+  "klappentext": "Ein neuer Kriminalfall für die beliebten Detektive aus Rocky Beach. Justus, Peter und Bob werden zum berühmten „Santa's Weekend“ bei Schauspieler Jim Rattle eingeladen. Ein Wochenende im Schnee – was gibt es Schöneres? Doch dann kommt es zu ungewöhnlichen Vorfällen. Vor der Villa, in der die Feier stattfinden wird, steht der berühmte Geisterbaum. Viele Legenden ranken sich um die 500 Jahre alte Tanne. Stimmt es, dass im Baum Gespenster hausen? Die Detektive glauben eigentlich nicht an Spuk. Als die Gäste von einem Geist überrascht werden, haben auch die Detektive erst einmal Zweifel. Ein actionreicher Krimifall im Advent wartet auf Justus, Peter und Bob.",
+  "cover_archiv": {
+    "7a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de-ogeisterbaum-de-fk-aru.jpg"
+    }
+  }
+}

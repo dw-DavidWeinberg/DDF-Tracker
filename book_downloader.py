@@ -18,11 +18,55 @@ from project_files import COVERS_DIR, DATA_DIR, save_json, write_lock
 
 WIKI = "https://diedreifragezeichen.fandom.com"
 ROCKY = "https://www.rocky-beach.com/cover/coverueber.html"
+ROCKY_KIDS = urljoin(ROCKY, "kids-cover.html")
+KOSMOS_KIDS_COVERS = {
+    104: ("teuflische-kuche", "9783440182543"),
+    105: ("fiese-falscherbande", "9783440182550"),
+    106: ("miese-doppelganger", "9783440184554"),
+    107: ("fussball-spione", "9783440183793"),
+    108: ("piraten-in-rocky-beach-1", "9783440185001"),
+    109: ("fluch-der-mumie", "9783440185018"),
+}
 SOURCE_ERRORS = (OSError, ValueError)
 WIKI_FIELDS = {
     "mainbooks": (("buch:autor", "autor"), ("ersterscheinung usa", "buch:ersterscheinung", "ersterscheinung d")),
     "kidsbooks": (("autor", "erzählt_von"), ("ersterscheinung buch", "ersterscheinung")),
     "rbc": (("autorin", "autor"), ("ersterscheinung",)),
+    "specialbooks": (("buch:autor", "autorin", "autor"), ("buch:ersterscheinung", "ersterscheinung d", "ersterscheinung")),
+}
+SPECIAL_BOOK_SOURCES = {
+    "Stille Nacht, düstere Nacht": {"thalia": "https://www.thalia.de/shop/home/artikeldetails/A1037228740"},
+    "O du finstere": {"kosmos": "https://www.kosmos.de/products/die-drei-o-du-finstere"},
+    "Eine schreckliche Bescherung": {"thalia": "https://www.thalia.de/shop/home/artikeldetails/A1052827658"},
+    "Böser die Glocken nie klingen": {"thalia": "https://www.thalia.de/shop/home/artikeldetails/A1069681653"},
+    "Gruselige Weihnacht überall": {
+        "kosmos": "https://www.kosmos.de/products/die-drei-gruselige-weihnacht-uberall",
+        "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1073031708",
+    },
+    "O Geisterbaum": {
+        "kosmos": "https://www.kosmos.de/products/die-drei-o-geisterbaum",
+        "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1072503189",
+    },
+    "Leise rieselt das Grauen": {
+        "kosmos": "https://www.kosmos.de/products/die-drei-leise-rieselt-das-grauen",
+        "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1081269510",
+    },
+    "Der schreiende Zug": {
+        "kosmos": "https://www.kosmos.de/products/die-drei-und-der-schreiende-zug",
+        "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1067845642",
+    },
+    "Die Geisterfrau": {
+        "kosmos": "https://www.kosmos.de/products/die-drei-und-die-geisterfrau",
+        "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1060325640",
+    },
+    "Die Salztote": {
+        "kosmos": "https://www.kosmos.de/products/die-drei-und-die-salztote",
+        "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1067797183",
+    },
+    "Das Grab der Maya": {"verlag": "https://www.dreifragezeichen.de/produktwelt/details/die-drei-und-das-grab-der-maya-1"},
+}
+SPECIAL_BOOK_FALLBACK = {
+    "Leise rieselt das Grauen": {"autor": "Marco Sonnleitner", "veröffentlichungsdatum": "2026-09-21"},
 }
 GERMAN_MONTHS = (
     "januar", "februar", "märz", "april", "mai", "juni",
@@ -127,6 +171,16 @@ def wiki_release_field(released):
     return "veröffentlichungsdatum", released
 
 
+def wiki_blurb(html):
+    sections = re.split(r"(<h[2-6]\b[^>]*>.*?</h[2-6]>)", html, flags=re.I | re.S)
+    for heading, body in zip(sections[1::2], sections[2::2]):
+        label = wiki_text(heading).split("[", 1)[0].strip().casefold()
+        if label == "klappentext":
+            paragraphs = re.findall(r"<p\b[^>]*>(.*?)</p>", body, flags=re.I | re.S)
+            return "\n\n".join(filter(None, map(wiki_text, paragraphs)))
+    return ""
+
+
 def update_wiki(entry, series, title, listing=None):
     page = wiki_page(title)
     if not page and not listing:
@@ -139,6 +193,13 @@ def update_wiki(entry, series, title, listing=None):
             page = wiki_page(matches.pop())
     if not page or not page.get("title") or title_key(page["title"]) != title_key(title):
         return False
+    if series == "specialbooks" and title in SPECIAL_BOOK_FALLBACK:
+        entry.update(SPECIAL_BOOK_FALLBACK[title])
+        blurb = wiki_blurb(page["text"])
+        if blurb:
+            entry["klappentext"] = blurb
+        entry.setdefault("links", {})["wiki"] = wiki_url(page["title"])
+        return True
     infoboxes = re.findall(r'<aside\b[^>]*class="[^"]*\bportable-infobox\b[^"]*"[^>]*>(.*?)</aside>',
                            page.get("text", ""), re.S)
     author_keys, release_keys = WIKI_FIELDS[series]
@@ -184,6 +245,9 @@ def update_wiki(entry, series, title, listing=None):
                     entry[field] = listing[field]
                     entry.setdefault("links", {})["wiki_reihe"] = wiki_url(WIKI_LISTS[series][0])
         entry.setdefault("links", {})["wiki"] = wiki_url(page["title"])
+        blurb = wiki_blurb(page["text"])
+        if blurb:
+            entry["klappentext"] = blurb
         return True
     return False
 
@@ -291,13 +355,100 @@ def add_covers(entry, directory, number, url):
     return failures
 
 
+def missing_kids_covers(directory, numbers):
+    existing = {int(match[1]) for path in directory.iterdir() if path.is_file() and
+                (match := re.fullmatch(r"(\d+)(?:_?[a-z])?\.(?:png|jpe?g|webp)", path.name, re.I))}
+    return [number for number in numbers if number not in existing]
+
+
+def kids_cover_sources(number, title, archive_images):
+    if number in archive_images:
+        yield ROCKY_KIDS, urljoin(ROCKY_KIDS, archive_images[number])
+    try:
+        page = wiki_page(title)
+        html = page.get("text", "")
+        for figure in re.findall(r'<figure\b[^>]*>.*?</figure>', html, re.S):
+            image = re.search(r'<img\b[^>]*\bsrc="(https://static\.wikia\.nocookie\.net/[^"]+)"', figure)
+            if image and 'pi-image-thumbnail' in figure:
+                yield wiki_url(page["title"]), unescape(image[1])
+                break
+    except SOURCE_ERRORS as error:
+        print(f"  Wiki-Coverquelle fehlgeschlagen: {error}")
+    if number in KOSMOS_KIDS_COVERS:
+        slug, isbn = KOSMOS_KIDS_COVERS[number]
+        yield (f"https://www.kosmos.de/products/die-drei-kids-{number}-{slug}",
+               f"https://www.kosmos.de/cdn/shop/files/{isbn}.jpg?width=400")
+
+
+def download_primary_cover(covers, number, url):
+    image, _ = fetch(url)
+    extension = get_image_extension(image)
+    if not extension:
+        raise ValueError("Unbekanntes Bildformat")
+    covers.mkdir(parents=True, exist_ok=True)
+    target = covers / f"{number}.{extension}"
+    if target.is_file():
+        return
+    with NamedTemporaryFile(dir=covers, delete=False) as file:
+        temporary = Path(file.name)
+        try:
+            file.write(image)
+            file.close()
+            target.hardlink_to(temporary)
+        finally:
+            temporary.unlink(missing_ok=True)
+
+
+def download_missing_kids_covers(titles, numbers, directory, covers):
+    covers.mkdir(parents=True, exist_ok=True)
+    index_path = directory / "index.json"
+    failures = 0
+    with write_lock(directory, timeout=300):
+        numbers = missing_kids_covers(covers, numbers)
+        if not numbers:
+            return 0
+        archive_images = {}
+        try:
+            for image in archive_page(ROCKY_KIDS).images:
+                match = re.fullmatch(r"bilder/kids(\d+)-de-.+", image, re.I)
+                if match:
+                    archive_images.setdefault(int(match[1]), image)
+        except SOURCE_ERRORS as error:
+            print(f"Kids-Coverarchiv konnte nicht geladen werden: {error}")
+
+        entries = json.loads(index_path.read_text(encoding="utf-8"))["episodes"]
+        for number in numbers:
+            key = str(number)
+            print(f"Band {number}: {titles[key]}")
+            for source, url in kids_cover_sources(number, titles[key], archive_images):
+                try:
+                    download_primary_cover(covers, number, url)
+                except SOURCE_ERRORS as error:
+                    print(f"  Cover konnte nicht geladen werden ({source}): {error}")
+                    continue
+                entry = entries[key]
+                entry.setdefault("links", {}).update(cover=url, cover_quelle=source)
+                save_json(directory / f"{number}.json", entry)
+                print(f"  Cover gespeichert ({source})")
+                break
+            else:
+                print("  Kein Cover gefunden.")
+                failures += 1
+        save_json(index_path, {"updatedAt": datetime.now(timezone.utc).isoformat(), "episodes": entries})
+    write_catalog_index(DATA_DIR, COVERS_DIR)
+    return 1 if failures else 0
+
+
 def main():
     parser = argparse.ArgumentParser(description="Lädt Buchmetadaten aus dem Drei-Fragezeichen-Wiki und optional Cover vom Rocky-Beach-Archiv.")
     parser.add_argument("--series", choices=WIKI_FIELDS, default="mainbooks")
     parser.add_argument("--number", type=int, action="append", help="Nur diesen Band laden. Mehrfach verwendbar.")
     parser.add_argument("--archive-url", help="Manuell zugeordnete Archivseite. Erfordert genau eine Bandnummer.")
     parser.add_argument("--no-covers", action="store_true", help="Nur Metadaten ergänzen.")
+    parser.add_argument("--covers-only", action="store_true", help="Fehlende Kids-Buchcover ergänzen.")
     args = parser.parse_args()
+    if args.covers_only and (args.series != "kidsbooks" or args.no_covers or args.archive_url):
+        parser.error("--covers-only ist für kidsbooks ohne weitere Cover-Optionen vorgesehen.")
     if args.archive_url and len(args.number or []) != 1:
         parser.error("--archive-url erwartet genau ein --number.")
     catalog = json.loads((DATA_DIR / "series.json").read_text(encoding="utf-8"))
@@ -307,14 +458,17 @@ def main():
     if any(str(number) not in titles for number in numbers):
         parser.error("Mindestens eine Bandnummer fehlt in der gewählten Reihe.")
 
+    directory = DATA_DIR / args.series
+    covers = COVERS_DIR / series.get("coverDirectory", args.series)
+    if args.covers_only:
+        return download_missing_kids_covers(titles, numbers, directory, covers)
+
     archive = {}
     if not args.no_covers and not args.archive_url:
         try:
             archive = archive_page(ROCKY).titles
         except SOURCE_ERRORS as error:
             print(f"Coverarchiv konnte nicht geladen werden: {error}")
-    directory = DATA_DIR / args.series
-    covers = COVERS_DIR / series.get("coverDirectory", args.series)
     index_path = directory / "index.json"
     failures = 0
     listings = {}
@@ -332,13 +486,9 @@ def main():
             print(f"Band {number}: {title}")
             path = directory / f"{number}.json"
             previous = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else entries.get(key, {})
-            entry = {"nummer": number, "titel": title}
-            if previous.get("cover_archiv"):
-                entry["cover_archiv"] = previous["cover_archiv"]
-            cover_links = {key: value for key, value in previous.get("links", {}).items()
-                           if key in {"cover", "cover2", "cover_quelle"}}
-            if cover_links:
-                entry["links"] = cover_links
+            entry = {**previous, "nummer": number, "titel": title}
+            if series["key"] == "specialbooks" and title in SPECIAL_BOOK_SOURCES:
+                entry.setdefault("links", {}).update(SPECIAL_BOOK_SOURCES[title])
             wiki_found = False
             listing = listings.get(title_key(title))
             try:
@@ -360,6 +510,16 @@ def main():
                         failures += add_covers(entry, covers, number, url)
                     except SOURCE_ERRORS as error:
                         print(f"  Coverarchiv konnte nicht gelesen werden: {error}")
+                        failures += 1
+                elif args.series == "specialbooks" and title == "Leise rieselt das Grauen":
+                    cover_url = "https://www.kosmos.de/cdn/shop/files/9783440184165.jpg?width=400"
+                    try:
+                        download_primary_cover(covers, number, cover_url)
+                        entry.setdefault("links", {}).update(
+                            cover=cover_url, cover_quelle=SPECIAL_BOOK_SOURCES[title]["kosmos"])
+                        print("  Cover gespeichert (Kosmos)")
+                    except SOURCE_ERRORS as error:
+                        print(f"  Kosmos-Cover konnte nicht geladen werden: {error}")
                         failures += 1
                 else:
                     print("  Keine eindeutige Coverarchiv-Seite gefunden.")

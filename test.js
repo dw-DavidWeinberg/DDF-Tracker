@@ -311,7 +311,11 @@ async function testTracker() {
 
     app.cur.series = 'mainbooks';
     await app.openEpisodeCard('mainbooks', '2', opener);
-    assert.equal(elements.episodeDescriptionSection.hidden, true);
+    const book = JSON.parse(fs.readFileSync(path.join(root, 'data/mainbooks/2.json'), 'utf8'));
+    assert.ok(book.klappentext);
+    assert.equal(elements.episodeDescriptionSection.hidden, false);
+    assert.equal(elements.episodeDescriptionTitle.textContent, 'Klappentext');
+    assert.equal(elements.episodeDescription.textContent, book.klappentext);
     assert.ok(elements.episodeMeta.children.some(item =>
         item.children[0].textContent === 'Übersetzt von' &&
         item.children[1].textContent === 'Leonore Puschert'

@@ -1,0 +1,18 @@
+{
+  "nummer": 4,
+  "titel": "Eine schreckliche Bescherung",
+  "autor": "Marco Sonnleitner",
+  "veröffentlichungsdatum": "2021-07-15",
+  "links": {
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Eine_schreckliche_Bescherung",
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1052827658",
+    "cover_quelle": "https://www.rocky-beach.com/cover/de-schrecklichebescherung-cover.html"
+  },
+  "klappentext": "Justus, Peter und Bob sind mit Weihnachtseinkäufen beschäftigt, als plötzlicher der Weihnachtsmann des Kaufhauses überfallen wird. Jemand hat es auf den Sack voller Geschenke abgesehen … und dieser jemand ist ausgerechnet als Weihnachtself verkleidet. Die drei ??? heften sich an die Fersen des Diebes und finden heraus, auf welches Weihnachtsgeschenk es der Elf abgesehen hat.",
+  "cover_archiv": {
+    "4a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de-schrecklichebescherung-de-fk-aru.jpg"
+    }
+  }
+}

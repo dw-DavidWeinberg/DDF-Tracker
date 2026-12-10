@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:36:40.138343+00:00",
+  "updatedAt": "2026-12-10T16:16:22.078282+00:00",
   "episodes": {
     "1": {
       "nummer": 1,
@@ -8,7 +8,8 @@
       "erscheinungsjahr": 1999,
       "links": {
         "wiki": "https://diedreifragezeichen.fandom.com/wiki/Panik_im_Paradies"
-      }
+      },
+      "klappentext": "Eigentlich haben Justus, Peter und Bob ja gerade Ferien. Doch dann treffen die drei Detektive den kuriosen Kapitän Larson, der einen kleinen Privatzoo besitzt. Als plötzlich alle seine Tiere krank werden und keine Besucher mehr kommen, wird die Neugier der drei ??? Kids geweckt. Schon bald ahnen sie , dass da jemand ein düsteres Geheimnis hütet. Es riecht gewaltig nach Abenteuer …"
     },
     "2": {
       "nummer": 2,
@@ -17,7 +18,8 @@
       "erscheinungsjahr": 1999,
       "links": {
         "wiki": "https://diedreifragezeichen.fandom.com/wiki/Radio_Rocky_Beach"
-      }
+      },
+      "klappentext": "\"Hier ist Radio Rocky Beach, der coolste Sender zwischen Miami und Alaska!\" DJ Wolfman ist mit seinem Piratensender immer auf der richtigen Welle - da sind sich auch die drei Detektive einig. Doch während die Sendung läuft, wird nicht nur Onkel Titus' Wagen aufgebrochen, auch anderswo in Rocky Beach gibt es regelmäßig zu DJ Wolfmans Sendezeit Einbrüche.\n\nJustus ist sicher: da muss es einen Zusammenhang geben. Aber wo sollen die drei ??? Kids mit ihren Ermittlungen anfangen?"
     },
     "3": {
       "nummer": 3,
@@ -26,7 +28,8 @@
       "erscheinungsjahr": 1999,
       "links": {
         "wiki": "https://diedreifragezeichen.fandom.com/wiki/Invasion_der_Fliegen"
-      }
+      },
+      "klappentext": "Hunderte von Fliegen tummeln sich in Tante Mathildas Haus. Ein Albtraum! Wo kommen die alle her? Ist etwa das ganze Gerümpel auf Onkel Titus' Schrottplatz daran schuld? Justus, Peter und Bob wissen nur, sie müssen etwas tun, oder es wird böse enden. Gemeinsam verfolgen sie die Spur der nervtötenden Brummer bis in einen düsteren Kellerschacht..."
     },
     "4": {
       "nummer": 4,
@@ -34,8 +37,11 @@
       "autor": "Ulf Blanck",
       "erscheinungsjahr": 2000,
       "links": {
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Chaos_vor_der_Kamera"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Chaos_vor_der_Kamera",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids04-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Rasende Verfolgungsjagden, Autos, die in Flammen aufgehen, todesmutige Stunts: Justus, Peter und Bob, die cleveren Detektive aus Rocky Beach, finden es einfach cool, dass der neue Actionfilm bei ihnen auf dem Schrottplatz gedreht wird. Doch einer aus der Filmcrew spielt ein falsches Spiel mit unabsehbaren Folgen. Aber wer? Die drei Jungs nehmen ihre gefährlichen Ermittlungen auf …"
     },
     "5": {
       "nummer": 5,
@@ -43,8 +49,11 @@
       "autor": "Ulf Blanck",
       "erscheinungsjahr": 2000,
       "links": {
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Flucht_in_die_Zukunft"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Flucht_in_die_Zukunft",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids05-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Was ist mit John Smith geschehen? Der schrullige Tüftler behauptet, eine Zeitmaschine entwickelt zu haben, nun ist er spurlos verschwunden. Wurde er in eine andere Dimension versetzt? Die drei Jungdetektive haben nur eine Möglichkeit, ihm zu helfen: Sie müssen die Zeitmaschine zum Laufen bringen."
     },
     "6": {
       "nummer": 6,
@@ -52,8 +61,11 @@
       "autor": "Ulf Blanck",
       "erscheinungsjahr": 2000,
       "links": {
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gefahr_im_Gruselgarten"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gefahr_im_Gruselgarten",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids06-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Es ist Jahrmarkt in Rocky Beach! Die drei ??? Kids haben Freikarten bekommen, unter anderem auch für den Gruselgarten. Dort begegnen ihnen seltsame Gestalten: ein narbengesichtiger Feuerspucker oder die geheimnisvolle Hellseherin Madame Vandorra. Aber irgendetwas stimmt hier nicht - das riechen die Spürnasen sofort!"
     },
     "7": {
       "nummer": 7,
@@ -62,8 +74,11 @@
       "erscheinungsjahr": 2000,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gruft_der_Piraten"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gruft_der_Piraten",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids07-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Durch Zufall entdecken Justus, Peter und Bob rätselhafte Spuren eines versunkenen Schiffes. Ein gefährliches Abenteuer auf dem Grund des Meeres beginnt. Was hat es mit dem Teufelsriff auf sich? Und was bedeuten die seltsamen Zeichen auf der geheimen Schatzkarte? Doch die drei ??? Kids sind nicht die Einzigen, die sich für das Gold der Piraten interessieren..."
     },
     "8": {
       "nummer": 8,
@@ -72,8 +87,11 @@
       "erscheinungsjahr": 2001,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Nacht_unter_W%C3%B6lfen"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Nacht_unter_W%C3%B6lfen",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids08-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Justus, Peter und Bob können es nicht glauben: Sie selbst sollen mit Falschgeld bezahlt haben. Aber woher stammen die Blüten? Die Spuren führen quer durch Rocky Beach und im Zirkus Rondini erhalten sie einen entscheidenen Hinweis. Doch sieben hungrige Wölfe bewachen ein düsteres Geheimnis."
     },
     "9": {
       "nummer": 9,
@@ -82,8 +100,11 @@
       "erscheinungsjahr": 2001,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/SOS_%C3%BCber_den_Wolken"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/SOS_%C3%BCber_den_Wolken",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids09-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Justus, Peter und Bob sind begeistert: Der Pilot Dave Spencer spendiert ihnen eine Fahrt in einem Heißluftballon. Doch plötzlich stimmt etwas nicht mit dem bunten Ballon. Ein Seil reißt, und der Ausflug über den Wolken endet mit einer waghalsigen Bruchlandung. Schnell wird den drei Detektiven klar: Hier geht es nicht mit rechten Dingen zu: Es riecht nach Sabotage und einem neuen Fall für die drei ???."
     },
     "10": {
       "nummer": 10,
@@ -92,8 +113,11 @@
       "erscheinungsjahr": 2001,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spuk_in_Rocky_Beach"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spuk_in_Rocky_Beach",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids10-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Unheimliche Dinge geschehen in Rocky Beach. Gruselige Geistererscheinungen, rätselhafte Kornkreise und gespenstische Schattenwesen. Kein Wunder, dass sich auch das Fernsehen dafür interessiert. Doch die drei ??? Kids wollen nicht so richtig an UFOs und Außerirdische glauben. Ein Fall für starke Nerven."
     },
     "11": {
       "nummer": 11,
@@ -102,8 +126,11 @@
       "erscheinungsjahr": 2001,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fluch_des_Goldes"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fluch_des_Goldes",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids11-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Die drei ??? Kids können es nicht glauben: In den Magic Mountains wurde tatsächlich Gold gefunden. Kein Wunder, dass alle plötzlich verrückt spielen. Goldrausch in Rocky Beach. Nur Justus, Peter und Bob behalten die Nerven und eine abenteuerliche Jagd beginnt. Doch in den unbewohnten Wäldern und reißenden Flüssen lauern viele Gefahren.\n\n,"
     },
     "12": {
       "nummer": 12,
@@ -112,8 +139,11 @@
       "erscheinungsjahr": 2002,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Internetpiraten"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Internetpiraten",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids12-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Schon wieder haben die Computerdiebe zugeschlagen und diesmal hat es soger Bobs Vater erwischt. Klar, dass die drei ??? Kids den Fall übernehmen und Operation \"Pegasus\" beginnt. Doch jemand treibt ein doppeltes Spiel und die Spur führt zu einem alten Schiff namens Pacific Star, das auf das Riff gelaufen ist. Starke Nerven sind gefragt, denn anscheinend sind sie nicht die einzigen an Bord."
     },
     "13": {
       "nummer": 13,
@@ -122,8 +152,11 @@
       "erscheinungsjahr": 2002,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Reich_der_R%C3%A4tsel"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Reich_der_R%C3%A4tsel",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids13-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Das Testament eines Spielerfinders führt die drei ??? Kids zu einem geheimnisvollen Schloss. Doch leicht wird es nicht, an das Erbe des reichen Mannes heranzukommen. Viele sonderbare Rätsel müssen gelöst werden und es geht in dunkle Gänge und schaurige Verließe. Ist alles etwa nur ein Spiel?"
     },
     "14": {
       "nummer": 14,
@@ -132,8 +165,11 @@
       "erscheinungsjahr": 2002,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gefahr_aus_dem_All"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gefahr_aus_dem_All",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids14-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Kometen rasen auf die Erde zu und riesige Meteoriten stürzen vom Himmel. Das zumindest könnte passieren, wenn die Erfindung des genialen Professors in falsche Hände gerät. Den drei ??? Kids bleibt nicht viel Zeit für ihren gefährlichen Auftrag. Der Countdown läuft und dann taucht auch noch ihr Erzfeind auf...\n\n,"
     },
     "15": {
       "nummer": 15,
@@ -142,8 +178,11 @@
       "erscheinungsjahr": 2003,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/In_der_Geisterstadt"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/In_der_Geisterstadt",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids15-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Ein kleines Erdbeben erschüttert die kalifornische Küste und alle Einwohner flüchten an den nahen Strand. Innerhalb kürzester Zeit gleicht Rocky Beach einer Geisterstadt. Doch irgendetwas stimmt nicht und die drei ??? Kids haben einen schrecklichen Verdacht. Plötzlich sind sie ganz allein in einer menschenleeren Stadt - allein mit mächtigen Gegnern."
     },
     "16": {
       "nummer": 16,
@@ -152,8 +191,11 @@
       "erscheinungsjahr": 2003,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_magische_Brunnen"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_magische_Brunnen",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids16-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Phantastische Dinge geschehen plötzlich in Rocky Beach: Der Brunnen füllt sich mit Münzen, Schneeberge bei 30 Grad und auf dem Jahrmarkt erhält jeder den Hauptgewinn. Doch so ganz trauen die drei ??? Kids dem Schlaraffenland nicht und sie schöpfen einen Verdacht: Alles was geschah, stand in einem bekannten Kinderbuch. Nur das Ende der Geschichte muss neu geschrieben werden."
     },
     "17": {
       "nummer": 17,
@@ -161,7 +203,9 @@
       "autor": "Ulf Blanck",
       "erscheinungsjahr": 2003,
       "links": {
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids"
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids17-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
       }
     },
     "18": {
@@ -171,8 +215,11 @@
       "erscheinungsjahr": 2004,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Mission_Maulwurf"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Mission_Maulwurf",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids18-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Eine Diebesbande treibt ihr Unwesen in Rocky Beach. Am helllichten Tag werden Handtaschen und Fahrräder geklaut. Doch es scheint sich nicht um normale Verbrecher zu handeln. Sind etwa Kinder am Werk? Die drei ??? Kids sehen nur eine Möglichkeit den Fall zu lösen: Sie müssen sich in die Bande einschleichen und werden selbst zu Dieben."
     },
     "19": {
       "nummer": 19,
@@ -181,8 +228,11 @@
       "erscheinungsjahr": 2004,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spur_in_die_Wildnis"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spur_in_die_Wildnis",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids19-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Die drei ??? Kids können es kaum glauben: Sie dürfen bei der California Action Tour mitmachen und mit Glück 10.000 Dollar gewinnen. Bei dem Wettkampf müssen die Detektive spannende Abenteuer allein in der Wildnis bestehen. Doch irgendjemand treibt ein falsches Spiel und es wird plötzlich richtig gefährlich. Jetzt sind starke Nerven gefragt."
     },
     "20": {
       "nummer": 20,
@@ -191,8 +241,11 @@
       "erscheinungsjahr": 2004,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Schmugglerinsel"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Schmugglerinsel",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids20-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Onkel Titus hat eine ganze Insel geerbt. Natürlich lassen es sich die drei ??? Kids nicht nehmen, Magic Island zu erforschen. Doch anscheinend sind sie nicht allein auf der Insel. Sie finden rätselhafte Fußabdrücke und die Spur führt in eine geheimnisvolle Felsenhöhe. Das Abenteuer beginnt."
     },
     "21": {
       "nummer": 21,
@@ -201,8 +254,11 @@
       "erscheinungsjahr": 2004,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Geisterj%C3%A4ger"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Geisterj%C3%A4ger",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids21-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Sonderbare Dinge geschehen in der Villa von Mrs. Almond. Spukt es etwa in den alten Gemäuern? Diesmal versuchen sich die drei ??? Kids als Geisterjäger. Vom Keller bis zum Dachboden wird alles unter die Lupe genommen. Doch mit wem haben sie sich hier bloß angelegt? Gänsehaut ist angesagt."
     },
     "22": {
       "nummer": 22,
@@ -211,8 +267,11 @@
       "erscheinungsjahr": 2005,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Einarmige_Banditen"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Einarmige_Banditen",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids22-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Die drei ??? Kids können es kaum glauben: In Rocky Beach finden verbotene Glücksspiele statt. Selbst Onkel Titus versucht sich an den bunten Automaten - den Einarmigen Banditen. Doch als Justus, Peter und Bob die Ermittlungen aufnehmen, wird's gefährlich. Anscheinend mögen es einige dunkle Gestalten nicht, wenn sie bei ihren Geschäften gestört werden."
     },
     "23": {
       "nummer": 23,
@@ -221,8 +280,11 @@
       "erscheinungsjahr": 2005,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Feuer_in_Rocky_Beach"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Feuer_in_Rocky_Beach",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids23-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Feueralarm in Rocky Beach, denn mitten in der Nacht brennt Onkel Titus' Schuppen ab. Doch dies bleibt nicht der einzige rätselhafte Brand. Ist es Zufall? Oder ist hier ein Feuerteufel am Werk? Ein Fall für die drei ??? Kids, die für ihre Ermittlungen sogar in die Jugendfeuerwehr eintreten. Es gibt viele Spuren, aber nur eine führt zur Lösung."
     },
     "24": {
       "nummer": 24,
@@ -231,8 +293,11 @@
       "erscheinungsjahr": 2005,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Bann_des_Zauberers"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Bann_des_Zauberers",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids24-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "„Simsalabim“, flüsterte Justus und griff mutig in den schwarzen Zylinder. Peter wich einen Schritt zurück. „Fass lieber nicht rein!“ Bob grinste unsicher. „Unsinn, es gibt keine Zauberei – oder doch ...?“\n\nZaubershow in Rocky Beach! Doch was führt der mysteriöse Magier im Schilde? Auch die drei ??? Kids geraten in seinen gefährlichen Bann..."
     },
     "25": {
       "nummer": 25,
@@ -241,8 +306,11 @@
       "erscheinungsjahr": 2005,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/In_letzter_Sekunde"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/In_letzter_Sekunde",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids25-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "In Rocky Beach gibt es für kurze Zeit die größte Kuckucksuhr der Welt zu bestaunen. Doch dann geschieht das schier Unglaubliche: die kostbare Uhr verschwindet spurlos. Wer steckt dahinter? Verbirgt die Uhr ein Geheimnis? Oder hat es sogar mit Zauberei zu tun? Für die drei ??? Kids beginnt ein Wettlauf gegen die Zeit."
     },
     "26": {
       "nummer": 26,
@@ -251,8 +319,11 @@
       "erscheinungsjahr": 2006,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fball-Alarm"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fball-Alarm",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids26-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Fußballmeisterschaft in Rocky Beach! Doch es geht nicht nur um den Pokal - Onkel Titus' Schrottplatz steht auf dem Spiel. Die Mannschaft von Justus, Peter und Bob muss also in jedem Fall gewinnen! Aber die Meisterschaft entwickelt sich zu einem richtigen Krimi, denn ihre Gegner kämpfen mit allen Mitteln."
     },
     "27": {
       "nummer": 27,
@@ -261,8 +332,11 @@
       "erscheinungsjahr": 2006,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Schokofalle"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Schokofalle",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids27-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Das Rezept der köstlichsten Schokolade der Welt ist gestohlen worden. Klar, dass den drei ??? Kids viel daran liegt, diesen Fall zu lösen. Doch wer steckt hinter der Industriespionage? Justus, Peter und Bob müssen der Sache auf den gehen und die Spur führt sie direkt in eine Schokoladenfabrik."
     },
     "28": {
       "nummer": 28,
@@ -271,8 +345,11 @@
       "erscheinungsjahr": 2006,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Diamantenjagd"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Diamantenjagd",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids28-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Unglaublich: Liegen unter der Erde von Rocky Beach tatsächlich wertvolle Edelsteine? So zumindest erzählt es eine rätselhafte Legende vom alten Fred Fireman. Die drei ??? Kids müssen tief hinabsteigen, um das Geheimnis zu lösen. Doch sie sind nicht allein auf der spannenden Jagd nach den Diamanten."
     },
     "29": {
       "nummer": 29,
@@ -281,8 +358,11 @@
       "erscheinungsjahr": 2006,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Monsterpilze"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Monsterpilze",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids29-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Riesige Pilze, monströse Kirschen und Schmetterlinge, so groß wie Kühlschränke! Seltsame Dinge geschehen in Rocky Beach. Steckt hinter all dem tatsächlich eine der bahnbrechendsten Erfindungen der Menschheit? Eins ist klar: Die drei ??? Kids haben ihren bisher größten Fall zu lösen.\n\n,"
     },
     "30": {
       "nummer": 30,
@@ -291,8 +371,11 @@
       "erscheinungsjahr": 2007,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Geisterschiff"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Geisterschiff",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids30-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Bei einem Sturm werden merkwürdige Dinge an die Küste von Rocky Beach gespült. Handelt es sich hier wirklich um die Überreste eines alten Schiffwracks? Die drei ??? Kids gehen der Sache auf den Grund und müssen tief hinabtauchen. Doch was sie zu sehen bekommen, hätten Justus, Peter und Bob nicht in ihren kühnsten Träumen erwartet."
     },
     "31": {
       "nummer": 31,
@@ -301,7 +384,9 @@
       "erscheinungsjahr": 2007,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/R%C3%BCckkehr_der_Saurier"
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/R%C3%BCckkehr_der_Saurier",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids31-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
       }
     },
     "32": {
@@ -311,8 +396,11 @@
       "erscheinungsjahr": 2007,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Gruselfalle"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Gruselfalle",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids32-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Plötzlich war die Stimme des Unsichtbaren direkt neben den drei ??? Kids zu hören. \"Die schwarz gekleideten Männer sind seit Tagen auf meiner Spur. Ihr müsst mir unbedingt helfen!\"\n\nDie drei Detektive aus Rocky Beach stehen vor einem Rätsel: Wie sollen sie jemandem helfen, von dem sie gar nicht wissen, ob es ihn überhaupt gibt?"
     },
     "33": {
       "nummer": 33,
@@ -321,7 +409,9 @@
       "erscheinungsjahr": 2007,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Nacht_im_Kerker"
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Nacht_im_Kerker",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids33-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
       }
     },
     "34": {
@@ -331,7 +421,9 @@
       "erscheinungsjahr": 2008,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Falsches_Gold"
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Falsches_Gold",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids34-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
       }
     },
     "35": {
@@ -340,7 +432,9 @@
       "autor": "Ulf Blanck",
       "erscheinungsjahr": 2008,
       "links": {
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids"
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids35-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
       }
     },
     "36": {
@@ -350,7 +444,9 @@
       "erscheinungsjahr": 2008,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Mission_Mars"
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Mission_Mars",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids36-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
       }
     },
     "37": {
@@ -360,8 +456,11 @@
       "erscheinungsjahr": 2008,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Fluch_der_Indianer"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Fluch_der_Indianer",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids37-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "\"Wenn dieser Indianer recht hat, bin ich in Gefahr!\" Peter war leichenblass geworden. Justus schüttelte den Kopf \"Ich weiß nicht. Irgendetwas ist hier faul.\"\n\nEin unheimlicher Indianer und ein alter Fluch versetzen die Bewohner von Rocky Beach in Angst und Schrecken. Die drei ??? Kids müssen ein großes Unglück verhindern."
     },
     "38": {
       "nummer": 38,
@@ -370,7 +469,9 @@
       "veröffentlichungsdatum": "2009-02",
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Stunde_der_Wahrheit"
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Stunde_der_Wahrheit",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids38-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
       }
     },
     "39": {
@@ -380,8 +481,11 @@
       "veröffentlichungsdatum": "2009-02",
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_verr%C3%BCckte_Erfinder"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_verr%C3%BCckte_Erfinder",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids39-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Peter konnte kaum glauben, was er erblickte. Der Professor spinnt. Das Ding fliegt niemals. Doch Justus setzte sich einen Helm auf und atmete tief durch. Wer weiß. Einen Versuch wäre es wert. Alles einsteigen bitte!\n\nIn Rocky Beach findet ein Erfinderwettbewerb statt, doch vieles läuft schief und es riecht nach Sabotage. Die drei ??? Kids bieten einem leicht verrückten Professor ihre Hilfe an und stecken bald mitten in einem spannenden Fall."
     },
     "40": {
       "nummer": 40,
@@ -390,8 +494,11 @@
       "erscheinungsjahr": 2009,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Brennendes_Eis"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Brennendes_Eis",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids40-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Justus hat bei einem Preisausschreiben gewonnen. Der Hauptpreis: Drei tolle Tage in der neuen Pazifik-Skiarena. Skiurlaub mitten im sonnig-heißen Kalifornien! Doch irgendjemand will die Eröffnung der Arena sabotieren. Im Schnee liegen Scherben, und nachts setzt die Kühlanlage aus, sodass der Schnee zu schmelzen beginnt. Um dem Geheimnis auf die Spur zu kommen, nehmen die drei ??? Kids an einem Skikurs teil und geraten in eine gefährliche Verfolgungsjagd..."
     },
     "41": {
       "nummer": 41,
@@ -400,8 +507,11 @@
       "erscheinungsjahr": 2009,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Insel_der_Haie"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Insel_der_Haie",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids41-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Auf Shark Island, einer kleinen Insel vor der Küste Kaliforniens soll ein Piratenfilm gedreht werden. Die drei ??? Kids passen auf die Kameras und das restliche Zubehör auf. Schon bald jedoch geschehen Dinge, die niemand erwartet hat. Vor der Insel zieht ein Hai seine Bahnen. Justus, Peter und Bob entdecken auf einmal einen unterirdischen Gang, der sie in ungeahnte Tiefen des Meeres und in eine verkehrte Welt führt. Dort finden sie einen Schatz, doch hinter dem sind auch schon Andere her..."
     },
     "42": {
       "nummer": 42,
@@ -410,8 +520,11 @@
       "erscheinungsjahr": 2010,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fballg%C3%B6tter"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fballg%C3%B6tter",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids42-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "\"Heute Nacht wird etwas geschehen, das mit Fußballgöttern und dunklen Weissagungen zu tun hat\", sagte Justus. Peter schüttelte sich. \"Wie kannst du dabei ruhig bleiben? Uns droht ein Sack voll Gefahren!\" Justus grinste. \"Ja, aber darauf sind wir bestens vorbereitet!\"\n\nIn Rocky Beach findet ein Fußballturnier statt - und Justus Jonas ist als Torwart mit von der Partie. Doch schon bald zeigt sich, dass jemand hinter der goldenen Statue des Fußballgottes her ist. Die drei ??? müssen nicht nur das Endspiel gewinnen, sondern dabei auch noch einen gefährlichen Fall lösen...\n\n,"
     },
     "43": {
       "nummer": 43,
@@ -420,8 +533,11 @@
       "erscheinungsjahr": 2010,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Duell_der_Ritter"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Duell_der_Ritter",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids43-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "\"Was war das?\", rief Peter erschrocken und sah sich unsicher um. Auf der obersten Treppenstufe stand ein Mann in einem schwarzen Umhang. Seine Augen waren mit einer Maske bedeckt und in der Hand trug er einen langen Säbel. \"Tod dem König!\", brüllte er.\n\nAuf Burg Drachenfels finden Ritterspiele statt, mit einer Menge spannender Wettkämpfe. Dem Sieger winkt viel Geld und die Tochter des Königs. Doch nicht alle kämpfen mit fairen Mitteln. Bald schon sind die drei ??? einem gefährlichen schwarzen Ritter auf der Spur..."
     },
     "44": {
       "nummer": 44,
@@ -430,8 +546,11 @@
       "erscheinungsjahr": 2010,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Monster_in_Rocky_Beach"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Monster_in_Rocky_Beach",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids44-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Der Strahl der Taschenlampe erfasste ein braunes Wesen. Den drei ??? fuhr der Schreck in alle Glieder. Es war das Monster! Justus knipste schnell das Licht aus.\n\nEin Hobby-Biologe behauptet, in der Schlucht bei Rocky Beach einen Affenmenschen gesehen zu haben, einen sogenannten Bigfoot. Die drei ??? Kids wittern ein spannendes Abenteuer. Doch die Monsterjagd ist gefährlicher als erwartet..."
     },
     "45": {
       "nummer": 45,
@@ -440,7 +559,9 @@
       "erscheinungsjahr": 2010,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Ein_Fall_f%C3%BCr_Superhelden"
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Ein_Fall_f%C3%BCr_Superhelden",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids45-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
       }
     },
     "46": {
@@ -450,8 +571,11 @@
       "erscheinungsjahr": 2011,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Jagd_auf_das_Dino-Ei"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Jagd_auf_das_Dino-Ei",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids46-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Justus nahm das Ei in die Hand und hielt es sich vorsichtig ans Ohr. \"Wahnsinn! Da drin bewegt sich was!\" Peter riss vor Schreck die Augen auf. \"Leg sofort das Ei weg, Just!\"\n\nDie Reise in den Safaripark auf Conga Island hat es in sich. Ein verrückter Pilot, wilde Tiere und ein Inselgeheimnis bescheren den drei ??? Kids eines ihrer gefährlichsten Abenteuer ..."
     },
     "47": {
       "nummer": 47,
@@ -460,8 +584,11 @@
       "erscheinungsjahr": 2011,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Falsche_Fu%C3%9Fballfreunde"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Falsche_Fu%C3%9Fballfreunde",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids47-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "„Derek Kantoni wartet auf uns?“ Justus sprang auf und tat so, als würde er sich unglaublich freuen. „Wir sind schon da! Freunde, beeilt euch, wir spielen gleich mit einem echten Superstar!“\n\nIn Rocky Beach findet die Weltmeisterschaft im Strandfußball statt. Viele berühmte Fußballstars werden erwartet. Doch nicht alle Fußballfreunde spielen fair..."
     },
     "48": {
       "nummer": 48,
@@ -470,8 +597,11 @@
       "erscheinungsjahr": 2011,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tanz_der_Skelette"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tanz_der_Skelette",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids48-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Die drei Freunde stießen vor Aufregung die Luft aus: Drei schimmernde Skelette jagten auf Surfbrettern auf den Strand zu. \"Unglaublich\", flüsterte Bob. \"Es sind wirklich Skelette!\"\n\nEin Piratengeist versucht, den Surflehrer Jerry aus seiner Strandhütte zu vertreiben. Als nachts auch noch leuchtende Skelette auftauchen und schaurige Tänze aufführen, eilen die drei ??? ihrem Freund zu Hilfe. Doch wer verbirgt sich hinter den Spukgestalten?"
     },
     "49": {
       "nummer": 49,
@@ -480,8 +610,11 @@
       "erscheinungsjahr": 2011,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_singende_Geist"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_singende_Geist",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids49-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Da ertönte eine schaurige Stimme: \"Ich bin der Geist von Fred Fireman. Wer wagt es mich zu stören? Ich werde euch in die Dunkelheit verbannen.\"\n\nOnkel Titus hat eine alte Standuhr ersteigert. Kaum steht diese auf dem Schrottplatz, sind auf einmal jede Menge Leute hinter ihr her. Welches Geheimnis versteckt sich in der Uhr? Ein singender Geist führt die drei ??? Kids auf eine gefährlicht Spur ...\n\n,"
     },
     "50": {
       "nummer": 50,
@@ -490,8 +623,11 @@
       "erscheinungsjahr": 2012,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schatz_der_Piraten"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schatz_der_Piraten",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids50-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "\"Mann\", sagte Bob nach einer Weile, \"das ist ja eine unglaubliche Geschichte.\" Peter nickte. \"Piraten, Indianer und eine goldene Madonna auf einer echten Pirateninsel - und wir mitten drin!\"\n\nDie drei ??? Kids begleiten Peters Vater zu Filmaufnahmen auf eine Pirateninsel. Schon bald stoßen sie auf die Spur des Käpt'n Pit. Doch der Weg zu seinem Piratenschatz ist gefährlich ..."
     },
     "51": {
       "nummer": 51,
@@ -500,8 +636,11 @@
       "erscheinungsjahr": 2012,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tatort_Kletterpark"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tatort_Kletterpark",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids51-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Seltsame Unfälle passieren im Kletterpark von Rocky Beach. Die Mammutbäume scheinen plötzlich nicht mehr sicher und stabil genug zu sein. Dem Kletterpark droht das Aus. Für Justus, Peter und Bob ist jedoch klar: Irgendjemand treibt ein falsches Spiel und möchte, dass die alten Bäume gefällt werden. Doch aus welchem Grund? Ein waghalsiges Abenteuer für die drei Detektive beginnt ..."
     },
     "52": {
       "nummer": 52,
@@ -510,8 +649,11 @@
       "erscheinungsjahr": 2012,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/M%C3%A4chtige_Magier"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/M%C3%A4chtige_Magier",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids52-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Justus stieß Bob an. \"Das ist kein Zaubertrick mehr\", rief er. \"Das ist Sabotage. Da zerstört jemand die Zaubershow des großen Harris!\"\n\nDie drei ??? Kids sind live bei einem Zauberwettbewerb dabei. Doch irgendjemand will dem Zauberer Harris schaden. Um den Fall lösen zu können, müssen Justus, Peter und Bob selbst einige Tricks anwenden..."
     },
     "53": {
       "nummer": 53,
@@ -520,8 +662,11 @@
       "erscheinungsjahr": 2012,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geheimnis_der_Tiere"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geheimnis_der_Tiere",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids53-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "\"Das gibt es doch gar nicht!\" Justus schnappte nach Luft. \"Niemand will sich um die Tiere kümmern? Onkel Titus, wir müssen da was unternehmen.\"\n\nNiemand will die Tiere des verstorbenen Anthony Sparks aufnehmen. Doch die drei ??? Kids haben ein großes Herz. Als sie die Tiere auf dem Schrottplatz beherbergen, entdecken sie ein lang gehütetes Geheimnis..."
     },
     "54": {
       "nummer": 54,
@@ -530,8 +675,11 @@
       "erscheinungsjahr": 2013,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Zombie-Alarm"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Zombie-Alarm",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids54-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Bei einem alten Schiffswrack finden Die drei ??? Kids eine geheimnisvolle Flaschenpost. Sie stammt von einem Schiffbrüchigen, dessen Geist anscheinend keine Ruhe findet. Ist er wirklich ein Zombie? Als Justus, Peter und Bob beschließen dem Spuk ein Ende zu machen, schlittern sie mitten in ein gruseliges Abenteuer."
     },
     "55": {
       "nummer": 55,
@@ -540,8 +688,11 @@
       "erscheinungsjahr": 2013,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_schwarze_Joker"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_schwarze_Joker",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids55-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Eine unheimliche Gestalt spielt den Bewohnern von Rocky Beach böse Streiche. Als auch noch Tante Mathildas frische Wäsche angezündet wird, nehmen Die drei ??? Kids die Verfolgung auf. Natürlich glauben die drei Detektive nicht an Geister, aber mit dem schwarzen Joker ist nicht zu spaßen..."
     },
     "56": {
       "nummer": 56,
@@ -550,8 +701,11 @@
       "erscheinungsjahr": 2013,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_R%C3%A4tsel_der_K%C3%B6nige"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_R%C3%A4tsel_der_K%C3%B6nige",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids56-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Seltsame Dinge geschehen im neuen Einkaufszentrum von Rocky Beach. Als die drei ??? Kids den Spuren nachgehen, stoßen sie auf einen wertvollen Königsschatz. Doch die drei Detektive sind nicht die einzigen, die das Rätsel der Könige lösen wollen..."
     },
     "57": {
       "nummer": 57,
@@ -560,8 +714,11 @@
       "erscheinungsjahr": 2013,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Weihnachtsdieb"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Weihnachtsdieb",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids57-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Ganz Rocky Beach ist in Weihnachtsstimmung. Der Baum ist geschmückt und Justus, Peter und Bob können die Bescherung kaum noch erwarten. Doch plötzlich verschwinden die Geschenke! Die drei ??? Kids sind fassungslos. Fällt Weihnachten dieses Jahr etwa aus? Ihnen bleibt nicht viel Zeit, um den Dieb noch vor dem Fest zu schnappen."
     },
     "58": {
       "nummer": 58,
@@ -570,8 +727,11 @@
       "erscheinungsjahr": 2014,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spur_des_Drachen"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spur_des_Drachen",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids58-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Ein Drache in Rocky Beach! Ein unheimlicher Einbrecher mit Drachenmaske verbreitet Angst und Schrecken. Im Villenviertel macht er Jagd auf Schmuck und Diamanten. Zum Glück hinterlässt das Ungeheuer bei seinen Einbrüchen so einige Spuren. Für die drei ??? Kids beginnt eine aufregende Verfolgungsjagd."
     },
     "59": {
       "nummer": 59,
@@ -580,8 +740,11 @@
       "erscheinungsjahr": 2014,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fballhelden"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fballhelden",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids59-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Pech für den FC Rocky Beach: Das Maskottchen muss ins Gefängnis! Aber wer steckte bei dem Überfall auf Porters Laden in dem Kostüm? Niemand traut sich, die Maske zu lüften, denn das bringt angeblich Unglück. Kein Zweifel für Justus, Peter und Bob, dass hier eine fiese Verschwörung im Gange ist ..."
     },
     "60": {
       "nummer": 60,
@@ -590,8 +753,11 @@
       "erscheinungsjahr": 2014,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gespensterjagd"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gespensterjagd",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids60-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Im großen Kino spukt es! Doch nicht nur dort, überall in Rocky Beach tauchen plötzlich geisterhafte Gestalten auf. Hat der alte Puppenspieler etwas damit zu tun? Die drei ??? Kids gehen auf Gespensterjagd …"
     },
     "61": {
       "nummer": 61,
@@ -600,8 +766,11 @@
       "erscheinungsjahr": 2014,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Alarm_im_Dino-Park"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Alarm_im_Dino-Park",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids61-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Werden die Dinosaurier-Skelette im Dinopark nachts wirklich lebendig und bedrohen den Parkbesitzer? Justus, Peter und Bob übernehmen den Fall und begeben sich in ein waghalsiges Urzeit-Abenteuer."
     },
     "62": {
       "nummer": 62,
@@ -610,8 +779,11 @@
       "erscheinungsjahr": 2015,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gefahr_im_Dschungel"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gefahr_im_Dschungel",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids62-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Justus, Peter und Bob sind in einem gigantischen Dschungel-Haus gefangen! Und das nur, weil sie einem entführten Professor helfen wollten. Im Dschungel lauern so einige Gefahren. Können Die drei ??? Kids diesen Fall lösen?"
     },
     "63": {
       "nummer": 63,
@@ -620,8 +792,11 @@
       "erscheinungsjahr": 2015,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Monster-Wolken"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Monster-Wolken",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids63-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Monster-Wolken über Rocky Beach! Die hässlichen Nebelfratzen lenken die Autofahrer ab. Als auch noch Flugzeuge in Gefahr geraten, greifen Die drei ??? Kids ein."
     },
     "64": {
       "nummer": 64,
@@ -630,8 +805,11 @@
       "erscheinungsjahr": 2015,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/In_der_Schatzh%C3%B6hle"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/In_der_Schatzh%C3%B6hle",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids64-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "„Die drei ??? Kids“ machen einen Tauchkurs. Ein verdächtiger Teilnehmer verlässt unerlaubt die Gruppe und führt die Detektive in eine Schatzhöhle voller Geheimnisse..."
     },
     "65": {
       "nummer": 65,
@@ -640,8 +818,11 @@
       "erscheinungsjahr": 2015,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Mission_Goldhund"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Mission_Goldhund",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids65-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Ein junger Golden Retriever taucht plötzlich bei den „Die drei ??? Kids“ auf. Sein Halsband ist aus echtem Gold und schon bald geraten die drei Detektive in eine gefährliche Verfolgungsjagd."
     },
     "66": {
       "nummer": 66,
@@ -650,8 +831,11 @@
       "erscheinungsjahr": 2016,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geheimnis_im_Meer"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geheimnis_im_Meer",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids66-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Justus, Peter und Bob freuen sich auf ein Musical direkt am Meer. Doch die Nixen-Darstellerinnen sind zerstritten und die drei ??? Kids müssen eingreifen. Schon bald stoßen sie auf ein Geheimnis..."
     },
     "67": {
       "nummer": 67,
@@ -660,8 +844,11 @@
       "erscheinungsjahr": 2016,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_goldene_Drache"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_goldene_Drache",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids67-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Ein heftiges Unwetter tobt über Rocky Beach. Plötzlich streckt ein Drache seinen Kopf zwischen den Wolken hervor und speit Gold! Die drei ??? Kids gehen dieser mysteriösen Erscheinung auf den Grund."
     },
     "68": {
       "nummer": 68,
@@ -670,8 +857,11 @@
       "erscheinungsjahr": 2016,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Chaos_im_Dunkeln"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Chaos_im_Dunkeln",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids68-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Sonnenfinsternis in Rocky Beach. Doch kaum wird es dunkel, bricht plötzlich Chaos aus. Im Maya-Museum wird eingebrochen und Fahrzeuge bewegen sich plötzlich von selbst."
     },
     "69": {
       "nummer": 69,
@@ -680,8 +870,11 @@
       "erscheinungsjahr": 2016,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_R%C3%A4tselfalle"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_R%C3%A4tselfalle",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids69-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Ein Hilferuf – versteckt in einem Kreuzworträtsel! Das haben die drei ??? Kids noch nie erlebt. Wer braucht ihre Hilfe? Die Spur führt in ein geheimnisvolles Seniorenheim. Dort geht die spannende Rätseljagd für Justus, Peter und Bob weiter."
     },
     "70": {
       "nummer": 70,
@@ -690,8 +883,11 @@
       "erscheinungsjahr": 2017,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Aufbruch_ins_All"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Aufbruch_ins_All",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids70-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Überlebenstraining auf Mars Island. Die drei ??? Kids freuen sich schon. Doch plötzlich gibt es ein unheimliches Leuchten im Meer und ein verlassenes Boot treibt übers Wasser. Was hat die Space Academy damit zu tun? Und wer sind die Männer im Anzug? Das riecht nach einem neuen Fall für die drei Detektive aus Rocky Beach."
     },
     "71": {
       "nummer": 71,
@@ -700,8 +896,11 @@
       "erscheinungsjahr": 2017,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tatort_Trampolin"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tatort_Trampolin",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids71-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Die neueste Attraktion in Rocky Beach ist ein spektakulärer Jump-Park. Doch kurz nach der Eröffnung kommt es zu rätselhaften Pannen. Wer will den Park ruinieren? Die drei ??? Kids machen sich auf die Suche nach dem Täter und geraten dabei selbst in Gefahr ..."
     },
     "72": {
       "nummer": 72,
@@ -710,8 +909,11 @@
       "erscheinungsjahr": 2017,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Laser-Falle"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Laser-Falle",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids72-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Auf nach Termiten-City! Im Nationalpark wollen Justus, Peter und Bob nachts ein außergewöhnliches Naturschauspiel beobachten: die leuchtenden Termitenhügel. Doch schon in der ersten Nacht werden die drei ??? Kids Zeugen eines mysteriösen Zwischenfalls: Ein verwirrter Mann behauptet, von grün leuchtenden Termiten überfallen worden zu sein. Als die drei Detektive dann selbst Opfer eines gefährlichen Überfalls werden, stecken sie schon mittendrin in den Ermittlungen..."
     },
     "73": {
       "nummer": 73,
@@ -720,8 +922,11 @@
       "erscheinungsjahr": 2017,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Surfstrand_in_Gefahr"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Surfstrand_in_Gefahr",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids73-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Einhörner gibt es nur im Märchen – oder etwa nicht? Die Sommerferien von Justus, Peter und Bob werden aufregender, als die drei dachten. Erst sollen Andy und Olivia ihre berühmte Strandbar schließen, weil auf dem Grundstück ein Luxushotel entstehen soll. Und dann steht plötzlich ganz Rocky Beach Kopf, als angeblich ein Einhorn gesichtet wird. Als die drei ??? Kids das Fabelwesen schließlich mit eigenen Augen sehen, wissen sie: sie müssen der Sache auf den Grund gehen..."
     },
     "74": {
       "nummer": 74,
@@ -730,8 +935,11 @@
       "erscheinungsjahr": 2018,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Schienen-Monster"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Schienen-Monster",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids74-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Justus, Peter und Bob dürfen in einem supermodernen Zug mitreisen. Während sie die coole Technik testen, fällt plötzlich im gesamten Zug der Strom aus. Wer steckt dahinter? Die drei Detektive ermitteln in einem neuen spannenden Fall!"
     },
     "75": {
       "nummer": 75,
@@ -740,8 +948,11 @@
       "erscheinungsjahr": 2018,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Fu%C3%9Fball-Roboter"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Fu%C3%9Fball-Roboter",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids75-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Ein wirklich außergewöhnliches Fußballturnier findet auf dem Marktplatz in Rocky Beach statt. Fußball-Roboter spielen im KO-System gegeneinander. Aber gleich zu Beginn des Turniers passieren mysteriöse Dinge. Im Finale müssen die drei ??? Kids gegen einen Roboter antreten, der alle Tricks drauf hat..."
     },
     "76": {
       "nummer": 76,
@@ -750,8 +961,11 @@
       "erscheinungsjahr": 2018,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Blinde_Passagiere"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Blinde_Passagiere",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids76-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Alle Mann an Bord? Die Pacific Star sticht in See und mit ihr ein Sack voller Ganoven, denen Justus, Peter und Bob das Handwerk legen müssen. Blitzschnell fassen Justus, Peter und Bob die Diebe auf dem großen Kreuzfahrtschiff, das in Rocky Beach vor Anker liegt. Doch ist der Fall damit gelöst? Als die Freunde nochmals an Bord klettern, läuft das Schiff plötzlich aus..."
     },
     "77": {
       "nummer": 77,
@@ -759,8 +973,11 @@
       "autor": "Boris Pfeiffer",
       "veröffentlichungsdatum": "2018-07-05",
       "links": {
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Musikdiebe"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Musikdiebe",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids77-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Aus dem Tonstudio des Popstars Modena wurde ein Song gestohlen. Kann Modena ihrem Team nicht mehr vertrauen? Als Chloroplasten getarnt begeben sich die drei ??? Kids auf die Spur des Diebes..."
     },
     "78": {
       "nummer": 78,
@@ -769,8 +986,11 @@
       "erscheinungsjahr": 2019,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schrottplatz_in_Gefahr"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schrottplatz_in_Gefahr",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids78-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Der Schrottplatz brennt! Ausgerechnet vor der großen Jubiläumsfeier. Die drei ??? Kids sind sich sicher: dass kann kein Zufall sein. Die Spuren führen Justus, Peter und Bob weit zurück in die Vergangenheit ...\n\nDas Extra in diesem Jumbo-Band: Eine bunte Wimpelkette für die nächste Kinderparty oder einfach so fürs Kinderzimmer."
     },
     "79": {
       "nummer": 79,
@@ -779,8 +999,11 @@
       "erscheinungsjahr": 2019,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Achtung%2C_Abenteuer%21"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Achtung%2C_Abenteuer%21",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids79-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Die wertvolle Statue „Der goldene Falke“ wird aus dem Museum gestohlen. Eine heiße Spur führt auf den Abenteuerspielplatz von Rocky Beach. Bei den Ermittlungen geraten drei ??? Kids in eine gefährliche Lage."
     },
     "80": {
       "nummer": 80,
@@ -789,8 +1012,11 @@
       "erscheinungsjahr": 2019,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gef%C3%A4hrlicher_Nebel"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gef%C3%A4hrlicher_Nebel",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids80-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Undurchdringlicher Nebel zieht durch Rocky Beach. Überall wo er auftaucht, passieren mysteriöse Diebstähle. Nur Justus, Peter und Bob behalten den Durchblick und haben bald einen heißen Verdacht…"
     },
     "81": {
       "nummer": 81,
@@ -799,8 +1025,11 @@
       "erscheinungsjahr": 2019,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Turbo-Rennen"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Turbo-Rennen",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids81-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Ein wildes Stockcar-Rennen in Rocky Beach! Doch plötzlich wird die berühmte Rennfahrerin Viola beschuldigt, ein teures Testauto gestohlen zu haben. Werden die drei ??? Kids den „Erlkönig“ finden?"
     },
     "82": {
       "nummer": 82,
@@ -809,8 +1038,11 @@
       "erscheinungsjahr": 2020,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Delfin-Piraten"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Delfin-Piraten",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids82-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Die drei Detektive besuchen eine Delfin-Rettungsstation. Seit kurzem verschwinden von dort auf mysteriöse Weise immer wieder Delfine. Stecken etwa fiese Diebe dahinter?"
     },
     "83": {
       "nummer": 83,
@@ -819,8 +1051,11 @@
       "erscheinungsjahr": 2020,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fball-Diebe"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fball-Diebe",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids83-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Großes Fußball-Finale in Rocky Beach und natürlich sind Justus, Peter und Bob dabei. Doch schon bald zeigt sich, dass hier irgendwer ganz fies manipuliert. Die drei ??? Kids ermitteln …"
     },
     "84": {
       "nummer": 84,
@@ -829,8 +1064,11 @@
       "erscheinungsjahr": 2020,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tatort_Skater-Park"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Tatort_Skater-Park",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids84-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Eine Meisterschaft im neuen Skater-Park von Rocky Beach, bei der 100.000 Dollar zu gewinnen sind. Doch der Wettbewerb wird von merkwürdigen Ereignissen gestört: Schmierseife, kaputte Radlager, Schlaglöcher! Versucht da etwa jemand durch Betrug zu gewinnen? Die drei ??? Kids müssen jetzt nicht nur diesen Fall lösen, sondern auch noch versuchen das Preisgeld zu gewinnen, das sie unbedingt dem Tierheim spenden wollen. Jetzt muss dringend ein Plan her …"
     },
     "85": {
       "nummer": 85,
@@ -839,8 +1077,11 @@
       "erscheinungsjahr": 2020,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Falscher_Alarm"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Falscher_Alarm",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids85-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Die drei ??? Kids staunen nicht schlecht, als Kommissar Reynolds mit Blaulicht und Sirene auf den Schrottplatz gerast kommt, um dort einen Überfall zu vereiteln. Aber weit und breit ist kein Dieb in Sicht. Als ein falscher Alarm nach dem anderen Kommissar Reynolds in Atem hält, stellt sich heraus, dass jemand ein böses Spiel mit ihm treibt. Doch wer steckt dahinter und warum?"
     },
     "86": {
       "nummer": 86,
@@ -849,8 +1090,11 @@
       "erscheinungsjahr": 2021,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Riesen_in_Rocky_Beach"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Riesen_in_Rocky_Beach",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids86-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Rocky Beach ist um eine Attraktion reicher: Ein Künstler hat von der kleinen Stadt am Meer ein Miniaturmodell gebastelt. Doch bei der Einweihungsfeier auf dem Marktplatz beginnt es in dem Mini-Modell von Giovannis Eiscafé plötzlich zu brennen. Schnell stellt sich heraus, dass die Vorfälle im Model auch im echten großen Rocky Beach passieren. Wer steckt hinter Sabotagen und was wollen die oder der Täter damit erreichen? Die drei ??? Kids nehmen die Ermittlungen auf."
     },
     "87": {
       "nummer": 87,
@@ -859,8 +1103,11 @@
       "erscheinungsjahr": 2021,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Geisterspiel"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Das_Geisterspiel",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids87-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Die alte Basketballarena in Rocky Beach wurde an ein Reiseunternehmen verkauft und soll in TravelFunTrips umbenannt werden. Zum Auftakt findet ein Show-Match statt und die drei ??? Kids sind natürlich dabei. Aber beim Spiel geht so einiges durcheinander und dann sorgt auch noch eine Geistererscheinung für große Aufregung. Im Handumdrehen befinden sich die Justus, Peter und Bob in einem sportlichen Krimi-Fall, der es in sich hat."
     },
     "88": {
       "nummer": 88,
@@ -869,8 +1116,11 @@
       "erscheinungsjahr": 2021,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schatz_aus_dem_All"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Schatz_aus_dem_All",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids88-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Ein anonymer Spender schickt ganz Rocky Beach auf Schatzsuche: Gesucht wird ein kostbarer Meteorit aus dem Weltall. Alle sind vom Schatzfieber gepackt, natürlich auch die drei ??? Kids. Doch bald kommen den Detektiven Zweifel: Gibt es diesen Schatz wirklich und warum ist ein Mitsucher den drei Freunden immer eine Nasenlänge voraus? Kaum ist der Schatz gefunden, gehen die Ermittlungen erst so richtig los..."
     },
     "89": {
       "nummer": 89,
@@ -879,8 +1129,11 @@
       "erscheinungsjahr": 2021,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Geistergarten"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Im_Geistergarten",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids89-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Ganz Rocky Beach stöhnt unter der Sommerhitze, als ein paar unheimliche Touristen in der Stadt auftauchen. Sie benehmen äußerst seltsam, lassen ihre Drohnen steigen, stromern durch den Wald und über die Felder und scheinen irgendetwas zu suchen. Zu allem Überfluss werden auch noch aus dem Bürgermeisterbüro alte Stadtpläne gestohlen. Die drei ??? Kids fragen sich: Was geht hier vor?"
     },
     "90": {
       "nummer": 90,
@@ -889,8 +1142,11 @@
       "erscheinungsjahr": 2022,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Flug_ins_Nichts"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Flug_ins_Nichts",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids90-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Aufregung in Rocky Beach! Zum Stadtfest wird mitten auf dem Marktplatz eine spektakuläre Attraktion aufgebaut: ein Skydiving-Windkanal zum schwerelosen Fliegen. Doch dann droht jemand, die Anlage zu sabotieren. Die drei ??? Kids wollen den fiesen Erpresser entlarven und rätseln über sein Motiv: Geht es um Geld oder könnte Rache im Spiel sein? Justus, Peter und Bob starten einen detektivischen Höhenflug und finden eine Spur, die in die Vergangenheit führt."
     },
     "91": {
       "nummer": 91,
@@ -899,8 +1155,11 @@
       "erscheinungsjahr": 2022,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gefahr_im_Spiegelkabinett"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gefahr_im_Spiegelkabinett",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids91-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Onkel Titus erwirbt ein altes Spiegelkabinett. Der Irrgarten aus Spiegeln und Glaswänden bereitet den drei ??? Kids jede Menge Spaß. Doch dann stoßen sie auf seltsame Bodenstücke, die bei Berührung bunt aufleuchten und einen unheimlichen Rätselgesang auslösen. Warum? Die drei Freunde erhoffen sich Aufklärung von dem berühmten Rätselerfinder Mr Think. Als sie jedoch in seiner Villa ankommen, fehlt von ihm jede Spur. Wurde Mr Think entführt?"
     },
     "92": {
       "nummer": 92,
@@ -909,8 +1168,11 @@
       "erscheinungsjahr": 2022,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spuk_im_Leuchtturm"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spuk_im_Leuchtturm",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids92-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Was stimmt nicht mit dem alten Leuchtturm von Rocky Beach? Der Lichtstrahl zeichnet gruselige Fratzen in den nebligen Himmel über dem Meer. Nach dem ersten Schrecken wollen Justus, Peter und Bob der Sache auf den Grund gehen. Treiben hier wirklich Geister ihr Unwesen? Als die Freunde erfahren, dass der Leuchtturm abgerissen werden soll, schöpfen sie Verdacht und sind mitten drin in den Ermittlungen..."
     },
     "93": {
       "nummer": 93,
@@ -919,8 +1181,11 @@
       "erscheinungsjahr": 2022,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Geisterm%C3%BChle"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Geisterm%C3%BChle",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids93-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Die alte Windmühle in Rocky Beach macht plötzlich gruselige Geräusche und die Flügel drehen sich bei absoluter Windstille. Doch von solchem Geisterspuk lassen sich Justus, Peter und Bob nicht abschrecken. Bei ihren Ermittlungen stoßen die drei Freunde auf die Legende von einem Müller, der hier Korn zu Gold gemahlen haben soll. Ist in der Geistermühle also ein Goldschatz versteckt? Und wer möchte sich den Schatz unter den Nagel reißen?"
     },
     "94": {
       "nummer": 94,
@@ -929,8 +1194,11 @@
       "erscheinungsjahr": 2023,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Falsche_Vampire"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Falsche_Vampire",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids94-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Flatterhafte Wesen werden am Nachthimmel gesichtet, Schafherden geraten in Panik und eine Person hat sogar markante rote Punkte am Hals. Treibt etwa ein Vampir in Rocky Beach sein Unwesen? Justus, Peter und Bob starten ihre Ermittlungen. Bei einer Fledermaus-Forschungsstation erfahren die Detektive viel Wissenswertes über die fliegenden Säugetiere. Doch die vermeintlichen Fledermaus-Attacken gehen weiter und für die drei ??? Kids beginnt eine gruselige Vampirjagd."
     },
     "95": {
       "nummer": 95,
@@ -939,8 +1207,11 @@
       "erscheinungsjahr": 2023,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geheime_Zeichen"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geheime_Zeichen",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids95-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "In die Villa einer reichen Familie wurde eingebrochen. Bei der Untersuchung des Tatorts fällt den drei ??? Kids ein merkwürdiges Kreidezeichen auf. Genau so eines hatten sie erst kurz zuvor am Zaun vom Schrottplatz entdeckt. Die drei Detektive finden heraus, dass es sich um typische Gaunerzinken handelt, mit denen Diebe ihre Kumpane auf gute Beute oder andere Dinge hinweisen. Jetzt heißt es, den nächsten Einbruch verhindern und die Übeltäter schnappen!"
     },
     "96": {
       "nummer": 96,
@@ -949,8 +1220,11 @@
       "erscheinungsjahr": 2023,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Schrottk%C3%B6nig"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_Schrottk%C3%B6nig",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids96-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Konkurrenz für Onkel Titus! Im Gewerbegebiet am Stadtrand öffnet ein Handel mit gebrauchten Ersatzteilen. Sie sind dort viel günstiger zu haben als bei ihm. Schnell merkt Onkel Titus, dass immer mehr Kunden wegbleiben. Was sind die Gründe für den Preisunterschied? Justus Jonas, Peter Shaw und Bob Andrews helfen und nehmen die Ermittlungen auf. Als Aushilfen fangen die Freunde auf dem neuen Schrottplatz an. Bald haben sie einen Verdacht: Werden hier Ersatzteile aus neuen Autos verkauft? Ein spannender Fall für die Detektive aus Rocky Beach."
     },
     "97": {
       "nummer": 97,
@@ -959,8 +1233,11 @@
       "erscheinungsjahr": 2023,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Fragezeichen-Falle"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Fragezeichen-Falle",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids97-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "In Rocky Beach treibt ein unverschämter Betrüger sein Unwesen, indem er Briefkästen plündert und mit den gestohlenen Briefen und Paketen sofort verschwindet. Die drei ??? Kids – Justus Jonas, Peter Shaw und Bob Andrews – nehmen die Ermittlungen auf und schaffen es, den Täter zu überführen. Der Dieb wird verhaftet und wandert hinter Gitter. Doch damit ist der Fall noch lange nicht abgeschlossen.\n\nSchon bald stellt sich heraus, dass der Betrüger eine Komplizin hat, die nahtlos seine kriminellen Machenschaften fortführt. Diese clevere Gaunerin stellt die drei Detektive vor eine besonders knifflige Herausforderung. Trotz intensiver Bemühungen und cleverer Detektivarbeit scheint es zunächst nahezu unmöglich, die Täterin zu fassen.\n\nDie Spannung steigt, als die drei ??? Kids mysteriöse Kreidezeichen entdecken, die sie auf eine heiße Spur bringen. Diese geheimnisvollen Symbole führen die Freunde durch ein Labyrinth aus Hinweisen und Verdächtigungen, während sie versuchen, die Identität der Komplizin zu enthüllen und ihre Pläne zu durchkreuzen.\n\nErleben Sie mit Justus, Peter und Bob ein aufregendes Abenteuer voller unerwarteter Wendungen und spannender Rätsel. Ein mitreißendes Detektivspiel, das großen Lesespaß für alle Fans von Rocky Beach garantiert."
     },
     "98": {
       "nummer": 98,
@@ -969,8 +1246,11 @@
       "erscheinungsjahr": 2024,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Geisterpferde"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Geisterpferde",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids98-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Wer steckt hinter den Einbrüchen im Villenviertel? Die drei ??? helfen Kommissar Reynolds dabei, die Übeltäter zu suchen. Obwohl die Gegend von Streifenwagen überwacht wird, gelingt es den Dieben auf mysteriöse Weise, schnell zu verschwinden. Während einer nächtlichen Streife beobachten die Detektive und der Kommissar geisterhafte Gestalten, die mit Diebesgut auf Pferden flüchten. Auf den Fotos können sie nichts erkennen, da die Pferde verhüllt sind. Aber sie entdecken einen Reiterhof in der Nähe. Stammen die Pferde vielleicht von dort? Undercover starten Justus, Peter und Bob ihre Ermittlungen und erfahren dabei viel übers Reiten und über Pferde."
     },
     "99": {
       "nummer": 99,
@@ -979,8 +1259,11 @@
       "erscheinungsjahr": 2024,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Football-Falle"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Football-Falle",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids99-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Alles Betrug? Bei einem American Football-Training achten Justus, Peter und Bob genau auf die Spielzüge und sind beeindruckt. Wie schnell das Hin und Her geht! Nach dem Spiel treffen sie einen jungen Spieler, der als der neue Star des Teams gilt. Schnell verteilt er Autogramme auf Footballs. Die Detektive entdecken, dass im Kofferraum seines Autos gefälschte Tickets für das kommende Spiel liegen. Handelt er unfair? Die drei ??? stoßen bei ihren Ermittlungen auf eine unglaubliche Betrugsgeschichte innerhalb des Football-Teams. Sport, Action, Sabotage – im neuen Fall wird wieder clever kombiniert!"
     },
     "100": {
       "nummer": 100,
@@ -989,8 +1272,11 @@
       "erscheinungsjahr": 2024,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/100_Stunden"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/100_Stunden",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids100-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Kommissar Reynolds, ein Mann von bestechendem Scharfsinn und unermüdlicher Neugier, ist zutiefst verblüfft: Welcher finstere Geist hat den rätselhaften Erpresserbrief an die unerschrockenen Detektive der drei ??? gesandt? Justus, der kluge Kopf, Peter, der tapfere Held, und Bob, der gewissenhafte Chronist, stehen vor einer nahezu unlösbaren Herausforderung: Ihnen bleiben exakt 100 Stunden, um den düsteren Forderungen des geheimnisvollen Erpressers nachzukommen!\n\nIn dieser atemberaubenden Erzählung tickt die Uhr unaufhaltsam rückwärts, was die Spannung ins Unermessliche treibt. Ein temporeicher Wettlauf gegen die Zeit beginnt, in dem die jungen Ermittler unzählige knifflige Aufgaben und verschlungene Rätsel lösen müssen. Auf ihrer abenteuerlichen Spurensuche durchqueren sie die vertrauten und geheimnisvollen Winkel von Rocky Beach. Dabei begegnen sie dem weise-nachsichtigen Onkel Titus, der unerschütterlichen Tante Mathilda, dem verschlagenen Widersacher Skinny Norris und einer Vielzahl altbekannter Weggefährten.\n\nIhre Nachforschungen führen die entschlossenen Detektive schließlich an einen Ort der Dunkelheit und des Entsetzens – ins Gefängnis. Wird es den unerschrockenen Helden Justus, Peter und Bob gelingen, den hinterlistigen Übeltäter im allerletzten Augenblick zur Strecke zu bringen?\n\nDiese mitreißende Erzählung bildet den glanzvollen Höhepunkt der \"Die drei ??? Kids\"-Reihe und ist der hundertste Band, der die Fans mit seiner packenden Handlung und den liebgewonnenen Charakteren begeistert."
     },
     "101": {
       "nummer": 101,
@@ -999,8 +1285,11 @@
       "erscheinungsjahr": 2024,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geistermusik"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Geistermusik",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids101-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Onkel Titus ist stolz auf seine neue Errungenschaft: Bei einer Auktion hat er einen außergewöhnlichen Konzertflügel ersteigert. Doch seltsamerweise spielt das Instrument von selbst. Spuk? Zauberei? Justus, Peter und Bob haben ihre Zweifel und sehen sich den Flügel genauer an. Nach längerer Suche entdecken sie zufällig einen goldenen Ring mit dem Namen des Klavierbauers: Fred Long war früher einmal ein berühmter Klavierspieler und Sänger. Gibt es jemanden, der auf sich aufmerksam machen möchte? Wie ist der Ring hier gelandet? Die drei ??? aus Rocky Beach haben einen neuen Fall, in dem es viel um Musik und Gruseleffekte geht."
     },
     "102": {
       "nummer": 102,
@@ -1009,8 +1298,11 @@
       "erscheinungsjahr": 2025,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spur_der_Tresorknacker"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Spur_der_Tresorknacker",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids102-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Die drei ??? verstehen die Welt nicht mehr. Wer knackt Tresore und lässt dann das Geld liegen? Das macht doch überhaupt keinen Sinn! Die Detektive ermitteln in viele Richtungen. Sie beobachten die Ereignisse in Rocky Beach genau und notieren sich jedes verdächtige Detail. Eine Spur führt sie schließlich zu einem alten Tresorexperten. Er und seine Tochter sind die perfekten Täter. Oder? Alle Beweise sprechen gegen die beiden. Mit Justus‘ scharfem Verstand, Peters sportlichem Einsatz und Bobs Recherchen kommen die Freunde der Auflösung des Rätsels näher. Seite für Seite wird ihnen klarer, was hier los ist."
     },
     "103": {
       "nummer": 103,
@@ -1019,8 +1311,11 @@
       "erscheinungsjahr": 2025,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/SOS_im_Bike-Park"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/SOS_im_Bike-Park",
+        "cover": "https://www.rocky-beach.com/cover/bilder/kids103-de-fk-1.jpg",
+        "cover_quelle": "https://www.rocky-beach.com/cover/kids-cover.html"
+      },
+      "klappentext": "Schneller, schneller! Das Wochenende im Biker-Downhill-Camp ist genial. Drops, Trails, Freestyle, Action: Justus, Peter und Bob können ihr Glück kaum fassen. Doch statt Sport gibt es im Camp bald schlechte Laune: Räder werden vermisst. Wer hat sie gestohlen? Die drei ??? haben einen neuen Fall! Sie helfen der Tochter der Parkbesitzer, ihr Bike zurück zu bekommen. Wie? Bei ihren Ermittlungen hilft ihnen Onkel Titus weiter. Gemeinsam stellen sie dem Dieb eine Falle. Ein rasanter Fall mit den Freunden aus Rocky Beach. Gemeinsam ermitteln sie mit Humor, scharfem Verstand und ungewöhnlichen Detektiv-Methoden."
     },
     "104": {
       "nummer": 104,
@@ -1029,8 +1324,11 @@
       "erscheinungsjahr": 2025,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Teuflische_K%C3%BCche"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Teuflische_K%C3%BCche",
+        "cover": "https://www.kosmos.de/cdn/shop/files/9783440182543.jpg?width=400",
+        "cover_quelle": "https://www.kosmos.de/products/die-drei-kids-104-teuflische-kuche"
+      },
+      "klappentext": "In diesem packenden Fall unterstützen Justus, Peter und Bob eine Spitzenköchin in ihrem neuen Restaurant, das von mysteriösen Sabotageakten überschattet wird. Ein ominöser Kochlöffel mit teuflischem Symbol hinterlässt nur Fragen und bringt die Detektive auf eine geheimnisvolle Spur. Mit wachsamen Augen und cleveren Recherchen wird eine überraschende Wahrheit aufgedeckt, die das kulinarische Schicksal des Restaurants auf den Kopf stellt."
     },
     "105": {
       "nummer": 105,
@@ -1039,8 +1337,11 @@
       "erscheinungsjahr": 2025,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fiese_F%C3%A4lscherbande"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fiese_F%C3%A4lscherbande",
+        "cover": "https://www.kosmos.de/cdn/shop/files/9783440182550.jpg?width=400",
+        "cover_quelle": "https://www.kosmos.de/products/die-drei-kids-105-fiese-falscherbande"
+      },
+      "klappentext": "Gefälschte Kleidung einer angesagten Surfermarke bringt die drei ??? auf die Spur eines gefährlichen Netzwerks. Von den Stränden Rocky Beachs bis zu einer verborgenen Grotte und einem mysteriösen Fischerboot erwartet Justus, Peter und Bob ein aufregendes Abenteuer. Mit viel Mut und Köpfchen nehmen sie den Kampf gegen die Fälscher auf - Spannung garantiert!"
     },
     "106": {
       "nummer": 106,
@@ -1049,8 +1350,11 @@
       "erscheinungsjahr": 2026,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Miese_Doppelg%C3%A4nger"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Miese_Doppelg%C3%A4nger",
+        "cover": "https://www.kosmos.de/cdn/shop/files/9783440184554.jpg?width=400",
+        "cover_quelle": "https://www.kosmos.de/products/die-drei-kids-106-miese-doppelganger"
+      },
+      "klappentext": "Die drei ??? stehen vor einem außergewöhnlichen Fall: Justus, Peter und Bob werden für Diebstähle und Verkehrsverstöße in Rocky Beach verantwortlich gemacht – doch sie sind unschuldig. Schnell wird klar, dass jemand täuschend echte Masken von ihnen benutzt, um die Schuld auf die Detektive zu schieben. Doch wie kann das möglich sein? Die Spur führt die drei in ein Netz aus Geheimnissen und falschen Gesichtern. Nur mit viel Kombinationsgabe können sie das Rätsel lösen und ihre Unschuld beweisen."
     },
     "107": {
       "nummer": 107,
@@ -1059,8 +1363,11 @@
       "erscheinungsjahr": 2026,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fball-Spione"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fu%C3%9Fball-Spione",
+        "cover": "https://www.kosmos.de/cdn/shop/files/9783440183793.jpg?width=400",
+        "cover_quelle": "https://www.kosmos.de/products/die-drei-kids-107-fussball-spione"
+      },
+      "klappentext": "Die Fußballweltmeisterschaft findet in den USA statt, und Rocky Beach wird zum geheimen Trainingsort der amerikanischen Nationalmannschaft. Justus, Peter und Bob erhalten von Kommissar Reynolds den Auftrag, das Training zu überwachen – denn die Trainerin fürchtet Spione. Tatsächlich tauchen mysteriöse Gestalten auf, die es auf das streng geheime Taktikbuch abgesehen haben. Ein rätselhafter Mann namens Mr Millions mischt sich ins Spiel ein. Als das Buch schließlich gestohlen wird, droht dem Team eine Niederlage. Ein Wettlauf gegen die Zeit beginnt, bei dem die drei Detektive alles geben müssen, um das Eröffnungsspiel noch zu retten. Spannung bis zur letzten Minute – wer wird am Ende das Spiel gewinnen?"
     },
     "108": {
       "nummer": 108,
@@ -1068,7 +1375,9 @@
       "autor": "Ulf Blanck",
       "erscheinungsjahr": 2026,
       "links": {
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids"
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
+        "cover": "https://www.kosmos.de/cdn/shop/files/9783440185001.jpg?v=1785958622&width=400",
+        "cover_quelle": "https://www.kosmos.de/products/die-drei-kids-108-piraten-in-rocky-beach-1"
       }
     },
     "109": {
@@ -1078,8 +1387,11 @@
       "erscheinungsjahr": 2026,
       "links": {
         "wiki_reihe": "https://diedreifragezeichen.fandom.com/wiki/Die_drei_%3F%3F%3F_Kids",
-        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fluch_der_Mumie"
-      }
+        "wiki": "https://diedreifragezeichen.fandom.com/wiki/Fluch_der_Mumie",
+        "cover": "https://www.kosmos.de/cdn/shop/files/9783440185018.jpg?width=400",
+        "cover_quelle": "https://www.kosmos.de/products/die-drei-kids-109-fluch-der-mumie"
+      },
+      "klappentext": "Bürgermeister Plimsfield ist stolz auf eine besondere Wanderausstellung in Rocky Beach: Ägyptische Artefakte sollen Gäste aus der ganzen Umgebung anziehen. Doch das Interesse bleibt zunächst gering. Das ändert sich schlagartig, als das wichtigste Ausstellungsstück für Aufsehen sorgt – eine echte Mumie zeigt plötzlich Lebenszeichen. Schnell machen Gerüchte die Runde. Handelt es sich um eine Sensation oder um eine geschickte Täuschung? Für Justus, Peter und Bob ist klar, dass hinter dem rätselhaften Vorfall mehr stecken muss. Die drei ??? beginnen, den geheimnisvollen Fall rund um die Mumie genauer unter die Lupe zu nehmen."
     }
   }
 }

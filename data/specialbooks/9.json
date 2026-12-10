@@ -1,0 +1,22 @@
+{
+  "nummer": 9,
+  "titel": "Der schreiende Zug",
+  "links": {
+    "kosmos": "https://www.kosmos.de/products/die-drei-und-der-schreiende-zug",
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1067845642",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Der_schreiende_Zug",
+    "cover_quelle": "https://www.rocky-beach.com/cover/04x-cover.html"
+  },
+  "autor": "M. V. Carey",
+  "originaltitel": "The Mystery of the Counterfeit Train Crash",
+  "übersetzt_von": "Anja Herre",
+  "deutsche_ersterscheinung": "2024-03-18",
+  "veröffentlichungsdatum": "2024-03-18",
+  "klappentext": "Unheimlich! Schon lange ist es her, dass ein Zugunglück in Santa Carmela geschah. Zwei Züge stießen damals zusammen und viele Passagiere starben. Angeblich hören die Bewohner noch immer die Schreie der Opfer und das Quietschen der Bremsen. Die drei ??? treffen in Santa Carmela Zugführer Norwood. Und bald wird bei ihm eingebrochen! Die Leute im Dorf glauben dem alten Mann nicht. Die Detektive nehmen sich des Falls an und stoßen auf einen gemeinen Plan. Können sie Norwoods Unschuld beweisen?",
+  "cover_archiv": {
+    "9a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/4x-de-fk-aru.jpg"
+    }
+  }
+}

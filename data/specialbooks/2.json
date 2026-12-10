@@ -1,0 +1,26 @@
+{
+  "nummer": 2,
+  "titel": "Stille Nacht, düstere Nacht",
+  "links": {
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1037228740",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Stille_Nacht%2C_d%C3%BCstere_Nacht",
+    "cover_quelle": "https://www.rocky-beach.com/cover/de-stillenacht-cover.html"
+  },
+  "autor": "Hendrik Buchna",
+  "veröffentlichungsdatum": "2015-10",
+  "klappentext": "Weihnachten steht vor der Tür. Die drei ??? besuchen die „GameFame“, eine landesweit berühmte Spielzeugmesse. Die Actionfiguren der Serie Heroes Of The Universe sind mit einer bisher geheim gehaltenen technischen Neuheit das diesjährige Messe-Highlight. Doch kurz vor der feierlichen Präsentation der Neuheit bricht der Festredner plötzlich zusammen. War das ein Anschlag auf sein Leben? Die Ermittlungen beginnen – und Justus, Peter und Bob haben nur 24 Stunden Zeit …",
+  "cover_archiv": {
+    "2a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de-stillenacht-de-fk-sc.jpg"
+    },
+    "2b.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de-stillenacht-de-ca-1.jpg"
+    },
+    "2c.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/2in1-de-fk-5advent+stillenacht.jpg"
+    }
+  }
+}

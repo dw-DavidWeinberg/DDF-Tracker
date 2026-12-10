@@ -54,6 +54,16 @@
       "category": "books"
     },
     {
+      "key": "specialbooks",
+      "label": "Sonderfälle",
+      "emoji": "📚",
+      "c1": "#4A236A",
+      "c2": "#673A85",
+      "count": 12,
+      "status": "aktiv",
+      "category": "books"
+    },
+    {
       "key": "mainaudio",
       "mediaType": "audio",
       "label": "Die Drei ???",
@@ -589,6 +599,20 @@
       "4": "Mord unter Palmen",
       "5": "Tödliche Törtchen",
       "6": "Salto Mortale"
+    },
+    "specialbooks": {
+      "1": "Der 5. Advent",
+      "2": "Stille Nacht, düstere Nacht",
+      "3": "O du finstere",
+      "4": "Eine schreckliche Bescherung",
+      "5": "Böser die Glocken nie klingen",
+      "6": "Gruselige Weihnacht überall",
+      "7": "O Geisterbaum",
+      "8": "Leise rieselt das Grauen",
+      "9": "Der schreiende Zug",
+      "10": "Die Geisterfrau",
+      "11": "Die Salztote",
+      "12": "Das Grab der Maya"
     },
     "mainaudio": {
       "1": "und der Super-Papagei",

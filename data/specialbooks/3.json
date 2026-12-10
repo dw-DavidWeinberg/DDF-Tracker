@@ -1,0 +1,18 @@
+{
+  "nummer": 3,
+  "titel": "O du finstere",
+  "links": {
+    "kosmos": "https://www.kosmos.de/products/die-drei-o-du-finstere",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/O_du_finstere",
+    "cover_quelle": "https://www.rocky-beach.com/cover/de-odufinstere-cover.html"
+  },
+  "autor": "Hendrik Buchna",
+  "veröffentlichungsdatum": "2019-09",
+  "klappentext": "In einer einsamen Bergpension treibt der unheimliche Krampus sein Unwesen. Trotz unheimlicher Vorfälle und Drohbotschaften beginnen die drei ??? zu ermitteln.\n\nTag für Tag kommen die drei Detektive der Lösung des Falles immer näher. Schaffen es Justus, Peter und Bob das Rätsel um die Schreckensgestalt innerhalb 24 Tage zu lösen?",
+  "cover_archiv": {
+    "3a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de-odufinstere-de-fk-sc.jpg"
+    }
+  }
+}

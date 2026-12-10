@@ -5,6 +5,7 @@ https://diedreifragezeichen.fandom.com/
 https://diedreifragezeichen.fandom.com/api.php
 Die MediaWiki-API liefert die Buch-Infobox für Titel, Originaltitel, Autor,
 Ersterscheinung, Übersetzung und deutsche Ersterscheinung, soweit gepflegt.
+Der Abschnitt „Klappentext“ wird separat aus dem Artikel gelesen.
 Der Artikellink steht in links.wiki. Bei fehlenden Infobox-Angaben kann die
 Reihentabelle oder der Einleitungstext des Wiki als Quelle dienen. Datumsangaben
 behalten die Genauigkeit der Quelle.
@@ -16,3 +17,19 @@ https://www.rocky-beach.com/cover/003-cover.html
 Archivquelle für zusätzliche deutsche und US-Cover. Die Archivseite und die
 konkreten Bild-URLs werden je Band in der JSON-Datei dokumentiert.
 Bereits vorhandene Cover und ihre Dateinamen werden beibehalten.
+
+Die drei ??? Kids – fehlende Buchcover
+https://www.rocky-beach.com/cover/kids-cover.html
+Das Coverarchiv wird anhand der Bandnummer im Dateinamen ausgewertet.
+Bei fehlenden oder nicht erreichbaren Bildern folgen Fandom und bestätigte
+Kosmos-Cover als Ersatz. Bild-URL und Quellseite stehen im Band-JSON.
+
+Sonderfälle der Buch-Hauptreihe
+https://diedreifragezeichen.fandom.com/wiki/Adventskalender
+https://diedreifragezeichen.fandom.com/wiki/Andere_Folgen
+https://cms.kosmos.de/Bilder/Footer/Service/Handel/Vorschauen/2023/GV_KiJu_2023_DDF_DDFKids_DS.pdf#page=3
+https://www.thalia.de/kategorie/die-drei-21373/
+Die Reihe erfasst die acht Adventsgeschichten in Buchform sowie ausgewählte
+weitere Sonderfälle. Bei den Buchdaten zählen die jeweiligen Buchausgaben.
+Verlags- und Handelslinks zum Quellenabgleich stehen, soweit zugeordnet,
+in den jeweiligen Banddateien.

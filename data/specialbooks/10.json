@@ -1,0 +1,19 @@
+{
+  "nummer": 10,
+  "titel": "Die Geisterfrau",
+  "links": {
+    "kosmos": "https://www.kosmos.de/products/die-drei-und-die-geisterfrau",
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1060325640",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Die_Geisterfrau",
+    "cover_quelle": "https://www.rocky-beach.com/cover/de-geisterfrau-cover.html"
+  },
+  "autor": "Andreas Ruch",
+  "veröffentlichungsdatum": "2021-04-12",
+  "klappentext": "Das altehrwürdige Hotel Crowns Palace feiert sein 150-jähriges Jubiläum und viele Prominente sind zur Party eingeladen. Justus, Peter und Bob sollen Mr Andrews helfen, über die Veranstaltung zu berichten. Doch dann kommt alles ganz anders. Die drei ??? müssen einen Geist aufspüren und finden heraus, dass eine wertvolle Krone im Hotel nicht sicher ist ...\n\nWer die geheimen Seiten öffnet, erfährt die ganze Wahrheit und ist den drei ??? schon einen Schritt voraus. Noch spannender: In diesem Fall kommen auch die Gegner der drei ??? zu Wort.",
+  "cover_archiv": {
+    "10a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de-geisterfrau-de-fk-sc.jpg"
+    }
+  }
+}

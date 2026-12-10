@@ -8,8 +8,10 @@ Erster GitHub-Release. Der Changelog enthält die Änderungen seit dem bisherige
 
 - Die zentrierte Seriennavigation sitzt fest am unteren Bildschirmrand. Bis zu fünf Serien sind direkt anwählbar. Bei mehr als fünf Serien öffnet ein Tipp auf eine Medienkategorie die zugehörigen Serien für fünf Sekunden.
 - Auf Smartphones füllen die Einstellungen den Platz zwischen Kopfbereich und Seriennavigation. Die Abschnitte „Serien anzeigen“, „Fortschrittsbalken“, „Backup“ und „Massenauswahl“ sind ausklappbar.
+- Auf Geräten mit abgerundeten Displayecken oder einer Home-Leiste berücksichtigt die Fußleiste die vom Browser gemeldeten Sicherheitsabstände und lässt unten zusätzlichen Platz.
 - Die Serienauswahl lässt sich nach Medienkategorie ändern und wird mit „Auswahl übernehmen“ gespeichert.
 - Ab 20 % Scrollfortschritt erscheint über dem Menü ein Pfeil, der zum Seitenanfang zurückführt.
+- Das Web-App-Manifest enthält gültige App-Icons für die Installation unter Android.
 
 ### Filter, Suche und Fortschritt
 
@@ -23,11 +25,13 @@ Erster GitHub-Release. Der Changelog enthält die Änderungen seit dem bisherige
 - Zusätzlich zur Hörspiel-Hauptreihe lassen sich DiE Dr3i, Die drei ??? Kids und die Specials verfolgen.
 - Die Filmrubrik enthält neue und alte Filme mit dem Status „Gesehen“. Exozet-Handyspiele und alte PC-Spiele haben den Status „Gespielt“.
 - Bei Einträgen mit Metadaten öffnet ein Tipp auf das Cover eine Infokarte. Darin lassen sich weitere Cover durchblättern. Künftige Veröffentlichungen werden bei vorhandenem Tagesdatum gekennzeichnet.
-- Die drei Buchreihen enthalten Werkdaten aus dem Drei-Fragezeichen-Wiki. Für die Buch-Hauptreihe sind zusätzliche deutsche und US-Cover aus dem Rocky-Beach-Archiv verfügbar.
+- Der Buchkatalog enthält Klappentexte für 355 von 374 Büchern. Die verbleibenden 19 Einträge sind in [missing_texts](missing_texts) dokumentiert.
+- Die neue Buchreihe „Sonderfälle“ umfasst acht Adventsfälle und vier weitere Sonderbände. Alle zwölf haben einen Klappentext und mindestens ein Buchcover.
+- Für alle 109 Kids-Bücher sind Cover verfügbar. 100 fehlende Cover wurden aus dem Rocky-Beach-Archiv und sechs von Kosmos ergänzt. Für die Buch-Hauptreihe gibt es zusätzliche deutsche und US-Cover aus dem Rocky-Beach-Archiv.
 - „Neue Videospiele“ ist in der Oberfläche ausgeblendet. Katalogeinträge, Cover und gespeicherter Fortschritt bleiben erhalten.
 
 ### Daten und Technik
 
 - Die App lädt beim Start einen kompakten Katalogindex. Vollständige Metadaten lädt sie beim Öffnen einer Infokarte nach.
 - Separate Downloader aktualisieren Hörspielmetadaten, Cover, Buchdaten und Filmdaten. Der bisherige Workflow zum automatischen Cover-Download wurde entfernt.
-- Die Herkunft der Daten und Cover ist in [sources.txt](sources.txt) dokumentiert.
+- Die Herkunft der Daten und Cover ist in [sources.txt](sources.txt) und [book_sources.txt](book_sources.txt) dokumentiert.

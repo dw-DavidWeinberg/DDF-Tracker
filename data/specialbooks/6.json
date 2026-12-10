@@ -1,0 +1,19 @@
+{
+  "nummer": 6,
+  "titel": "Gruselige Weihnacht überall",
+  "links": {
+    "kosmos": "https://www.kosmos.de/products/die-drei-gruselige-weihnacht-uberall",
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1073031708",
+    "wiki": "https://diedreifragezeichen.fandom.com/wiki/Gruselige_Weihnacht_%C3%BCberall",
+    "cover_quelle": "https://www.rocky-beach.com/cover/de-gruseligeweihnacht-cover.html"
+  },
+  "autor": "Christoph Dittert",
+  "veröffentlichungsdatum": "2024-09-23",
+  "klappentext": "Im Museum von Aaron Harper ist immer Weihnachten. An 365 Tagen im Jahr werden hier die schönsten Tage des Jahres gefeiert. Ein ganz besonderer Ort, der bei den Einwohnern von Rocky Beach sehr beliebt ist. Als der Besitzer erpresst wird, kommen die drei ??? ins Spiel. Wer ist ins Weihnachtsmuseum eingebrochen? Warum hat es die Person auf ein ganz bestimmtes Sammlerstück abgesehen? Die Detektive Justus, Peter und Bob ermitteln in einem schaurig-spannenden Fall in 24 Kapiteln. Ein Adventskalender zum Lesen, der die Zeit bis Weihnachten verkürzt. Mit tollen Extra-Informationen zu Weihnachtsbräuchen auf der ganzen Welt.",
+  "cover_archiv": {
+    "6a.jpg": {
+      "land": "DE",
+      "url": "https://www.rocky-beach.com/cover/bilder/de-gruseligeweihnacht-de-fk-aru.jpg"
+    }
+  }
+}
