@@ -77,6 +77,18 @@ data.series.forEach(function(series) {
     );
 });
 
+const manifest = JSON.parse(fs.readFileSync(path.join(root, 'manifest.json'), 'utf8'));
+for (const size of [192, 512]) {
+    const icon = manifest.icons.find(icon => icon.sizes === size + 'x' + size);
+    assert.ok(icon, 'missing install icon for ' + size);
+    assert.equal(icon.type, 'image/png');
+    const png = fs.readFileSync(path.join(root, icon.src));
+    assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
+    assert.equal(png.subarray(12, 16).toString(), 'IHDR');
+    assert.equal(png.readUInt32BE(16), size);
+    assert.equal(png.readUInt32BE(20), size);
+}
+
 async function testTracker() {
     const stored = new Map([
         ['ddd-v1', 'null'],
