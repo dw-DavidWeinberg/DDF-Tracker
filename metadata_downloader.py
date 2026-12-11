@@ -24,6 +24,7 @@ class Series:
     catalog_key: str
     specials: tuple[tuple[str, str], ...] = ()
     include_unnumbered: bool = False
+    only_unnumbered: bool = False
 
 
 SERIES = {
@@ -39,17 +40,11 @@ SERIES = {
         "kidsaudio",
         "https://dreimetadaten.de/data/Kids.json",
         "kids",
-        (
-            ("adventskalender", "Adventskalender"),
-            ("adventskalender-ein-raetsel-in-24-tagen", "Adventskalender: Ein Rätsel in 24 Tagen"),
-            ("adventskalender-24-tage-im-weihnachtsland", "Adventskalender: 24 Tage im Weihnachtsland"),
-            ("adventskalender-24-tage-im-weihnachtszirkus", "Adventskalender: 24 Tage im Weihnachtszirkus"),
-            ("adventskalender-24-tage-chaos-im-zoo", "Adventskalender: 24 Tage Chaos im Zoo"),
-            ("adventskalender-24-tage-eingeschneit", "Adventskalender: 24 Tage eingeschneit"),
-            ("adventskalender-24-tage-weihnachtsspuk", "Adventskalender: 24 Tage Weihnachtsspuk"),
-            ("adventskalender-24-tage-elfen-alarm", "Adventskalender: 24 Tage Elfen-Alarm"),
-            ("adventskalender-24-tage-weihnachtsparade", "Adventskalender: 24 Tage Weihnachtsparade"),
-        ),
+    ),
+    "kidsaudiospecials": Series(
+        "Die drei ??? Kids – Sonderfolgen", "kidsaudiospecials",
+        "https://dreimetadaten.de/data/Kids.json", "kids",
+        include_unnumbered=True, only_unnumbered=True,
     ),
     "specials": Series(
         "Specials", "specials", "https://dreimetadaten.de/data/Spezial.json",
@@ -92,7 +87,7 @@ def get_metadata_url(entry):
 def get_episode_key(entry, series):
     number = entry.get("nummer")
     if type(number) is int and number > 0:
-        return number
+        return None if series.only_unnumbered else number
     title = entry.get("titel")
     if number is not None or not isinstance(title, str) or not title.strip():
         return None
@@ -113,13 +108,13 @@ def get_episode_key(entry, series):
     return None
 
 
-def get_episodes(series):
+def load_catalog(series):
+    return json.loads(fetch(series.catalog_url).decode("utf-8-sig"))
 
-    raw = fetch(series.catalog_url)
 
-    data = json.loads(
-        raw.decode("utf-8-sig")
-    )
+def get_episodes(series, data=None):
+    if data is None:
+        data = load_catalog(series)
 
     if not isinstance(data, dict):
         raise ValueError("Ungültiges Format der Serienübersicht")
@@ -141,6 +136,8 @@ def get_episodes(series):
         key = get_episode_key(entry, series)
         metadata_url = get_metadata_url(entry)
         if key is None or metadata_url is None:
+            if series.only_unnumbered and entry.get("nummer") is None:
+                print(f"Kids-Sonderfolge ohne gültige Metadatenkennung: {entry.get('titel')!r}")
             continue
 
         if series.include_unnumbered and key in episodes and episodes[key] != metadata_url:
@@ -192,8 +189,8 @@ def download_metadata(key, url, series):
 # HAUPTPROGRAMM
 # -----------------------------------------
 
-def add_series_arguments(parser):
-    parser.add_argument(
+def add_series_arguments(parser, selection=None):
+    (selection or parser).add_argument(
         "--series",
         choices=SERIES,
         help="Serie direkt wählen und die interaktive Auswahl überspringen."
@@ -243,21 +240,31 @@ def select_episodes(episodes, from_number, to_number):
 
 def main():
     parser = argparse.ArgumentParser(description="Lädt lokale Hörspiel-Metadaten.")
-    add_series_arguments(parser)
+    selection = parser.add_mutually_exclusive_group()
+    add_series_arguments(parser, selection=selection)
+    selection.add_argument(
+        "--kids", action="store_true",
+        help="Kids-Hauptreihe und Sonderfolgen aus einem gemeinsamen Abruf aktualisieren."
+    )
     parser.add_argument(
         "--all",
         action="store_true",
         help="Alle Folgen neu herunterladen (überschreibt den Standardmodus)."
     )
     args = parser.parse_args()
-    series = select_series(args.series)
-    if series is None:
+    selected = (SERIES["kidsaudio"], SERIES["kidsaudiospecials"]) if args.kids else (
+        select_series(args.series),
+    )
+    if selected[0] is None:
         return 1
 
-    target_dir = DATA_DIR / series.directory
     try:
-        with write_lock(target_dir):
-            result = update_series(series, args, target_dir)
+        catalog = load_catalog(selected[0]) if args.kids else None
+        result = 0
+        for series in selected:
+            target_dir = DATA_DIR / series.directory
+            with write_lock(target_dir):
+                result |= update_series(series, args, target_dir, catalog)
         write_catalog_index(DATA_DIR)
         return result
     except (OSError, ValueError, RuntimeError) as error:
@@ -265,7 +272,7 @@ def main():
         return 1
 
 
-def update_series(series, args, target_dir):
+def update_series(series, args, target_dir, catalog=None):
     special_titles = dict(series.specials)
     target_dir.mkdir(
         parents=True,
@@ -280,7 +287,7 @@ def update_series(series, args, target_dir):
 
     try:
 
-        episodes = get_episodes(series)
+        episodes = get_episodes(series, catalog)
 
     except Exception as error:
 
@@ -314,7 +321,7 @@ def update_series(series, args, target_dir):
         except (OSError, ValueError) as error:
             print(f"Gesamtindex wird aus lokalen Dateien wiederhergestellt: {error}")
 
-    all_metadata = index.get("episodes", {})
+    all_metadata = dict(index.get("episodes", {}))
     # Einzeldateien können nach einem abgebrochenen Lauf neuer als der Index sein.
     local_keys = set()
     for episode_path in target_dir.glob("*.json"):
@@ -369,10 +376,8 @@ def update_series(series, args, target_dir):
             continue
 
         # Einzelne JSON-Datei speichern
-        save_json(
-            episode_path,
-            metadata
-        )
+        if key not in local_keys or all_metadata.get(str(key)) != metadata:
+            save_json(episode_path, metadata)
 
         # Gleichzeitig im Gesamtindex aktualisieren
         all_metadata[str(key)] = metadata
@@ -387,15 +392,11 @@ def update_series(series, args, target_dir):
         # Server nicht unnötig belasten
         time.sleep(0.2)
 
-    # Gesamtindex aktualisieren
-    index = {
-        "updatedAt": datetime.now(
-            timezone.utc
-        ).isoformat(),
-        "episodes": all_metadata
-    }
-
-    save_json(index_path, index)
+    if all_metadata != index.get("episodes"):
+        save_json(index_path, {
+            "updatedAt": datetime.now(timezone.utc).isoformat(),
+            "episodes": all_metadata,
+        })
 
     print()
     print("====================================")

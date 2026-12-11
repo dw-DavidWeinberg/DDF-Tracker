@@ -36,6 +36,10 @@ Die ersten beiden Programme fragen nach der Hörspielreihe und unterstützen `--
 
 Der Buch-Downloader ersetzt die Werkdaten durch Titel, Originaltitel, Autor, Ersterscheinung, Übersetzung und deutsche Ersterscheinung aus dem Drei-Fragezeichen-Wiki, soweit verfügbar. Mit `--number` kannst du einzelne Bände wählen und mit `--series` zwischen `mainbooks`, `kidsbooks` und `rbc` wechseln. Ohne Bandnummer läuft der Downloader über die ausgewählte Reihe. Mit `--no-covers` aktualisierst du nur die Metadaten. Die Quellen stehen in [book_sources.txt](book_sources.txt).
 
+Mit `python metadata_downloader.py --kids` werden Kids-Hauptreihe und Kids-Sonderfolgen aus demselben Abruf aktualisiert. Für einen vollständigen Abgleich lässt sich `--all` ergänzen.
+
+Der GitHub-Workflow **Hörspiel-Metadaten aktualisieren** prüft stündlich, ob Drei Metadaten einen neuen GitHub-Release veröffentlicht hat. Neue Releases lösen einen vollständigen Abgleich aus. Donnerstags um 23:48 Uhr (Europe/Berlin) und beim manuellen Start läuft der vollständige Abgleich unabhängig vom Release. Bei Änderungen öffnet oder aktualisiert er einen Pull Request. Dazu muss in GitHub unter **Settings → Actions → General → Workflow permissions** die Option **Allow GitHub Actions to create and approve pull requests** aktiviert sein.
+
 Die Downloader aktualisieren den Startindex `data/catalog-index.json`. Wenn du Cover von Hand hinzufügst, führe anschließend `python catalog_index.py` aus und veröffentliche den aktualisierten Index zusammen mit den Bildern. Zusatzcover einer Folge heißen beispielsweise `1_a.png` und `1_b.webp`.
 
 ## Lokal testen

@@ -348,6 +348,7 @@ function rkey(s,n){return s+':'+n;}
 function getMeta(key){for(var i=0;i<SERIES_META.length;i++){if(SERIES_META[i].key===key)return SERIES_META[i];}return null;}
 
 function legacyVisibilityKey(series) {
+    if (series.key === 'kidsaudiospecials') return 'kidsaudio';
     if (series.key === 'kidsbooks' || series.key === 'kidsaudio') return 'kids';
     if (series.legacyGameNumbers) return 'games';
     return series.key;
@@ -383,6 +384,13 @@ function migrateSeriesProgress() {
         }
     });
 
+    Object.keys(TITLES.kidsaudiospecials || {}).forEach(function(key) {
+        var previousKey = rkey('kidsaudio', key);
+        var nextKey = rkey('kidsaudiospecials', key);
+        moveStatus(heard, heard, previousKey, nextKey);
+        moveStatus(owned, owned, previousKey, nextKey);
+    });
+
     if (changed) save();
 }
 
@@ -407,6 +415,9 @@ function loadVisibleSeries() {
         var enabled = stored && stored[series.key];
         if (typeof enabled !== 'boolean') {
             enabled = stored && stored[legacyVisibilityKey(series)];
+            if (typeof enabled !== 'boolean' && series.key === 'kidsaudiospecials') {
+                enabled = stored && stored.kids;
+            }
         }
         visibleSeries[series.key] = enabled !== false;
     });

@@ -1,9 +1,11 @@
+import argparse
 import json
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
+import metadata_downloader
 import movie_downloader
 from book_downloader import ArchivePage, add_covers, title_key
 from catalog_index import write_catalog_index
@@ -11,6 +13,34 @@ from project_files import save_json, write_lock
 
 
 class DownloaderTests(unittest.TestCase):
+    def test_kids_catalog_splits_numbered_and_unnumbered_episodes(self):
+        base = "https://dreimetadaten.de/data/Kids/"
+        regular = {"nummer": 57, "titel": "Der Weihnachtsdieb",
+                   "links": {"json": base + "57/metadata.json"}}
+        special = {"titel": "Ein neuer Adventskalender",
+                   "links": {"json": base + "Neuer-Adventskalender/metadata.json"}}
+        catalog = {"kids": [regular, special]}
+        main = metadata_downloader.SERIES["kidsaudio"]
+        specials = metadata_downloader.SERIES["kidsaudiospecials"]
+
+        self.assertEqual(metadata_downloader.get_episodes(main, catalog),
+                         {57: regular["links"]["json"]})
+        self.assertEqual(metadata_downloader.get_episodes(specials, catalog),
+                         {"neuer-adventskalender": special["links"]["json"]})
+        metadata_downloader.validate_metadata(special, "neuer-adventskalender", specials)
+
+        with TemporaryDirectory() as temporary:
+            directory = Path(temporary)
+            index = directory / "index.json"
+            original = {"updatedAt": "unchanged", "episodes": {"neuer-adventskalender": special}}
+            save_json(index, original)
+            save_json(directory / "neuer-adventskalender.json", special)
+            args = argparse.Namespace(all=True, from_number=None, to_number=None)
+            with patch.object(metadata_downloader, "download_metadata", return_value=special), \
+                    patch.object(metadata_downloader.time, "sleep"), patch("builtins.print"):
+                self.assertEqual(metadata_downloader.update_series(specials, args, directory, catalog), 0)
+            self.assertEqual(json.loads(index.read_text()), original)
+
     def test_book_archive_uses_german_title_instead_of_archive_number(self):
         page = ArchivePage()
         page.feed("""
