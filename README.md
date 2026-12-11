@@ -38,7 +38,7 @@ Der Buch-Downloader ersetzt die Werkdaten durch Titel, Originaltitel, Autor, Ers
 
 Mit `python metadata_downloader.py --kids` werden Kids-Hauptreihe und Kids-Sonderfolgen aus demselben Abruf aktualisiert. Für einen vollständigen Abgleich lässt sich `--all` ergänzen.
 
-Der GitHub-Workflow **Hörspiel-Metadaten aktualisieren** läuft donnerstags um 23:48 Uhr (Europe/Berlin) und lässt sich auch manuell starten. Bei Änderungen öffnet oder aktualisiert er einen Pull Request. Dazu muss in GitHub unter **Settings → Actions → General → Workflow permissions** die Option **Allow GitHub Actions to create and approve pull requests** aktiviert sein.
+Der GitHub-Workflow **Hörspiel-Metadaten aktualisieren** prüft stündlich, ob Drei Metadaten einen neuen GitHub-Release veröffentlicht hat. Neue Releases lösen einen vollständigen Abgleich aus. Donnerstags um 23:48 Uhr (Europe/Berlin) und beim manuellen Start läuft der vollständige Abgleich unabhängig vom Release. Bei Änderungen öffnet oder aktualisiert er einen Pull Request. Dazu muss in GitHub unter **Settings → Actions → General → Workflow permissions** die Option **Allow GitHub Actions to create and approve pull requests** aktiviert sein.
 
 Die Downloader aktualisieren den Startindex `data/catalog-index.json`. Wenn du Cover von Hand hinzufügst, führe anschließend `python catalog_index.py` aus und veröffentliche den aktualisierten Index zusammen mit den Bildern. Zusatzcover einer Folge heißen beispielsweise `1_a.png` und `1_b.webp`.
 
