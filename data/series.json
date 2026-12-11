@@ -86,6 +86,17 @@
       "mediaType": "audio"
     },
     {
+      "key": "kidsaudiospecials",
+      "label": "Die drei ??? Kids – Sonderfolgen",
+      "emoji": "🎧",
+      "c1": "#1B5E20",
+      "c2": "#2E7D32",
+      "count": 9,
+      "status": "aktiv",
+      "category": "audio",
+      "mediaType": "audio"
+    },
+    {
       "key": "diedr3i",
       "label": "DiE Dr3i",
       "emoji": "🎧",
@@ -962,6 +973,17 @@
       "102": "Spur der Tresorknacker",
       "103": "SOS im Bike-Park",
       "104": "Teuflische KÃ¼che"
+    },
+    "kidsaudiospecials": {
+      "adventskalender": "Adventskalender",
+      "adventskalender-ein-raetsel-in-24-tagen": "Adventskalender: Ein Rätsel in 24 Tagen",
+      "adventskalender-24-tage-im-weihnachtsland": "Adventskalender: 24 Tage im Weihnachtsland",
+      "adventskalender-24-tage-im-weihnachtszirkus": "Adventskalender: 24 Tage im Weihnachtszirkus",
+      "adventskalender-24-tage-chaos-im-zoo": "Adventskalender: 24 Tage Chaos im Zoo",
+      "adventskalender-24-tage-eingeschneit": "Adventskalender: 24 Tage eingeschneit",
+      "adventskalender-24-tage-weihnachtsspuk": "Adventskalender: 24 Tage Weihnachtsspuk",
+      "adventskalender-24-tage-elfen-alarm": "Adventskalender: 24 Tage Elfen-Alarm",
+      "adventskalender-24-tage-weihnachtsparade": "Adventskalender: 24 Tage Weihnachtsparade"
     },
     "diedr3i": {
       "1": "Das Seeungeheuer",

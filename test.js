@@ -26,7 +26,7 @@ assert.deepStrictEqual(
 assert.deepStrictEqual(
     data.series.filter(function(series) { return series.category === 'audio'; })
         .map(function(series) { return series.mediaType; }),
-    ['audio', 'audio', 'audio', 'audio']
+    ['audio', 'audio', 'audio', 'audio', 'audio']
 );
 
 data.series.forEach(function(series) {
@@ -55,6 +55,12 @@ data.series.forEach(function(series) {
         });
     }
 
+    if (series.key === 'kidsaudiospecials') {
+        assert.ok(Object.keys(titles).every(key => /^adventskalender(?:-[a-z0-9-]+)?$/.test(key)));
+        const index = JSON.parse(fs.readFileSync(path.join(root, 'data', series.key, 'index.json'), 'utf8'));
+        assert.ok(Object.values(index.episodes).every(episode => episode.nummer == null));
+        return;
+    }
     for (let n = 1; n <= series.count; n++) {
         assert.ok(
             Object.prototype.hasOwnProperty.call(titles, String(n)),
@@ -92,7 +98,8 @@ for (const size of [192, 512]) {
 async function testTracker() {
     const stored = new Map([
         ['ddd-v1', 'null'],
-        ['ddd-v1-heard', '{"mainaudio:1":true}'],
+        ['ddd-v1-heard', '{"mainaudio:1":true,"kidsaudio:adventskalender":true}'],
+        ['ddd-v1-owned', '{"kidsaudio:adventskalender":true}'],
         ['ddd-v1-played', '{"games:14":true}'],
         ['ddd-visible-series', '{"moderngames":true}'],
         ['ddd-theme-mode', '1']
@@ -187,6 +194,11 @@ async function testTracker() {
     assert.deepEqual(requests, ['data/series.json', 'data/catalog-index.json']);
     assert.equal(app.read['kids:1'], undefined);
     assert.equal(app.heard['mainaudio:1'], true);
+    assert.equal(app.heard['kidsaudio:adventskalender'], undefined);
+    assert.equal(app.owned['kidsaudio:adventskalender'], undefined);
+    assert.equal(app.heard['kidsaudiospecials:adventskalender'], true);
+    assert.equal(app.owned['kidsaudiospecials:adventskalender'], true);
+    app.toggleStatus('owned', 'kidsaudiospecials', 'adventskalender');
     assert.equal(app.readTrackerStorage()['ddd-theme-mode'], 'dark');
     assert.equal(app.played['moderngames:1'], true);
     assert.equal(app.visibleSeries.moderngames, true);
