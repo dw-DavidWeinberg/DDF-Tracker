@@ -1,0 +1,39 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.5 system-ui, sans-serif;
+  color: #172635;
+  background: #eaf0ef;
+  --line: #c9d6d4;
+  --accent: #16544e;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+main { width: min(940px, 100% - 2rem); margin: 3rem auto; }
+header { display: flex; align-items: center; gap: .9rem; margin-bottom: 1.8rem; }
+h1 { margin: 0; font-size: clamp(1.7rem, 5vw, 2.5rem); letter-spacing: -.035em; }
+.mark { padding: .2rem .55rem; background: #14324a; color: #e4f3ef; border-radius: .35rem; font-weight: 850; }
+fieldset { min-width: 0; margin: 0 0 1.35rem; padding: 1.25rem; border: 1px solid var(--line); background: #fff; border-radius: .75rem; }
+legend { padding: .18rem .65rem; border: 1px solid var(--line); border-radius: .35rem; background: #f7fbfa; font-weight: 700; }
+.fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem 1rem; }
+.group { padding-top: 1rem; }
+label { display: flex; flex-direction: column; gap: .25rem; font-size: .9rem; font-weight: 630; }
+label small, .hint { margin: 0; color: #425b63; font-size: .8rem; font-weight: 400; }
+input, select, textarea { width: 100%; padding: .55rem .65rem; min-height: 2.65rem; border: 1px solid #aebfbd; border-radius: .35rem; background: #fff; color: inherit; font: inherit; }
+input[type=color] { padding: .25rem; }
+input:read-only { background: #eef4f3; }
+textarea { min-height: 5.5rem; resize: vertical; }
+.wide { grid-column: 1 / -1; }
+details { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .75rem; }
+summary { color: var(--accent); font-weight: 700; cursor: pointer; }
+pre { max-height: 20rem; overflow: auto; padding: .75rem; background: #edf4f2; border-radius: .35rem; font-size: .85rem; }
+.actions { margin-top: 1.25rem; }
+button { padding: .7rem 1rem; border: 0; border-radius: .4rem; color: #fff; background: var(--accent); font: inherit; font-weight: 700; cursor: pointer; }
+button:disabled, select:disabled { opacity: .6; }
+:focus-visible { outline: 3px solid #1b7a70; outline-offset: 2px; }
+#status { white-space: pre-line; font-weight: 600; }
+#status[data-error] { color: #9c1825; }
+@media (max-width: 600px) {
+  main { margin-top: 1.4rem; }
+  .fields { grid-template-columns: minmax(0, 1fr); }
+}

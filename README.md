@@ -42,6 +42,22 @@ Der GitHub-Workflow **Hörspiel-Metadaten aktualisieren** prüft stündlich, ob 
 
 Die Downloader aktualisieren den Startindex `data/catalog-index.json`. Wenn du Cover von Hand hinzufügst, führe anschließend `python catalog_index.py` aus und veröffentliche den aktualisierten Index zusammen mit den Bildern. Zusatzcover einer Folge heißen beispielsweise `1_a.png` und `1_b.webp`.
 
+## Katalog im Redaktionsformular bearbeiten
+
+Starte im Repository `python catalog_editor.py` und öffne `http://127.0.0.1:8765/`.
+Wähle die Medienart und eine vorhandene Reihe oder lege mit dem ersten Eintrag eine neue Reihe an.
+Du kannst bestehende Einträge auswählen oder neue anlegen. Der vorgeschlagene Schlüssel ist die nächste Nummer.
+Für unnummerierte Einträge kannst du stattdessen einen Textschlüssel vergeben, etwa `winter-spezial`.
+Der Schlüssel legt die Zuordnung für Besitz und Fortschritt fest und bleibt beim Bearbeiten gleich.
+
+Das Formular bietet die Metadatenfelder aus dem jeweiligen Reihenindex an. Komplexe Listen wie Kapitel und
+Sprecherrollen lassen sich im JSON-Feld bearbeiten. Unter **Links** stehen für Spiele Steam, Google Play,
+Apple App Store und die Herstellerseite zur Verfügung. Die App zeigt den bevorzugten Store auf der
+Spielkarte und alle hinterlegten Ziele in der Detailansicht.
+
+**Eintrag und Indizes speichern** schreibt die Einzeldatei, den Reihenindex sowie `data/series.json` und
+`data/catalog-index.json` lokal. Prüfe danach den Git-Diff und committe und pushe die Änderungen wie gewohnt.
+
 ## Lokal testen
 
 ```bash

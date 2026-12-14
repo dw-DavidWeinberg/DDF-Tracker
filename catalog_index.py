@@ -19,9 +19,12 @@ def write_catalog_index(data_dir=DATA_DIR, covers_dir=COVERS_DIR):
                 for entry_key, entry in episodes.items():
                     summary = {field: entry[field] for field in
                                ("titel", "veröffentlichungsdatum") if entry.get(field)}
-                    spotify = (entry.get("links") or {}).get("spotify")
-                    if spotify:
-                        summary["links"] = {"spotify": spotify}
+                    fields = ("steam", "googlePlay", "appStore", "manufacturer") if (
+                        series.get("mediaType") == "game") else ("spotify",)
+                    links = entry.get("links") or {}
+                    selected = {field: links[field] for field in fields if links.get(field)}
+                    if selected:
+                        summary["links"] = selected
                     summaries[key][entry_key] = summary
 
             name = series.get("coverDirectory", key)

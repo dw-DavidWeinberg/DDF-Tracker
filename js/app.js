@@ -1106,8 +1106,14 @@ function updateEpisodeButtons() {
 
     buttons.innerHTML = '';
 
-    var entryLink = createEntryLink(series, n);
-    if (entryLink) buttons.appendChild(entryLink);
+    if (getMeta(series).mediaType === 'game') {
+        getGameLinks(getEntryMetadata(series, n)).forEach(function(link) {
+            buttons.appendChild(createExternalLink(link.url, link.label));
+        });
+    } else {
+        var entryLink = createEntryLink(series, n);
+        if (entryLink) buttons.appendChild(entryLink);
+    }
 
     var upcoming = getUpcomingRelease(series, n);
 
@@ -1254,6 +1260,31 @@ function spawnConfetti(){
   }
 }
 
+function getGameLinks(data) {
+    var links = data && data.links;
+    if (!links) return [];
+    var platform = typeof navigator === 'undefined' ? {} : navigator;
+    var ua = platform.userAgent || '';
+    var device = platform.platform || '';
+    var preferred = /Android/i.test(ua) ? 'googlePlay'
+        : /iPad|iPhone|iPod/i.test(ua) || (/Mac/i.test(device) && platform.maxTouchPoints > 1)
+            ? 'appStore'
+            : /Windows|Macintosh|Linux|X11/i.test(ua) ? 'steam' : '';
+    var stores = {
+        steam: 'Steam',
+        googlePlay: 'Google Play',
+        appStore: 'App Store',
+        manufacturer: 'Herstellerseite'
+    };
+    return Object.keys(stores).filter(function(key) {
+        return typeof links[key] === 'string' && /^https?:\/\/[^\s]+$/i.test(links[key]);
+    }).sort(function(a, b) {
+        return Number(b === preferred) - Number(a === preferred);
+    }).map(function(key) {
+        return {url: links[key], label: stores[key]};
+    });
+}
+
 function createEntryLink(series, key) {
     var config = getMeta(series);
     var data = getEntryMetadata(series, key);
@@ -1270,11 +1301,16 @@ function createEntryLink(series, key) {
         if (!Number.isSafeInteger(tmdbId) || tmdbId < 1) return null;
         url = 'https://www.themoviedb.org/movie/' + tmdbId;
         label = 'TMDB';
+    } else if (config.mediaType === 'game') {
+        var store = getGameLinks(data)[0];
+        if (store) return createExternalLink(store.url, store.label);
     }
-    if (!url) return null;
+    return url ? createExternalLink(url, label, config.mediaType === 'audio') : null;
+}
 
+function createExternalLink(url, label, audio) {
     var link = document.createElement('a');
-    link.className = 'abtn' + (config.mediaType === 'audio' ? ' abtn-audio' : '');
+    link.className = audio ? 'abtn abtn-audio' : 'abtn';
     link.href = url;
     link.target = '_blank';
     link.rel = 'noopener';

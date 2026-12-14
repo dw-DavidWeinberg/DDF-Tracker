@@ -77,7 +77,6 @@ def update_series(series, titles, force, api_key):
     cover_dir = COVERS_DIR / series["key"]
     target_dir.mkdir(parents=True, exist_ok=True)
     cover_dir.mkdir(parents=True, exist_ok=True)
-    entries = {}
     failures = 0
     index_path = target_dir / "index.json"
     saved_entries = {}
@@ -91,13 +90,14 @@ def update_series(series, titles, force, api_key):
             print(f"  Lokaler Index nicht lesbar: {error}")
             saved_entries = {}
 
-    for key, tmdb_id in series["tmdbIds"].items():
+    entries = dict(saved_entries)
+    for key, tmdb_id in series.get("tmdbIds", {}).items():
         metadata_path = target_dir / f"{key}.json"
         title = titles[key]
         print(f"\n{series['label']} · {title} (TMDB {tmdb_id})")
         previous = {}
         saved = saved_entries.get(key)
-        if isinstance(saved, dict) and saved.get("ids") == {"tmdb": tmdb_id}:
+        if isinstance(saved, dict) and saved.get("ids", {}).get("tmdb") == tmdb_id:
             previous = saved
         valid_file = False
         if metadata_path.is_file():
@@ -140,12 +140,12 @@ def update_series(series, titles, force, api_key):
 
         metadata = {
             **previous, **details, "nummer": int(key), "titel": title,
-            "ids": {"tmdb": tmdb_id}, "links": links,
+            "ids": {**previous.get("ids", {}), "tmdb": tmdb_id}, "links": links,
         }
         save_json(metadata_path, metadata)
         entries[key] = metadata
 
-    if entries:
+    if entries != saved_entries:
         save_json(index_path, {
             "updatedAt": datetime.now(timezone.utc).isoformat(),
             "episodes": entries,
