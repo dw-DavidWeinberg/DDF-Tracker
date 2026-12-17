@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DDF-Tracker · Redaktion</title>
+  <link rel="stylesheet" href="/editor.css">
+  <script src="/editor.js" defer></script>
+</head>
+<body>
+<main>
+  <header><span class="mark" aria-hidden="true">???</span><h1>Katalogredaktion</h1></header>
+  <form id="editor">
+    <fieldset>
+      <legend>Medienart und Reihe</legend>
+      <div class="fields">
+        <label>Medienart<select id="category" required><option value="">Bitte auswählen</option></select></label>
+        <label>Reihe<select id="series" required disabled><option value="">Bitte auswählen</option></select></label>
+      </div>
+      <div id="new-series" class="fields group" hidden>
+        <label>Reihenname<input id="series-label" maxlength="160"></label>
+        <label>Reihenschlüssel<input id="series-key" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" maxlength="80"></label>
+        <label>Erste Reihenfarbe<input id="color-start" type="color" value="#193559"></label>
+        <label>Zweite Reihenfarbe<input id="color-end" type="color" value="#286b6a"></label>
+      </div>
+    </fieldset>
+    <fieldset id="entry-section" hidden>
+      <legend>Eintrag</legend>
+      <div class="fields">
+        <label id="entry-choice">Katalogeintrag<select id="entry"></select></label>
+        <label>Eintragsschlüssel<input id="entry-key" required pattern="[a-z0-9]+(?:-[a-z0-9]+)*" maxlength="80" aria-describedby="entry-hint"></label>
+        <p id="entry-hint" class="wide hint">Nummer für reguläre Einträge, Textschlüssel für unnummerierte Ausgaben.</p>
+        <label class="wide">Titel<input id="title" required maxlength="250"></label>
+      </div>
+      <div id="metadata" class="fields group"></div>
+      <details id="links"><summary>Links</summary><div id="link-fields" class="fields group"></div></details>
+      <details id="ids"><summary>Externe Kennungen</summary><div id="id-fields" class="fields group"></div></details>
+      <details><summary>JSON-Vorschau</summary><pre id="preview"></pre></details>
+      <div class="actions"><button id="save" type="submit">Eintrag und Indizes speichern</button></div>
+    </fieldset>
+    <p id="status" role="status" aria-live="polite"></p>
+  </form>
+</main>
+</body>
+</html>

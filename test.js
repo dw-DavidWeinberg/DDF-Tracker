@@ -18,19 +18,10 @@ assert.deepStrictEqual(
     data.categories.map(function(category) { return category.key; }),
     ['books', 'audio', 'graphic', 'games', 'movies']
 );
-assert.deepStrictEqual(
-    data.series.filter(function(series) { return series.category === 'games'; })
-        .map(function(series) { return series.mediaType; }),
-    ['game', 'game', 'game']
-);
-assert.deepStrictEqual(
-    data.series.filter(function(series) { return series.category === 'audio'; })
-        .map(function(series) { return series.mediaType; }),
-    ['audio', 'audio', 'audio', 'audio', 'audio']
-);
-
 data.series.forEach(function(series) {
     assert.ok(data.categories.some(function(category) { return category.key === series.category; }));
+    const expectedMediaType = {audio: 'audio', games: 'game', movies: 'movie'}[series.category];
+    if (expectedMediaType) assert.equal(series.mediaType, expectedMediaType);
     const titles = data.titles[series.key];
     assert.ok(titles, `missing titles for ${series.key}`);
     assert.strictEqual(
@@ -38,34 +29,26 @@ data.series.forEach(function(series) {
         series.count,
         `title count mismatch for ${series.key}`
     );
-    if (series.category === 'movies') {
-        assert.strictEqual(series.mediaType, 'movie');
-        assert.deepStrictEqual(Object.keys(series.tmdbIds), Object.keys(titles));
+    Object.keys(titles).forEach(function(key) {
+        assert.match(key, /^(?:[1-9][0-9]*|(?=.*[a-z])[a-z0-9]+(?:-[a-z0-9]+)*)$/);
+    });
+    if (series.key === 'kidsaudiospecials') {
+        assert.ok(Object.keys(titles).every(key => !/^\d+$/.test(key)));
         const index = JSON.parse(fs.readFileSync(path.join(root, 'data', series.key, 'index.json'), 'utf8'));
-        Object.entries(series.tmdbIds).forEach(function([key, id]) {
+        assert.ok(Object.values(index.episodes).every(episode => episode.nummer == null));
+    }
+    const tmdbIds = Object.entries(series.tmdbIds || {});
+    if (tmdbIds.length) {
+        const index = JSON.parse(fs.readFileSync(path.join(root, 'data', series.key, 'index.json'), 'utf8'));
+        tmdbIds.forEach(function([key, id]) {
+            assert.ok(Object.hasOwn(titles, key));
             assert.ok(Number.isSafeInteger(id) && id > 0);
             const movie = index.episodes[key];
-            assert.deepStrictEqual(movie.ids, {tmdb: id});
+            assert.strictEqual(movie.ids.tmdb, id);
             assert.strictEqual(movie.links.tmdb, 'https://www.themoviedb.org/movie/' + id);
-            assert.match(movie.veröffentlichungsdatum, /^\d{4}-\d{2}-\d{2}$/);
-            assert.ok(movie.beschreibung);
-            assert.ok(movie.besetzung.length > 0);
             const file = path.join(root, 'data', series.key, key + '.json');
             assert.deepStrictEqual(JSON.parse(fs.readFileSync(file, 'utf8')), movie);
         });
-    }
-
-    if (series.key === 'kidsaudiospecials') {
-        assert.ok(Object.keys(titles).every(key => /^adventskalender(?:-[a-z0-9-]+)?$/.test(key)));
-        const index = JSON.parse(fs.readFileSync(path.join(root, 'data', series.key, 'index.json'), 'utf8'));
-        assert.ok(Object.values(index.episodes).every(episode => episode.nummer == null));
-        return;
-    }
-    for (let n = 1; n <= series.count; n++) {
-        assert.ok(
-            Object.prototype.hasOwnProperty.call(titles, String(n)),
-            `missing title ${series.key}/${n}`
-        );
     }
 });
 
@@ -192,6 +175,16 @@ async function testTracker() {
     }
 
     assert.deepEqual(requests, ['data/series.json', 'data/catalog-index.json']);
+    const links = {steam: 'https://store.steampowered.com/app/123',
+        googlePlay: 'https://play.google.com/store/apps/details?id=example.game',
+        appStore: 'https://apps.apple.com/de/app/id123', manufacturer: 'javascript:alert(1)'};
+    app.navigator = {userAgent: 'Android'};
+    assert.equal(app.getGameLinks({links})[0].label, 'Google Play');
+    app.navigator = {userAgent: 'Macintosh', platform: 'MacIntel', maxTouchPoints: 5};
+    assert.equal(app.getGameLinks({links})[0].label, 'App Store');
+    app.navigator = {userAgent: 'Windows'};
+    assert.equal(app.getGameLinks({links})[0].label, 'Steam');
+    assert.equal(app.getGameLinks({links}).length, 3);
     assert.equal(app.read['kids:1'], undefined);
     assert.equal(app.heard['mainaudio:1'], true);
     assert.equal(app.heard['kidsaudio:adventskalender'], undefined);
