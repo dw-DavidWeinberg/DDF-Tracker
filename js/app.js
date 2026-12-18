@@ -156,7 +156,11 @@ async function loadEntryDetails(series, key) {
         if (!response.ok) throw new Error('HTTP ' + response.status);
         var details = await response.json();
         if (!isTrackerObject(details)) throw new Error('Ungültige Detaildaten');
+        var summarySpotify = entry && entry.links && entry.links.spotify;
         entry = Object.assign({}, entry, details);
+        if (summarySpotify && !(entry.links && entry.links.spotify)) {
+            entry.links = Object.assign({}, entry.links, {spotify: summarySpotify});
+        }
         entryDetails.set(storageKey, entry);
     } catch (error) {
         console.warn('Detaildaten konnten nicht geladen werden:', error);

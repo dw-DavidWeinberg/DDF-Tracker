@@ -132,8 +132,61 @@ class CatalogueEditor:
         entry = self.entry_data(catalog, series_key, key, self.series_entries(series_key))
         if entry is None:
             raise ValueError("Dieser Eintrag existiert nicht.")
-        return {"metadata": entry, "revision": revision(entry),
-                "fields": field_definitions(series["category"], [entry])}
+        result = {"metadata": entry, "revision": revision(entry),
+                  "fields": field_definitions(series["category"], [entry])}
+        if series["category"] == "audio":
+            path = self.spotify_fallback_path(series_key, key)
+            result["spotifyFallback"] = read_json(path, {}).get("links", {}).get("spotify", "")
+        return result
+
+    def spotify_fallback_path(self, series_key, key):
+        return self.data_dir / "overrides" / series_key / f"{key}.json"
+
+    def save_spotify_fallback(self, request):
+        series_key = validate_key(request.get("series"), "Reihenschlüssel")
+        key = validate_key(request.get("key"), "Eintragsschlüssel")
+        url = request.get("url")
+        if not isinstance(url, str):
+            raise ValueError("Bitte einen Spotify-Link oder ein leeres Feld übergeben.")
+        url = url.strip()
+        if url:
+            link = urlsplit(url)
+            if (link.scheme != "https" or link.netloc != "open.spotify.com"
+                    or not link.path.strip("/") or any(character.isspace() for character in url)):
+                raise ValueError("Bitte einen HTTPS-Link von open.spotify.com eingeben.")
+        path = self.spotify_fallback_path(series_key, key)
+        with write_lock(self.series_path, timeout=10), write_lock(self.data_dir / series_key, timeout=10):
+            record = self.get_entry(series_key, key)
+            if "spotifyFallback" not in record:
+                raise ValueError("Spotify-Ersatzlinks sind für Hörspiele verfügbar.")
+            if request.get("previous") != record["spotifyFallback"]:
+                raise ValueError("Der Ersatzlink wurde geändert. Bitte den Eintrag neu laden.")
+            previous = read_json(path, {})
+            updated = dict(previous)
+            links = dict(updated.get("links", {}))
+            if url:
+                links["spotify"] = url
+            else:
+                links.pop("spotify", None)
+            if links:
+                updated["links"] = links
+            else:
+                updated.pop("links", None)
+            if updated != previous:
+                if updated:
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    save_json(path, updated)
+                else:
+                    path.unlink()
+                try:
+                    write_catalog_index(self.data_dir, self.covers_dir)
+                except Exception:
+                    if previous:
+                        save_json(path, previous)
+                    else:
+                        path.unlink()
+                    raise
+        return {"spotifyFallback": url}
 
     def entry_data(self, catalog, series_key, key, entries):
         path = self.data_dir / series_key / f"{key}.json"
@@ -311,7 +364,9 @@ class EditorHandler(BaseHTTPRequestHandler):
         if not self.allowed_host():
             self.send_error(403)
             return
-        if self.path != "/api/save":
+        save_handlers = {"/api/save": self.editor.save,
+                         "/api/spotify-fallback": self.editor.save_spotify_fallback}
+        if self.path not in save_handlers:
             self.send_error(404)
             return
         if self.headers.get_content_type() != "application/json":
@@ -324,7 +379,7 @@ class EditorHandler(BaseHTTPRequestHandler):
             request = json.loads(self.rfile.read(size))
             if not isinstance(request, dict):
                 raise ValueError("Ungültige Eingabe.")
-            self.json_reply(self.editor.save(request))
+            self.json_reply(save_handlers[self.path](request))
         except (ValueError, KeyError, RuntimeError) as error:
             self.json_reply({"error": str(error)}, 400)
         except OSError as error:
