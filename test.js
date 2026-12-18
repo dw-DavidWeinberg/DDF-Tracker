@@ -106,6 +106,7 @@ async function testTracker() {
             set innerHTML(html) { this.html = html; this.children = []; this.parts = {}; },
             contains(child) { return this.children.includes(child); },
             appendChild(child) { this.children.push(child); },
+            replaceChildren(...children) { this.children = children; },
             setAttribute(key, value) { this.attrs[key] = value; },
             removeAttribute(key) { delete this[key]; },
             addEventListener(type, cb) { this.events[type] = cb; },
@@ -400,6 +401,34 @@ async function testTracker() {
     app.entryDetails.delete('mainaudio:242');
     details = await app.loadEntryDetails('mainaudio', '242');
     assert.equal(details.links.spotify, spotifySource);
+
+    const title = elements['series-title-text'];
+    const logo = elements['series-title-logo'];
+    app.updateSeriesTitle(null);
+    app.updateSeriesTitle({key: 'mainaudio', label: 'Die Drei ???'});
+    const firstLogo = logo.firstElementChild;
+    assert.equal(firstLogo.src, 'logos/mainaudio.webp');
+    assert.equal(firstLogo.alt, 'Die Drei ???');
+    assert.equal(title.hidden, false);
+    app.updateSeriesTitle({key: 'kidsaudio', label: 'Die Drei ??? Kids'});
+    const secondLogo = logo.firstElementChild;
+    firstLogo.events.load();
+    assert.equal(logo.hidden, true);
+    assert.equal(title.textContent, 'DIE DREI ??? KIDS');
+    secondLogo.events.error();
+    assert.equal(title.hidden, false);
+    assert.equal(logo.hidden, true);
+    app.updateSeriesTitle({key: 'mainaudio', label: 'Die Drei ???'});
+    logo.firstElementChild.naturalWidth = 900;
+    logo.firstElementChild.events.load();
+    assert.equal(title.hidden, true);
+    assert.equal(logo.hidden, false);
+    const displayedLogo = logo.firstElementChild;
+    app.updateSeriesTitle({key: 'mainaudio', label: 'Die Drei ???'});
+    assert.equal(logo.firstElementChild, displayedLogo);
+    app.updateSeriesTitle(null);
+    assert.equal(logo.hidden, true);
+    assert.equal(title.textContent, 'Keine Serie eingeblendet');
 
 }
 

@@ -789,11 +789,42 @@ function buildTabs() {
     });
 }
 
+var headerSeriesKey;
+
+function updateSeriesTitle(series) {
+    var key = series ? series.key : null;
+    if (headerSeriesKey === key) return;
+    headerSeriesKey = key;
+
+    var title = document.getElementById('series-title-text');
+    var logo = document.getElementById('series-title-logo');
+    title.textContent = series ? series.label.toUpperCase() : 'Keine Serie eingeblendet';
+    title.hidden = false;
+    logo.hidden = true;
+    logo.replaceChildren();
+    if (!series) return;
+
+    var image = document.createElement('img');
+    image.alt = series.label;
+    logo.appendChild(image);
+    image.addEventListener('load', function() {
+        if (logo.firstElementChild !== image || image.naturalWidth === 0) return;
+        title.hidden = true;
+        logo.hidden = false;
+    });
+    image.addEventListener('error', function() {
+        if (logo.firstElementChild !== image) return;
+        title.hidden = false;
+        logo.hidden = true;
+    });
+    image.src = 'logos/' + encodeURIComponent(key) + '.webp';
+}
+
 function updateHeader(){
   var m=getMeta(cur.series);
   document.getElementById('seriesFilters').hidden = !m;
+  updateSeriesTitle(m);
   if (!m) {
-    document.getElementById('htitle').textContent = 'Keine Serie eingeblendet';
     document.getElementById('hsub').textContent = '';
     document.getElementById('pfill').style.width = '0%';
     updateProgressBar('seriesOwnedText', 'seriesOwnedFill', 0, 0);
@@ -805,7 +836,6 @@ function updateHeader(){
   var count = getSeriesEntryKeys(cur.series).length;
   var pct = count ? Math.round(done / count * 100) : 0;
   var smap={aktiv:'aktiv',eingestellt:'eingestellt',abgeschlossen:'abgeschlossen',beendet:'beendet',pause:'Pause'};
-  document.getElementById('htitle').textContent=m.label.toUpperCase();
   var status = getCompletionStatus(cur.series);
   var finishedFilter = document.getElementById('finishedFilter');
   if (finishedFilter) {
