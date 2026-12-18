@@ -40,6 +40,17 @@
     </fieldset>
     <p id="status" role="status" aria-live="polite"></p>
   </form>
+  <form id="spotify-fallback-form" hidden>
+    <fieldset>
+      <legend>Spotify-Ersatzlink</legend>
+      <label>Spotify-Ersatzlink
+        <input id="spotify-fallback" type="url" aria-describedby="spotify-fallback-hint">
+      </label>
+      <p class="hint" id="spotify-fallback-hint">Der Tracker verwendet den Ersatzlink, bis die Quelle einen Spotify-Link liefert. Mit leerem Feld entfernst du den Ersatzlink.</p>
+      <div class="actions"><button type="submit">Ersatzlink speichern</button></div>
+      <p id="spotify-fallback-status" role="status"></p>
+    </fieldset>
+  </form>
 </main>
 </body>
 </html>

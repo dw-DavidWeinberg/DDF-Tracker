@@ -58,6 +58,10 @@ Spielkarte und alle hinterlegten Ziele in der Detailansicht.
 **Eintrag und Indizes speichern** schreibt die Einzeldatei, den Reihenindex sowie `data/series.json` und
 `data/catalog-index.json` lokal. Prüfe danach den Git-Diff und committe und pushe die Änderungen wie gewohnt.
 
+Für vorhandene Hörspiele lässt sich ein **Spotify-Ersatzlink** getrennt speichern. Er liegt unter
+`data/overrides/<reihe>/<schlüssel>.json`. Das Formular aktualisiert den Katalogindex beim Speichern.
+Der Link aus den Quelldaten erhält automatisch Vorrang, sobald er vorliegt.
+
 ## Lokal testen
 
 ```bash

@@ -387,6 +387,20 @@ async function testTracker() {
     app.cur.series = 'mainbooks';
     app.toggleStatus('read', 'mainbooks', '1');
     assert.equal(app.read['mainbooks:1'], undefined);
+    const spotifyFallback = 'https://open.spotify.com/album/fallback';
+    const spotifySource = 'https://open.spotify.com/album/source';
+    const bookbeat = 'https://example.org/book';
+    app.seriesMetadata.mainaudio['242'] = {links: {spotify: spotifyFallback}};
+    app.fetch = async () => ({ok: true, json: async () => ({links: {bookbeat}})});
+    app.entryDetails.delete('mainaudio:242');
+    let details = await app.loadEntryDetails('mainaudio', '242');
+    assert.equal(details.links.spotify, spotifyFallback);
+    assert.equal(details.links.bookbeat, bookbeat);
+    app.fetch = async () => ({ok: true, json: async () => ({links: {bookbeat, spotify: spotifySource}})});
+    app.entryDetails.delete('mainaudio:242');
+    details = await app.loadEntryDetails('mainaudio', '242');
+    assert.equal(details.links.spotify, spotifySource);
+
 }
 
 testTracker().then(function() {

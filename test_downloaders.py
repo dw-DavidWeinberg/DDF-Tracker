@@ -8,6 +8,7 @@ from unittest.mock import patch
 import metadata_downloader
 import movie_downloader
 from book_downloader import ArchivePage, add_covers, title_key
+from catalog_editor import CatalogueEditor
 from catalog_index import write_catalog_index
 from project_files import save_json, write_lock
 
@@ -115,6 +116,43 @@ class DownloaderTests(unittest.TestCase):
 
             self.assertEqual(json.loads(index_path.read_text())["episodes"], {"1": entry})
             self.assertEqual(json.loads((directory / "1.json").read_text()), entry)
+
+    def test_spotify_fallback_is_separate_and_yields_to_source(self):
+        with TemporaryDirectory() as temporary:
+            data = Path(temporary)
+            series = data / "mainaudio"
+            series.mkdir()
+            save_json(data / "series.json", {
+                "series": [{"key": "mainaudio", "category": "audio", "mediaType": "audio"}],
+                "titles": {"mainaudio": {"242": "Und das weiße Auge"}},
+            })
+            episode = {"titel": "Und das weiße Auge", "links": {"bookbeat": "https://example.org/book"}}
+            save_json(series / "242.json", episode)
+            save_json(series / "index.json", {"episodes": {"242": episode}})
+            editor = CatalogueEditor(data, data / "covers")
+            fallback = "https://open.spotify.com/album/fallback?si=example"
+            source = "https://open.spotify.com/album/source"
+            request = {"series": "mainaudio", "key": "242", "url": fallback, "previous": ""}
+
+            def summary_spotify():
+                catalog = json.loads((data / "catalog-index.json").read_text())
+                return catalog["metadata"]["mainaudio"]["242"].get("links", {}).get("spotify")
+
+            editor.save_spotify_fallback(request)
+            self.assertEqual(editor.get_entry("mainaudio", "242")["spotifyFallback"], fallback)
+            self.assertEqual(json.loads((series / "242.json").read_text()), episode)
+            self.assertEqual(json.loads((series / "index.json").read_text())["episodes"]["242"], episode)
+            self.assertEqual(summary_spotify(), fallback)
+
+            episode["links"]["spotify"] = source
+            save_json(series / "index.json", {"episodes": {"242": episode}})
+            write_catalog_index(data, data / "covers")
+            self.assertEqual(summary_spotify(), source)
+            self.assertEqual(editor.get_entry("mainaudio", "242")["spotifyFallback"], fallback)
+
+            editor.save_spotify_fallback({**request, "url": "", "previous": fallback})
+            self.assertFalse((data / "overrides" / "mainaudio" / "242.json").exists())
+            self.assertEqual(summary_spotify(), source)
 
     def test_catalog_lists_real_cover_variants_and_only_summary_fields(self):
         with TemporaryDirectory() as temporary:

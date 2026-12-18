@@ -27,6 +27,19 @@ def write_catalog_index(data_dir=DATA_DIR, covers_dir=COVERS_DIR):
                         summary["links"] = selected
                     summaries[key][entry_key] = summary
 
+            if series.get("mediaType") == "audio":
+                for override in sorted((data_dir / "overrides" / key).glob("*.json")):
+                    entry_key = override.stem
+                    title = catalog.get("titles", {}).get(key, {}).get(entry_key)
+                    if entry_key not in summaries.get(key, {}) and not title:
+                        continue
+                    summary = summaries.setdefault(key, {}).setdefault(entry_key, {"titel": title})
+                    if summary.get("links", {}).get("spotify"):
+                        continue
+                    fallback = json.loads(override.read_text(encoding="utf-8")).get("links", {}).get("spotify")
+                    if fallback:
+                        summary.setdefault("links", {})["spotify"] = fallback
+
             name = series.get("coverDirectory", key)
             directory = covers_dir / name
             if name in covers or not directory.is_dir():

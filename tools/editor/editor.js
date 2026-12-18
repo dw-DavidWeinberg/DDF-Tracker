@@ -6,6 +6,9 @@ const series = $('series');
 const entry = $('entry');
 const key = $('entry-key');
 const title = $('title');
+const spotifyForm = $('spotify-fallback-form');
+const spotifyInput = $('spotify-fallback');
+const spotifyStatus = $('spotify-fallback-status');
 const seriesFields = ['series-label', 'series-key'];
 const NEW = '!new';
 let catalog;
@@ -114,6 +117,9 @@ function refreshPreview() {
 
 function showEntry(record) {
     loadedEntry = record;
+    spotifyForm.hidden = typeof record?.spotifyFallback !== 'string';
+    spotifyInput.value = record?.spotifyFallback ?? '';
+    spotifyStatus.textContent = '';
     key.readOnly = !!record;
     key.value = record ? entry.value : selection.unnumbered ? '' : String(selection.nextNumber);
     title.value = record?.metadata.titel || '';
@@ -140,6 +146,7 @@ async function selectSeries() {
     $('new-series').hidden = !creating;
     seriesFields.forEach(id => $(id).required = creating);
     $('entry-section').hidden = true;
+    spotifyForm.hidden = true;
     $('save').disabled = false;
     $('entry-choice').hidden = creating;
     showStatus('');
@@ -161,6 +168,7 @@ category.addEventListener('change', showSeriesChoices);
 series.addEventListener('change', selectSeries);
 entry.addEventListener('change', async () => {
     const version = ++requestVersion;
+    spotifyForm.hidden = true;
     $('save').disabled = true;
     showStatus('');
     try {
@@ -210,6 +218,32 @@ $('editor').addEventListener('submit', async event => {
         showStatus(error.message, true);
     } finally {
         category.disabled = series.disabled = entry.disabled = $('save').disabled = false;
+    }
+});
+
+spotifyForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (spotifyForm.hidden) return;
+    const record = loadedEntry;
+    const button = spotifyForm.querySelector('button');
+    button.disabled = true;
+    try {
+        const result = await api('/api/spotify-fallback', {
+            series: series.value,
+            key: entry.value,
+            url: spotifyInput.value,
+            previous: record.spotifyFallback
+        });
+        record.spotifyFallback = result.spotifyFallback;
+        if (record === loadedEntry) {
+            spotifyInput.value = result.spotifyFallback;
+            spotifyStatus.textContent = result.spotifyFallback ? 'Ersatzlink und Katalogindex gespeichert.'
+                : 'Ersatzlink entfernt und Katalogindex aktualisiert.';
+        }
+    } catch (error) {
+        if (record === loadedEntry) spotifyStatus.textContent = error.message;
+    } finally {
+        button.disabled = false;
     }
 });
 
