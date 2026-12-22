@@ -89,6 +89,32 @@
             line-height: 1;
         }
 
+        .series-heading {
+            flex: 1;
+            min-width: 0;
+        }
+
+        #htitle {
+            --series-logo-height: clamp(1.75rem, 5vw, 2.5rem);
+            display: flex;
+            align-items: center;
+            min-height: var(--series-logo-height);
+            overflow-wrap: anywhere;
+        }
+
+        #series-title-logo {
+            min-width: 0;
+            max-width: min(100%, 18rem);
+        }
+
+        #series-title-logo img {
+            display: block;
+            height: var(--series-logo-height);
+            max-width: 100%;
+            object-fit: contain;
+            object-position: left center;
+        }
+
         .hsub {
             color: rgba(255, 255, 255, 0.9);
             font-size: 0.72rem;
