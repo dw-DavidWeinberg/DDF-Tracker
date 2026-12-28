@@ -28,7 +28,8 @@ Erster GitHub-Release. Der Changelog enthält die Änderungen seit dem bisherige
 - Der Buchkatalog enthält Klappentexte für 355 von 374 Büchern. Die verbleibenden 19 Einträge sind in [missing_texts](missing_texts) dokumentiert.
 - Die neue Buchreihe „Sonderfälle“ umfasst acht Adventsfälle und vier weitere Sonderbände. Alle zwölf haben einen Klappentext und mindestens ein Buchcover.
 - Für alle 109 Kids-Bücher sind Cover verfügbar. 100 fehlende Cover wurden aus dem Rocky-Beach-Archiv und sechs von Kosmos ergänzt. Für die Buch-Hauptreihe gibt es zusätzliche deutsche und US-Cover aus dem Rocky-Beach-Archiv.
-- „Neue Videospiele“ ist in der Oberfläche ausgeblendet. Katalogeinträge, Cover und gespeicherter Fortschritt bleiben erhalten.
+- „Neue Videospiele“ ist wieder sichtbar und umfasst sieben Spiele. „Das Geheimnis der Toten“ steht als Spiel 1 unter „Sonstige Spiele“.
+- Unter „Bücher“ gibt es die Reihe „Eschbach“.
 
 ### Daten und Technik
 

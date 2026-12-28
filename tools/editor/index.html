@@ -24,10 +24,13 @@
         <label>Zweite Reihenfarbe<input id="color-end" type="color" value="#286b6a"></label>
       </div>
     </fieldset>
-    <fieldset id="entry-section" hidden>
-      <legend>Eintrag</legend>
+    <fieldset id="entry-choice" hidden>
+      <legend>Katalogeintrag</legend>
+      <label>Vorhandenen Eintrag bearbeiten oder neuen anlegen<select id="entry"></select></label>
+    </fieldset>
+    <fieldset id="entry-section" hidden disabled>
+      <legend id="entry-mode">Eintrag</legend>
       <div class="fields">
-        <label id="entry-choice">Katalogeintrag<select id="entry"></select></label>
         <label>Eintragsschlüssel<input id="entry-key" required pattern="[a-z0-9]+(?:-[a-z0-9]+)*" maxlength="80" aria-describedby="entry-hint"></label>
         <p id="entry-hint" class="wide hint">Nummer für reguläre Einträge, Textschlüssel für unnummerierte Ausgaben.</p>
         <label class="wide">Titel<input id="title" required maxlength="250"></label>

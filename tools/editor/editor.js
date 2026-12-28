@@ -4,6 +4,7 @@ const $ = id => document.getElementById(id);
 const category = $('category');
 const series = $('series');
 const entry = $('entry');
+const entrySection = $('entry-section');
 const key = $('entry-key');
 const title = $('title');
 const spotifyForm = $('spotify-fallback-form');
@@ -60,7 +61,8 @@ function renderFields(definitions, values) {
             }
         } else {
             input = document.createElement('input');
-            input.type = kind === 'number' || kind === 'url' ? kind : 'text';
+            input.type = kind === 'number' ? 'number' : 'text';
+            if (kind === 'url') input.inputMode = 'url';
             if (kind === 'number') input.step = name === 'tmdb' ? '1' : 'any';
             if (name === 'veröffentlichungsdatum') input.placeholder = 'JJJJ-MM-TT';
         }
@@ -75,7 +77,7 @@ function renderFields(definitions, values) {
         });
         label.append(input);
         sections[group].append(label);
-        controls.push({field, input, original});
+        controls.push({field, input, initialValue: input.value});
     });
     $('links').hidden = !sections.links.childElementCount;
     $('ids').hidden = !sections.ids.childElementCount;
@@ -84,24 +86,26 @@ function renderFields(definitions, values) {
 function readMetadata() {
     const result = structuredClone(loadedEntry?.metadata || {});
     result.titel = title.value.trim();
-    controls.forEach(({field, input, original}) => {
+    controls.forEach(({field, input, initialValue}) => {
+        if (input.value === initialValue) return;
         const {group, key: name, kind, label} = field;
         const value = input.value.trim();
-        const fields = group ? result[group] ??= Object.create(null) : result;
         if (!value) {
-            if (original !== null) delete fields[name];
+            const fields = group ? result[group] : result;
+            if (fields && Object.hasOwn(fields, name)) {
+                delete fields[name];
+                if (group && !Object.keys(fields).length) delete result[group];
+            }
             return;
         }
         try {
+            const fields = group ? result[group] ??= Object.create(null) : result;
             fields[name] = kind === 'json' ? JSON.parse(value) : kind === 'number' ? Number(value)
                 : kind === 'boolean' ? value === 'true' : value;
         } catch {
             throw new Error(label + ' enthält ungültiges JSON.');
         }
     });
-    for (const group of ['links', 'ids']) {
-        if (result[group] && !Object.keys(result[group]).length) delete result[group];
-    }
     if (/^[1-9][0-9]*$/.test(key.value)) result.nummer = Number(key.value);
     else delete result.nummer;
     return result;
@@ -117,6 +121,7 @@ function refreshPreview() {
 
 function showEntry(record) {
     loadedEntry = record;
+    $('entry-mode').textContent = record ? 'Eintrag bearbeiten' : 'Neuer Eintrag';
     spotifyForm.hidden = typeof record?.spotifyFallback !== 'string';
     spotifyInput.value = record?.spotifyFallback ?? '';
     spotifyStatus.textContent = '';
@@ -130,6 +135,7 @@ function showEntry(record) {
     });
     renderFields([...fields.values()], record?.metadata || {});
     refreshPreview();
+    entrySection.hidden = entrySection.disabled = false;
 }
 
 function showSeriesChoices() {
@@ -137,18 +143,16 @@ function showSeriesChoices() {
         .map(item => [item.key, item.label + (item.hidden ? ' (ausgeblendet)' : '')]);
     populate(series, [...choices, [NEW, 'Neue Reihe erstellen …']], 'Bitte auswählen');
     series.disabled = !category.value;
-    selectSeries();
 }
 
-async function selectSeries() {
+async function selectSeries(selectedKey = '') {
     const version = ++requestVersion;
     const creating = series.value === NEW;
     $('new-series').hidden = !creating;
     seriesFields.forEach(id => $(id).required = creating);
-    $('entry-section').hidden = true;
+    entrySection.hidden = entrySection.disabled = true;
     spotifyForm.hidden = true;
-    $('save').disabled = false;
-    $('entry-choice').hidden = creating;
+    $('entry-choice').hidden = true;
     showStatus('');
     if (!series.value) return;
     try {
@@ -156,45 +160,52 @@ async function selectSeries() {
             : await api('/api/series?' + new URLSearchParams({series: series.value}));
         if (version !== requestVersion) return;
         selection = data;
-        populate(entry, Object.entries(data.entries).map(([id, label]) => [id, id + ' · ' + label]), 'Neuen Eintrag erstellen');
-        showEntry(null);
-        $('entry-section').hidden = false;
+        const entries = Object.entries(data.entries).map(([id, label]) => [id, id + ' · ' + label]);
+        populate(entry, [[NEW, 'Neuen Eintrag erstellen …'], ...entries], 'Bitte auswählen');
+        entry.value = creating || !entries.length ? NEW : selectedKey;
+        $('entry-choice').hidden = creating;
+        return await selectEntry();
     } catch (error) {
         if (version === requestVersion) showStatus(error.message, true);
     }
 }
 
-category.addEventListener('change', showSeriesChoices);
-series.addEventListener('change', selectSeries);
-entry.addEventListener('change', async () => {
+async function selectEntry() {
     const version = ++requestVersion;
+    entrySection.hidden = entrySection.disabled = true;
     spotifyForm.hidden = true;
-    $('save').disabled = true;
     showStatus('');
+    if (!entry.value) return;
     try {
-        const record = entry.value ? await api('/api/entry?' + new URLSearchParams({
+        const record = entry.value === NEW ? null : await api('/api/entry?' + new URLSearchParams({
             series: series.value, key: entry.value
-        })) : null;
-        if (version === requestVersion) showEntry(record);
+        }));
+        if (version !== requestVersion) return;
+        showEntry(record);
+        return true;
     } catch (error) {
         if (version === requestVersion) {
             entry.value = '';
-            showEntry(null);
             showStatus(error.message, true);
         }
-    } finally {
-        if (version === requestVersion) $('save').disabled = false;
     }
+}
+
+category.addEventListener('change', () => {
+    showSeriesChoices();
+    selectSeries();
 });
+series.addEventListener('change', () => selectSeries());
+entry.addEventListener('change', selectEntry);
 $('editor').addEventListener('input', refreshPreview);
 $('editor').addEventListener('submit', async event => {
     event.preventDefault();
-    if ($('entry-section').hidden || $('save').disabled) return;
+    if (entrySection.hidden || $('save').disabled) return;
     $('save').disabled = true;
     category.disabled = series.disabled = entry.disabled = true;
     try {
         const creating = series.value === NEW;
-        const result = await api('/api/save', {
+        const request = {
             category: category.value,
             series: creating ? $('series-key').value.trim() : series.value,
             key: key.value.trim(),
@@ -202,21 +213,29 @@ $('editor').addEventListener('submit', async event => {
             revision: loadedEntry?.revision ?? null,
             newSeries: creating ? {label: $('series-label').value, c1: $('color-start').value,
                 c2: $('color-end').value} : null
-        });
+        };
+        entrySection.disabled = true;
+        const result = await api('/api/save', request);
+        entrySection.hidden = entrySection.disabled = true;
+        spotifyForm.hidden = true;
+        let reloaded = false;
         try {
-            catalog = await api('/api/catalog');
-            showSeriesChoices();
-            series.value = result.series;
-            await selectSeries();
-            entry.value = result.key;
-            entry.dispatchEvent(new Event('change'));
-        } catch {
-            $('entry-section').hidden = true;
+            if (creating) {
+                catalog = await api('/api/catalog');
+                showSeriesChoices();
+                series.disabled = true;
+                series.value = result.series;
+            }
+            reloaded = await selectSeries(result.key);
+        } catch (error) {
+            showStatus(error.message, true);
         }
-        showStatus('Gespeichert.\n' + result.files.join('\n'));
+        const message = 'Gespeichert.\n' + result.files.join('\n');
+        showStatus(reloaded ? message : message + '\n' + $('status').textContent, !reloaded);
     } catch (error) {
         showStatus(error.message, true);
     } finally {
+        entrySection.disabled = entrySection.hidden;
         category.disabled = series.disabled = entry.disabled = $('save').disabled = false;
     }
 });

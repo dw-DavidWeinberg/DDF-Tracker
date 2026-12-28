@@ -351,6 +351,12 @@ function rkey(s,n){return s+':'+n;}
 
 function getMeta(key){for(var i=0;i<SERIES_META.length;i++){if(SERIES_META[i].key===key)return SERIES_META[i];}return null;}
 
+function progressKey(series, key) {
+    // Keep saved flags and backups tied to the same entry after renumbering.
+    var keys = getMeta(series).progressKeys;
+    return keys && keys[key] || rkey(series, key);
+}
+
 function legacyVisibilityKey(series) {
     if (series.key === 'kidsaudiospecials') return 'kidsaudio';
     if (series.key === 'kidsbooks' || series.key === 'kidsaudio') return 'kids';
@@ -373,7 +379,7 @@ function migrateSeriesProgress() {
     SERIES_META.forEach(function(series) {
         if (series.key !== 'kidsbooks' && series.key !== 'diedr3i' && !series.legacyGameNumbers) return;
         for (var n = 1; n <= series.count; n++) {
-            var nextKey = rkey(series.key, n);
+            var nextKey = progressKey(series.key, n);
             if (series.key === 'kidsbooks') {
                 var previousKey = rkey('kids', n);
                 moveStatus(read, read, previousKey, nextKey);
@@ -671,7 +677,7 @@ async function applyBulkSelection(event) {
         types.forEach(function(type) {
             var storageKey = getStatusStorageKey(type);
             var flags = readStatusFlags(stored[storageKey]);
-            keys.forEach(function(key) { flags[rkey(series.key, key)] = true; });
+            keys.forEach(function(key) { flags[progressKey(series.key, key)] = true; });
             changes[storageKey] = flags;
         });
         try {
@@ -1132,7 +1138,7 @@ function updateEpisodeButtons() {
 
     var series = currentEpisode.series;
     var n = currentEpisode.key;
-    var key = rkey(series, n);
+    var key = progressKey(series, n);
     var status = getCompletionStatus(series);
     var finished = getStatusStorage(status.type)[key];
 
@@ -1183,7 +1189,7 @@ function updateEpisodeButtons() {
     }
 }
 function updateCard(series, n) {
-    var key = rkey(series, n);
+    var key = progressKey(series, n);
     var card = document.querySelector(
         '.card[data-s="' + series + '"][data-n="' + n + '"]'
     );
@@ -1223,7 +1229,7 @@ function updateCard(series, n) {
 function toggleStatus(type, series, n) {
     if (getUpcomingRelease(series, n)) return;
 
-    var key = rkey(series, n);
+    var key = progressKey(series, n);
 
     var storage = getStatusStorage(type);
 
@@ -1412,7 +1418,7 @@ function renderGrid() {
         var title = getTitle(series, n) || '';
         if (s && n.indexOf(s) < 0 && title.toLowerCase().indexOf(s) < 0) return false;
 
-        var k = rkey(series, n);
+        var k = progressKey(series, n);
         return matchesStatusFilter(completion[k], owned[k]);
     });
 
@@ -1452,7 +1458,7 @@ function renderGrid() {
 
     entries.forEach(function(n) {
 
-        var k = rkey(series, n);
+        var k = progressKey(series, n);
         var title = getTitle(series, n) || ('??? ' + n);
         var upcoming = getUpcomingRelease(series, n);
         var entryLabel = /^\d+$/.test(n)
@@ -1590,7 +1596,7 @@ function setFilter(btn) {
 }
 function countMarkedEntries(series, flags) {
     return getSeriesEntryKeys(series).filter(function(key) {
-        return flags[rkey(series, key)];
+        return flags[progressKey(series, key)];
     }).length;
 }
 

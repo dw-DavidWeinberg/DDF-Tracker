@@ -64,6 +64,16 @@
       "category": "books"
     },
     {
+      "key": "eschbach",
+      "label": "Eschbach",
+      "emoji": "📚",
+      "c1": "#4A236A",
+      "c2": "#673A85",
+      "count": 0,
+      "status": "aktiv",
+      "category": "books"
+    },
+    {
       "key": "mainaudio",
       "mediaType": "audio",
       "label": "Die Drei ???",
@@ -189,16 +199,23 @@
     },
     {
       "key": "moderngames",
-      "hidden": true,
       "mediaType": "game",
       "label": "neue Videospiele",
       "emoji": "🎮",
       "c1": "#004D40",
       "c2": "#00796B",
-      "count": 8,
+      "count": 7,
       "status": "aktiv",
+      "progressKeys": {
+        "1": "moderngames:2",
+        "2": "moderngames:3",
+        "3": "moderngames:4",
+        "4": "moderngames:5",
+        "5": "moderngames:6",
+        "6": "moderngames:7",
+        "7": "moderngames:8"
+      },
       "legacyGameNumbers": [
-        14,
         15,
         16,
         17,
@@ -206,6 +223,23 @@
         19,
         20,
         21
+      ],
+      "category": "games"
+    },
+    {
+      "key": "othergames",
+      "mediaType": "game",
+      "label": "Sonstige Spiele",
+      "emoji": "🎮",
+      "c1": "#004D40",
+      "c2": "#00796B",
+      "count": 1,
+      "status": "aktiv",
+      "progressKeys": {
+        "1": "moderngames:1"
+      },
+      "legacyGameNumbers": [
+        14
       ],
       "category": "games"
     },
@@ -243,6 +277,7 @@
     }
   ],
   "titles": {
+    "eschbach": {},
     "mainbooks": {
       "1": "Das Gespensterschloss",
       "2": "Die flüsternde Mumie",
@@ -1033,14 +1068,16 @@
       "9": "Das Quiz"
     },
     "moderngames": {
-      "1": "Das Geheimnis der Toten",
-      "2": "Unter Verdacht",
-      "3": "… und der Riesenkrake",
-      "4": "Rätsel aus der Geisterwelt",
-      "5": "Geheimnis der Schattenhelden",
-      "6": "Fluch des Flaschenteufels",
-      "7": "Plan der Chamäleonbande",
-      "8": "Ruf der Trolle"
+      "1": "Unter Verdacht",
+      "2": "… und der Riesenkrake",
+      "3": "Rätsel aus der Geisterwelt",
+      "4": "Geheimnis der Schattenhelden",
+      "5": "Fluch des Flaschenteufels",
+      "6": "Plan der Chamäleonbande",
+      "7": "Ruf der Trolle"
+    },
+    "othergames": {
+      "1": "Das Geheimnis der Toten"
     },
     "moviesnew": {
       "1": "Erbe des Drachen",

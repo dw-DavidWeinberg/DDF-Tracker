@@ -82,7 +82,7 @@ async function testTracker() {
     const stored = new Map([
         ['ddd-v1', 'null'],
         ['ddd-v1-heard', '{"mainaudio:1":true,"kidsaudio:adventskalender":true}'],
-        ['ddd-v1-owned', '{"kidsaudio:adventskalender":true}'],
+        ['ddd-v1-owned', '{"kidsaudio:adventskalender":true,"moderngames:2":true}'],
         ['ddd-v1-played', '{"games:14":true}'],
         ['ddd-visible-series', '{"moderngames":true}'],
         ['ddd-theme-mode', '1']
@@ -194,16 +194,24 @@ async function testTracker() {
     assert.equal(app.owned['kidsaudiospecials:adventskalender'], true);
     app.toggleStatus('owned', 'kidsaudiospecials', 'adventskalender');
     assert.equal(app.readTrackerStorage()['ddd-theme-mode'], 'dark');
-    assert.equal(app.played['moderngames:1'], true);
-    assert.equal(app.visibleSeries.moderngames, true);
-    assert.equal(Object.keys(app.TITLES.moderngames).length, 8);
-    assert.equal(app.getVisibleSeries().some(series => series.key === 'moderngames'), false);
-    assert.equal(elements.tabsrow.children.some(tab => tab.attrs['data-key'] === 'moderngames'), false);
+    assert.equal(app.getSeriesDone('othergames'), 1);
+    assert.equal(app.getSeriesDone('moderngames'), 0);
+    assert.equal(app.countMarkedEntries('moderngames', app.owned), 1);
+    assert.equal(app.countMarkedEntries('othergames', app.owned), 0);
+    assert.equal(app.TITLES.othergames[1], 'Das Geheimnis der Toten');
+    assert.equal(app.TITLES.moderngames[1], 'Unter Verdacht');
+    assert.equal(app.TITLES.moderngames[7], 'Ruf der Trolle');
+    assert.equal(Object.keys(app.TITLES.moderngames).length, 7);
+    assert.equal(app.getMeta('eschbach').category, 'books');
+    const games = elements.tabsrow.children.find(tab => tab.attrs['data-category'] === 'games');
+    games.onclick();
+    for (const key of ['moderngames', 'othergames']) {
+        assert.ok(elements.categorySeries.children.some(tab => tab.attrs['data-key'] === key));
+    }
     const gamesSettings = elements.seriesSettings.children.find(group => group.attrs['aria-label'] === 'Videospiele');
-    assert.equal(gamesSettings.children.length, 3);
-    const selected = app.cur.series;
+    assert.equal(gamesSettings.children.length, 5);
     app.setSeries('moderngames');
-    assert.equal(app.cur.series, selected);
+    assert.equal(app.cur.series, 'moderngames');
 
     const category = elements.tabsrow.children.find(tab => tab.attrs['data-category'] === 'audio');
     assert.ok(category);
@@ -345,7 +353,7 @@ async function testTracker() {
     app.updateHeader();
     const seriesTotal = app.getSeriesEntryKeys('mainaudio').length;
     assert.equal(elements.seriesOwnedText.textContent, '3 / ' + seriesTotal);
-    assert.equal(elements.totalOwnedText.textContent, '3 / ' + app.getVisibleTotal());
+    assert.equal(elements.totalOwnedText.textContent, '4 / ' + app.getVisibleTotal());
     const progressBefore = stored.get('ddd-tracker-state');
     elements.seriesOwnedSetting.checked = false;
     app.updateProgressBarApplyButton();
@@ -360,7 +368,7 @@ async function testTracker() {
     app.toggleStatus('owned', 'mainaudio', '1');
     assert.ok(!visibleNumbers().includes('1'));
     assert.equal(elements.seriesOwnedText.textContent, '4 / ' + seriesTotal);
-    assert.equal(elements.totalOwnedText.textContent, '4 / ' + app.getVisibleTotal());
+    assert.equal(elements.totalOwnedText.textContent, '5 / ' + app.getVisibleTotal());
 
     assert.equal(app.getUpcomingRelease('moviesnew', '4'), '19.08.2027');
     app.entryDetails.delete('mainbooks:1');

@@ -46,7 +46,8 @@ Die Downloader aktualisieren den Startindex `data/catalog-index.json`. Wenn du C
 
 Starte im Repository `python catalog_editor.py` und öffne `http://127.0.0.1:8765/`.
 Wähle die Medienart und eine vorhandene Reihe oder lege mit dem ersten Eintrag eine neue Reihe an.
-Du kannst bestehende Einträge auswählen oder neue anlegen. Der vorgeschlagene Schlüssel ist die nächste Nummer.
+Wähle unter **Katalogeintrag** einen vorhandenen Titel aus, um seine Daten zu bearbeiten.
+Mit **Neuen Eintrag erstellen …** legst du einen weiteren Eintrag an. Der vorgeschlagene Schlüssel ist die nächste Nummer.
 Für unnummerierte Einträge kannst du stattdessen einen Textschlüssel vergeben, etwa `winter-spezial`.
 Der Schlüssel legt die Zuordnung für Besitz und Fortschritt fest und bleibt beim Bearbeiten gleich.
 
